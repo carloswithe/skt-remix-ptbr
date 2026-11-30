@@ -1,0 +1,28 @@
+# Grade, escala e andares de cada cena. Pixels sempre da imagem original do zip.
+# regioes: caixas [x1, y1, x2, y2] usadas para medir. Cada região tem seu próprio deslocamento.
+# previsto: tamanho aproximado do quadrado impresso, em pixels (tabela 14.1 do arquivo 01).
+# subdivisao: quantos quadrados do Foundry cabem no lado de um quadrado impresso.
+# px_final: tamanho do quadrado do Foundry depois da escala (tabela 8.1 do arquivo 03).
+S1-01:
+  previsto: 78
+  pes_impresso: 10
+  subdivisao: 2
+  px_final: 50
+  regioes:
+    vila: [900, 1300, 3600, 5300]
+S1-02:
+  previsto: 140
+  pes_impresso: 5
+  subdivisao: 1
+  px_final: 140
+  regioes:
+    caverna: [900, 700, 4500, 3500]
+S1-03:
+  previsto: 111
+  pes_impresso: 10
+  subdivisao: 2
+  px_final: 55
+  regioes:
+    primeiro_andar: [170, 2250, 2330, 4200]
+    segundo_andar: [760, 1420, 1670, 2100]
+    ninho: [760, 530, 1670, 1230]

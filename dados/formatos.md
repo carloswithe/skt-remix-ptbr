@@ -7,7 +7,7 @@ Não há arquivo modelo exportado: o projeto segue o método do `sombraneon-foun
 
 A confirmação final é a aventura de teste (`scripts/teste_formato.py`) importada no Foundry.
 
-**Situação do teste no Foundry:** aguardando.
+**Situação do teste no Foundry:** aprovado no The Forge em 2026-11-30 (v0.1.2), incluindo a escada.
 
 ## Diferenças do v13 (SombraNeon) para o v14
 
@@ -36,7 +36,3 @@ A confirmação final é a aventura de teste (`scripts/teste_formato.py`) import
 
 `scripts/srd.py` copia o YAML do monstro, remove os `_key`, troca o `_id` do ator e mantém os IDs internos de itens e atividades.
 
-## (conferir) no teste
-
-- Se a região de escada troca de andar com a lista `movementActions` usada.
-- Se `fog.mode` 1 mantém a névoa de exploração como esperado.

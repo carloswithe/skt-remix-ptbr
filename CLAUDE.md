@@ -4,7 +4,8 @@
 - entrada/docs/01-estrutura-modulo.md: o que existe, códigos e conteúdo
 - entrada/docs/02-prompts-imagens.md: nomes, grades e tamanhos das imagens
 - entrada/docs/03-instrucoes-foundry.md: como montar
-- entrada/modelo/: JSON exportado do meu Foundry. Copie o formato dele.
+- dados/formatos.md: formato dos documentos no v14. Os documentos são gerados por scripts/documentos.py,
+  como no sombraneon-foundry. Não há arquivo modelo exportado do Foundry.
 Leia só os trechos da etapa atual, mas leia por inteiro.
 
 ## Versões
@@ -20,7 +21,7 @@ Foundry 14.371, dnd5e 6.1.2 com regras de 2014, foundryvtt-cli 3.0.5.
 ## Regras técnicas
 - Todo _id vem de scripts/ids.py. Nunca escrever id à mão.
 - Todas as cenas com padding 0.
-- Campo novo ou incerto: copiar o formato de entrada/modelo/ ou do dnd5e-fonte.
+- Campo novo ou incerto: conferir no dnd5e-fonte ou no foundry-vtt-types (branch 14_371) e anotar em dados/formatos.md.
 - Nunca alterar entrada/. Nunca apagar arquivos sem me pedir.
 - Antes de compilar: scripts/validar.py sem erros.
 - Compilar e copiar para o Foundry somente com o Foundry fechado.

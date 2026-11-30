@@ -1,0 +1,107 @@
+# Cidades do Ato 2: vistas gerais sem grade impressa. Coordenadas numa miniatura do mapa;
+# 'fator' converte para pixels da imagem. quadrado/distancia vêm da barra de escala do mapa.
+S2-01:
+  nome: "S2-01 · Bryn Shander"
+  arquivo: maps/oficiais/s2-01-bryn-shander.webp
+  fator: 6.007
+  quadrado: 102
+  distancia: 100
+  journal: J2.1
+  paredes:
+    - [[433, 70], [480, 72], [540, 85], [600, 115], [650, 155], [678, 200], [680, 214]]
+    - [[682, 242], [680, 300], [662, 345], [620, 385], [560, 415], [480, 430], [420, 425], [360, 410], [300, 390], [270, 372]]
+    - [[252, 356], [240, 340], [222, 300], [215, 250], [222, 200], [245, 160], [290, 115], [340, 90], [411, 70]]
+  portas:
+    - [[411, 70], [433, 70]]
+    - [[680, 214], [682, 242]]
+    - [[270, 372], [252, 356]]
+  tokens:
+    - [drufi, 245, 385]
+    - [frost-giant, 228, 392]
+    - [frost-giant, 252, 402]
+    - [winter-wolf, 232, 374]
+    - [winter-wolf, 268, 396]
+    - [augrek, 282, 355]
+    - [markham, 296, 350]
+    - [duvessa, 290, 365]
+    - [sirac, 400, 250]
+    - [beldora, 440, 260]
+    - [baric, 520, 290]
+  notas:
+    - ["B1", ataque, 262, 344]
+    - ["Portão norte", locais, 422, 62]
+    - ["Portão leste", locais, 695, 228]
+    - ["Missões", missoes, 450, 240]
+S2-02:
+  nome: "S2-02 · Goldenfields"
+  arquivo: maps/oficiais/s2-02-goldenfields.webp
+  fator: 5.814
+  quadrado: 156
+  distancia: 1320
+  journal: J2.2
+  paredes:
+    - [[213, 857], [250, 900], [320, 960], [430, 985], [560, 1000], [655, 960], [650, 840], [628, 700], [640, 560], [660, 495], [712, 420], [735, 358], [560, 290], [420, 232], [300, 185], [195, 143], [100, 265], [48, 320], [125, 420], [165, 480], [110, 560], [70, 640], [48, 690], [100, 720], [165, 805], [196, 840]]
+  portas:
+    - [[196, 840], [213, 857]]
+  tokens:
+    - [lob, 120, 860]
+    - [ogg, 100, 885]
+    - [hill-giant, 80, 840]
+    - [hill-giant, 75, 905]
+    - [hill-giant, 110, 925]
+    - [hill-giant, 145, 915]
+    - [ogre, 130, 945]
+    - [ogre, 160, 940]
+    - [ogre, 60, 870]
+    - [bugbear, 150, 885]
+    - [bugbear, 170, 905]
+    - [goblin, 135, 820]
+    - [goblin, 125, 795]
+    - [oren, 392, 640]
+    - [miros, 404, 640]
+    - [zi-liang, 380, 665]
+    - [naxene, 420, 700]
+    - [shalvus, 410, 725]
+    - [lifferlas, 375, 765]
+    - [ellardin, 405, 730]
+    - [strog, 215, 825]
+  notas:
+    - ["G1", ataque, 205, 830]
+    - ["G7 Abadia", locais, 412, 720]
+    - ["G8 Estalagem", locais, 390, 632]
+    - ["Missões", missoes, 420, 560]
+S2-03:
+  nome: "S2-03 · Triboar"
+  arquivo: maps/oficiais/s2-03-triboar.webp
+  fator: 5.499
+  quadrado: 90
+  distancia: 25
+  journal: J2.3
+  paredes: []
+  portas: []
+  tokens:
+    - [ildmane, 585, 215]
+    - [okssort, 615, 235]
+    - [orog, 560, 190]
+    - [orog, 640, 215]
+    - [orog, 600, 180]
+    - [orc-comum, 545, 215]
+    - [orc-comum, 565, 240]
+    - [orc-comum, 625, 190]
+    - [orc-comum, 650, 245]
+    - [axe-beak, 530, 190]
+    - [axe-beak, 660, 195]
+    - [magmin, 575, 260]
+    - [magmin, 605, 265]
+    - [darathra, 385, 540]
+    - [ghelryn, 360, 620]
+    - [urgala, 440, 585]
+    - [narth, 330, 520]
+    - [othovir, 345, 470]
+    - [darz, 160, 700]
+    - [naymar, 760, 120]
+    - [allyaia, 780, 140]
+  notas:
+    - ["T2 Fragmento", ataque, 375, 575]
+    - ["Chegada", resumo, 640, 130]
+    - ["Missões", missoes, 420, 500]

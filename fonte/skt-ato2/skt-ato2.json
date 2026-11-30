@@ -1,0 +1,3022 @@
+{
+ "_key": "!adventures!2Dvjg3pASPGgbY1f",
+ "_id": "2Dvjg3pASPGgbY1f",
+ "name": "SKT 2: Rumores",
+ "img": "icons/svg/book.svg",
+ "caption": "<p>Níveis 5 a 6</p>",
+ "description": "<p>Níveis 5 a 6. Comece por J2.0. Três cidades como mapas gerais; os tokens entram escondidos.</p>",
+ "folder": null,
+ "sort": 200,
+ "flags": {},
+ "_stats": {
+  "coreVersion": "14.371",
+  "systemId": "dnd5e",
+  "systemVersion": "6.1.2"
+ },
+ "folders": [
+  {
+   "_id": "aiQBSy8KtEIHzdt1",
+   "name": "SKT",
+   "type": "Actor",
+   "folder": null,
+   "sorting": "a",
+   "sort": 0,
+   "color": null
+  },
+  {
+   "_id": "uhjm8GSN0wwUke2K",
+   "name": "Ato 2",
+   "type": "Actor",
+   "folder": "aiQBSy8KtEIHzdt1",
+   "sorting": "a",
+   "sort": 0,
+   "color": null
+  },
+  {
+   "_id": "h9ahNQQwgShXkWkl",
+   "name": "PdMs",
+   "type": "Actor",
+   "folder": "uhjm8GSN0wwUke2K",
+   "sorting": "a",
+   "sort": 0,
+   "color": null
+  },
+  {
+   "_id": "361nhZPbNXlYEMsK",
+   "name": "Gigantes",
+   "type": "Actor",
+   "folder": "uhjm8GSN0wwUke2K",
+   "sorting": "a",
+   "sort": 0,
+   "color": null
+  },
+  {
+   "_id": "FXqAxBi09gCX7udx",
+   "name": "Dragões",
+   "type": "Actor",
+   "folder": "uhjm8GSN0wwUke2K",
+   "sorting": "a",
+   "sort": 0,
+   "color": null
+  },
+  {
+   "_id": "WkJbSPOv7vI9ylFu",
+   "name": "Humanoides",
+   "type": "Actor",
+   "folder": "uhjm8GSN0wwUke2K",
+   "sorting": "a",
+   "sort": 0,
+   "color": null
+  },
+  {
+   "_id": "ol6mHgd8jCl0Mx0a",
+   "name": "Bestas e monstros",
+   "type": "Actor",
+   "folder": "uhjm8GSN0wwUke2K",
+   "sorting": "a",
+   "sort": 0,
+   "color": null
+  },
+  {
+   "_id": "2j4RDaTH5S7IZOVu",
+   "name": "Mortos-vivos",
+   "type": "Actor",
+   "folder": "uhjm8GSN0wwUke2K",
+   "sorting": "a",
+   "sort": 0,
+   "color": null
+  },
+  {
+   "_id": "gJ2ugkbJhFkkbTTy",
+   "name": "Elementais e construtos",
+   "type": "Actor",
+   "folder": "uhjm8GSN0wwUke2K",
+   "sorting": "a",
+   "sort": 0,
+   "color": null
+  },
+  {
+   "_id": "HBtIhI23UDacvgSa",
+   "name": "SKT",
+   "type": "JournalEntry",
+   "folder": null,
+   "sorting": "a",
+   "sort": 0,
+   "color": null
+  },
+  {
+   "_id": "DYQa22R0M9cqh7h8",
+   "name": "Ato 2",
+   "type": "JournalEntry",
+   "folder": "HBtIhI23UDacvgSa",
+   "sorting": "a",
+   "sort": 0,
+   "color": null
+  },
+  {
+   "_id": "xKlMOiunlsyOH2yn",
+   "name": "SKT",
+   "type": "Scene",
+   "folder": null,
+   "sorting": "a",
+   "sort": 0,
+   "color": null
+  },
+  {
+   "_id": "EJwmj074HyjgN37F",
+   "name": "Ato 2",
+   "type": "Scene",
+   "folder": "xKlMOiunlsyOH2yn",
+   "sorting": "a",
+   "sort": 0,
+   "color": null
+  },
+  {
+   "_id": "CqPbyme146jl3OVY",
+   "name": "Ato 1",
+   "type": "Actor",
+   "folder": "aiQBSy8KtEIHzdt1",
+   "sorting": "a",
+   "sort": 0,
+   "color": null
+  },
+  {
+   "_id": "X2mTEAQkiiKHf3Tn",
+   "name": "Gigantes",
+   "type": "Actor",
+   "folder": "CqPbyme146jl3OVY",
+   "sorting": "a",
+   "sort": 0,
+   "color": null
+  },
+  {
+   "_id": "HNoampP99mEOpqAI",
+   "name": "Humanoides",
+   "type": "Actor",
+   "folder": "CqPbyme146jl3OVY",
+   "sorting": "a",
+   "sort": 0,
+   "color": null
+  }
+ ],
+ "actors": [
+  "../_comum/atores/allyaia.json",
+  "../_comum/atores/augrek.json",
+  "../_comum/atores/awakened-shrub.json",
+  "../_comum/atores/awakened-tree.json",
+  "../_comum/atores/axe-beak.json",
+  "../_comum/atores/baric.json",
+  "../_comum/atores/batedor.json",
+  "../_comum/atores/beldora.json",
+  "../_comum/atores/bugbear.json",
+  "../_comum/atores/darathra.json",
+  "../_comum/atores/darz.json",
+  "../_comum/atores/drufi.json",
+  "../_comum/atores/duvessa.json",
+  "../_comum/atores/ellardin.json",
+  "../_comum/atores/fire-giant.json",
+  "../_comum/atores/frost-giant.json",
+  "../_comum/atores/ghelryn.json",
+  "../_comum/atores/guarda.json",
+  "../_comum/atores/hill-giant.json",
+  "../_comum/atores/hobgoblin.json",
+  "../_comum/atores/ildmane.json",
+  "../_comum/atores/lifferlas.json",
+  "../_comum/atores/lob.json",
+  "../_comum/atores/magmin.json",
+  "../_comum/atores/markham.json",
+  "../_comum/atores/miros.json",
+  "../_comum/atores/narth.json",
+  "../_comum/atores/naxene.json",
+  "../_comum/atores/naymar.json",
+  "../_comum/atores/nobre.json",
+  "../_comum/atores/ogg.json",
+  "../_comum/atores/okssort.json",
+  "../_comum/atores/orc-comum.json",
+  "../_comum/atores/oren.json",
+  "../_comum/atores/orog.json",
+  "../_comum/atores/othovir.json",
+  "../_comum/atores/shalvus.json",
+  "../_comum/atores/sirac.json",
+  "../_comum/atores/strog.json",
+  "../_comum/atores/urgala.json",
+  "../_comum/atores/veterano.json",
+  "../_comum/atores/warhorse.json",
+  "../_comum/atores/winter-wolf.json",
+  "../_comum/atores/zi-liang.json",
+  "../_comum/atores/goblin.json",
+  "../_comum/atores/ogre.json"
+ ],
+ "items": [],
+ "journal": [
+  {
+   "_id": "2SuagCNrgJTc0Ztr",
+   "name": "J2.0 Como rodar o ataque",
+   "pages": [
+    {
+     "_id": "KNDp5zIWiUOTfV78",
+     "name": "Uso das três cidades",
+     "type": "text",
+     "title": {
+      "show": true,
+      "level": 2
+     },
+     "text": {
+      "format": 1,
+      "content": "<p>O grupo defende a cidade escolhida por Morak. As outras duas viram destino de pistas e podem ser atacadas depois, em versão reduzida. O objetivo do ato é sair com três ganchos ou mais e chegar ao nível 6.</p>"
+     },
+     "sort": 100000,
+     "ownership": {
+      "default": -1
+     }
+    },
+    {
+     "_id": "vV7ArjcNrS3QBEdm",
+     "name": "PdMs especiais",
+     "type": "text",
+     "title": {
+      "show": true,
+      "level": 2
+     },
+     "text": {
+      "format": 1,
+      "content": "<p>Cada jogador recebe também um PdM da cidade. Sobrando PdMs, eles ficam de fora. Cada PdM que sobrevive entrega uma missão. Se os jogadores esconderem os PdMs, leve o perigo até eles.</p>\n<p>Entregue as fichas na pasta de atores PdMs e dê a posse ao jogador.</p>"
+     },
+     "sort": 200000,
+     "ownership": {
+      "default": -1
+     }
+    },
+    {
+     "_id": "HywjKXWfWcvadSKx",
+     "name": "Para 4 jogadores",
+     "type": "text",
+     "title": {
+      "show": true,
+      "level": 2
+     },
+     "text": {
+      "format": 1,
+      "content": "<ul>\n<li>Cada PdM especial controlado por jogador conta como meio personagem. Sem PdM, retire um inimigo menor por ausente.</li>\n<li>Gigantes entram um de cada vez sempre que possível.</li>\n<li>O que o grupo não enfrenta, a milícia resolve fora de cena.</li>\n</ul>"
+     },
+     "sort": 300000,
+     "ownership": {
+      "default": -1
+     }
+    },
+    {
+     "_id": "qtcOK5NZufSdNrMa",
+     "name": "Os mapas deste ato",
+     "type": "text",
+     "title": {
+      "show": true,
+      "level": 2
+     },
+     "text": {
+      "format": 1,
+      "content": "<p>Os três mapas oficiais são vistas gerais, sem grade impressa. Servem para mostrar a cidade, marcar locais e narrar o ataque. A régua usa a escala da barra do mapa. Para combates em detalhe, use um mapa da Fronteira quando estiverem prontos.</p>"
+     },
+     "sort": 400000,
+     "ownership": {
+      "default": -1
+     }
+    }
+   ],
+   "folder": "DYQa22R0M9cqh7h8",
+   "ownership": {
+    "default": 0
+   },
+   "flags": {
+    "skt-remix-ptbr": {
+     "code": "J2.0"
+    }
+   },
+   "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "dnd5e",
+    "systemVersion": "6.1.2"
+   }
+  },
+  {
+   "_id": "IyJqfJdqJsHx1scG",
+   "name": "J2.1 Bryn Shander (Brin Shander)",
+   "pages": [
+    {
+     "_id": "qTM3XGIdYgV8NYTx",
+     "name": "Resumo",
+     "type": "text",
+     "title": {
+      "show": true,
+      "level": 2
+     },
+     "text": {
+      "format": 1,
+      "content": "<p><strong>Resumo.</strong> Doze gigantes do gelo cercam a maior vila de Icewind Dale atrás de Artus Cimber e do Ring of Winter (Anel do Inverno). Cena: @UUID[Scene.rKhH3oXY3Ys3z8In]{S2-01 · Bryn Shander}.</p>\n<blockquote>\n<p>Mais um dia de frio cortante na praça do mercado. Um estouro faz o chão tremer, as ruas esvaziam e uma voz enorme ruge no portão sudoeste, exigindo que entreguem um homem.</p>\n</blockquote>\n<p><strong>Livro:</strong> p. 40 a 46.</p>"
+     },
+     "sort": 100000,
+     "ownership": {
+      "default": -1
+     }
+    },
+    {
+     "_id": "eva6j2ppOD6f4ijm",
+     "name": "Locais",
+     "type": "text",
+     "title": {
+      "show": true,
+      "level": 2
+     },
+     "text": {
+      "format": 1,
+      "content": "<table>\n<thead>\n<tr>\n<th>Código</th>\n<th>Local</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>B1</td>\n<td>Portões externos</td>\n</tr>\n<tr>\n<td>B2</td>\n<td>Estábulos</td>\n</tr>\n<tr>\n<td>B3</td>\n<td>Salão do Conselho (conferir)</td>\n</tr>\n<tr>\n<td>B4</td>\n<td>Casa da Tríade</td>\n</tr>\n<tr>\n<td>B5</td>\n<td>Palácio do Orador</td>\n</tr>\n<tr>\n<td>B6</td>\n<td>Prefeitura (conferir)</td>\n</tr>\n<tr>\n<td>B7</td>\n<td>Mercado</td>\n</tr>\n<tr>\n<td>B8</td>\n<td>Conforto de Kelvin</td>\n</tr>\n<tr>\n<td>B9</td>\n<td>Arsenal</td>\n</tr>\n<tr>\n<td>B10</td>\n<td>Lâminas Ferron</td>\n</tr>\n<tr>\n<td>B11</td>\n<td>A Cabeçuda Fisgada</td>\n</tr>\n<tr>\n<td>B12</td>\n<td>Empório de Rendaril</td>\n</tr>\n<tr>\n<td>B13</td>\n<td>A Vistanorte (Northlook), taverna de Scramsax, um @UUID[Actor.B5sKh0keia4NXReh]{veterano} que cobra caro</td>\n</tr>\n<tr>\n<td>B14</td>\n<td>Descanso do Caribu Dourado, da viúva Myrtle</td>\n</tr>\n</tbody>\n</table>"
+     },
+     "sort": 200000,
+     "ownership": {
+      "default": -1
+     }
+    },
+    {
+     "_id": "HGTebx2lvF26Swp0",
+     "name": "O ataque",
+     "type": "text",
+     "title": {
+      "show": true,
+      "level": 2
+     },
+     "text": {
+      "format": 1,
+      "content": "<p><strong>O que está aqui.</strong> @UUID[Actor.s9id2hXeybJKliq1]{Drufi}, 2 @UUID[Actor.ALjx2nvcnLaz9Afr]{gigantes do gelo} guarda-costas e 2 @UUID[Actor.z8X301WYWD6UjCg6]{lobos invernais} no portão sudoeste. Outros 9 gigantes cercam a vila.</p>\n<p><strong>Como acontece.</strong> Drufi pede para negociar. Sem resposta, sopra a trombeta: os gigantes de fora avançam e arremessam pedras por cima da muralha, para causar pânico, enquanto ela e os guardas forçam o portão. Muitos defensores abandonam os postos. Em B4, Sirac percebe o que eles procuram.</p>\n<p><strong>PdMs.</strong> @UUID[Actor.daQcjA8d2qBPVLf7]{Augrek Brighthelm}, @UUID[Actor.H8raMPQz2UDFpCf6]{Duvessa Shane} e @UUID[Actor.LyUX6Fx56G6ogqeM]{Markham Southwell} começam em B1; @UUID[Actor.qcFlz5FEeToZwqaQ]{Sirac of Suzail} em B4; @UUID[Actor.d6QG65ThdqBMmHOF]{Beldora} em B7; @UUID[Actor.UE2oCX4D6fCVNQ2q]{Sir Baric Nylef} em B8.</p>\n<p><strong>Para 4 jogadores.</strong> Drufi, um gigante e dois lobos ao alcance do grupo. O resto é da milícia.</p>\n<p><strong>Retirada.</strong> Com Drufi, os guarda-costas e os lobos derrotados, os demais fogem para um dracar no Mar de Gelo rumo a Svardborg. Drufi só sai com o anel ou o paradeiro dele.</p>\n<p><strong>Tesouro.</strong> Trombeta (750 po) e quinze gemas de 100 po no elmo de Drufi. Cada outro gigante: 1d6 itens da sacola e 1d4 objetos de arte de 25 po.</p>"
+     },
+     "sort": 300000,
+     "ownership": {
+      "default": -1
+     }
+    },
+    {
+     "_id": "yQi75bHN3OxkEz27",
+     "name": "Missões",
+     "type": "text",
+     "title": {
+      "show": true,
+      "level": 2
+     },
+     "text": {
+      "format": 1,
+      "content": "<table>\n<thead>\n<tr>\n<th>Sobrevivente</th>\n<th>Missão</th>\n<th>Recompensa e continuação</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>Augrek</td>\n<td>Pedir reforços ao clã Brighthelm em Ironmaster</td>\n<td>Gwert dá 100 po em gemas a cada um e sugere Fireshear (treino de grifo)</td>\n</tr>\n<tr>\n<td>Sirac</td>\n<td>Confessa ser filho de Artus Cimber; procurar a família nobre de Waterdeep ligada ao pai (provável Roaringhorn, conferir)</td>\n<td>Lorde Zelraun dá um item da Tabela B a cada um</td>\n</tr>\n<tr>\n<td>Duvessa</td>\n<td>Carta à tia, a capitã Inirva, em Waterdeep, do navio Wave Dancer, desaparecido</td>\n<td>O capitão Osk viu destroços e um navio do tamanho de uma montanha</td>\n</tr>\n<tr>\n<td>Markham</td>\n<td>Patrulhar Icewind Dale com salvo-conduto e três semanas de provisões</td>\n<td>Título de Defensor; os caçadores de recompensa procuram o anão Worvil</td>\n</tr>\n<tr>\n<td>Beldora</td>\n<td>Procurar Thwip em Hundelstone, depois Krowen em Everlund</td>\n<td>Um cão mecânico de cobre</td>\n</tr>\n<tr>\n<td>Sir Baric</td>\n<td>Avisar Sir Lanniver em Neverwinter</td>\n<td>Notícias do Olho Dourado; um manto de proteção a um membro da Ordem</td>\n</tr>\n</tbody>\n</table>"
+     },
+     "sort": 400000,
+     "ownership": {
+      "default": -1
+     }
+    },
+    {
+     "_id": "VZKmYcsIe5RYsjD2",
+     "name": "Pistas e consequências",
+     "type": "text",
+     "title": {
+      "show": true,
+      "level": 2
+     },
+     "text": {
+      "format": 1,
+      "content": "<p><strong>Pistas.</strong> RV06: um gigante capturado ou o dracar apontam para Svardborg.</p>\n<p><strong>Consequências.</strong> Cidade salva vira base e fonte de rumores. Se cair, avance o relógio de Storvald. Se Sirac viajar com o grupo, gigantes do gelo encontrados estarão atrás dele.</p>"
+     },
+     "sort": 500000,
+     "ownership": {
+      "default": -1
+     }
+    }
+   ],
+   "folder": "DYQa22R0M9cqh7h8",
+   "ownership": {
+    "default": 0
+   },
+   "flags": {
+    "skt-remix-ptbr": {
+     "code": "J2.1"
+    }
+   },
+   "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "dnd5e",
+    "systemVersion": "6.1.2"
+   }
+  },
+  {
+   "_id": "2hq2gWJ5CPG2i0LU",
+   "name": "J2.2 Goldenfields (Campos Dourados)",
+   "pages": [
+    {
+     "_id": "IP626drJvnyBRAJh",
+     "name": "Resumo",
+     "type": "text",
+     "title": {
+      "show": true,
+      "level": 2
+     },
+     "text": {
+      "format": 1,
+      "content": "<p><strong>Resumo.</strong> Guh mandou dois maridos buscar comida. Lob e Ogg chegam à enorme fazenda murada de Chauntea com um exército de ogros e goblinoides. Cena: @UUID[Scene.mk94Rq48IOKdLmr1]{S2-02 · Goldenfields}.</p>\n<blockquote>\n<p>Um grito acorda a estalagem: estamos sob ataque. Uma névoa baixa cobre os jardins e, além deles, formas grandes demais se mexem junto à muralha.</p>\n</blockquote>\n<p><strong>Características.</strong> Muralha de 18 m por fora (6 m por dentro), 9 m de largura, com apoios (Atletismo CD 15). Entrada pela portaria sul. Jovens entes do Emerald Enclave dormem entre as árvores. Abade: @UUID[Actor.RvVFNKbTTBYXFxeL]{Abade Ellardin Darovik}. Capitão: @UUID[Actor.q7e4itoY3tE08esP]{Strog Thunderblade}.</p>\n<p><strong>Livro:</strong> p. 46 a 55.</p>"
+     },
+     "sort": 100000,
+     "ownership": {
+      "default": -1
+     }
+    },
+    {
+     "_id": "2h08opD0JA7yFVeN",
+     "name": "Locais",
+     "type": "text",
+     "title": {
+      "show": true,
+      "level": 2
+     },
+     "text": {
+      "format": 1,
+      "content": "<table>\n<thead>\n<tr>\n<th>Código</th>\n<th>Local</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>G1</td>\n<td>Portaria</td>\n</tr>\n<tr>\n<td>G2</td>\n<td>Postos de observação</td>\n</tr>\n<tr>\n<td>G3</td>\n<td>Recompensa da Mãe Terra (conferir)</td>\n</tr>\n<tr>\n<td>G4</td>\n<td>Torres de grão</td>\n</tr>\n<tr>\n<td>G5</td>\n<td>Campos de gado</td>\n</tr>\n<tr>\n<td>G6</td>\n<td>Aldeia dos trabalhadores</td>\n</tr>\n<tr>\n<td>G7</td>\n<td>Abadia</td>\n</tr>\n<tr>\n<td>G8</td>\n<td>Fim da Trilha Setentrional (estalagem de Miros)</td>\n</tr>\n<tr>\n<td>G9</td>\n<td>Cervejaria Gole Dourado</td>\n</tr>\n<tr>\n<td>G10</td>\n<td>Nascente</td>\n</tr>\n<tr>\n<td>G11</td>\n<td>Arrozais</td>\n</tr>\n<tr>\n<td>G12</td>\n<td>Jardins de vegetais</td>\n</tr>\n<tr>\n<td>G13</td>\n<td>Campos de trigo</td>\n</tr>\n<tr>\n<td>G14</td>\n<td>Jardins de ervas</td>\n</tr>\n<tr>\n<td>G15</td>\n<td>Pomar de laranjas</td>\n</tr>\n<tr>\n<td>G16</td>\n<td>Pomar de maçãs</td>\n</tr>\n</tbody>\n</table>"
+     },
+     "sort": 200000,
+     "ownership": {
+      "default": -1
+     }
+    },
+    {
+     "_id": "uiFK5mfHjyE4wXur",
+     "name": "O ataque",
+     "type": "text",
+     "title": {
+      "show": true,
+      "level": 2
+     },
+     "text": {
+      "format": 1,
+      "content": "<p><strong>O que está aqui.</strong> 6 @UUID[Actor.gxBozqg2llEShzji]{gigantes da colina} (inclusive @UUID[Actor.MxkKaIeGFIhY4jYA]{Lob} e @UUID[Actor.J9JzNMXzh2zn3Cc4]{Ogg}), 12 @UUID[Actor.tkd6o6OtbUEYU7A7]{ogros} (seis com lançadores de goblins), 12 @UUID[Actor.bYGhZ4Lx0vlB388o]{bugbears} e 60 @UUID[Actor.3HB7J1nXIMxC1s7Z]{goblins} em dois grupos.</p>\n<p><strong>Como acontece.</strong> @UUID[Actor.zxLrbpWF4Bry2IEg]{Oren Yogilvy}, meio bêbado, vê os invasores e dá o alarme. Quando o sino da abadia toca, ogros, bugbears e goblins de dentro recuam para a muralha, mas Lob e Ogg escalam e entram, atirando ameias e rumando à abadia. Depois, os de fora atiram pedras e goblins por cima do muro.</p>\n<p><strong>PdMs.</strong> @UUID[Actor.BI3DYFcJTqulIpIQ]{Shalvus Martholio}, @UUID[Actor.jSZjHZRQMRXhjf09]{Lifferlas}, @UUID[Actor.oUkhmSugmAupawW9]{Zi Liang}, @UUID[Actor.2Hy3Mao2MJTpuaVD]{Miros Xelbrin}, @UUID[Actor.nuZ9mndViTRRHAwK]{Naxene Drathkala} e @UUID[Actor.zxLrbpWF4Bry2IEg]{Oren Yogilvy}.</p>\n<p><strong>Para 4 jogadores.</strong> Um gigante por vez entra nos pomares.</p>\n<p><strong>Retirada.</strong> Gigantes com 15 pontos de vida ou menos se rendem. Sem armas, batem com os punhos (+8, 3d4+5).</p>"
+     },
+     "sort": 300000,
+     "ownership": {
+      "default": -1
+     }
+    },
+    {
+     "_id": "3BzI1nXqRHNR9edN",
+     "name": "Missões",
+     "type": "text",
+     "title": {
+      "show": true,
+      "level": 2
+     },
+     "text": {
+      "format": 1,
+      "content": "<table>\n<thead>\n<tr>\n<th>Sobrevivente</th>\n<th>Missão e destino</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>Shalvus</td>\n<td>Escolta até Bargewright Inn</td>\n</tr>\n<tr>\n<td>Lifferlas</td>\n<td>Procurar o druida Aerglas a caminho de Shadowtop Cathedral</td>\n</tr>\n<tr>\n<td>Zi Liang</td>\n<td>Levar um pingente a Cauldar Marskyl, em Waterdeep</td>\n</tr>\n<tr>\n<td>Miros</td>\n<td>Visitar uma velha amiga em Amphail (handout de convite no Ato 3)</td>\n</tr>\n<tr>\n<td>Naxene</td>\n<td>Saber sobre dragões: o caminho até Old Gnawbone</td>\n</tr>\n<tr>\n<td>Oren</td>\n<td>Carta para a irmã em Daggerford; cuidado com o agiota the Slug</td>\n</tr>\n</tbody>\n</table>"
+     },
+     "sort": 400000,
+     "ownership": {
+      "default": -1
+     }
+    },
+    {
+     "_id": "GgaQ9QcYlWc0c20G",
+     "name": "Pistas e consequências",
+     "type": "text",
+     "title": {
+      "show": true,
+      "level": 2
+     },
+     "text": {
+      "format": 1,
+      "content": "<p><strong>Pistas.</strong> RV04: gigantes e ogros capturados falam de Grudd Haug.</p>\n<p><strong>Consequências.</strong> Se a fazenda cair, avance o relógio de Guh: o Norte passa fome. Miros precisa saber da morte dos pais (missão de Morak).</p>"
+     },
+     "sort": 500000,
+     "ownership": {
+      "default": -1
+     }
+    }
+   ],
+   "folder": "DYQa22R0M9cqh7h8",
+   "ownership": {
+    "default": 0
+   },
+   "flags": {
+    "skt-remix-ptbr": {
+     "code": "J2.2"
+    }
+   },
+   "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "dnd5e",
+    "systemVersion": "6.1.2"
+   }
+  },
+  {
+   "_id": "f5lc6LBdQJVpPYhC",
+   "name": "J2.3 Triboar (Trijavali)",
+   "pages": [
+    {
+     "_id": "Q9Fr9mMZJk7LLXGt",
+     "name": "Resumo",
+     "type": "text",
+     "title": {
+      "show": true,
+      "level": 2
+     },
+     "text": {
+      "format": 1,
+      "content": "<p><strong>Resumo.</strong> Gigantes do fogo atacam a vila de caravanas para desenterrar um pedaço do colosso Vonindod. Cena: @UUID[Scene.p4gxaid5uREshBOz]{S2-03 · Triboar}.</p>\n<blockquote>\n<p>Poeira na estrada, sinos, cavalos soltos. Por cima dos telhados, duas cabeças com cabelo cor de brasa avançam sem olhar para ninguém.</p>\n</blockquote>\n<p><strong>Livro:</strong> p. 55 a 64.</p>"
+     },
+     "sort": 100000,
+     "ownership": {
+      "default": -1
+     }
+    },
+    {
+     "_id": "euVXrR3vVfLo4nkl",
+     "name": "Locais",
+     "type": "text",
+     "title": {
+      "show": true,
+      "level": 2
+     },
+     "text": {
+      "format": 1,
+      "content": "<table>\n<thead>\n<tr>\n<th>Código</th>\n<th>Local</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>T1</td>\n<td>(conferir)</td>\n</tr>\n<tr>\n<td>T2</td>\n<td>Poço de 9 m, onde está o fragmento</td>\n</tr>\n<tr>\n<td>T3</td>\n<td>(conferir)</td>\n</tr>\n<tr>\n<td>T4</td>\n<td>Rancho (conferir o nome)</td>\n</tr>\n<tr>\n<td>T5</td>\n<td>Carruagens de Wainwright</td>\n</tr>\n<tr>\n<td>T6</td>\n<td>A Distribuidora</td>\n</tr>\n<tr>\n<td>T7</td>\n<td>Estrada Aberta de Ransor</td>\n</tr>\n<tr>\n<td>T8</td>\n<td>A Carroça e a (conferir)</td>\n</tr>\n<tr>\n<td>T9</td>\n<td>Os Viajantes de Triboar</td>\n</tr>\n<tr>\n<td>T10</td>\n<td>Casa Escudo Nortenho (estalagem de Urgala)</td>\n</tr>\n<tr>\n<td>T11</td>\n<td>Loja de arreios</td>\n</tr>\n<tr>\n<td>T12</td>\n<td>O Troll Tagarela</td>\n</tr>\n<tr>\n<td>T13</td>\n<td>O Sapo Gelado</td>\n</tr>\n<tr>\n<td>T14</td>\n<td>Seis Janelas</td>\n</tr>\n<tr>\n<td>T16</td>\n<td>Os Braços de Triboar</td>\n</tr>\n<tr>\n<td>T17</td>\n<td>Braços de Uldinath</td>\n</tr>\n<tr>\n<td>T18</td>\n<td>Forja do Foehammer</td>\n</tr>\n<tr>\n<td>T19</td>\n<td>Parque de pôneis Merivold</td>\n</tr>\n<tr>\n<td>T21</td>\n<td>O Prato Prazeroso</td>\n</tr>\n<tr>\n<td>T22</td>\n<td>Cemitério</td>\n</tr>\n<tr>\n<td>T23</td>\n<td>Boticário</td>\n</tr>\n<tr>\n<td>T25</td>\n<td>Campo de mobilização</td>\n</tr>\n</tbody>\n</table>"
+     },
+     "sort": 200000,
+     "ownership": {
+      "default": -1
+     }
+    },
+    {
+     "_id": "FAQfoj5hoKO5XWlj",
+     "name": "O ataque",
+     "type": "text",
+     "title": {
+      "show": true,
+      "level": 2
+     },
+     "text": {
+      "format": 1,
+      "content": "<p><strong>O que está aqui.</strong> @UUID[Actor.UXTQEXrX13k7IT4L]{Ildmane} e @UUID[Actor.IutrVlQAXJaj4g7m]{Okssort}, @UUID[Actor.so30DedV4ZwI1zTQ]{orogs}, @UUID[Actor.zS39KBS22nJxlVhr]{orcs}, @UUID[Actor.1ikHIDg13DLjtMHv]{axe beaks} e @UUID[Actor.fjrn3E3aTkPfyJfW]{magmins}.</p>\n<p><strong>Como acontece.</strong> Ildmane segue o bastão até o poço (T2). Os gigantes cavam com as espadas: são dez ações deles para soltar a peça e mais uma para tirá-la. É uma janela para o grupo agir. O fragmento é uma barra de adamante de 3,3 m e 454 kg (Arcanismo CD 15: parte de um constructo enorme).</p>\n<p><strong>PdMs.</strong> @UUID[Actor.Xi2IqgljUt0DaIX1]{Darathra Shendrel}, @UUID[Actor.VDIkeGQN2Zi75csO]{Darz Helgar}, @UUID[Actor.qHqzyEWkiN1I5iVb]{Narth Tezrin}, @UUID[Actor.xV0AtRyUosGoqxhE]{Urgala Meltimer}, @UUID[Actor.95Kyy6DvdUCU29cI]{Othovir} e @UUID[Actor.5Bq1gJAnFcPoTAIs]{Ghelryn Foehammer}.</p>\n<p><strong>Para 4 jogadores.</strong> Os gigantes cavam; só um se volta contra o grupo por vez.</p>\n<p><strong>Retirada.</strong> Um gigante ferido puxa a fuga. Sem o fragmento, recuam para as colinas e voltam em 2d4+2 dias com quatro gigantes da colina.</p>\n<p><strong>Tesouro.</strong> Bastão do Vonindod; saco de Okssort com 1d6 itens e um pingente de rubi (750 po); cada orog, 1d20 po. Dois mercadores (T6 e T9) pagam 5.000 po pelo fragmento, que vale o triplo.</p>"
+     },
+     "sort": 300000,
+     "ownership": {
+      "default": -1
+     }
+    },
+    {
+     "_id": "Exkn6cm9F5kcVZjY",
+     "name": "Missões",
+     "type": "text",
+     "title": {
+      "show": true,
+      "level": 2
+     },
+     "text": {
+      "format": 1,
+      "content": "<table>\n<thead>\n<tr>\n<th>Sobrevivente</th>\n<th>Missão e destino</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>Darathra</td>\n<td>Avisar os Harpers: Krowen em Everlund</td>\n</tr>\n<tr>\n<td>Darz</td>\n<td>Capturar o procurado visto em Xantharl's Keep</td>\n</tr>\n<tr>\n<td>Narth</td>\n<td>Entregar arreios em Noanar's Hold</td>\n</tr>\n<tr>\n<td>Urgala</td>\n<td>A espada mata-gigantes em Zymorven Hall</td>\n</tr>\n<tr>\n<td>Othovir</td>\n<td>O estoque mágico da família Margaster</td>\n</tr>\n<tr>\n<td>Ghelryn</td>\n<td>Carta aos reis de Citadel Felbarr</td>\n</tr>\n</tbody>\n</table>"
+     },
+     "sort": 400000,
+     "ownership": {
+      "default": -1
+     }
+    },
+    {
+     "_id": "97sAKjzGYGYjguXw",
+     "name": "Pistas e consequências",
+     "type": "text",
+     "title": {
+      "show": true,
+      "level": 2
+     },
+     "text": {
+      "format": 1,
+      "content": "<p><strong>Pistas.</strong> RV07: rastrear os atacantes leva a Ironslag.</p>\n<p><strong>Consequências.</strong> Se levarem o fragmento, avance o relógio de Zalto.</p>"
+     },
+     "sort": 500000,
+     "ownership": {
+      "default": -1
+     }
+    }
+   ],
+   "folder": "DYQa22R0M9cqh7h8",
+   "ownership": {
+    "default": 0
+   },
+   "flags": {
+    "skt-remix-ptbr": {
+     "code": "J2.3"
+    }
+   },
+   "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "dnd5e",
+    "systemVersion": "6.1.2"
+   }
+  },
+  {
+   "_id": "w1MfVfmt9xw0HCN0",
+   "name": "J2.4 Ladras de cabeças",
+   "pages": [
+    {
+     "_id": "GiBxwFXezfg4shvY",
+     "name": "A cena",
+     "type": "text",
+     "title": {
+      "show": true,
+      "level": 2
+     },
+     "text": {
+      "format": 1,
+      "content": "<p><strong>Resumo.</strong> Quando um gigante foge ou cai longe dos olhos, duas gigantes do deserto o decapitam e partem.</p>\n<p><strong>O que está aqui.</strong> @UUID[Actor.4dKrCvCsctrGUx5I]{Naymar} e @UUID[Actor.Z16egOn90ALFT3xe]{Allyaia}.</p>\n<p><strong>Como agem.</strong> Querem a cabeça, não a briga. Se enfrentadas, largam o corpo e fogem; só lutam se encurraladas.</p>\n<p><strong>Pistas.</strong> RV18. RV09 começa aqui: lenços e rastros apontam para o deserto.</p>\n<p><strong>Consequências.</strong> Se levarem a cabeça, marque um segmento em Crânios de Ayla.</p>"
+     },
+     "sort": 100000,
+     "ownership": {
+      "default": -1
+     }
+    }
+   ],
+   "folder": "DYQa22R0M9cqh7h8",
+   "ownership": {
+    "default": 0
+   },
+   "flags": {
+    "skt-remix-ptbr": {
+     "code": "J2.4"
+    }
+   },
+   "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "dnd5e",
+    "systemVersion": "6.1.2"
+   }
+  },
+  {
+   "_id": "drZGkkIzsUcLYCQI",
+   "name": "J2.5 Entregas e estradas",
+   "pages": [
+    {
+     "_id": "2HDljS0dHulc5nON",
+     "name": "Resumo das entregas",
+     "type": "text",
+     "title": {
+      "show": true,
+      "level": 2
+     },
+     "text": {
+      "format": 1,
+      "content": "<table>\n<thead>\n<tr>\n<th>Destino</th>\n<th>Quem manda</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>Ironmaster</td>\n<td>Augrek</td>\n</tr>\n<tr>\n<td>Waterdeep</td>\n<td>Sirac, Duvessa, Zi Liang</td>\n</tr>\n<tr>\n<td>Icewind Dale</td>\n<td>Markham</td>\n</tr>\n<tr>\n<td>Hundelstone e Everlund</td>\n<td>Beldora, Darathra</td>\n</tr>\n<tr>\n<td>Neverwinter</td>\n<td>Sir Baric</td>\n</tr>\n<tr>\n<td>Bargewright Inn</td>\n<td>Shalvus</td>\n</tr>\n<tr>\n<td>Shadowtop Cathedral</td>\n<td>Lifferlas</td>\n</tr>\n<tr>\n<td>Amphail</td>\n<td>Miros</td>\n</tr>\n<tr>\n<td>Old Gnawbone</td>\n<td>Naxene</td>\n</tr>\n<tr>\n<td>Daggerford</td>\n<td>Oren</td>\n</tr>\n<tr>\n<td>Xantharl's Keep</td>\n<td>Darz</td>\n</tr>\n<tr>\n<td>Noanar's Hold</td>\n<td>Narth</td>\n</tr>\n<tr>\n<td>Zymorven Hall</td>\n<td>Urgala</td>\n</tr>\n<tr>\n<td>Citadel Felbarr</td>\n<td>Ghelryn</td>\n</tr>\n</tbody>\n</table>"
+     },
+     "sort": 100000,
+     "ownership": {
+      "default": -1
+     }
+    },
+    {
+     "_id": "vW7urxSdevE4sg2o",
+     "name": "Distâncias",
+     "type": "text",
+     "title": {
+      "show": true,
+      "level": 2
+     },
+     "text": {
+      "format": 1,
+      "content": "<p>Use o mapa do Norte (@UUID[Scene.a1vBeYQjCZ53uruf]{S0-02 · O Norte}) e o procedimento de viagem do Ato 3. As distâncias exatas entram com o atlas (J3.A).</p>"
+     },
+     "sort": 200000,
+     "ownership": {
+      "default": -1
+     }
+    }
+   ],
+   "folder": "DYQa22R0M9cqh7h8",
+   "ownership": {
+    "default": 0
+   },
+   "flags": {
+    "skt-remix-ptbr": {
+     "code": "J2.5"
+    }
+   },
+   "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "dnd5e",
+    "systemVersion": "6.1.2"
+   }
+  },
+  {
+   "_id": "380Q9eJlTNpxdEux",
+   "name": "H-07 Convite de Amphail",
+   "pages": [
+    {
+     "_id": "OIcZS5MPx6gcEKDY",
+     "name": "Convite",
+     "type": "text",
+     "title": {
+      "show": true,
+      "level": 2
+     },
+     "text": {
+      "format": 1,
+      "content": "<blockquote>\n<p>Sua presença alegraria nossa mesa. Haverá vinho, caça e boas histórias na praça de Amphail, no dia do aniversário. Traga seus amigos e deixe as espadas na porta.</p>\n</blockquote>"
+     },
+     "sort": 100000,
+     "ownership": {
+      "default": -1
+     }
+    }
+   ],
+   "folder": "DYQa22R0M9cqh7h8",
+   "ownership": {
+    "default": 0
+   },
+   "flags": {
+    "skt-remix-ptbr": {
+     "code": "H-07"
+    }
+   },
+   "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "dnd5e",
+    "systemVersion": "6.1.2"
+   }
+  },
+  {
+   "_id": "AnX5PFySJXwCcryu",
+   "name": "H-11 Cartaz de procurado",
+   "pages": [
+    {
+     "_id": "J7qMdeshUKTQxyRE",
+     "name": "Cartaz",
+     "type": "text",
+     "title": {
+      "show": true,
+      "level": 2
+     },
+     "text": {
+      "format": 1,
+      "content": "<blockquote>\n<p><strong>PROCURADO VIVO.</strong> Worvil, anão de cabelos escuros e olhar febril, por banditismo. Recompensa paga pela cidade de Mirabar.</p>\n</blockquote>"
+     },
+     "sort": 100000,
+     "ownership": {
+      "default": -1
+     }
+    }
+   ],
+   "folder": "DYQa22R0M9cqh7h8",
+   "ownership": {
+    "default": 0
+   },
+   "flags": {
+    "skt-remix-ptbr": {
+     "code": "H-11"
+    }
+   },
+   "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "dnd5e",
+    "systemVersion": "6.1.2"
+   }
+  }
+ ],
+ "scenes": [
+  {
+   "_id": "rKhH3oXY3Ys3z8In",
+   "name": "S2-01 · Bryn Shander",
+   "navigation": false,
+   "width": 5406,
+   "height": 2958,
+   "padding": 0,
+   "grid": {
+    "type": 1,
+    "size": 102,
+    "distance": 100,
+    "units": "ft",
+    "alpha": 0
+   },
+   "tokenVision": false,
+   "fog": {
+    "mode": 0
+   },
+   "environment": {
+    "darknessLevel": 0,
+    "globalLight": {
+     "enabled": true
+    }
+   },
+   "initialLevel": "0TWK5ZByTjkpuS2I",
+   "levels": [
+    {
+     "_id": "0TWK5ZByTjkpuS2I",
+     "name": "Térreo",
+     "elevation": {
+      "bottom": 0,
+      "top": 100
+     },
+     "background": {
+      "src": "modules/skt-remix-ptbr/assets/maps/oficiais/s2-01-bryn-shander.webp"
+     },
+     "sort": 0
+    }
+   ],
+   "walls": [
+    {
+     "_id": "sWj6FUIWKsvVuZTy",
+     "c": [
+      2601,
+      420,
+      2883,
+      433
+     ],
+     "levels": [
+      "0TWK5ZByTjkpuS2I"
+     ],
+     "move": 20,
+     "sight": 20,
+     "light": 20,
+     "sound": 20
+    },
+    {
+     "_id": "IaDbInXFZVDFrDTL",
+     "c": [
+      2883,
+      433,
+      3244,
+      511
+     ],
+     "levels": [
+      "0TWK5ZByTjkpuS2I"
+     ],
+     "move": 20,
+     "sight": 20,
+     "light": 20,
+     "sound": 20
+    },
+    {
+     "_id": "PM95iz9VyTuzXP2c",
+     "c": [
+      3244,
+      511,
+      3604,
+      691
+     ],
+     "levels": [
+      "0TWK5ZByTjkpuS2I"
+     ],
+     "move": 20,
+     "sight": 20,
+     "light": 20,
+     "sound": 20
+    },
+    {
+     "_id": "WbEdgb3tKKYW7LzW",
+     "c": [
+      3604,
+      691,
+      3905,
+      931
+     ],
+     "levels": [
+      "0TWK5ZByTjkpuS2I"
+     ],
+     "move": 20,
+     "sight": 20,
+     "light": 20,
+     "sound": 20
+    },
+    {
+     "_id": "gycDPeskhMD94U5r",
+     "c": [
+      3905,
+      931,
+      4073,
+      1201
+     ],
+     "levels": [
+      "0TWK5ZByTjkpuS2I"
+     ],
+     "move": 20,
+     "sight": 20,
+     "light": 20,
+     "sound": 20
+    },
+    {
+     "_id": "2g6MGK8AUjmqyl9l",
+     "c": [
+      4073,
+      1201,
+      4085,
+      1285
+     ],
+     "levels": [
+      "0TWK5ZByTjkpuS2I"
+     ],
+     "move": 20,
+     "sight": 20,
+     "light": 20,
+     "sound": 20
+    },
+    {
+     "_id": "XFWAlQARb0rmH77v",
+     "c": [
+      4097,
+      1454,
+      4085,
+      1802
+     ],
+     "levels": [
+      "0TWK5ZByTjkpuS2I"
+     ],
+     "move": 20,
+     "sight": 20,
+     "light": 20,
+     "sound": 20
+    },
+    {
+     "_id": "8y0ZAQFVlhpo4znB",
+     "c": [
+      4085,
+      1802,
+      3977,
+      2072
+     ],
+     "levels": [
+      "0TWK5ZByTjkpuS2I"
+     ],
+     "move": 20,
+     "sight": 20,
+     "light": 20,
+     "sound": 20
+    },
+    {
+     "_id": "k5UxfijTPeafn5Sw",
+     "c": [
+      3977,
+      2072,
+      3724,
+      2313
+     ],
+     "levels": [
+      "0TWK5ZByTjkpuS2I"
+     ],
+     "move": 20,
+     "sight": 20,
+     "light": 20,
+     "sound": 20
+    },
+    {
+     "_id": "0oKbYjev4Egtv5EC",
+     "c": [
+      3724,
+      2313,
+      3364,
+      2493
+     ],
+     "levels": [
+      "0TWK5ZByTjkpuS2I"
+     ],
+     "move": 20,
+     "sight": 20,
+     "light": 20,
+     "sound": 20
+    },
+    {
+     "_id": "5QbtOeDZnanxDff4",
+     "c": [
+      3364,
+      2493,
+      2883,
+      2583
+     ],
+     "levels": [
+      "0TWK5ZByTjkpuS2I"
+     ],
+     "move": 20,
+     "sight": 20,
+     "light": 20,
+     "sound": 20
+    },
+    {
+     "_id": "kO1k6d2lhoEc9OBo",
+     "c": [
+      2883,
+      2583,
+      2523,
+      2553
+     ],
+     "levels": [
+      "0TWK5ZByTjkpuS2I"
+     ],
+     "move": 20,
+     "sight": 20,
+     "light": 20,
+     "sound": 20
+    },
+    {
+     "_id": "2yDK0kdM9VozUAqc",
+     "c": [
+      2523,
+      2553,
+      2163,
+      2463
+     ],
+     "levels": [
+      "0TWK5ZByTjkpuS2I"
+     ],
+     "move": 20,
+     "sight": 20,
+     "light": 20,
+     "sound": 20
+    },
+    {
+     "_id": "hqF1uGLDTuxuJU2L",
+     "c": [
+      2163,
+      2463,
+      1802,
+      2343
+     ],
+     "levels": [
+      "0TWK5ZByTjkpuS2I"
+     ],
+     "move": 20,
+     "sight": 20,
+     "light": 20,
+     "sound": 20
+    },
+    {
+     "_id": "zHQe7aG85obHghj1",
+     "c": [
+      1802,
+      2343,
+      1622,
+      2235
+     ],
+     "levels": [
+      "0TWK5ZByTjkpuS2I"
+     ],
+     "move": 20,
+     "sight": 20,
+     "light": 20,
+     "sound": 20
+    },
+    {
+     "_id": "2aaCf4Cvk6X0iQSP",
+     "c": [
+      1514,
+      2138,
+      1442,
+      2042
+     ],
+     "levels": [
+      "0TWK5ZByTjkpuS2I"
+     ],
+     "move": 20,
+     "sight": 20,
+     "light": 20,
+     "sound": 20
+    },
+    {
+     "_id": "p8XfDEtVwqI69jPr",
+     "c": [
+      1442,
+      2042,
+      1334,
+      1802
+     ],
+     "levels": [
+      "0TWK5ZByTjkpuS2I"
+     ],
+     "move": 20,
+     "sight": 20,
+     "light": 20,
+     "sound": 20
+    },
+    {
+     "_id": "cYqLObphqK74LpYn",
+     "c": [
+      1334,
+      1802,
+      1292,
+      1502
+     ],
+     "levels": [
+      "0TWK5ZByTjkpuS2I"
+     ],
+     "move": 20,
+     "sight": 20,
+     "light": 20,
+     "sound": 20
+    },
+    {
+     "_id": "84GBrlAgeepd6sNG",
+     "c": [
+      1292,
+      1502,
+      1334,
+      1201
+     ],
+     "levels": [
+      "0TWK5ZByTjkpuS2I"
+     ],
+     "move": 20,
+     "sight": 20,
+     "light": 20,
+     "sound": 20
+    },
+    {
+     "_id": "GWX7sXY5yccn0CIe",
+     "c": [
+      1334,
+      1201,
+      1472,
+      961
+     ],
+     "levels": [
+      "0TWK5ZByTjkpuS2I"
+     ],
+     "move": 20,
+     "sight": 20,
+     "light": 20,
+     "sound": 20
+    },
+    {
+     "_id": "nsvW4EN8EUVHxcvy",
+     "c": [
+      1472,
+      961,
+      1742,
+      691
+     ],
+     "levels": [
+      "0TWK5ZByTjkpuS2I"
+     ],
+     "move": 20,
+     "sight": 20,
+     "light": 20,
+     "sound": 20
+    },
+    {
+     "_id": "E1BwydDmx7GuwaYL",
+     "c": [
+      1742,
+      691,
+      2042,
+      541
+     ],
+     "levels": [
+      "0TWK5ZByTjkpuS2I"
+     ],
+     "move": 20,
+     "sight": 20,
+     "light": 20,
+     "sound": 20
+    },
+    {
+     "_id": "lBKOhz1veBeTcBlL",
+     "c": [
+      2042,
+      541,
+      2469,
+      420
+     ],
+     "levels": [
+      "0TWK5ZByTjkpuS2I"
+     ],
+     "move": 20,
+     "sight": 20,
+     "light": 20,
+     "sound": 20
+    },
+    {
+     "_id": "P519QoVcZL2RpD4Z",
+     "c": [
+      2469,
+      420,
+      2601,
+      420
+     ],
+     "levels": [
+      "0TWK5ZByTjkpuS2I"
+     ],
+     "move": 20,
+     "sight": 20,
+     "light": 20,
+     "sound": 20,
+     "door": 1,
+     "ds": 0
+    },
+    {
+     "_id": "KfxpAFcnaZpxExG4",
+     "c": [
+      4085,
+      1285,
+      4097,
+      1454
+     ],
+     "levels": [
+      "0TWK5ZByTjkpuS2I"
+     ],
+     "move": 20,
+     "sight": 20,
+     "light": 20,
+     "sound": 20,
+     "door": 1,
+     "ds": 0
+    },
+    {
+     "_id": "ZerTmJpaOKIlCuCV",
+     "c": [
+      1622,
+      2235,
+      1514,
+      2138
+     ],
+     "levels": [
+      "0TWK5ZByTjkpuS2I"
+     ],
+     "move": 20,
+     "sight": 20,
+     "light": 20,
+     "sound": 20,
+     "door": 1,
+     "ds": 0
+    }
+   ],
+   "lights": [],
+   "tokens": [
+    {
+     "_id": "46WAvxnEGvpOfmBA",
+     "name": "Drufi",
+     "actorId": "s9id2hXeybJKliq1",
+     "actorLink": true,
+     "x": 1446,
+     "y": 2287,
+     "level": "0TWK5ZByTjkpuS2I",
+     "elevation": 0,
+     "width": 0.5,
+     "height": 0.5,
+     "texture": {
+      "src": "modules/skt-remix-ptbr/assets/tokens/frost-giant.webp"
+     },
+     "disposition": -1,
+     "hidden": true,
+     "displayName": 20,
+     "flags": {}
+    },
+    {
+     "_id": "94Wgtk9k6t3iAgdd",
+     "name": "Frost Giant",
+     "actorId": "ALjx2nvcnLaz9Afr",
+     "actorLink": false,
+     "x": 1344,
+     "y": 2329,
+     "level": "0TWK5ZByTjkpuS2I",
+     "elevation": 0,
+     "width": 0.5,
+     "height": 0.5,
+     "texture": {
+      "src": "modules/skt-remix-ptbr/assets/tokens/frost-giant.webp"
+     },
+     "disposition": -1,
+     "hidden": true,
+     "displayName": 20,
+     "flags": {}
+    },
+    {
+     "_id": "J8pbjeT3P4ybA74F",
+     "name": "Frost Giant",
+     "actorId": "ALjx2nvcnLaz9Afr",
+     "actorLink": false,
+     "x": 1488,
+     "y": 2389,
+     "level": "0TWK5ZByTjkpuS2I",
+     "elevation": 0,
+     "width": 0.5,
+     "height": 0.5,
+     "texture": {
+      "src": "modules/skt-remix-ptbr/assets/tokens/frost-giant.webp"
+     },
+     "disposition": -1,
+     "hidden": true,
+     "displayName": 20,
+     "flags": {}
+    },
+    {
+     "_id": "DAflm06OyWa1wh4m",
+     "name": "Winter Wolf",
+     "actorId": "z8X301WYWD6UjCg6",
+     "actorLink": false,
+     "x": 1368,
+     "y": 2221,
+     "level": "0TWK5ZByTjkpuS2I",
+     "elevation": 0,
+     "width": 0.5,
+     "height": 0.5,
+     "texture": {
+      "src": "modules/skt-remix-ptbr/assets/tokens/winter-wolf.webp"
+     },
+     "disposition": -1,
+     "hidden": true,
+     "displayName": 20,
+     "flags": {}
+    },
+    {
+     "_id": "tOB4ZIYZFnaxDb1v",
+     "name": "Winter Wolf",
+     "actorId": "z8X301WYWD6UjCg6",
+     "actorLink": false,
+     "x": 1584,
+     "y": 2353,
+     "level": "0TWK5ZByTjkpuS2I",
+     "elevation": 0,
+     "width": 0.5,
+     "height": 0.5,
+     "texture": {
+      "src": "modules/skt-remix-ptbr/assets/tokens/winter-wolf.webp"
+     },
+     "disposition": -1,
+     "hidden": true,
+     "displayName": 20,
+     "flags": {}
+    },
+    {
+     "_id": "qHh1rwJqTq8Dh7FG",
+     "name": "Augrek Brighthelm",
+     "actorId": "daQcjA8d2qBPVLf7",
+     "actorLink": true,
+     "x": 1668,
+     "y": 2107,
+     "level": "0TWK5ZByTjkpuS2I",
+     "elevation": 0,
+     "width": 0.5,
+     "height": 0.5,
+     "texture": {
+      "src": "modules/skt-remix-ptbr/assets/tokens/augrek-brighthelm.webp"
+     },
+     "disposition": 1,
+     "hidden": true,
+     "displayName": 20,
+     "flags": {}
+    },
+    {
+     "_id": "15W82Yq87p3kLj2l",
+     "name": "Markham Southwell",
+     "actorId": "LyUX6Fx56G6ogqeM",
+     "actorLink": true,
+     "x": 1753,
+     "y": 2077,
+     "level": "0TWK5ZByTjkpuS2I",
+     "elevation": 0,
+     "width": 0.5,
+     "height": 0.5,
+     "texture": {
+      "src": "modules/skt-remix-ptbr/assets/tokens/markham-southwell.webp"
+     },
+     "disposition": 1,
+     "hidden": true,
+     "displayName": 20,
+     "flags": {}
+    },
+    {
+     "_id": "oADWo3AoqR6XxSs4",
+     "name": "Duvessa Shane",
+     "actorId": "H8raMPQz2UDFpCf6",
+     "actorLink": true,
+     "x": 1717,
+     "y": 2167,
+     "level": "0TWK5ZByTjkpuS2I",
+     "elevation": 0,
+     "width": 0.5,
+     "height": 0.5,
+     "texture": {
+      "src": "modules/skt-remix-ptbr/assets/tokens/duvessa-shane.webp"
+     },
+     "disposition": 1,
+     "hidden": true,
+     "displayName": 20,
+     "flags": {}
+    },
+    {
+     "_id": "HJYNpLjEvPg3vY7N",
+     "name": "Sirac of Suzail",
+     "actorId": "qcFlz5FEeToZwqaQ",
+     "actorLink": true,
+     "x": 2377,
+     "y": 1476,
+     "level": "0TWK5ZByTjkpuS2I",
+     "elevation": 0,
+     "width": 0.5,
+     "height": 0.5,
+     "texture": {
+      "src": "modules/skt-remix-ptbr/assets/tokens/sirac-of-suzail.webp"
+     },
+     "disposition": 1,
+     "hidden": true,
+     "displayName": 20,
+     "flags": {}
+    },
+    {
+     "_id": "WQJ4SP4oxDYlhWFm",
+     "name": "Beldora",
+     "actorId": "d6QG65ThdqBMmHOF",
+     "actorLink": true,
+     "x": 2618,
+     "y": 1536,
+     "level": "0TWK5ZByTjkpuS2I",
+     "elevation": 0,
+     "width": 0.5,
+     "height": 0.5,
+     "texture": {
+      "src": "modules/skt-remix-ptbr/assets/tokens/beldora.webp"
+     },
+     "disposition": 1,
+     "hidden": true,
+     "displayName": 20,
+     "flags": {}
+    },
+    {
+     "_id": "ljShHVUAJTseutye",
+     "name": "Sir Baric Nylef",
+     "actorId": "UE2oCX4D6fCVNQ2q",
+     "actorLink": true,
+     "x": 3098,
+     "y": 1717,
+     "level": "0TWK5ZByTjkpuS2I",
+     "elevation": 0,
+     "width": 0.5,
+     "height": 0.5,
+     "texture": {
+      "src": "modules/skt-remix-ptbr/assets/tokens/sir-baric-nylef.webp"
+     },
+     "disposition": 1,
+     "hidden": true,
+     "displayName": 20,
+     "flags": {}
+    }
+   ],
+   "notes": [
+    {
+     "_id": "PctR5EJcH1KmYTA4",
+     "entryId": "IyJqfJdqJsHx1scG",
+     "pageId": "HGTebx2lvF26Swp0",
+     "text": "B1",
+     "x": 1574,
+     "y": 2066,
+     "levels": [
+      "0TWK5ZByTjkpuS2I"
+     ],
+     "texture": {
+      "src": "icons/svg/book.svg"
+     },
+     "iconSize": 40,
+     "fontSize": 28,
+     "global": false
+    },
+    {
+     "_id": "YXxXprfO6GVAnnSd",
+     "entryId": "IyJqfJdqJsHx1scG",
+     "pageId": "eva6j2ppOD6f4ijm",
+     "text": "Portão norte",
+     "x": 2535,
+     "y": 372,
+     "levels": [
+      "0TWK5ZByTjkpuS2I"
+     ],
+     "texture": {
+      "src": "icons/svg/book.svg"
+     },
+     "iconSize": 40,
+     "fontSize": 28,
+     "global": false
+    },
+    {
+     "_id": "WhPiMJtgmGPzKeaz",
+     "entryId": "IyJqfJdqJsHx1scG",
+     "pageId": "eva6j2ppOD6f4ijm",
+     "text": "Portão leste",
+     "x": 4175,
+     "y": 1370,
+     "levels": [
+      "0TWK5ZByTjkpuS2I"
+     ],
+     "texture": {
+      "src": "icons/svg/book.svg"
+     },
+     "iconSize": 40,
+     "fontSize": 28,
+     "global": false
+    },
+    {
+     "_id": "InjaN8oCsMQL6VMh",
+     "entryId": "IyJqfJdqJsHx1scG",
+     "pageId": "yQi75bHN3OxkEz27",
+     "text": "Missões",
+     "x": 2703,
+     "y": 1442,
+     "levels": [
+      "0TWK5ZByTjkpuS2I"
+     ],
+     "texture": {
+      "src": "icons/svg/book.svg"
+     },
+     "iconSize": 40,
+     "fontSize": 28,
+     "global": false
+    }
+   ],
+   "regions": [],
+   "tiles": [],
+   "drawings": [],
+   "sounds": [],
+   "thumb": "modules/skt-remix-ptbr/assets/thumbs/s2-01.webp",
+   "folder": "EJwmj074HyjgN37F",
+   "sort": 0,
+   "ownership": {
+    "default": 0
+   },
+   "flags": {
+    "skt-remix-ptbr": {
+     "code": "S2-01"
+    }
+   },
+   "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "dnd5e",
+    "systemVersion": "6.1.2"
+   }
+  },
+  {
+   "_id": "mk94Rq48IOKdLmr1",
+   "name": "S2-02 · Goldenfields",
+   "navigation": false,
+   "width": 4680,
+   "height": 6396,
+   "padding": 0,
+   "grid": {
+    "type": 1,
+    "size": 156,
+    "distance": 1320,
+    "units": "ft",
+    "alpha": 0
+   },
+   "tokenVision": false,
+   "fog": {
+    "mode": 0
+   },
+   "environment": {
+    "darknessLevel": 0,
+    "globalLight": {
+     "enabled": true
+    }
+   },
+   "initialLevel": "YGW4lSC6E1Lmsd0V",
+   "levels": [
+    {
+     "_id": "YGW4lSC6E1Lmsd0V",
+     "name": "Térreo",
+     "elevation": {
+      "bottom": 0,
+      "top": 100
+     },
+     "background": {
+      "src": "modules/skt-remix-ptbr/assets/maps/oficiais/s2-02-goldenfields.webp"
+     },
+     "sort": 0
+    }
+   ],
+   "walls": [
+    {
+     "_id": "FzDziYxnJ1AC9U7d",
+     "c": [
+      1238,
+      4983,
+      1454,
+      5233
+     ],
+     "levels": [
+      "YGW4lSC6E1Lmsd0V"
+     ],
+     "move": 20,
+     "sight": 20,
+     "light": 20,
+     "sound": 20
+    },
+    {
+     "_id": "Dg9lVoy44G6AwaTp",
+     "c": [
+      1454,
+      5233,
+      1860,
+      5581
+     ],
+     "levels": [
+      "YGW4lSC6E1Lmsd0V"
+     ],
+     "move": 20,
+     "sight": 20,
+     "light": 20,
+     "sound": 20
+    },
+    {
+     "_id": "Mmnv9bf1Zc7jXbG9",
+     "c": [
+      1860,
+      5581,
+      2500,
+      5727
+     ],
+     "levels": [
+      "YGW4lSC6E1Lmsd0V"
+     ],
+     "move": 20,
+     "sight": 20,
+     "light": 20,
+     "sound": 20
+    },
+    {
+     "_id": "iSOOoAiSSRGvkNN3",
+     "c": [
+      2500,
+      5727,
+      3256,
+      5814
+     ],
+     "levels": [
+      "YGW4lSC6E1Lmsd0V"
+     ],
+     "move": 20,
+     "sight": 20,
+     "light": 20,
+     "sound": 20
+    },
+    {
+     "_id": "nqRBZ3ElAsUzu5en",
+     "c": [
+      3256,
+      5814,
+      3808,
+      5581
+     ],
+     "levels": [
+      "YGW4lSC6E1Lmsd0V"
+     ],
+     "move": 20,
+     "sight": 20,
+     "light": 20,
+     "sound": 20
+    },
+    {
+     "_id": "0YEwSjmWI2RI7H7E",
+     "c": [
+      3808,
+      5581,
+      3779,
+      4884
+     ],
+     "levels": [
+      "YGW4lSC6E1Lmsd0V"
+     ],
+     "move": 20,
+     "sight": 20,
+     "light": 20,
+     "sound": 20
+    },
+    {
+     "_id": "RUj5GUOnTZezvezT",
+     "c": [
+      3779,
+      4884,
+      3651,
+      4070
+     ],
+     "levels": [
+      "YGW4lSC6E1Lmsd0V"
+     ],
+     "move": 20,
+     "sight": 20,
+     "light": 20,
+     "sound": 20
+    },
+    {
+     "_id": "Waj6xY9LGydXIaDy",
+     "c": [
+      3651,
+      4070,
+      3721,
+      3256
+     ],
+     "levels": [
+      "YGW4lSC6E1Lmsd0V"
+     ],
+     "move": 20,
+     "sight": 20,
+     "light": 20,
+     "sound": 20
+    },
+    {
+     "_id": "PRem2IW9n9GnGIPk",
+     "c": [
+      3721,
+      3256,
+      3837,
+      2878
+     ],
+     "levels": [
+      "YGW4lSC6E1Lmsd0V"
+     ],
+     "move": 20,
+     "sight": 20,
+     "light": 20,
+     "sound": 20
+    },
+    {
+     "_id": "1NKp9Qo0PuC2A0uE",
+     "c": [
+      3837,
+      2878,
+      4140,
+      2442
+     ],
+     "levels": [
+      "YGW4lSC6E1Lmsd0V"
+     ],
+     "move": 20,
+     "sight": 20,
+     "light": 20,
+     "sound": 20
+    },
+    {
+     "_id": "MYoeBwK1NCjSzZR7",
+     "c": [
+      4140,
+      2442,
+      4273,
+      2081
+     ],
+     "levels": [
+      "YGW4lSC6E1Lmsd0V"
+     ],
+     "move": 20,
+     "sight": 20,
+     "light": 20,
+     "sound": 20
+    },
+    {
+     "_id": "iifZrl8I5uxGO8lc",
+     "c": [
+      4273,
+      2081,
+      3256,
+      1686
+     ],
+     "levels": [
+      "YGW4lSC6E1Lmsd0V"
+     ],
+     "move": 20,
+     "sight": 20,
+     "light": 20,
+     "sound": 20
+    },
+    {
+     "_id": "YdsPhw7AM9tH5IhX",
+     "c": [
+      3256,
+      1686,
+      2442,
+      1349
+     ],
+     "levels": [
+      "YGW4lSC6E1Lmsd0V"
+     ],
+     "move": 20,
+     "sight": 20,
+     "light": 20,
+     "sound": 20
+    },
+    {
+     "_id": "sPNzyZtbb1z2HcaQ",
+     "c": [
+      2442,
+      1349,
+      1744,
+      1076
+     ],
+     "levels": [
+      "YGW4lSC6E1Lmsd0V"
+     ],
+     "move": 20,
+     "sight": 20,
+     "light": 20,
+     "sound": 20
+    },
+    {
+     "_id": "oo10O3VPFM4U72JK",
+     "c": [
+      1744,
+      1076,
+      1134,
+      831
+     ],
+     "levels": [
+      "YGW4lSC6E1Lmsd0V"
+     ],
+     "move": 20,
+     "sight": 20,
+     "light": 20,
+     "sound": 20
+    },
+    {
+     "_id": "w8b4mwNtgEPgXUEx",
+     "c": [
+      1134,
+      831,
+      581,
+      1541
+     ],
+     "levels": [
+      "YGW4lSC6E1Lmsd0V"
+     ],
+     "move": 20,
+     "sight": 20,
+     "light": 20,
+     "sound": 20
+    },
+    {
+     "_id": "zow1QDkJDz0Q8s9y",
+     "c": [
+      581,
+      1541,
+      279,
+      1860
+     ],
+     "levels": [
+      "YGW4lSC6E1Lmsd0V"
+     ],
+     "move": 20,
+     "sight": 20,
+     "light": 20,
+     "sound": 20
+    },
+    {
+     "_id": "avn5QDEZnkvg6MsT",
+     "c": [
+      279,
+      1860,
+      727,
+      2442
+     ],
+     "levels": [
+      "YGW4lSC6E1Lmsd0V"
+     ],
+     "move": 20,
+     "sight": 20,
+     "light": 20,
+     "sound": 20
+    },
+    {
+     "_id": "QkaT26OFOr0yFNph",
+     "c": [
+      727,
+      2442,
+      959,
+      2791
+     ],
+     "levels": [
+      "YGW4lSC6E1Lmsd0V"
+     ],
+     "move": 20,
+     "sight": 20,
+     "light": 20,
+     "sound": 20
+    },
+    {
+     "_id": "LRU01WPIii7mkCIB",
+     "c": [
+      959,
+      2791,
+      640,
+      3256
+     ],
+     "levels": [
+      "YGW4lSC6E1Lmsd0V"
+     ],
+     "move": 20,
+     "sight": 20,
+     "light": 20,
+     "sound": 20
+    },
+    {
+     "_id": "EpGspY583ihrETLq",
+     "c": [
+      640,
+      3256,
+      407,
+      3721
+     ],
+     "levels": [
+      "YGW4lSC6E1Lmsd0V"
+     ],
+     "move": 20,
+     "sight": 20,
+     "light": 20,
+     "sound": 20
+    },
+    {
+     "_id": "wGvosqEH6K5ZqpWK",
+     "c": [
+      407,
+      3721,
+      279,
+      4012
+     ],
+     "levels": [
+      "YGW4lSC6E1Lmsd0V"
+     ],
+     "move": 20,
+     "sight": 20,
+     "light": 20,
+     "sound": 20
+    },
+    {
+     "_id": "Yc5pv1TTBrxtmJP3",
+     "c": [
+      279,
+      4012,
+      581,
+      4186
+     ],
+     "levels": [
+      "YGW4lSC6E1Lmsd0V"
+     ],
+     "move": 20,
+     "sight": 20,
+     "light": 20,
+     "sound": 20
+    },
+    {
+     "_id": "GNIC2A2SCV0Svl7t",
+     "c": [
+      581,
+      4186,
+      959,
+      4680
+     ],
+     "levels": [
+      "YGW4lSC6E1Lmsd0V"
+     ],
+     "move": 20,
+     "sight": 20,
+     "light": 20,
+     "sound": 20
+    },
+    {
+     "_id": "RMoyHjzN8SOZlWgF",
+     "c": [
+      959,
+      4680,
+      1140,
+      4884
+     ],
+     "levels": [
+      "YGW4lSC6E1Lmsd0V"
+     ],
+     "move": 20,
+     "sight": 20,
+     "light": 20,
+     "sound": 20
+    },
+    {
+     "_id": "6J5OvmxZGzUIv0ns",
+     "c": [
+      1140,
+      4884,
+      1238,
+      4983
+     ],
+     "levels": [
+      "YGW4lSC6E1Lmsd0V"
+     ],
+     "move": 20,
+     "sight": 20,
+     "light": 20,
+     "sound": 20,
+     "door": 1,
+     "ds": 0
+    }
+   ],
+   "lights": [],
+   "tokens": [
+    {
+     "_id": "dxg5zPVbKrGi37Qy",
+     "name": "Lob",
+     "actorId": "MxkKaIeGFIhY4jYA",
+     "actorLink": true,
+     "x": 659,
+     "y": 4961,
+     "level": "YGW4lSC6E1Lmsd0V",
+     "elevation": 0,
+     "width": 0.5,
+     "height": 0.5,
+     "texture": {
+      "src": "modules/skt-remix-ptbr/assets/tokens/hill-giant.webp"
+     },
+     "disposition": -1,
+     "hidden": true,
+     "displayName": 20,
+     "flags": {}
+    },
+    {
+     "_id": "Pa2QgSuUfHOiZ6ZN",
+     "name": "Ogg",
+     "actorId": "J9JzNMXzh2zn3Cc4",
+     "actorLink": true,
+     "x": 542,
+     "y": 5106,
+     "level": "YGW4lSC6E1Lmsd0V",
+     "elevation": 0,
+     "width": 0.5,
+     "height": 0.5,
+     "texture": {
+      "src": "modules/skt-remix-ptbr/assets/tokens/hill-giant.webp"
+     },
+     "disposition": -1,
+     "hidden": true,
+     "displayName": 20,
+     "flags": {}
+    },
+    {
+     "_id": "cwyaFbowi9sbhf7M",
+     "name": "Hill Giant",
+     "actorId": "gxBozqg2llEShzji",
+     "actorLink": false,
+     "x": 426,
+     "y": 4845,
+     "level": "YGW4lSC6E1Lmsd0V",
+     "elevation": 0,
+     "width": 0.5,
+     "height": 0.5,
+     "texture": {
+      "src": "modules/skt-remix-ptbr/assets/tokens/hill-giant.webp"
+     },
+     "disposition": -1,
+     "hidden": true,
+     "displayName": 20,
+     "flags": {}
+    },
+    {
+     "_id": "ff35t7HrBWTftObO",
+     "name": "Hill Giant",
+     "actorId": "gxBozqg2llEShzji",
+     "actorLink": false,
+     "x": 397,
+     "y": 5223,
+     "level": "YGW4lSC6E1Lmsd0V",
+     "elevation": 0,
+     "width": 0.5,
+     "height": 0.5,
+     "texture": {
+      "src": "modules/skt-remix-ptbr/assets/tokens/hill-giant.webp"
+     },
+     "disposition": -1,
+     "hidden": true,
+     "displayName": 20,
+     "flags": {}
+    },
+    {
+     "_id": "DpZQB7DsEwu8aLFy",
+     "name": "Hill Giant",
+     "actorId": "gxBozqg2llEShzji",
+     "actorLink": false,
+     "x": 601,
+     "y": 5339,
+     "level": "YGW4lSC6E1Lmsd0V",
+     "elevation": 0,
+     "width": 0.5,
+     "height": 0.5,
+     "texture": {
+      "src": "modules/skt-remix-ptbr/assets/tokens/hill-giant.webp"
+     },
+     "disposition": -1,
+     "hidden": true,
+     "displayName": 20,
+     "flags": {}
+    },
+    {
+     "_id": "buY4rzj2wVF4xQn0",
+     "name": "Hill Giant",
+     "actorId": "gxBozqg2llEShzji",
+     "actorLink": false,
+     "x": 804,
+     "y": 5281,
+     "level": "YGW4lSC6E1Lmsd0V",
+     "elevation": 0,
+     "width": 0.5,
+     "height": 0.5,
+     "texture": {
+      "src": "modules/skt-remix-ptbr/assets/tokens/hill-giant.webp"
+     },
+     "disposition": -1,
+     "hidden": true,
+     "displayName": 20,
+     "flags": {}
+    },
+    {
+     "_id": "c0Q5jBk83JSEuud5",
+     "name": "Ogre",
+     "actorId": "tkd6o6OtbUEYU7A7",
+     "actorLink": false,
+     "x": 717,
+     "y": 5455,
+     "level": "YGW4lSC6E1Lmsd0V",
+     "elevation": 0,
+     "width": 0.5,
+     "height": 0.5,
+     "texture": {
+      "src": "modules/skt-remix-ptbr/assets/tokens/ogre.webp"
+     },
+     "disposition": -1,
+     "hidden": true,
+     "displayName": 20,
+     "flags": {}
+    },
+    {
+     "_id": "1cUphluA9UDucnTS",
+     "name": "Ogre",
+     "actorId": "tkd6o6OtbUEYU7A7",
+     "actorLink": false,
+     "x": 891,
+     "y": 5426,
+     "level": "YGW4lSC6E1Lmsd0V",
+     "elevation": 0,
+     "width": 0.5,
+     "height": 0.5,
+     "texture": {
+      "src": "modules/skt-remix-ptbr/assets/tokens/ogre.webp"
+     },
+     "disposition": -1,
+     "hidden": true,
+     "displayName": 20,
+     "flags": {}
+    },
+    {
+     "_id": "KDTIYvslVQmXAQlK",
+     "name": "Ogre",
+     "actorId": "tkd6o6OtbUEYU7A7",
+     "actorLink": false,
+     "x": 310,
+     "y": 5019,
+     "level": "YGW4lSC6E1Lmsd0V",
+     "elevation": 0,
+     "width": 0.5,
+     "height": 0.5,
+     "texture": {
+      "src": "modules/skt-remix-ptbr/assets/tokens/ogre.webp"
+     },
+     "disposition": -1,
+     "hidden": true,
+     "displayName": 20,
+     "flags": {}
+    },
+    {
+     "_id": "ULb1kLb5ov0BAwwr",
+     "name": "Bugbear",
+     "actorId": "bYGhZ4Lx0vlB388o",
+     "actorLink": false,
+     "x": 833,
+     "y": 5106,
+     "level": "YGW4lSC6E1Lmsd0V",
+     "elevation": 0,
+     "width": 0.5,
+     "height": 0.5,
+     "texture": {
+      "src": "modules/skt-remix-ptbr/assets/tokens/bugbear.webp"
+     },
+     "disposition": -1,
+     "hidden": true,
+     "displayName": 20,
+     "flags": {}
+    },
+    {
+     "_id": "wVeAdYcHKF1m2DN3",
+     "name": "Bugbear",
+     "actorId": "bYGhZ4Lx0vlB388o",
+     "actorLink": false,
+     "x": 949,
+     "y": 5223,
+     "level": "YGW4lSC6E1Lmsd0V",
+     "elevation": 0,
+     "width": 0.5,
+     "height": 0.5,
+     "texture": {
+      "src": "modules/skt-remix-ptbr/assets/tokens/bugbear.webp"
+     },
+     "disposition": -1,
+     "hidden": true,
+     "displayName": 20,
+     "flags": {}
+    },
+    {
+     "_id": "1LfKgHqpdqUEYdfZ",
+     "name": "Goblin",
+     "actorId": "3HB7J1nXIMxC1s7Z",
+     "actorLink": false,
+     "x": 746,
+     "y": 4728,
+     "level": "YGW4lSC6E1Lmsd0V",
+     "elevation": 0,
+     "width": 0.5,
+     "height": 0.5,
+     "texture": {
+      "src": "modules/skt-remix-ptbr/assets/tokens/goblin.webp"
+     },
+     "disposition": -1,
+     "hidden": true,
+     "displayName": 20,
+     "flags": {}
+    },
+    {
+     "_id": "Z4pI3ROVkX1p9R40",
+     "name": "Goblin",
+     "actorId": "3HB7J1nXIMxC1s7Z",
+     "actorLink": false,
+     "x": 688,
+     "y": 4583,
+     "level": "YGW4lSC6E1Lmsd0V",
+     "elevation": 0,
+     "width": 0.5,
+     "height": 0.5,
+     "texture": {
+      "src": "modules/skt-remix-ptbr/assets/tokens/goblin.webp"
+     },
+     "disposition": -1,
+     "hidden": true,
+     "displayName": 20,
+     "flags": {}
+    },
+    {
+     "_id": "WF6LIiCn4ElZWnWc",
+     "name": "Oren Yogilvy",
+     "actorId": "zxLrbpWF4Bry2IEg",
+     "actorLink": true,
+     "x": 2240,
+     "y": 3682,
+     "level": "YGW4lSC6E1Lmsd0V",
+     "elevation": 0,
+     "width": 0.5,
+     "height": 0.5,
+     "texture": {
+      "src": "modules/skt-remix-ptbr/assets/tokens/oren-yogilvy.webp"
+     },
+     "disposition": 1,
+     "hidden": true,
+     "displayName": 20,
+     "flags": {}
+    },
+    {
+     "_id": "d6vU2m8BtF8nNSwB",
+     "name": "Miros Xelbrin",
+     "actorId": "2Hy3Mao2MJTpuaVD",
+     "actorLink": true,
+     "x": 2310,
+     "y": 3682,
+     "level": "YGW4lSC6E1Lmsd0V",
+     "elevation": 0,
+     "width": 0.5,
+     "height": 0.5,
+     "texture": {
+      "src": "modules/skt-remix-ptbr/assets/tokens/miros-xelbrin.webp"
+     },
+     "disposition": 1,
+     "hidden": true,
+     "displayName": 20,
+     "flags": {}
+    },
+    {
+     "_id": "j6pibSOF6libKxnf",
+     "name": "Zi Liang",
+     "actorId": "oUkhmSugmAupawW9",
+     "actorLink": true,
+     "x": 2170,
+     "y": 3827,
+     "level": "YGW4lSC6E1Lmsd0V",
+     "elevation": 0,
+     "width": 0.5,
+     "height": 0.5,
+     "texture": {
+      "src": "modules/skt-remix-ptbr/assets/tokens/zi-liang.webp"
+     },
+     "disposition": 1,
+     "hidden": true,
+     "displayName": 20,
+     "flags": {}
+    },
+    {
+     "_id": "E6ztIGotxHS19d3V",
+     "name": "Naxene Drathkala",
+     "actorId": "nuZ9mndViTRRHAwK",
+     "actorLink": true,
+     "x": 2403,
+     "y": 4031,
+     "level": "YGW4lSC6E1Lmsd0V",
+     "elevation": 0,
+     "width": 0.5,
+     "height": 0.5,
+     "texture": {
+      "src": "modules/skt-remix-ptbr/assets/tokens/naxene-drathkala.webp"
+     },
+     "disposition": 1,
+     "hidden": true,
+     "displayName": 20,
+     "flags": {}
+    },
+    {
+     "_id": "V2lhR7F1R8ZmsYgx",
+     "name": "Shalvus Martholio",
+     "actorId": "BI3DYFcJTqulIpIQ",
+     "actorLink": true,
+     "x": 2345,
+     "y": 4176,
+     "level": "YGW4lSC6E1Lmsd0V",
+     "elevation": 0,
+     "width": 0.5,
+     "height": 0.5,
+     "texture": {
+      "src": "modules/skt-remix-ptbr/assets/tokens/shalvus-martholio.webp"
+     },
+     "disposition": 1,
+     "hidden": true,
+     "displayName": 20,
+     "flags": {}
+    },
+    {
+     "_id": "tB1RRDR4HamYjYwo",
+     "name": "Lifferlas",
+     "actorId": "jSZjHZRQMRXhjf09",
+     "actorLink": true,
+     "x": 2141,
+     "y": 4409,
+     "level": "YGW4lSC6E1Lmsd0V",
+     "elevation": 0,
+     "width": 0.5,
+     "height": 0.5,
+     "texture": {
+      "src": "modules/skt-remix-ptbr/assets/tokens/lifferlas.webp"
+     },
+     "disposition": 1,
+     "hidden": true,
+     "displayName": 20,
+     "flags": {}
+    },
+    {
+     "_id": "tvhN9dP9A63DHvtH",
+     "name": "Abade Ellardin Darovik",
+     "actorId": "RvVFNKbTTBYXFxeL",
+     "actorLink": true,
+     "x": 2316,
+     "y": 4205,
+     "level": "YGW4lSC6E1Lmsd0V",
+     "elevation": 0,
+     "width": 0.5,
+     "height": 0.5,
+     "texture": {
+      "src": "modules/skt-remix-ptbr/assets/tokens/priest.webp"
+     },
+     "disposition": 1,
+     "hidden": true,
+     "displayName": 20,
+     "flags": {}
+    },
+    {
+     "_id": "bo0WAjkBvPFQfF1N",
+     "name": "Strog Thunderblade",
+     "actorId": "q7e4itoY3tE08esP",
+     "actorLink": true,
+     "x": 1211,
+     "y": 4758,
+     "level": "YGW4lSC6E1Lmsd0V",
+     "elevation": 0,
+     "width": 0.5,
+     "height": 0.5,
+     "texture": {
+      "src": "modules/skt-remix-ptbr/assets/tokens/veteran.webp"
+     },
+     "disposition": 1,
+     "hidden": true,
+     "displayName": 20,
+     "flags": {}
+    }
+   ],
+   "notes": [
+    {
+     "_id": "FZpaJuYKfZWSTHF4",
+     "entryId": "2hq2gWJ5CPG2i0LU",
+     "pageId": "uiFK5mfHjyE4wXur",
+     "text": "G1",
+     "x": 1192,
+     "y": 4826,
+     "levels": [
+      "YGW4lSC6E1Lmsd0V"
+     ],
+     "texture": {
+      "src": "icons/svg/book.svg"
+     },
+     "iconSize": 40,
+     "fontSize": 28,
+     "global": false
+    },
+    {
+     "_id": "YrWF1vcjt9ICsrXX",
+     "entryId": "2hq2gWJ5CPG2i0LU",
+     "pageId": "2h08opD0JA7yFVeN",
+     "text": "G7 Abadia",
+     "x": 2395,
+     "y": 4186,
+     "levels": [
+      "YGW4lSC6E1Lmsd0V"
+     ],
+     "texture": {
+      "src": "icons/svg/book.svg"
+     },
+     "iconSize": 40,
+     "fontSize": 28,
+     "global": false
+    },
+    {
+     "_id": "VxTG8NXrr1BqgV9X",
+     "entryId": "2hq2gWJ5CPG2i0LU",
+     "pageId": "2h08opD0JA7yFVeN",
+     "text": "G8 Estalagem",
+     "x": 2267,
+     "y": 3674,
+     "levels": [
+      "YGW4lSC6E1Lmsd0V"
+     ],
+     "texture": {
+      "src": "icons/svg/book.svg"
+     },
+     "iconSize": 40,
+     "fontSize": 28,
+     "global": false
+    },
+    {
+     "_id": "c1Ho6KkEZHQEOXBF",
+     "entryId": "2hq2gWJ5CPG2i0LU",
+     "pageId": "3BzI1nXqRHNR9edN",
+     "text": "Missões",
+     "x": 2442,
+     "y": 3256,
+     "levels": [
+      "YGW4lSC6E1Lmsd0V"
+     ],
+     "texture": {
+      "src": "icons/svg/book.svg"
+     },
+     "iconSize": 40,
+     "fontSize": 28,
+     "global": false
+    }
+   ],
+   "regions": [],
+   "tiles": [],
+   "drawings": [],
+   "sounds": [],
+   "thumb": "modules/skt-remix-ptbr/assets/thumbs/s2-02.webp",
+   "folder": "EJwmj074HyjgN37F",
+   "sort": 0,
+   "ownership": {
+    "default": 0
+   },
+   "flags": {
+    "skt-remix-ptbr": {
+     "code": "S2-02"
+    }
+   },
+   "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "dnd5e",
+    "systemVersion": "6.1.2"
+   }
+  },
+  {
+   "_id": "p4gxaid5uREshBOz",
+   "name": "S2-03 · Triboar",
+   "navigation": false,
+   "width": 4608,
+   "height": 6048,
+   "padding": 0,
+   "grid": {
+    "type": 1,
+    "size": 90,
+    "distance": 25,
+    "units": "ft",
+    "alpha": 0
+   },
+   "tokenVision": false,
+   "fog": {
+    "mode": 0
+   },
+   "environment": {
+    "darknessLevel": 0,
+    "globalLight": {
+     "enabled": true
+    }
+   },
+   "initialLevel": "b3QVKdNRF9TOEBSi",
+   "levels": [
+    {
+     "_id": "b3QVKdNRF9TOEBSi",
+     "name": "Térreo",
+     "elevation": {
+      "bottom": 0,
+      "top": 100
+     },
+     "background": {
+      "src": "modules/skt-remix-ptbr/assets/maps/oficiais/s2-03-triboar.webp"
+     },
+     "sort": 0
+    }
+   ],
+   "walls": [],
+   "lights": [],
+   "tokens": [
+    {
+     "_id": "K8hlpxQbYmDFIkBF",
+     "name": "Ildmane",
+     "actorId": "UXTQEXrX13k7IT4L",
+     "actorLink": true,
+     "x": 3194,
+     "y": 1160,
+     "level": "b3QVKdNRF9TOEBSi",
+     "elevation": 0,
+     "width": 0.5,
+     "height": 0.5,
+     "texture": {
+      "src": "modules/skt-remix-ptbr/assets/tokens/fire-giant.webp"
+     },
+     "disposition": -1,
+     "hidden": true,
+     "displayName": 20,
+     "flags": {}
+    },
+    {
+     "_id": "8kDKTdteYSII5CP9",
+     "name": "Okssort",
+     "actorId": "IutrVlQAXJaj4g7m",
+     "actorLink": true,
+     "x": 3359,
+     "y": 1270,
+     "level": "b3QVKdNRF9TOEBSi",
+     "elevation": 0,
+     "width": 0.5,
+     "height": 0.5,
+     "texture": {
+      "src": "modules/skt-remix-ptbr/assets/tokens/fire-giant.webp"
+     },
+     "disposition": -1,
+     "hidden": true,
+     "displayName": 20,
+     "flags": {}
+    },
+    {
+     "_id": "knUJf3mN6uqWpVqh",
+     "name": "Orog",
+     "actorId": "so30DedV4ZwI1zTQ",
+     "actorLink": false,
+     "x": 3057,
+     "y": 1022,
+     "level": "b3QVKdNRF9TOEBSi",
+     "elevation": 0,
+     "width": 0.5,
+     "height": 0.5,
+     "texture": {
+      "src": "modules/skt-remix-ptbr/assets/tokens/orog.webp"
+     },
+     "disposition": -1,
+     "hidden": true,
+     "displayName": 20,
+     "flags": {}
+    },
+    {
+     "_id": "NuryBCf1TmhJvt3k",
+     "name": "Orog",
+     "actorId": "so30DedV4ZwI1zTQ",
+     "actorLink": false,
+     "x": 3497,
+     "y": 1160,
+     "level": "b3QVKdNRF9TOEBSi",
+     "elevation": 0,
+     "width": 0.5,
+     "height": 0.5,
+     "texture": {
+      "src": "modules/skt-remix-ptbr/assets/tokens/orog.webp"
+     },
+     "disposition": -1,
+     "hidden": true,
+     "displayName": 20,
+     "flags": {}
+    },
+    {
+     "_id": "NJUYMdH0oeRhBSRv",
+     "name": "Orog",
+     "actorId": "so30DedV4ZwI1zTQ",
+     "actorLink": false,
+     "x": 3277,
+     "y": 967,
+     "level": "b3QVKdNRF9TOEBSi",
+     "elevation": 0,
+     "width": 0.5,
+     "height": 0.5,
+     "texture": {
+      "src": "modules/skt-remix-ptbr/assets/tokens/orog.webp"
+     },
+     "disposition": -1,
+     "hidden": true,
+     "displayName": 20,
+     "flags": {}
+    },
+    {
+     "_id": "aR8BNi6ZzmC8HT2o",
+     "name": "Orc",
+     "actorId": "zS39KBS22nJxlVhr",
+     "actorLink": false,
+     "x": 2974,
+     "y": 1160,
+     "level": "b3QVKdNRF9TOEBSi",
+     "elevation": 0,
+     "width": 0.5,
+     "height": 0.5,
+     "texture": {
+      "src": "modules/skt-remix-ptbr/assets/tokens/orc.webp"
+     },
+     "disposition": -1,
+     "hidden": true,
+     "displayName": 20,
+     "flags": {}
+    },
+    {
+     "_id": "tgKPR1lCQwKzDgcq",
+     "name": "Orc",
+     "actorId": "zS39KBS22nJxlVhr",
+     "actorLink": false,
+     "x": 3084,
+     "y": 1297,
+     "level": "b3QVKdNRF9TOEBSi",
+     "elevation": 0,
+     "width": 0.5,
+     "height": 0.5,
+     "texture": {
+      "src": "modules/skt-remix-ptbr/assets/tokens/orc.webp"
+     },
+     "disposition": -1,
+     "hidden": true,
+     "displayName": 20,
+     "flags": {}
+    },
+    {
+     "_id": "BzHk49bs8TQ6nZJf",
+     "name": "Orc",
+     "actorId": "zS39KBS22nJxlVhr",
+     "actorLink": false,
+     "x": 3414,
+     "y": 1022,
+     "level": "b3QVKdNRF9TOEBSi",
+     "elevation": 0,
+     "width": 0.5,
+     "height": 0.5,
+     "texture": {
+      "src": "modules/skt-remix-ptbr/assets/tokens/orc.webp"
+     },
+     "disposition": -1,
+     "hidden": true,
+     "displayName": 20,
+     "flags": {}
+    },
+    {
+     "_id": "qwMrtd5tWRC6BBzI",
+     "name": "Orc",
+     "actorId": "zS39KBS22nJxlVhr",
+     "actorLink": false,
+     "x": 3552,
+     "y": 1325,
+     "level": "b3QVKdNRF9TOEBSi",
+     "elevation": 0,
+     "width": 0.5,
+     "height": 0.5,
+     "texture": {
+      "src": "modules/skt-remix-ptbr/assets/tokens/orc.webp"
+     },
+     "disposition": -1,
+     "hidden": true,
+     "displayName": 20,
+     "flags": {}
+    },
+    {
+     "_id": "stSeuo0M2iqxIjPf",
+     "name": "Axe Beak",
+     "actorId": "1ikHIDg13DLjtMHv",
+     "actorLink": false,
+     "x": 2892,
+     "y": 1022,
+     "level": "b3QVKdNRF9TOEBSi",
+     "elevation": 0,
+     "width": 0.5,
+     "height": 0.5,
+     "texture": {
+      "src": "modules/skt-remix-ptbr/assets/tokens/axe-beak.webp"
+     },
+     "disposition": -1,
+     "hidden": true,
+     "displayName": 20,
+     "flags": {}
+    },
+    {
+     "_id": "tYTGUP0Rd6bgNjAQ",
+     "name": "Axe Beak",
+     "actorId": "1ikHIDg13DLjtMHv",
+     "actorLink": false,
+     "x": 3607,
+     "y": 1050,
+     "level": "b3QVKdNRF9TOEBSi",
+     "elevation": 0,
+     "width": 0.5,
+     "height": 0.5,
+     "texture": {
+      "src": "modules/skt-remix-ptbr/assets/tokens/axe-beak.webp"
+     },
+     "disposition": -1,
+     "hidden": true,
+     "displayName": 20,
+     "flags": {}
+    },
+    {
+     "_id": "8JyU63zJkWvAGpq8",
+     "name": "Magmin",
+     "actorId": "fjrn3E3aTkPfyJfW",
+     "actorLink": false,
+     "x": 3139,
+     "y": 1407,
+     "level": "b3QVKdNRF9TOEBSi",
+     "elevation": 0,
+     "width": 0.5,
+     "height": 0.5,
+     "texture": {
+      "src": "modules/skt-remix-ptbr/assets/tokens/magmin.webp"
+     },
+     "disposition": -1,
+     "hidden": true,
+     "displayName": 20,
+     "flags": {}
+    },
+    {
+     "_id": "ze7xrAjODix3iDDx",
+     "name": "Magmin",
+     "actorId": "fjrn3E3aTkPfyJfW",
+     "actorLink": false,
+     "x": 3304,
+     "y": 1435,
+     "level": "b3QVKdNRF9TOEBSi",
+     "elevation": 0,
+     "width": 0.5,
+     "height": 0.5,
+     "texture": {
+      "src": "modules/skt-remix-ptbr/assets/tokens/magmin.webp"
+     },
+     "disposition": -1,
+     "hidden": true,
+     "displayName": 20,
+     "flags": {}
+    },
+    {
+     "_id": "xE8bk5SeyuqHyYJ3",
+     "name": "Darathra Shendrel",
+     "actorId": "Xi2IqgljUt0DaIX1",
+     "actorLink": true,
+     "x": 2095,
+     "y": 2947,
+     "level": "b3QVKdNRF9TOEBSi",
+     "elevation": 0,
+     "width": 0.5,
+     "height": 0.5,
+     "texture": {
+      "src": "modules/skt-remix-ptbr/assets/tokens/darathra-shendrel.webp"
+     },
+     "disposition": 1,
+     "hidden": true,
+     "displayName": 20,
+     "flags": {}
+    },
+    {
+     "_id": "sLq7A1ylN4jswycV",
+     "name": "Ghelryn Foehammer",
+     "actorId": "5Bq1gJAnFcPoTAIs",
+     "actorLink": true,
+     "x": 1957,
+     "y": 3387,
+     "level": "b3QVKdNRF9TOEBSi",
+     "elevation": 0,
+     "width": 0.5,
+     "height": 0.5,
+     "texture": {
+      "src": "modules/skt-remix-ptbr/assets/tokens/ghelryn-foehammer.webp"
+     },
+     "disposition": 1,
+     "hidden": true,
+     "displayName": 20,
+     "flags": {}
+    },
+    {
+     "_id": "ZDTpNIBgOtMrOT6V",
+     "name": "Urgala Meltimer",
+     "actorId": "xV0AtRyUosGoqxhE",
+     "actorLink": true,
+     "x": 2397,
+     "y": 3194,
+     "level": "b3QVKdNRF9TOEBSi",
+     "elevation": 0,
+     "width": 0.5,
+     "height": 0.5,
+     "texture": {
+      "src": "modules/skt-remix-ptbr/assets/tokens/urgala-meltimer.webp"
+     },
+     "disposition": 1,
+     "hidden": true,
+     "displayName": 20,
+     "flags": {}
+    },
+    {
+     "_id": "pOrSJCUmDmD32OCo",
+     "name": "Narth Tezrin",
+     "actorId": "qHqzyEWkiN1I5iVb",
+     "actorLink": true,
+     "x": 1792,
+     "y": 2837,
+     "level": "b3QVKdNRF9TOEBSi",
+     "elevation": 0,
+     "width": 0.5,
+     "height": 0.5,
+     "texture": {
+      "src": "modules/skt-remix-ptbr/assets/tokens/narth-tezrin.webp"
+     },
+     "disposition": 1,
+     "hidden": true,
+     "displayName": 20,
+     "flags": {}
+    },
+    {
+     "_id": "hS0j2cR9vCZIAKeI",
+     "name": "Othovir",
+     "actorId": "95Kyy6DvdUCU29cI",
+     "actorLink": true,
+     "x": 1875,
+     "y": 2562,
+     "level": "b3QVKdNRF9TOEBSi",
+     "elevation": 0,
+     "width": 0.5,
+     "height": 0.5,
+     "texture": {
+      "src": "modules/skt-remix-ptbr/assets/tokens/othovir.webp"
+     },
+     "disposition": 1,
+     "hidden": true,
+     "displayName": 20,
+     "flags": {}
+    },
+    {
+     "_id": "i9UAZ2qze5zghaEg",
+     "name": "Darz Helgar",
+     "actorId": "VDIkeGQN2Zi75csO",
+     "actorLink": true,
+     "x": 857,
+     "y": 3827,
+     "level": "b3QVKdNRF9TOEBSi",
+     "elevation": 0,
+     "width": 0.5,
+     "height": 0.5,
+     "texture": {
+      "src": "modules/skt-remix-ptbr/assets/tokens/darz-helgar.webp"
+     },
+     "disposition": 1,
+     "hidden": true,
+     "displayName": 20,
+     "flags": {}
+    },
+    {
+     "_id": "N3lg1VeJHeItZSsR",
+     "name": "Naymar",
+     "actorId": "4dKrCvCsctrGUx5I",
+     "actorLink": true,
+     "x": 4157,
+     "y": 637,
+     "level": "b3QVKdNRF9TOEBSi",
+     "elevation": 0,
+     "width": 0.5,
+     "height": 0.5,
+     "texture": {
+      "src": "modules/skt-remix-ptbr/assets/tokens/z-01-gigante-deserto-guerreiro-token.webp"
+     },
+     "disposition": -1,
+     "hidden": true,
+     "displayName": 20,
+     "flags": {}
+    },
+    {
+     "_id": "aAMDEBlMKsx9pkck",
+     "name": "Allyaia",
+     "actorId": "Z16egOn90ALFT3xe",
+     "actorLink": true,
+     "x": 4267,
+     "y": 747,
+     "level": "b3QVKdNRF9TOEBSi",
+     "elevation": 0,
+     "width": 0.5,
+     "height": 0.5,
+     "texture": {
+      "src": "modules/skt-remix-ptbr/assets/tokens/z-01-gigante-deserto-guerreiro-token.webp"
+     },
+     "disposition": -1,
+     "hidden": true,
+     "displayName": 20,
+     "flags": {}
+    }
+   ],
+   "notes": [
+    {
+     "_id": "lDa3LFfbhnShuPfa",
+     "entryId": "f5lc6LBdQJVpPYhC",
+     "pageId": "FAQfoj5hoKO5XWlj",
+     "text": "T2 Fragmento",
+     "x": 2062,
+     "y": 3162,
+     "levels": [
+      "b3QVKdNRF9TOEBSi"
+     ],
+     "texture": {
+      "src": "icons/svg/book.svg"
+     },
+     "iconSize": 40,
+     "fontSize": 28,
+     "global": false
+    },
+    {
+     "_id": "Mu2iiWh7UR7FScm0",
+     "entryId": "f5lc6LBdQJVpPYhC",
+     "pageId": "Q9Fr9mMZJk7LLXGt",
+     "text": "Chegada",
+     "x": 3519,
+     "y": 715,
+     "levels": [
+      "b3QVKdNRF9TOEBSi"
+     ],
+     "texture": {
+      "src": "icons/svg/book.svg"
+     },
+     "iconSize": 40,
+     "fontSize": 28,
+     "global": false
+    },
+    {
+     "_id": "dD3EfNlPVKWNKKD8",
+     "entryId": "f5lc6LBdQJVpPYhC",
+     "pageId": "Exkn6cm9F5kcVZjY",
+     "text": "Missões",
+     "x": 2310,
+     "y": 2750,
+     "levels": [
+      "b3QVKdNRF9TOEBSi"
+     ],
+     "texture": {
+      "src": "icons/svg/book.svg"
+     },
+     "iconSize": 40,
+     "fontSize": 28,
+     "global": false
+    }
+   ],
+   "regions": [],
+   "tiles": [],
+   "drawings": [],
+   "sounds": [],
+   "thumb": "modules/skt-remix-ptbr/assets/thumbs/s2-03.webp",
+   "folder": "EJwmj074HyjgN37F",
+   "sort": 0,
+   "ownership": {
+    "default": 0
+   },
+   "flags": {
+    "skt-remix-ptbr": {
+     "code": "S2-03"
+    }
+   },
+   "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "dnd5e",
+    "systemVersion": "6.1.2"
+   }
+  }
+ ],
+ "tables": [],
+ "macros": [],
+ "playlists": [],
+ "cards": [],
+ "combats": []
+}

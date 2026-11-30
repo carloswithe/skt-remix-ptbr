@@ -198,6 +198,55 @@ def cena_tatica(codigo: str, cfg: dict, mapas: dict, journals: dict, pasta_id: s
 
 # ---------------------------------------------------------------- aventuras
 
+def cena_geral(codigo: str, cfg: dict, journals: dict, pasta_id: str) -> dict:
+    """Mapa de cidade: vista geral com a escala da barra, sem visão de token."""
+    src = f"{ASSETS}/{cfg['arquivo']}"
+    with Image.open(MODULO / "assets" / cfg["arquivo"].removeprefix("assets/")) as im:
+        largura, altura = im.size
+    q, f = cfg["quadrado"], cfg["fator"]
+    cena = Cena(codigo, cfg["nome"], largura, altura, q, cfg["distancia"], miniatura=miniatura(codigo, src))
+    cena.doc["tokenVision"] = False
+    cena.doc["fog"] = {"mode": 0}
+    cena.doc["grid"]["alpha"] = 0
+    cena.doc["folder"] = pasta_id
+    cena.nivel("terreo", "Térreo", src, 0, 100)
+    sq = lambda x, y: (x * f / q, y * f / q)
+    for tipo, chave in (("parede", "paredes"), ("porta", "portas")):
+        for caminho in cfg.get(chave, []):
+            for a, b in zip(caminho, caminho[1:]):
+                cena.parede(tipo, sq(*a), sq(*b), "terreo")
+    for slug, x, y in cfg.get("tokens", []):
+        ator = ATORES[slug]
+        proto = ator["prototypeToken"]
+        px, py = sq(x, y)
+        cena.token(ator["name"], proto["texture"]["src"], (px - 0.25, py - 0.25), "terreo", ator["_id"],
+                   proto.get("disposition", -1), True, 0.5)
+        cena.doc["tokens"][-1]["actorLink"] = proto.get("actorLink", False)
+    jor = cfg["journal"]
+    for texto, slug, x, y in cfg.get("notas", []):
+        if slug not in {s for s, _, _ in journals[jor]["paginas"]}:
+            raise ValueError(f"{codigo}: a página {jor}#{slug} não existe")
+        cena.nota(texto, sq(x, y), "terreo", doc_id("journal", jor), doc_id("page", f"{jor}|{slug}"))
+    return cena.doc
+
+
+def atores_do_ato(n: int) -> list[str]:
+    """Atores cuja pasta pertence ao ato (os demais são compartilhados de outro ato)."""
+    categorias = ["PdMs", "Gigantes", "Dragões", "Humanoides", "Bestas e monstros", "Mortos-vivos",
+                  "Elementais e construtos"]
+    ids = {doc_id("folder", f"ator|ato{n}|{c}") for c in categorias}
+    return sorted(s for s, a in ATORES.items() if a["folder"] in ids)
+
+
+def com_imagem(doc: dict, codigo: str, nome: str, arquivo: str) -> dict:
+    """Insere a página de imagem do handout se a arte já existir."""
+    if (MODULO / "assets" / arquivo).is_file():
+        doc["pages"].insert(0, pagina_imagem(f"{codigo}|imagem", nome, f"{ASSETS}/{arquivo}", 0))
+    else:
+        print(f"{codigo}: arte ainda não gerada ({arquivo})")
+    return doc
+
+
 def pastas(ato: str, tipos: dict[str, list[str]]) -> tuple[list[dict], dict]:
     """Pastas SKT / Ato N / categoria. Devolve os documentos e o id por (tipo, categoria)."""
     docs, ids = [], {}
@@ -207,7 +256,8 @@ def pastas(ato: str, tipos: dict[str, list[str]]) -> tuple[list[dict], dict]:
         docs += [raiz, filho]
         ids[tipo] = filho["_id"]
         for categoria in categorias:
-            chave = f"ator|ato1|{categoria}" if tipo == "Actor" else f"item|ato1|{categoria}"
+            numero = ato.split()[-1]
+            chave = f"ator|ato{numero}|{categoria}" if tipo == "Actor" else f"item|ato{numero}|{categoria}"
             doc = pasta(tipo, categoria, chave, filho["_id"])
             docs.append(doc)
     return docs, ids
@@ -275,13 +325,45 @@ def main() -> None:
                     "<p>Níveis 1 a 5. Comece por J1.1. Cenas: Nightstone, Dripping Caves e a torre de Zephyros. "
                     "Os tokens entram escondidos.</p>", 100,
                     folders=docs_pastas,
-                    actors=[f"../_comum/atores/{s}.json" for s in sorted(ATORES)],
+                    actors=[f"../_comum/atores/{s}.json" for s in atores_do_ato(1)],
                     items=[f"../_comum/itens/{s}.json" for s in sorted(ITENS)],
                     journal=journals + [h02], scenes=cenas)
     ato1["img"] = f"{ASSETS}/art/capas/capa-ato1.webp"
     ato1["caption"] = "<p>Níveis 1 a 5</p>"
     gravar("skt-ato1", ato1)
-    for c in ato0["scenes"] + ato1["scenes"]:
+    # ---- Ato 2
+    textos["H-07"] = {"nome": "H-07 Convite de Amphail", "paginas": [("texto", "Convite", (
+        "> Sua presença alegraria nossa mesa. Haverá vinho, caça e boas histórias na praça de Amphail, "
+        "no dia do aniversário. Traga seus amigos e deixe as espadas na porta."))]}
+    textos["H-11"] = {"nome": "H-11 Cartaz de procurado", "paginas": [("texto", "Cartaz", (
+        "> **PROCURADO VIVO.** Worvil, anão de cabelos escuros e olhar febril, por banditismo. "
+        "Recompensa paga pela cidade de Mirabar."))]}
+    lig = Ligacoes(textos, nomes_cenas)
+    cidades = yaml.safe_load((RAIZ / "dados" / "cidades.yaml").read_text(encoding="utf-8"))
+    nomes_cenas |= {c: v["nome"] for c, v in cidades.items()}
+    docs_pastas, ids = pastas("Ato 2", {"Actor": categorias, "JournalEntry": [], "Scene": []})
+    compartilhados = sorted({t[0] for c in cidades.values() for t in c["tokens"]} - set(atores_do_ato(2)))
+    usadas = {ATORES[s]["folder"] for s in compartilhados}
+    extra, _ = pastas("Ato 1", {"Actor": categorias})
+    existentes = {d["_id"] for d in docs_pastas}
+    raizes = {d["_id"] for d in extra if d["name"] in ("SKT", "Ato 1")}
+    docs_pastas += [d for d in extra if d["_id"] not in existentes and (d["_id"] in usadas or d["_id"] in raizes)]
+    journals = [montar_journal(c, textos[c], lig, ids["JournalEntry"])
+                for c in ("J2.0", "J2.1", "J2.2", "J2.3", "J2.4", "J2.5")]
+    handouts = [com_imagem(montar_journal(c, textos[c], lig, ids["JournalEntry"]), c, textos[c]["nome"], a)
+                for c, a in (("H-07", "art/handouts/h-07-convite-amphail.webp"), ("H-11", "art/handouts/h-11-procurado.webp"))]
+    cenas = [cena_geral(c, v, textos, ids["Scene"]) for c, v in cidades.items()]
+    ato2 = aventura("ato2", "SKT 2: Rumores",
+                    "<p>Níveis 5 a 6. Comece por J2.0. Três cidades como mapas gerais; os tokens entram escondidos.</p>",
+                    200, folders=docs_pastas,
+                    actors=[f"../_comum/atores/{s}.json" for s in atores_do_ato(2) + compartilhados],
+                    journal=journals + handouts, scenes=cenas)
+    if (MODULO / "assets" / "art" / "capas" / "capa-ato2.webp").is_file():
+        ato2["img"] = f"{ASSETS}/art/capas/capa-ato2.webp"
+    ato2["caption"] = "<p>Níveis 5 a 6</p>"
+    gravar("skt-ato2", ato2)
+
+    for c in ato0["scenes"] + ato1["scenes"] + ato2["scenes"]:
         print(f"{c['name']}: {len(c['walls'])} paredes, {len(c['lights'])} luzes, {len(c['tokens'])} tokens, {len(c['notes'])} notas")
     print(f"journals: ato0 {len(ato0['journal'])}, ato1 {len(ato1['journal'])}")
 

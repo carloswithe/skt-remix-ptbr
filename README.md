@@ -10,7 +10,7 @@ Módulo de mesa para Foundry VTT: a aventura oficial *Storm King's Thunder* reor
 | Foundry VTT | v14 (referência 14.371) |
 | Sistema | D&D Fifth Edition (`dnd5e`) 6.1.2, com **Rules Version** em **Legacy** (regras de 2014) |
 | Mesa | 4 jogadores, níveis 1 a 12 (pode começar no 5) |
-| Estado atual | Etapa 1 concluída. Etapas 1 a 3 prontas (Atos 0, 1 e 2), aguardando teste na mesa |
+| Estado atual | Etapa 1 concluída. Etapas 1 a 4 prontas (Atos 0 a 3), aguardando teste na mesa |
 
 ## Instalação
 
@@ -35,7 +35,7 @@ Todos ficam na pasta **Storm King's Thunder** e só o Mestre os vê.
 | `skt-ato0` | Sessão zero e Guia do Mestre: drive da história, relógios, pistas, facções | 10 journals, 2 cenas, 2 macros, 14 playlists vazias |
 | `skt-ato1` | A Grande Agitação: Nightstone, Dripping Caves, torre de Zephyros | 3 cenas, 36 atores, 5 itens, 9 journals |
 | `skt-ato2` | Rumores: Bryn Shander, Goldenfields, Triboar | 3 mapas de cidade, 46 atores, 8 journals |
-| `skt-ato3` | Fronteira Selvagem: atlas do Norte, Eye of the All-Father, dirigível | vazio |
+| `skt-ato3` | Fronteira Selvagem: atlas do Norte, Eye of the All-Father, dirigível | 15 cenas, atlas com 164 pinos, 13 tabelas, 49 atores |
 | `skt-ato4` | Lordes Gigantes: um documento por covil | vazio |
 | `skt-ato5` | O Rei Desaparecido: Maelstrom e a teia do Kraken | vazio |
 | `skt-ato6` | A Nova Ordning: covil de Iymrith e desfechos | vazio |
@@ -51,7 +51,7 @@ O que já vem no pacote: os 40 mapas oficiais (versão dos jogadores), 9 versõe
 - [x] 1. Fundação: estrutura, scripts, importação dos zips
 - [x] 2. Atos 0 e 1
 - [x] 3. Ato 2
-- [ ] 4. Ato 3, base
+- [x] 4. Ato 3, base
 - [ ] 5. Mapas do Capítulo 3, por região
 - [ ] 6. Ato 4, um covil por vez
 - [ ] 7. Atos 5 e 6
@@ -80,6 +80,7 @@ skt-remix-ptbr/
     ├── importar_zips.py         mapas e tokens dos zips para o módulo
     ├── atores.py                fichas e itens do ato a partir do SRD
     ├── atores_ato2.py           os 18 PdMs especiais e os monstros do Ato 2
+    ├── atores_ato3.py           PdMs e monstros do Ato 3
     ├── paredes.py               coordenadas numeradas e prévia de paredes
     ├── montar.py                junta textos, paredes, tokens e imagens em fonte/
     ├── importar_arte.py         arte gerada para o módulo
@@ -103,6 +104,7 @@ python scripts/importar_arte.py
 python scripts/grade.py aplicar S1-01 S1-02 S1-03
 python scripts/atores.py
 python scripts/atores_ato2.py
+python scripts/atores_ato3.py
 python scripts/montar.py
 python scripts/validar.py
 node scripts/compilar.mjs

@@ -1,0 +1,127 @@
+# Cenas do Ato 3. Tokens: [ator, x, y, tamanho]; notas: [rótulo, journal, página, x, y].
+S3-02:
+  nome: "S3-02 · Torre Antiga"
+  luz: {escuridao: 0, global: true}
+  tokens:
+    terreo:
+      - [moog, 24, 18, 2]
+  notas:
+    terreo:
+      - ["Moog", J3.5, moog, 25, 20]
+S3-03:
+  nome: "S3-03 · Beorunna's Well"
+  luz: {escuridao: 0, global: true}
+  notas:
+    terreo:
+      - ["Beorunna's Well", J3.A, "Beorunna's Well", 31.0, 21.5]
+      - ["Relíquias", J3.4, reliquias, 31.0, 23.5]
+S3-04:
+  nome: "S3-04 · Flint Rock"
+  luz: {escuridao: 0, global: true}
+  notas:
+    terreo:
+      - ["Flint Rock", J3.A, "Flint Rock", 15.0, 21.0]
+      - ["Relíquias", J3.4, reliquias, 15.0, 23.0]
+S3-05:
+  nome: "S3-05 · Grandfather Tree"
+  luz: {escuridao: 0, global: true}
+  notas:
+    terreo:
+      - ["Grandfather Tree", J3.A, "Grandfather Tree", 35.0, 23.5]
+      - ["Relíquias", J3.4, reliquias, 35.0, 25.5]
+S3-06:
+  nome: "S3-06 · Great Worm Cavern"
+  luz: {escuridao: 0, global: true}
+  notas:
+    terreo:
+      - ["Great Worm Cavern", J3.A, "Great Worm Cavern", 25.5, 17.5]
+      - ["Relíquias", J3.4, reliquias, 25.5, 19.5]
+S3-07:
+  nome: "S3-07 · Morgur's Mound"
+  luz: {escuridao: 0, global: true}
+  notas:
+    terreo:
+      - ["Morgur's Mound", J3.A, "Morgur's Mound", 14.5, 20.0]
+      - ["Relíquias", J3.4, reliquias, 14.5, 22.0]
+S3-08:
+  nome: "S3-08 · One Stone"
+  luz: {escuridao: 0, global: true}
+  notas:
+    terreo:
+      - ["One Stone", J3.A, "One Stone", 15.5, 21.5]
+      - ["Relíquias", J3.4, reliquias, 15.5, 23.5]
+S3-09:
+  nome: "S3-09 · Raven Rock"
+  luz: {escuridao: 0, global: true}
+  notas:
+    terreo:
+      - ["Raven Rock", J3.A, "Raven Rock", 16.5, 22.5]
+      - ["Relíquias", J3.4, reliquias, 16.5, 24.5]
+S3-10:
+  nome: "S3-10 · Shining White"
+  luz: {escuridao: 0, global: true}
+  notas:
+    terreo:
+      - ["Shining White", J3.A, "Shining White", 16.5, 22.5]
+      - ["Relíquias", J3.4, reliquias, 16.5, 24.5]
+S3-11:
+  nome: "S3-11 · Stone Stand"
+  luz: {escuridao: 0, global: true}
+  notas:
+    terreo:
+      - ["Stone Stand", J3.A, "Stone Stand", 15.0, 20.0]
+      - ["Relíquias", J3.4, reliquias, 15.0, 22.0]
+S3-12:
+  nome: "S3-12 · Olho do Pai de Todos"
+  luz: {escuridao: 1, global: false}
+  tokens:
+    terreo:
+      - [harshnag, 18, 78, 3]
+      - [berserker, 38, 78]
+      - [berserker, 39, 79]
+      - [berserker, 40, 78]
+      - [berserker, 38, 80]
+      - [berserker, 40, 80]
+      - [berserker, 42, 79]
+      - [wormblod, 44, 79]
+      - [xama-uthgardt, 43, 78]
+      - [young-white-dragon, 33, 78, 3]
+      - [remorhaz, 78, 115, 4]
+      - [estatua-eye, 61, 60, 3]
+      - [aranha-gelo, 31, 22, 2]
+      - [aranha-gelo, 25, 41, 2]
+      - [rainha-aranha, 32, 58, 2]
+      - [noori, 30, 56]
+      - [eigeron, 91, 77, 3]
+  notas:
+    terreo:
+      - ["1-3", J3.9, a1, 20, 80]
+      - ["4", J3.9, a4, 45, 81]
+      - ["5", J3.9, a5, 47, 78]
+      - ["6", J3.9, a6, 62, 79]
+      - ["7", J3.9, a7, 62, 117]
+      - ["8", J3.9, a8, 62, 35]
+      - ["9", J3.9, a9, 30, 26]
+      - ["10", J3.9, a10, 92, 45]
+      - ["11", J3.9, a11, 92, 72]
+      - ["Oráculo", J3.10, como, 92, 82]
+      - ["Iymrith", J3.12, quando, 55, 80]
+S3-13:
+  nome: "S3-13 · Dirigível do Culto"
+  luz: {escuridao: 0, global: true}
+  tokens:
+    terreo:
+      - [delsephine, 9.5, 6]
+      - [tripulante, 8.5, 7]
+      - [tripulante, 10.5, 7]
+      - [tripulante, 8.5, 11]
+      - [tripulante, 11, 11]
+      - [tripulante, 17.5, 5]
+      - [tripulante, 16.5, 7]
+      - [tripulante, 19, 10]
+      - [fire-elemental, 9.5, 8.4, 1]
+      - [air-elemental, 17.5, 11.6, 1]
+  notas:
+    terreo:
+      - ["Dirigível", J3.11, descricao, 10, 12.5]
+      - ["Chegada", J3.11, chegada, 4, 12]

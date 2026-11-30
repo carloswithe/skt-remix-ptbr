@@ -110,3 +110,303 @@ S1-03:
       nome: Ninho
       elevacao: *id003
       arquivo: maps/oficiais/s1-03-tower-of-zephyros-3.webp
+S3-02:
+  previsto: 114
+  pes_impresso: 10
+  subdivisao: 2
+  px_final: 57
+  regioes:
+    centro: [307, 221, 1740, 1109]
+  medida:
+    periodo: 112.93
+    confianca: 1.12
+    deslocamentos:
+      centro: [9.21, 1.64]
+    quadrado_foundry_origem: 56.47
+    escala: 1.0095
+    tamanho_aproximado: [2067, 1493]
+  cena:
+    quadrado: 57
+    quadrados: [36, 26]
+    largura: 2052
+    altura: 1482
+    niveis:
+    - slug: terreo
+      nome: Térreo
+      elevacao: [0, 10]
+      arquivo: maps/oficiais/s3-02-old-tower.webp
+S3-03:
+  previsto: 102
+  pes_impresso: 50
+  subdivisao: 2
+  px_final: 51
+  regioes:
+    centro: [480, 330, 2720, 1650]
+  medida:
+    periodo: 101.0
+    confianca: 1.93
+    deslocamentos:
+      centro: [30.0, 8.0]
+    quadrado_foundry_origem: 50.5
+    escala: 1.0099
+    tamanho_aproximado: [3232, 2222]
+  cena:
+    quadrado: 51
+    quadrados: [62, 43]
+    largura: 3162
+    altura: 2193
+    niveis:
+    - slug: terreo
+      nome: Térreo
+      elevacao: [0, 10]
+      arquivo: maps/oficiais/s3-03-beorunna-s-well.webp
+S3-04:
+  previsto: 102
+  pes_impresso: 50
+  subdivisao: 2
+  px_final: 51
+  regioes:
+    centro: [240, 330, 1360, 1650]
+  medida:
+    periodo: 102.0
+    confianca: 2.69
+    deslocamentos:
+      centro: [44.0, 77.0]
+    quadrado_foundry_origem: 51.0
+    escala: 1.0
+    tamanho_aproximado: [1600, 2200]
+  cena:
+    quadrado: 51
+    quadrados: [30, 42]
+    largura: 1530
+    altura: 2142
+    niveis:
+    - slug: terreo
+      nome: Térreo
+      elevacao: [0, 10]
+      arquivo: maps/oficiais/s3-04-flint-rock.webp
+S3-05:
+  previsto: 90
+  pes_impresso: 50
+  subdivisao: 2
+  px_final: 50
+  regioes:
+    centro: [480, 330, 2720, 1650]
+  medida:
+    periodo: 90.0
+    confianca: 5.68
+    deslocamentos:
+      centro: [17.0, 88.0]
+    quadrado_foundry_origem: 45.0
+    escala: 1.1111
+    tamanho_aproximado: [3556, 2444]
+  cena:
+    quadrado: 50
+    quadrados: [70, 47]
+    largura: 3500
+    altura: 2350
+    niveis:
+    - slug: terreo
+      nome: Térreo
+      elevacao: [0, 10]
+      arquivo: maps/oficiais/s3-05-grandfather-tree.webp
+S3-06:
+  previsto: 123
+  pes_impresso: 50
+  subdivisao: 2
+  px_final: 62
+  regioes:
+    centro: [480, 330, 2720, 1650]
+  medida:
+    periodo: 123.05
+    confianca: 2.17
+    deslocamentos:
+      centro: [82.8, 35.35]
+    quadrado_foundry_origem: 61.52
+    escala: 1.0077
+    tamanho_aproximado: [3225, 2217]
+  cena:
+    quadrado: 62
+    quadrados: [51, 35]
+    largura: 3162
+    altura: 2170
+    niveis:
+    - slug: terreo
+      nome: Térreo
+      elevacao: [0, 10]
+      arquivo: maps/oficiais/s3-06-great-worm-cavern.webp
+S3-07:
+  previsto: 108
+  pes_impresso: 50
+  subdivisao: 2
+  px_final: 54
+  regioes:
+    centro: [240, 330, 1360, 1650]
+  medida:
+    periodo: 108.0
+    confianca: 2.7
+    deslocamentos:
+      centro: [64.0, 57.0]
+    quadrado_foundry_origem: 54.0
+    escala: 1.0
+    tamanho_aproximado: [1600, 2200]
+  cena:
+    quadrado: 54
+    quadrados: [29, 40]
+    largura: 1566
+    altura: 2160
+    niveis:
+    - slug: terreo
+      nome: Térreo
+      elevacao: [0, 10]
+      arquivo: maps/oficiais/s3-07-morgur-s-mound.webp
+S3-08:
+  previsto: 99
+  pes_impresso: 50
+  subdivisao: 2
+  px_final: 50
+  regioes:
+    centro: [240, 330, 1360, 1650]
+  medida:
+    periodo: 99.0
+    confianca: 2.72
+    deslocamentos:
+      centro: [44.0, 31.0]
+    quadrado_foundry_origem: 49.5
+    escala: 1.0101
+    tamanho_aproximado: [1616, 2222]
+  cena:
+    quadrado: 50
+    quadrados: [31, 43]
+    largura: 1550
+    altura: 2150
+    niveis:
+    - slug: terreo
+      nome: Térreo
+      elevacao: [0, 10]
+      arquivo: maps/oficiais/s3-08-one-stone.webp
+S3-09:
+  previsto: 96
+  pes_impresso: 50
+  subdivisao: 2
+  px_final: 50
+  regioes:
+    centro: [240, 330, 1360, 1650]
+  medida:
+    periodo: 95.93
+    confianca: 3.38
+    deslocamentos:
+      centro: [60.14, 72.21]
+    quadrado_foundry_origem: 47.97
+    escala: 1.0424
+    tamanho_aproximado: [1668, 2293]
+  cena:
+    quadrado: 50
+    quadrados: [33, 45]
+    largura: 1650
+    altura: 2250
+    niveis:
+    - slug: terreo
+      nome: Térreo
+      elevacao: [0, 10]
+      arquivo: maps/oficiais/s3-09-raven-rock.webp
+S3-10:
+  previsto: 96
+  pes_impresso: 50
+  subdivisao: 2
+  px_final: 50
+  regioes:
+    centro: [240, 330, 1360, 1650]
+  medida:
+    periodo: 95.92
+    confianca: 2.71
+    deslocamentos:
+      centro: [11.24, 32.32]
+    quadrado_foundry_origem: 47.96
+    escala: 1.0425
+    tamanho_aproximado: [1668, 2294]
+  cena:
+    quadrado: 50
+    quadrados: [33, 45]
+    largura: 1650
+    altura: 2250
+    niveis:
+    - slug: terreo
+      nome: Térreo
+      elevacao: [0, 10]
+      arquivo: maps/oficiais/s3-10-shining-white.webp
+S3-11:
+  previsto: 105
+  pes_impresso: 50
+  subdivisao: 2
+  px_final: 52
+  regioes:
+    centro: [240, 330, 1360, 1650]
+  medida:
+    periodo: 104.91
+    confianca: 2.47
+    deslocamentos:
+      centro: [57.18, 102.27]
+    quadrado_foundry_origem: 52.45
+    escala: 0.9913
+    tamanho_aproximado: [1586, 2181]
+  cena:
+    quadrado: 52
+    quadrados: [30, 40]
+    largura: 1560
+    altura: 2080
+    niveis:
+    - slug: terreo
+      nome: Térreo
+      elevacao: [0, 10]
+      arquivo: maps/oficiais/s3-11-stone-stand.webp
+S3-12:
+  previsto: 88
+  pes_impresso: 20
+  subdivisao: 2
+  px_final: 50
+  regioes:
+    centro: [699, 963, 3964, 4818]
+  medida:
+    periodo: 88.0
+    confianca: 2.97
+    deslocamentos:
+      centro: [4.0, 86.0]
+    quadrado_foundry_origem: 44.0
+    escala: 1.1364
+    tamanho_aproximado: [5300, 7300]
+  cena:
+    quadrado: 50
+    quadrados: [105, 145]
+    largura: 5250
+    altura: 7250
+    niveis:
+    - slug: terreo
+      nome: Térreo
+      elevacao: [0, 10]
+      arquivo: maps/oficiais/s3-12-eye-of-the-all-father.webp
+S3-13:
+  previsto: 92
+  pes_impresso: 5
+  subdivisao: 1
+  px_final: 92
+  regioes:
+    centro: [307, 211, 1740, 1056]
+  medida:
+    periodo: 93.0
+    confianca: 1.07
+    deslocamentos:
+      centro: [20.0, 18.0]
+    quadrado_foundry_origem: 93.0
+    escala: 0.9892
+    tamanho_aproximado: [2026, 1393]
+  cena:
+    quadrado: 92
+    quadrados: [21, 14]
+    largura: 1932
+    altura: 1288
+    niveis:
+    - slug: terreo
+      nome: Térreo
+      elevacao: [0, 10]
+      arquivo: maps/oficiais/s3-13-dragon-cult-airship.webp

@@ -1,0 +1,105 @@
+# Tabelas roláveis do Ato 3. Resultados: [de, até, texto, ator opcional].
+# T-01: livro p.71 do PDF (matriz de encontros). T-02: p.95. T-05: p.136. T-08 a T-10: documento 01.
+
+T-01:
+  nome: "T-01 · Encontros nos ermos"
+  dado: 100
+  # linhas: [encontro, ator, Floresta, Planícies, Colina/Charco, Montanhas, Estrada/Trilha, Mar, Tundra]
+  terrenos: [Floresta, Planícies, "Colina e Charco", Montanhas, "Estrada e Trilha", Mar, Tundra]
+  linhas:
+    - [Bandidos, bandit, [1, 8], [1, 7], [1, 4], null, [1, 8], [1, 20], null]
+    - [Bárbaros Uthgardt, tribal-warrior, [9, 18], [8, 32], [5, 24], [1, 10], null, [21, 40], [1, 15]]
+    - [Campo de batalha, null, [19, 21], [33, 37], [25, 28], null, null, null, [16, 19]]
+    - [Castelo nas nuvens, cloud-giant, null, [38, 39], [29, 30], [11, 15], null, null, [20, 22]]
+    - [Gatos do desfiladeiro, crag-cat, null, null, [31, 35], [16, 32], [9, 13], null, [23, 35]]
+    - [Local de escavação (gigante do fogo), fire-giant, [22, 29], [40, 46], [36, 38], [33, 35], null, null, [36, 41]]
+    - [Dragão, young-green-dragon, null, null, [39, 41], null, [14, 20], null, null]
+    - [Alces, elk, [30, 37], [47, 53], [42, 50], [36, 43], null, null, [42, 54]]
+    - [Elfos, batedor, [38, 53], null, null, null, null, [41, 50], null]
+    - [Gigantes do fogo, fire-giant, [54, 55], [54, 55], [51, 53], [44, 49], [21, 28], null, [55, 56]]
+    - [Caçadores, batedor, [56, 62], [56, 62], [54, 59], [50, 52], [29, 37], null, [57, 58]]
+    - [Gigantes do gelo, frost-giant, [63, 67], [63, 66], [60, 61], [53, 60], [38, 41], [51, 70], [59, 70]]
+    - [Gigantes da colina, hill-giant, [68, 70], [67, 68], [62, 76], [61, 62], [42, 46], null, [71, 74]]
+    - [Carroça puxada por cavalo, nobre, [71, 75], [69, 75], null, null, [47, 55], null, null]
+    - [Cavaleiro, harthos, [76, 80], [76, 78], [77, 80], [63, 64], [56, 64], null, null]
+    - [Ogros, ogre, [81, 82], [79, 84], [81, 85], [65, 66], [65, 69], [71, 80], [75, 76]]
+    - [Orcs, orc-comum, [83, 90], [85, 91], [86, 90], [67, 79], [70, 73], null, [77, 87]]
+    - [Patrulheiros, batedor, [91, 95], [92, 95], [91, 94], [80, 83], [74, 78], null, [88, 93]]
+    - [Gigantes de pedra, stone-giant, null, null, [95, 97], [84, 95], [79, 80], null, [94, 95]]
+    - [Viajantes, commoner, [96, 100], [96, 100], [98, 100], [96, 100], [81, 100], [81, 100], [96, 100]]
+
+T-02:
+  nome: "T-02 · Vale do Vento Gélido"
+  dado: 20
+  resultados:
+    - [1, 1, "1 dragão branco ancião (Arveiaturace)", ancient-white-dragon]
+    - [2, 5, "1d4+2 gatos do desfiladeiro", crag-cat]
+    - [6, 8, "1d3 gigantes do gelo", frost-giant]
+    - [9, 12, "Bárbaros Reghed: um berserker e 2d4+2 guerreiros", tribal-warrior]
+    - [13, 15, "3d8 renas (use o alce)", elk]
+    - [16, 17, "1d4+1 caçadores de Dez-Burgos", batedor]
+    - [18, 19, "1d6 yetis", yeti]
+    - [20, 20, "1 remorhaz jovem", young-remorhaz]
+
+T-03:
+  nome: "T-03 · Corpo sem cabeça (se d20 = 1)"
+  dado: 6
+  resultados:
+    - [1, 1, "Corpo de gigante das nuvens, sem a cabeça", cloud-giant]
+    - [2, 2, "Corpo de gigante do fogo, sem a cabeça", fire-giant]
+    - [3, 3, "Corpo de gigante do gelo, sem a cabeça", frost-giant]
+    - [4, 4, "Corpo de gigante de pedra, sem a cabeça", stone-giant]
+    - [5, 6, "Corpo de gigante da colina, sem a cabeça", hill-giant]
+
+T-05:
+  nome: "T-05 · Encontros aéreos do dirigível"
+  dado: 20
+  resultados:
+    - [1, 5, "2d6 aarakocra (não estão no SRD: use batedores voadores)", null]
+    - [6, 9, "1d4+1 mantícoras", manticore]
+    - [10, 11, "Um gigante da tempestade montado em um roc, que evita o combate", storm-giant]
+    - [12, 13, "1d4+2 Uthgardt montados em abutres ou grifos", berserker]
+    - [14, 17, "Ventos fortes por 1d4 horas: desvio de 2d4 x 10 km", null]
+    - [18, 19, "Um dragão verde jovem que quer o dirigível", young-green-dragon]
+    - [20, 20, "Dalanyrr, dragoa de prata jovem e curiosa", young-silver-dragon]
+
+T-08:
+  nome: "T-08 · Rumores do Norte"
+  dado: 12
+  resultados:
+    - [1, 1, "Um castelo de nuvem ficou três dias parado sobre os pântanos, rugindo. (RV08)", null]
+    - [2, 2, "Os ogros do vale só carregam comida, e sempre rio acima. (RV04)", null]
+    - [3, 3, "Em Llorkh, os gigantes de pedra enterram até as panelas. (RV05)", null]
+    - [4, 4, "Um dracar com velas de asa branca foi visto fora da época do degelo. (RV06, A4)", null]
+    - [5, 5, "Tem fumaça saindo de uma montanha onde ninguém mora há séculos. (RV07)", null]
+    - [6, 6, "Acharam um gigante morto na estrada. Sem a cabeça. (RV18)", null]
+    - [7, 7, "O rei das tempestades não é visto desde o inverno. (RV02)", null]
+    - [8, 8, "Gente de manto púrpura anda comprando mapas de covis. (RV17)", null]
+    - [9, 9, "A velha dragoa verde voltou a mastigar viajantes. (A1)", null]
+    - [10, 10, "Dois dragões? Não, no pântano é um só. Meu primo jura que viu dois. (A2)", null]
+    - [11, 11, "Em Ascore o céu relampeja sem nuvem. (A3, RV14)", null]
+    - [12, 12, "Nos Star Mounts as luzes agora são vermelhas. (A6)", null]
+
+T-09:
+  nome: "T-09 · Sinais do Ordenamento quebrado"
+  dado: 8
+  resultados:
+    - [1, 1, "Gigantes de raças diferentes brigam por um menir", null]
+    - [2, 2, "Um gigante da colina usa uma coroa de roda de carroça e exige ser chamado de rei", hill-giant]
+    - [3, 3, "Um gigante do gelo pergunta a um estranho qual deus está olhando", frost-giant]
+    - [4, 4, "Pegadas enormes andando em círculos", null]
+    - [5, 5, "Um santuário a Annam coberto de oferendas desesperadas", null]
+    - [6, 6, "Um gigante das nuvens compra mapas antigos por preço absurdo", cloud-giant]
+    - [7, 7, "Gigantes de pedra apagam um marco de estrada", stone-giant]
+    - [8, 8, "Um dragão ataca um gigante bem à vista da vila", null]
+
+T-10:
+  nome: "T-10 · A mão de Ysolde"
+  dado: 6
+  resultados:
+    - [1, 1, "Carta selada em púrpura interceptada", null]
+    - [2, 2, "Um batedor do Culto segue o grupo", batedor]
+    - [3, 3, "Oferta de ouro por informação", null]
+    - [4, 4, "Um contato do grupo foi comprado", null]
+    - [5, 5, "Ritual abandonado com ossos de dragão", null]
+    - [6, 6, "Ysolde aparece e pede uma conversa civilizada", null]

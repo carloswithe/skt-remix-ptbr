@@ -100,6 +100,8 @@ class Ligacoes:
             if tipo == "jor":
                 nome = self.journals[chave]["nome"] if chave in self.journals else chave
                 return f"@UUID[JournalEntry.{doc_id('journal', chave)}]{{{extra or nome}}}"
+            if tipo == "tab":
+                return f"@UUID[RollTable.{doc_id('table', chave)}]{{{extra or chave}}}"
             if tipo == "cena":
                 return f"@UUID[Scene.{doc_id('scene', chave)}]{{{extra or self.cenas.get(chave, chave)}}}"
             raise ValueError(f"ligação desconhecida: {m.group(0)}")
@@ -158,14 +160,16 @@ def cena_de_imagem(codigo: str, nome: str, src: str, pasta_id: str) -> dict:
 def cena_tatica(codigo: str, cfg: dict, mapas: dict, journals: dict, pasta_id: str) -> dict:
     info = mapas[codigo]["cena"]
     luz = cfg["luz"]
+    pes = mapas[codigo]["pes_impresso"] / mapas[codigo]["subdivisao"]
     primeiro = f"{ASSETS}/{info['niveis'][0]['arquivo']}"
-    cena = Cena(codigo, cfg["nome"], info["largura"], info["altura"], info["quadrado"], 5,
+    cena = Cena(codigo, cfg["nome"], info["largura"], info["altura"], info["quadrado"], round(pes),
                 luz["escuridao"], luz["global"], miniatura(codigo, primeiro))
     cena.doc["folder"] = pasta_id
     for n in info["niveis"]:
         cena.nivel(n["slug"], n["nome"], f"{ASSETS}/{n['arquivo']}", *n["elevacao"])
 
-    paredes = yaml.safe_load((RAIZ / "dados" / "paredes" / f"{codigo}.yaml").read_text(encoding="utf-8"))
+    arquivo = RAIZ / "dados" / "paredes" / f"{codigo}.yaml"
+    paredes = yaml.safe_load(arquivo.read_text(encoding="utf-8")) if arquivo.is_file() else {"niveis": {}}
     maximo_x, maximo_y = info["quadrados"]
     prender = lambda ponto: (min(max(ponto[0], 0), maximo_x), min(max(ponto[1], 0), maximo_y))
     for nivel, dados in paredes["niveis"].items():
@@ -236,6 +240,90 @@ def atores_do_ato(n: int) -> list[str]:
                   "Elementais e construtos"]
     ids = {doc_id("folder", f"ator|ato{n}|{c}") for c in categorias}
     return sorted(s for s, a in ATORES.items() if a["folder"] in ids)
+
+
+def tabela_faixas(chave: str, nome: str, dado: int, faixas: list, pasta_id: str, ordem: int = 0) -> dict:
+    """faixas: [de, até, texto, ator ou None]."""
+    resultados = []
+    for i, (de, ate, texto, ator) in enumerate(faixas, 1):
+        if ator:
+            doc = ATORES[ator]
+            texto = f"{texto} @UUID[Actor.{doc['_id']}]{{{doc['name']}}}"
+        resultados.append({"_id": doc_id("result", f"{chave}|{i}"), "type": "text", "name": "",
+                           "description": sem_travessao(texto), "img": "icons/svg/d20-black.svg",
+                           "weight": ate - de + 1, "range": [de, ate], "drawn": False})
+    return {"_id": doc_id("table", chave), "name": nome, "formula": f"1d{dado}", "replacement": True,
+            "displayRoll": True, "folder": pasta_id, "sort": ordem, "ownership": {"default": 0},
+            "results": resultados, "flags": {MOD: {"code": chave}}, "_stats": stats()}
+
+
+def tabelas_ato3(pasta_id: str) -> list[dict]:
+    dados = yaml.safe_load((RAIZ / "dados" / "tabelas.yaml").read_text(encoding="utf-8"))
+    saida = []
+    t01 = dados.pop("T-01")
+    for i, terreno in enumerate(t01["terrenos"]):
+        faixas = sorted([l[2 + i][0], l[2 + i][1], l[0], l[1]] for l in t01["linhas"] if l[2 + i])
+        if [n for de, ate, *_ in faixas for n in range(de, ate + 1)] != list(range(1, 101)):
+            raise ValueError(f"T-01 {terreno}: as faixas não cobrem 1 a 100 sem repetir")
+        chave = f"T-01-{terreno.lower().split()[0]}"
+        saida.append(tabela_faixas(chave, f"T-01 · {terreno}", 100, faixas, pasta_id, i))
+    for codigo, d in dados.items():
+        if [n for de, ate, *_ in d["resultados"] for n in range(de, ate + 1)] != list(range(1, d["dado"] + 1)):
+            raise ValueError(f"{codigo}: as faixas não cobrem o dado")
+        saida.append(tabela_faixas(codigo, d["nome"], d["dado"], d["resultados"], pasta_id, 10 + len(saida)))
+    return saida
+
+
+def atlas() -> tuple[dict, list]:
+    """Journal J3.A a partir da tabela da seção 8 do documento 01, com as pistas da seção 5."""
+    texto = DOC01.read_text(encoding="utf-8")
+    secao = texto[texto.index("## 8. Atlas do Norte"):texto.index("## 9. Fac")]
+    revelacoes = re.split(r"^### ", texto[texto.index("## 5. Listas"):texto.index("## 6. Os atos")], flags=re.M)[1:]
+    paginas, locais = [], []
+    for linha in secao.splitlines():
+        if not re.match(r"\| *\d+ *\|", linha):
+            continue
+        n, nome, traducao, regiao, pdf, encontro, mapas = [c.strip() for c in linha.strip().strip("|").split("|")]
+        pistas = [r.splitlines()[0] for r in revelacoes if re.search(r"\b" + re.escape(nome) + r"\b", r)]
+        corpo = [f"*{traducao}*. {regiao}. Livro p. {pdf}."]
+        if encontro:
+            corpo.append(f"**Encontro.** {encontro}")
+        if mapas:
+            corpo.append(f"**Mapas.** {mapas}")
+        if pistas:
+            corpo.append("**Pistas ligadas.**\n\n" + "\n".join(f"- {x}" for x in pistas))
+        paginas.append((f"a{n}", nome, "\n\n".join(corpo)))
+        locais.append((int(n), nome))
+    return {"nome": "J3.A Atlas do Norte", "paginas": paginas}, locais
+
+
+def cena_atlas(locais: list, pasta_id: str) -> dict:
+    """Mapa The North com um pino por local do atlas. Barra de escala: 500 milhas = 1203 px."""
+    src = f"{ASSETS}/maps/oficiais/s0-02-the-north-mapa-dos-jogadores.webp"
+    cena = Cena("S3-01", "S3-01 · O Norte com o atlas", 4500, 1860, 120, 50, miniatura=miniatura("S3-01", src))
+    cena.doc["grid"].update(units="mi", alpha=0)
+    cena.doc["tokenVision"] = False
+    cena.doc["fog"] = {"mode": 0}
+    cena.doc["folder"] = pasta_id
+    cena.nivel("terreo", "Térreo", src, 0, 100)
+    pinos = yaml.safe_load((RAIZ / "dados" / "atlas_pinos.yaml").read_text(encoding="utf-8"))
+    sem = []
+    for n, nome in locais:
+        if nome not in pinos:
+            sem.append(nome)
+            continue
+        telha, x, y = pinos[nome]
+        telha = str(telha)
+        if telha == "m":
+            px, py = x * 3, y * 3
+        else:
+            px = {"0": 1500, "1": 2500, "2": 3500}[telha[0]] + x / 1.4
+            py = (0 if telha[1] == "a" else 930) + y / 1.4
+        cena.nota(nome, (px / 120, py / 120), "terreo", doc_id("journal", "J3.A"), doc_id("page", f"J3.A|a{n}"))
+        cena.doc["notes"][-1].update(iconSize=32, fontSize=20)
+    if sem:
+        print("atlas sem pino:", ", ".join(sem))
+    return cena.doc
 
 
 def com_imagem(doc: dict, codigo: str, nome: str, arquivo: str) -> dict:
@@ -363,7 +451,43 @@ def main() -> None:
     ato2["caption"] = "<p>Níveis 5 a 6</p>"
     gravar("skt-ato2", ato2)
 
-    for c in ato0["scenes"] + ato1["scenes"] + ato2["scenes"]:
+    # ---- Ato 3
+    textos["J3.A"], locais = atlas()
+    lig = Ligacoes(textos, nomes_cenas)
+    cfg3 = yaml.safe_load((RAIZ / "dados" / "cenas3.yaml").read_text(encoding="utf-8"))
+    nomes_cenas |= {c: v["nome"] for c, v in cfg3.items()}
+    nomes_cenas |= {"S3-14": "S3-14 · Everlund", "S3-15": "S3-15 · Rede de teleporte dos Harpers"}
+    docs_pastas, ids = pastas("Ato 3", {"Actor": categorias, "JournalEntry": [], "Scene": [], "RollTable": [],
+                                        "Macro": []})
+    numeros = {nome: n for n, nome in locais}
+    for cfg in cfg3.values():
+        for lista in cfg.get("notas", {}).values():
+            for nota in lista:
+                if nota[1] == "J3.A":
+                    nota[2] = f"a{numeros[nota[2]]}"
+    journals = [montar_journal(c, textos[c], lig, ids["JournalEntry"])
+                for c in ("J3.1", "J3.2", "J3.A", "J3.4", "J3.5", "J3.6", "J3.7", "J3.8", "J3.9", "J3.10",
+                          "J3.11", "J3.12")]
+    cenas = [cena_atlas(locais, ids["Scene"])]
+    cenas += [cena_tatica(c, v, mapas, textos, ids["Scene"]) for c, v in cfg3.items()]
+    for codigo, arquivo in (("S3-14", "s3-14-everlund"), ("S3-15", "s3-15-harper-teleportation-network")):
+        cenas.append(cena_de_imagem(codigo, nomes_cenas[codigo], f"{ASSETS}/maps/oficiais/{arquivo}.webp", ids["Scene"]))
+    tabelas = tabelas_ato3(ids["RollTable"])
+    m02 = macro("M-02", "M-02 Trecho de viagem",
+                (RAIZ / "scripts" / "macros" / "M-02.js").read_text(encoding="utf-8"), ids["Macro"])
+    ato3 = aventura("ato3", "SKT 3: Fronteira Selvagem",
+                    "<p>Níveis 6 a 7. Atlas, tabelas, montes espirituais, Eye of the All-Father e dirigível.</p>",
+                    300, folders=docs_pastas,
+                    actors=[f"../_comum/atores/{s}.json" for s in atores_do_ato(3)],
+                    journal=journals, scenes=cenas, tables=tabelas, macros=[m02])
+    if (MODULO / "assets" / "art" / "capas" / "capa-ato3.webp").is_file():
+        ato3["img"] = f"{ASSETS}/art/capas/capa-ato3.webp"
+    ato3["caption"] = "<p>Níveis 6 a 7</p>"
+    gravar("skt-ato3", ato3)
+    print(f"ato3: {len(tabelas)} tabelas, {len(textos['J3.A']['paginas'])} locais no atlas, "
+          f"{len(cenas[0]['notes'])} pinos")
+
+    for c in ato0["scenes"] + ato1["scenes"] + ato2["scenes"] + ato3["scenes"]:
         print(f"{c['name']}: {len(c['walls'])} paredes, {len(c['lights'])} luzes, {len(c['tokens'])} tokens, {len(c['notes'])} notas")
     print(f"journals: ato0 {len(ato0['journal'])}, ato1 {len(ato1['journal'])}")
 

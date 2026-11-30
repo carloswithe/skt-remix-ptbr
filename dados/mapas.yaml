@@ -3,6 +3,9 @@
 # previsto: tamanho aproximado do quadrado impresso, em pixels (tabela 14.1 do arquivo 01).
 # subdivisao: quantos quadrados do Foundry cabem no lado de um quadrado impresso.
 # px_final: tamanho do quadrado do Foundry depois da escala (tabela 8.1 do arquivo 03).
+# andares: tela e alinhar em quadrados do Foundry; caixa em pixels da imagem original; elevacao em pés.
+# cena e medida são gravados por scripts/grade.py aplicar.
+# Alturas da torre: livro p.36 (primeiro andar 30 m, segundo 24 m). A do ninho é estimada (conferir).
 S1-01:
   previsto: 78
   pes_impresso: 10
@@ -10,6 +13,24 @@ S1-01:
   px_final: 50
   regioes:
     vila: [900, 1300, 3600, 5300]
+  medida:
+    periodo: 77.87
+    confianca: 5.56
+    deslocamentos:
+      vila: [3.06, 3.71]
+    quadrado_foundry_origem: 38.94
+    escala: 1.2842
+    tamanho_aproximado: [6010, 8414]
+  cena:
+    quadrado: 50
+    quadrados: [120, 168]
+    largura: 6000
+    altura: 8400
+    niveis:
+    - slug: terreo
+      nome: Térreo
+      elevacao: [0, 10]
+      arquivo: maps/oficiais/s1-01-nightstone.webp
 S1-02:
   previsto: 140
   pes_impresso: 5
@@ -17,6 +38,24 @@ S1-02:
   px_final: 140
   regioes:
     caverna: [900, 700, 4500, 3500]
+  medida:
+    periodo: 140.12
+    confianca: 1.6
+    deslocamentos:
+      caverna: [135.28, 2.9]
+    quadrado_foundry_origem: 140.12
+    escala: 0.9991
+    tamanho_aproximado: [5595, 4196]
+  cena:
+    quadrado: 140
+    quadrados: [39, 29]
+    largura: 5460
+    altura: 4060
+    niveis:
+    - slug: terreo
+      nome: Térreo
+      elevacao: [0, 10]
+      arquivo: maps/oficiais/s1-02-dripping-caves.webp
 S1-03:
   previsto: 111
   pes_impresso: 10
@@ -26,3 +65,48 @@ S1-03:
     primeiro_andar: [170, 2250, 2330, 4200]
     segundo_andar: [760, 1420, 1670, 2100]
     ninho: [760, 530, 1670, 1230]
+  fundo: [118, 181, 230]
+  tela: [1, 39, 43, 80]
+  andares:
+  - regiao: primeiro_andar
+    nome: Primeiro andar
+    elevacao: &id001 [0, 100]
+    alinhar: [0, 0]
+  - regiao: segundo_andar
+    nome: Segundo andar
+    elevacao: &id002 [100, 180]
+    alinhar: [0, 28]
+    caixa: [760, 1405, 1660, 2105]
+  - regiao: ninho
+    nome: Ninho
+    elevacao: &id003 [180, 220]
+    alinhar: [0, 46]
+    caixa: [760, 535, 1660, 1235]
+  medida:
+    periodo: 109.82
+    confianca: 1.56
+    deslocamentos:
+      primeiro_andar: [1.36, 2.28]
+      segundo_andar: [3.76, 4.34]
+      ninho: [1.76, 109.72]
+    quadrado_foundry_origem: 54.91
+    escala: 1.0016
+    tamanho_aproximado: [4738, 4407]
+  cena:
+    quadrado: 55
+    quadrados: [42, 41]
+    largura: 2310
+    altura: 2255
+    niveis:
+    - slug: primeiro_andar
+      nome: Primeiro andar
+      elevacao: *id001
+      arquivo: maps/oficiais/s1-03-tower-of-zephyros-1.webp
+    - slug: segundo_andar
+      nome: Segundo andar
+      elevacao: *id002
+      arquivo: maps/oficiais/s1-03-tower-of-zephyros-2.webp
+    - slug: ninho
+      nome: Ninho
+      elevacao: *id003
+      arquivo: maps/oficiais/s1-03-tower-of-zephyros-3.webp

@@ -6,6 +6,8 @@ Uso:
     python scripts/grade.py previa S1-02
     python scripts/grade.py previa S1-02 --pontos 812,640 2632,1900
         (dois cruzamentos da grade impressa, para corrigir a medida à mão)
+    python scripts/grade.py aplicar S1-02
+        (só depois da aprovação: corta, redimensiona e grava as imagens da cena)
 
 Saídas:
     previa/grade/<codigo>.png        mapa inteiro com a grade calculada
@@ -21,7 +23,7 @@ from pathlib import Path
 import yaml
 from PIL import Image, ImageChops, ImageDraw, ImageFilter, ImageFont
 
-from importar_zips import abrir_zip, ler_imagem, ler_tabela_mapas
+from importar_zips import ASSETS, abrir_zip, ler_imagem, ler_tabela_mapas
 
 RAIZ = Path(__file__).resolve().parent.parent
 SAIDA = RAIZ / "previa" / "grade"
@@ -34,7 +36,7 @@ def perfil(cinza: Image.Image, eixo: str) -> list[float]:
     alta = ImageChops.difference(cinza, cinza.filter(ImageFilter.BoxBlur(raio))).convert("F")
     w, h = alta.size
     tira = alta.resize((w, 1) if eixo == "x" else (1, h), Image.Resampling.BOX)
-    valores = list(tira.getdata())
+    valores = list(tira.get_flattened_data())
     # corta picos de bordas de parede e rótulos, que dominariam a média das linhas da grade
     teto = sorted(valores)[int(len(valores) * 0.97)]
     media = sum(valores) / len(valores)
@@ -166,16 +168,82 @@ def previa(codigo: str, pontos) -> None:
     print(f"{codigo}: {json.dumps(medida)}")
 
 
+def recortar(im: Image.Image, medida: dict, regiao: str, origem_uv, tamanho_uv, desloc_uv, px: int,
+             fundo=None, caixa=None) -> Image.Image:
+    """Monta uma tela de tamanho_uv quadrados. origem_uv é o canto, em quadrados a partir do
+    deslocamento da região; desloc_uv soma quadrados para alinhar andares entre si."""
+    q = medida["quadrado_foundry_origem"]
+    dx, dy = medida["deslocamentos"][regiao]
+    x1 = dx + (origem_uv[0] - desloc_uv[0]) * q
+    y1 = dy + (origem_uv[1] - desloc_uv[1]) * q
+    largura, altura = tamanho_uv[0] * px, tamanho_uv[1] * px
+    if caixa is None:
+        return im.resize((largura, altura), Image.Resampling.LANCZOS,
+                         box=(x1, y1, x1 + tamanho_uv[0] * q, y1 + tamanho_uv[1] * q))
+    tela = Image.new("RGB", (largura, altura), tuple(fundo))
+    escala = px / q
+    destino = (round((caixa[0] - x1) * escala), round((caixa[1] - y1) * escala),
+               round((caixa[2] - x1) * escala), round((caixa[3] - y1) * escala))
+    parte = im.resize((destino[2] - destino[0], destino[3] - destino[1]), Image.Resampling.LANCZOS, box=caixa)
+    tela.paste(parte, destino[:2])
+    return tela
+
+
+def aplicar(codigo: str) -> None:
+    caminho_cfg = RAIZ / "dados" / "mapas.yaml"
+    todos = yaml.safe_load(caminho_cfg.read_text(encoding="utf-8"))
+    cfg = todos[codigo]
+    medida_json = SAIDA / f"{codigo}.json"
+    if medida_json.exists():
+        cfg["medida"] = json.loads(medida_json.read_text(encoding="utf-8"))
+    medida = cfg.get("medida") or sys.exit(f"{codigo}: rode a prévia antes")
+    mapa = next(m for m in ler_tabela_mapas() if m["codigo"] == codigo)
+    im = ler_imagem(abrir_zip("map"), mapa["origem"]).convert("RGB")
+    destino = ASSETS / mapa["destino"]
+    px, q = cfg["px_final"], medida["quadrado_foundry_origem"]
+    niveis = []
+    if "andares" in cfg:
+        u0, v0, u1, v1 = cfg["tela"]
+        tamanho = (u1 - u0, v1 - v0)
+        for i, andar in enumerate(cfg["andares"], 1):
+            saida = destino.with_name(f"{destino.stem}-{i}.webp")
+            tela = recortar(im, medida, andar["regiao"], (u0, v0), tamanho, andar["alinhar"], px,
+                            fundo=cfg.get("fundo"), caixa=andar.get("caixa"))
+            tela.save(saida, "WEBP", quality=90)
+            niveis.append({"slug": andar["regiao"], "nome": andar["nome"], "elevacao": andar["elevacao"],
+                           "arquivo": saida.relative_to(ASSETS).as_posix()})
+    else:
+        dx, dy = medida["deslocamentos"][next(iter(cfg["regioes"]))]
+        # corta a sobra para a grade começar no canto (0,0)
+        sobra_x, sobra_y = dx % q, dy % q
+        tamanho = (int((im.width - sobra_x) / q), int((im.height - sobra_y) / q))
+        tela = im.resize((tamanho[0] * px, tamanho[1] * px), Image.Resampling.LANCZOS,
+                         box=(sobra_x, sobra_y, sobra_x + tamanho[0] * q, sobra_y + tamanho[1] * q))
+        tela.save(destino, "WEBP", quality=90)
+        niveis.append({"slug": "terreo", "nome": "Térreo", "elevacao": [0, 10],
+                       "arquivo": destino.relative_to(ASSETS).as_posix()})
+    cfg["cena"] = {"quadrado": px, "quadrados": list(tamanho),
+                   "largura": tamanho[0] * px, "altura": tamanho[1] * px, "niveis": niveis}
+    cabecalho = "".join(l for l in caminho_cfg.read_text(encoding="utf-8").splitlines(True) if l.startswith("#"))
+    caminho_cfg.write_text(cabecalho + yaml.safe_dump(todos, allow_unicode=True, sort_keys=False,
+                                                      default_flow_style=None, width=110), encoding="utf-8", newline="\n")
+    print(f"{codigo}: {cfg['cena']['largura']}x{cfg['cena']['altura']} px, {tamanho[0]}x{tamanho[1]} quadrados, "
+          f"{len(niveis)} nível(is)")
+
+
 def main() -> None:
     sys.stdout.reconfigure(encoding="utf-8")
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
-    ap.add_argument("acao", choices=["previa"])
+    ap.add_argument("acao", choices=["previa", "aplicar"])
     ap.add_argument("codigos", nargs="+")
     ap.add_argument("--pontos", nargs=2, metavar="X,Y",
                     type=lambda s: tuple(float(v) for v in s.split(",")))
     args = ap.parse_args()
     for codigo in args.codigos:
-        previa(codigo, args.pontos)
+        if args.acao == "previa":
+            previa(codigo, args.pontos)
+        else:
+            aplicar(codigo)
 
 
 if __name__ == "__main__":

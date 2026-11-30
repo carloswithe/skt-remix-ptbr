@@ -10,7 +10,7 @@ Módulo de mesa para Foundry VTT: a aventura oficial *Storm King's Thunder* reor
 | Foundry VTT | v14 (referência 14.371) |
 | Sistema | D&D Fifth Edition (`dnd5e`) 6.1.2, com **Rules Version** em **Legacy** (regras de 2014) |
 | Mesa | 4 jogadores, níveis 1 a 12 (pode começar no 5) |
-| Estado atual | Etapa 1 concluída. Etapa 2 em andamento: grades dos mapas |
+| Estado atual | Etapa 1 concluída. Etapa 2 em andamento: mapas prontos, fichas em conferência |
 
 ## Instalação
 
@@ -78,7 +78,7 @@ skt-remix-ptbr/
     ├── srd.py                   copia monstros do SRD
     ├── teste_formato.py         aventura temporária de teste
     ├── importar_zips.py         mapas e tokens dos zips para o módulo
-    ├── grade.py                 mede a grade dos mapas oficiais e gera prévias
+    ├── grade.py                 mede a grade, gera prévias e corta os mapas oficiais
     ├── validar.py               conferências antes de compilar
     ├── compilar.mjs             gera os compêndios (LevelDB)
     └── empacotar.py             gera module.zip e module.json da release

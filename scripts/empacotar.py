@@ -1,4 +1,4 @@
-"""Gera o zip do módulo para envio privado (Import Wizard do The Forge).
+"""Gera os dois arquivos da release privada: entrega/module.zip e entrega/module.json.
 
 O module.json fica na raiz do zip. Rode depois de validar e compilar.
 O zip é para a sua conta: não publique nem compartilhe.
@@ -7,6 +7,7 @@ Uso:
     python scripts/empacotar.py
 """
 import json
+import shutil
 import sys
 import zipfile
 from pathlib import Path
@@ -23,7 +24,10 @@ def main() -> None:
     if faltando:
         sys.exit(f"pacotes sem compilar: {', '.join(faltando)}")
 
-    saida = RAIZ / "entrega" / f"{modulo['id']}-{modulo['version']}.zip"
+    if not modulo.get("download", "").endswith(f"/v{modulo['version']}/module.zip"):
+        sys.exit(f"o campo download do module.json não aponta para a versão {modulo['version']}")
+
+    saida = RAIZ / "entrega" / "module.zip"
     saida.parent.mkdir(exist_ok=True)
     arquivos = sorted(p for p in BASE.rglob("*") if p.is_file() and p.name != ".gitkeep")
     with zipfile.ZipFile(saida, "w") as z:
@@ -36,7 +40,8 @@ def main() -> None:
         nomes = z.namelist()
     if ruim or "module.json" not in nomes or sum(n.endswith("module.json") for n in nomes) != 1:
         sys.exit("zip inválido")
-    print(f"{saida.relative_to(RAIZ)}: {len(nomes)} arquivos, {saida.stat().st_size / 1_000_000:.1f} MB")
+    shutil.copyfile(BASE / "module.json", saida.parent / "module.json")
+    print(f"versão {modulo['version']}, {saida.relative_to(RAIZ)}: {len(nomes)} arquivos, {saida.stat().st_size / 1_000_000:.1f} MB")
 
 
 if __name__ == "__main__":

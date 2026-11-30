@@ -1,0 +1,7 @@
+# Material de terceiros e arquivos pesados ficam fora do git
+entrada/
+previa/
+node_modules/
+modulo/skt-remix-ptbr/assets/
+modulo/skt-remix-ptbr/packs/
+__pycache__/

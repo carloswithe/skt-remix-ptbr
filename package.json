@@ -1,0 +1,14 @@
+{
+  "name": "skt-projeto",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Montagem do módulo Foundry skt-remix-ptbr (uso privado).",
+  "type": "module",
+  "scripts": {
+    "validar": "python scripts/validar.py",
+    "compilar": "python scripts/validar.py && node scripts/compilar.mjs"
+  },
+  "devDependencies": {
+    "@foundryvtt/foundryvtt-cli": "3.0.5"
+  }
+}

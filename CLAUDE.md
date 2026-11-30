@@ -1,0 +1,35 @@
+# Projeto: módulo Foundry skt-remix-ptbr (uso privado)
+
+## Fontes de verdade
+- entrada/docs/01-estrutura-modulo.md: o que existe, códigos e conteúdo
+- entrada/docs/02-prompts-imagens.md: nomes, grades e tamanhos das imagens
+- entrada/docs/03-instrucoes-foundry.md: como montar
+- entrada/modelo/: JSON exportado do meu Foundry. Copie o formato dele.
+Leia só os trechos da etapa atual, mas leia por inteiro.
+
+## Versões
+Foundry 14.371, dnd5e 6.1.2 com regras de 2014, foundryvtt-cli 3.0.5.
+
+## Regras de texto
+- Português do Brasil, nomes próprios em inglês (tradução entre parênteses na primeira menção).
+- Nunca usar travessões em texto gerado. Use vírgula, dois pontos ou ponto.
+- Escrever com palavras próprias. Não copiar trechos do livro nem do suplemento.
+- Não usar 5e.tools nem outras cópias não autorizadas.
+- Dúvida de nome, número ou regra: marcar (conferir) e listar no relatório. Não inventar.
+
+## Regras técnicas
+- Todo _id vem de scripts/ids.py. Nunca escrever id à mão.
+- Todas as cenas com padding 0.
+- Campo novo ou incerto: copiar o formato de entrada/modelo/ ou do dnd5e-fonte.
+- Nunca alterar entrada/. Nunca apagar arquivos sem me pedir.
+- Antes de compilar: scripts/validar.py sem erros.
+- Compilar e copiar para o Foundry somente com o Foundry fechado.
+
+## Aprovações (pare e espere)
+- Prévia de grade de cada mapa oficial.
+- Prévia de paredes de cada lote de cenas.
+- Tabela de conferência das fichas criadas a partir do livro.
+
+## Fim de cada etapa
+Relatório curto: o que foi criado, o que falta, itens (conferir), imagens ausentes.
+Commit local no git com o nome da etapa.

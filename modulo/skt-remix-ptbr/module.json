@@ -1,0 +1,31 @@
+{
+  "id": "skt-remix-ptbr",
+  "title": "Storm King's Thunder: Remix PT-BR (privado)",
+  "description": "Módulo de mesa para uso privado. Não distribuir.",
+  "version": "0.1.0",
+  "compatibility": { "minimum": "14", "verified": "14.371" },
+  "relationships": {
+    "systems": [
+      { "id": "dnd5e", "type": "system", "compatibility": { "minimum": "6.0.0", "verified": "6.1.2" } }
+    ]
+  },
+  "packs": [
+    { "name": "skt-ato0", "label": "SKT 0: Sessão Zero e Guia", "type": "Adventure", "system": "dnd5e", "path": "packs/skt-ato0", "ownership": { "PLAYER": "NONE", "ASSISTANT": "OWNER" } },
+    { "name": "skt-ato1", "label": "SKT 1: A Grande Agitação", "type": "Adventure", "system": "dnd5e", "path": "packs/skt-ato1", "ownership": { "PLAYER": "NONE", "ASSISTANT": "OWNER" } },
+    { "name": "skt-ato2", "label": "SKT 2: Rumores", "type": "Adventure", "system": "dnd5e", "path": "packs/skt-ato2", "ownership": { "PLAYER": "NONE", "ASSISTANT": "OWNER" } },
+    { "name": "skt-ato3", "label": "SKT 3: Fronteira Selvagem", "type": "Adventure", "system": "dnd5e", "path": "packs/skt-ato3", "ownership": { "PLAYER": "NONE", "ASSISTANT": "OWNER" } },
+    { "name": "skt-ato4", "label": "SKT 4: Lordes Gigantes", "type": "Adventure", "system": "dnd5e", "path": "packs/skt-ato4", "ownership": { "PLAYER": "NONE", "ASSISTANT": "OWNER" } },
+    { "name": "skt-ato5", "label": "SKT 5: O Rei Desaparecido", "type": "Adventure", "system": "dnd5e", "path": "packs/skt-ato5", "ownership": { "PLAYER": "NONE", "ASSISTANT": "OWNER" } },
+    { "name": "skt-ato6", "label": "SKT 6: A Nova Ordning", "type": "Adventure", "system": "dnd5e", "path": "packs/skt-ato6", "ownership": { "PLAYER": "NONE", "ASSISTANT": "OWNER" } },
+    { "name": "skt-dragoes", "label": "SKT: A Corte das Escamas", "type": "Adventure", "system": "dnd5e", "path": "packs/skt-dragoes", "ownership": { "PLAYER": "NONE", "ASSISTANT": "OWNER" } },
+    { "name": "skt-mapas-fronteira", "label": "SKT: 100 Mapas da Fronteira", "type": "Scene", "path": "packs/skt-mapas-fronteira", "ownership": { "PLAYER": "NONE", "ASSISTANT": "OWNER" } }
+  ],
+  "packFolders": [
+    {
+      "name": "Storm King's Thunder",
+      "sorting": "m",
+      "color": "#3b2a5a",
+      "packs": ["skt-ato0", "skt-ato1", "skt-ato2", "skt-ato3", "skt-ato4", "skt-ato5", "skt-ato6", "skt-dragoes", "skt-mapas-fronteira"]
+    }
+  ]
+}

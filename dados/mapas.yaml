@@ -410,3 +410,478 @@ S3-13:
       nome: Térreo
       elevacao: [0, 10]
       arquivo: maps/oficiais/s3-13-dragon-cult-airship.webp
+S4-01:
+  previsto: 50
+  pes_impresso: 10
+  subdivisao: 1
+  px_final: 50
+  regioes:
+    centro: [1300, 700, 3000, 1650]
+  medida:
+    periodo: 49.91
+    confianca: 5.8
+    deslocamentos:
+      centro: [1.93, 48.76]
+    quadrado_foundry_origem: 49.91
+    escala: 1.0018
+    tamanho_aproximado: [4608, 2354]
+  cena:
+    quadrado: 50
+    quadrados: [92, 46]
+    largura: 4600
+    altura: 2300
+    niveis:
+    - slug: terreo
+      nome: Térreo
+      elevacao: [0, 10]
+      arquivo: maps/oficiais/s4-01-grudd-haug-superior.webp
+S4-02:
+  previsto: 50
+  pes_impresso: 10
+  subdivisao: 1
+  px_final: 50
+  regioes:
+    centro: [1300, 700, 3300, 1650]
+  medida:
+    periodo: 49.93
+    confianca: 5.83
+    deslocamentos:
+      centro: [23.82, 0.05]
+    quadrado_foundry_origem: 49.93
+    escala: 1.0014
+    tamanho_aproximado: [4657, 2353]
+  cena:
+    quadrado: 50
+    quadrados: [92, 47]
+    largura: 4600
+    altura: 2350
+    niveis:
+    - slug: terreo
+      nome: Térreo
+      elevacao: [0, 10]
+      arquivo: maps/oficiais/s4-02-grudd-haug-inferior.webp
+S4-03:
+  previsto: 56
+  pes_impresso: 10
+  subdivisao: 1
+  px_final: 56
+  regioes:
+    centro: [900, 1500, 3500, 4800]
+  medida:
+    periodo: 56.0
+    confianca: 10.38
+    deslocamentos:
+      centro: [55.0, 52.0]
+    quadrado_foundry_origem: 56.0
+    escala: 1.0
+    tamanho_aproximado: [4480, 6384]
+  cena:
+    quadrado: 56
+    quadrados: [79, 113]
+    largura: 4424
+    altura: 6328
+    niveis:
+    - slug: terreo
+      nome: Térreo
+      elevacao: [0, 10]
+      arquivo: maps/oficiais/s4-03-deadstone-cleft.webp
+S4-04:
+  previsto: 56
+  pes_impresso: 20
+  subdivisao: 1
+  px_final: 56
+  regioes:
+    centro: [900, 1800, 3700, 5200]
+  medida:
+    periodo: 56.0
+    confianca: 13.94
+    deslocamentos:
+      centro: [55.0, 54.0]
+    quadrado_foundry_origem: 56.0
+    escala: 1.0
+    tamanho_aproximado: [4592, 6328]
+  cena:
+    quadrado: 56
+    quadrados: [81, 112]
+    largura: 4536
+    altura: 6272
+    niveis:
+    - slug: terreo
+      nome: Térreo
+      elevacao: [0, 10]
+      arquivo: maps/oficiais/s4-04-svardborg.webp
+S4-05:
+  previsto: 54
+  pes_impresso: 10
+  subdivisao: 1
+  px_final: 54
+  regioes:
+    centro: [200, 3000, 2200, 4400]
+  medida:
+    periodo: 54.0
+    confianca: 3.48
+    deslocamentos:
+      centro: [1.0, 53.0]
+    quadrado_foundry_origem: 54.0
+    escala: 1.0
+    tamanho_aproximado: [4428, 6318]
+  cena:
+    quadrado: 54
+    quadrados: [81, 116]
+    largura: 4374
+    altura: 6264
+    niveis:
+    - slug: terreo
+      nome: Térreo
+      elevacao: [0, 10]
+      arquivo: maps/oficiais/s4-05-svardborg-alojamentos.webp
+S4-06:
+  previsto: 40
+  pes_impresso: 5
+  subdivisao: 1
+  px_final: 50
+  regioes:
+    centro: [1300, 1050, 3300, 1500]
+  medida:
+    periodo: 40.05
+    confianca: 3.83
+    deslocamentos:
+      centro: [37.9, 37.7]
+    quadrado_foundry_origem: 40.05
+    escala: 1.2484
+    tamanho_aproximado: [5643, 3096]
+  cena:
+    quadrado: 50
+    quadrados: [111, 60]
+    largura: 5550
+    altura: 3000
+    niveis:
+    - slug: terreo
+      nome: Térreo
+      elevacao: [0, 10]
+      arquivo: maps/oficiais/s4-06-krigvind-dracar.webp
+S4-07:
+  previsto: 58
+  pes_impresso: 10
+  subdivisao: 2
+  px_final: 50
+  regioes:
+    centro: [500, 700, 1600, 1900]
+  medida:
+    periodo: 57.9
+    confianca: 4.71
+    deslocamentos:
+      centro: [56.8, 0.8]
+    quadrado_foundry_origem: 28.95
+    escala: 1.7271
+    tamanho_aproximado: [5509, 4007]
+  cena:
+    quadrado: 50
+    quadrados: [109, 80]
+    largura: 5450
+    altura: 4000
+    niveis:
+    - slug: terreo
+      nome: Térreo
+      elevacao: [0, 10]
+      arquivo: maps/oficiais/s4-07-yakfolk-village.webp
+S4-08:
+  previsto: 58
+  pes_impresso: 10
+  subdivisao: 2
+  px_final: 50
+  regioes:
+    centro: [900, 900, 3600, 2600]
+  medida:
+    periodo: 58.0
+    confianca: 4.42
+    deslocamentos:
+      centro: [0.0, 54.0]
+    quadrado_foundry_origem: 29.0
+    escala: 1.7241
+    tamanho_aproximado: [7800, 6100]
+  cena:
+    quadrado: 50
+    quadrados: [156, 121]
+    largura: 7800
+    altura: 6050
+    niveis:
+    - slug: terreo
+      nome: Térreo
+      elevacao: [0, 10]
+      arquivo: maps/oficiais/s4-08-ironslag-superior.webp
+S4-09:
+  previsto: 48
+  pes_impresso: 10
+  subdivisao: 1
+  px_final: 50
+  regioes:
+    centro: [900, 600, 3400, 2500]
+  medida:
+    periodo: 48.0
+    confianca: 7.54
+    deslocamentos:
+      centro: [47.0, 46.0]
+    quadrado_foundry_origem: 48.0
+    escala: 1.0417
+    tamanho_aproximado: [4500, 3250]
+  cena:
+    quadrado: 50
+    quadrados: [89, 64]
+    largura: 4450
+    altura: 3200
+    niveis:
+    - slug: terreo
+      nome: Térreo
+      elevacao: [0, 10]
+      arquivo: maps/oficiais/s4-09-ironslag-inferior.webp
+S4-10:
+  previsto: 54
+  pes_impresso: 10
+  subdivisao: 1
+  px_final: 54
+  regioes:
+    centro: [900, 600, 2200, 2600]
+  medida:
+    periodo: 54.13
+    confianca: 5.8
+    deslocamentos:
+      centro: [50.92, 47.07]
+    quadrado_foundry_origem: 54.13
+    escala: 0.9976
+    tamanho_aproximado: [4633, 3232]
+  cena:
+    quadrado: 54
+    quadrados: [84, 58]
+    largura: 4536
+    altura: 3132
+    niveis:
+    - slug: terreo
+      nome: Térreo
+      elevacao: [0, 10]
+      arquivo: maps/oficiais/s4-10-lyn-armaal-piso-1.webp
+S4-11:
+  previsto: 54
+  pes_impresso: 10
+  subdivisao: 1
+  px_final: 54
+  regioes:
+    centro: [1200, 600, 2200, 2600]
+  medida:
+    periodo: 54.1
+    confianca: 4.2
+    deslocamentos:
+      centro: [50.3, 48.9]
+    quadrado_foundry_origem: 54.1
+    escala: 0.9982
+    tamanho_aproximado: [4635, 3288]
+  cena:
+    quadrado: 54
+    quadrados: [84, 59]
+    largura: 4536
+    altura: 3186
+    niveis:
+    - slug: terreo
+      nome: Térreo
+      elevacao: [0, 10]
+      arquivo: maps/oficiais/s4-11-lyn-armaal-piso-2.webp
+S4-12:
+  previsto: 54
+  pes_impresso: 10
+  subdivisao: 2
+  px_final: 50
+  regioes:
+    centro: [250, 700, 1300, 2800]
+  medida:
+    periodo: 54.0
+    confianca: 5.39
+    deslocamentos:
+      centro: [1.0, 0.0]
+    quadrado_foundry_origem: 27.0
+    escala: 1.8519
+    tamanho_aproximado: [8300, 6100]
+  cena:
+    quadrado: 50
+    quadrados: [165, 122]
+    largura: 8250
+    altura: 6100
+    niveis:
+    - slug: terreo
+      nome: Térreo
+      elevacao: [0, 10]
+      arquivo: maps/oficiais/s4-12-lyn-armaal-pisos-3-a-6.webp
+S5-01:
+  previsto: 57
+  pes_impresso: 10
+  subdivisao: 2
+  px_final: 50
+  regioes:
+    centro: [800, 700, 3600, 2800]
+  medida:
+    periodo: 56.06
+    confianca: 6.32
+    deslocamentos:
+      centro: [52.16, 53.78]
+    quadrado_foundry_origem: 28.03
+    escala: 1.7838
+    tamanho_aproximado: [8391, 5494]
+  cena:
+    quadrado: 50
+    quadrados: [166, 108]
+    largura: 8300
+    altura: 5400
+    niveis:
+    - slug: terreo
+      nome: Térreo
+      elevacao: [0, 10]
+      arquivo: maps/oficiais/s5-01-maelstrom-nivel-1.webp
+S5-02:
+  previsto: 57
+  pes_impresso: 10
+  subdivisao: 2
+  px_final: 50
+  regioes:
+    centro: [800, 700, 3600, 2800]
+  medida:
+    periodo: 56.05
+    confianca: 5.93
+    deslocamentos:
+      centro: [53.3, 53.4]
+    quadrado_foundry_origem: 28.02
+    escala: 1.7841
+    tamanho_aproximado: [8393, 5695]
+  cena:
+    quadrado: 50
+    quadrados: [166, 113]
+    largura: 8300
+    altura: 5650
+    niveis:
+    - slug: terreo
+      nome: Térreo
+      elevacao: [0, 10]
+      arquivo: maps/oficiais/s5-02-maelstrom-nivel-2.webp
+S5-03:
+  previsto: 57
+  pes_impresso: 10
+  subdivisao: 2
+  px_final: 50
+  regioes:
+    centro: [700, 500, 3600, 2800]
+  medida:
+    periodo: 57.98
+    confianca: 8.48
+    deslocamentos:
+      centro: [57.24, 56.66]
+    quadrado_foundry_origem: 28.99
+    escala: 1.7247
+    tamanho_aproximado: [8103, 5602]
+  cena:
+    quadrado: 50
+    quadrados: [161, 111]
+    largura: 8050
+    altura: 5550
+    niveis:
+    - slug: terreo
+      nome: Térreo
+      elevacao: [0, 10]
+      arquivo: maps/oficiais/s5-03-maelstrom-nivel-3.webp
+S5-04:
+  previsto: 81
+  pes_impresso: 10
+  subdivisao: 2
+  px_final: 50
+  regioes:
+    centro: [1400, 700, 1680, 1180]
+  medida:
+    periodo: 81.2
+    confianca: null
+    deslocamentos:
+      centro: [12.2, 6.2]
+    quadrado_foundry_origem: 40.6
+    escala: 1.2315
+    tamanho_aproximado: [2522, 1817]
+  cena:
+    quadrado: 50
+    quadrados: [50, 36]
+    largura: 2500
+    altura: 1800
+    niveis:
+    - slug: terreo
+      nome: Térreo
+      elevacao: [0, 10]
+      arquivo: maps/oficiais/s5-04-grand-dame.webp
+S5-05:
+  previsto: 45.6
+  pes_impresso: 5
+  subdivisao: 1
+  px_final: 50
+  regioes:
+    centro: [1200, 1085, 1835, 1245]
+  medida:
+    periodo: 45.73
+    confianca: null
+    deslocamentos:
+      centro: [39.36, 41.55]
+    quadrado_foundry_origem: 45.73
+    escala: 1.0934
+    tamanho_aproximado: [2239, 1393]
+  cena:
+    quadrado: 50
+    quadrados: [43, 26]
+    largura: 2150
+    altura: 1300
+    niveis:
+    - slug: terreo
+      nome: Térreo
+      elevacao: [0, 10]
+      arquivo: maps/oficiais/s5-05-morkoth.webp
+S6-01:
+  previsto: 58
+  pes_impresso: 10
+  subdivisao: 2
+  px_final: 50
+  regioes:
+    centro: [800, 700, 3600, 2500]
+  medida:
+    periodo: 57.95
+    confianca: 7.62
+    deslocamentos:
+      centro: [0.7, 1.15]
+    quadrado_foundry_origem: 28.98
+    escala: 1.7256
+    tamanho_aproximado: [7607, 5204]
+  cena:
+    quadrado: 50
+    quadrados: [152, 104]
+    largura: 7600
+    altura: 5200
+    niveis:
+    - slug: terreo
+      nome: Térreo
+      elevacao: [0, 10]
+      arquivo: maps/oficiais/s6-01-covil-de-iymrith-superficie.webp
+S6-02:
+  previsto: 30
+  pes_impresso: 10
+  subdivisao: 1
+  px_final: 50
+  regioes:
+    centro: [320, 200, 1650, 1450]
+  medida:
+    periodo: 30.12
+    confianca: 9.01
+    deslocamentos:
+      centro: [0.18, 29.28]
+    quadrado_foundry_origem: 30.12
+    escala: 1.66
+    tamanho_aproximado: [3400, 2450]
+  cena:
+    quadrado: 50
+    quadrados: [67, 48]
+    largura: 3350
+    altura: 2400
+    niveis:
+    - slug: terreo
+      nome: Térreo
+      elevacao: [0, 10]
+      arquivo: maps/oficiais/s6-02-covil-de-iymrith-subterraneo.webp

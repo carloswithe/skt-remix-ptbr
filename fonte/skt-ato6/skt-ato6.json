@@ -1,0 +1,1076 @@
+{
+ "_key": "!adventures!pt8gosHJlFWkG4wS",
+ "_id": "pt8gosHJlFWkG4wS",
+ "name": "SKT 6: A Nova Ordning",
+ "img": "icons/svg/book.svg",
+ "caption": "<p>Níveis 10 a 12</p>",
+ "description": "<p>Níveis 10 a 12. A caçada a Iymrith, a guerra e os epílogos.</p>",
+ "folder": null,
+ "sort": 600,
+ "flags": {},
+ "_stats": {
+  "coreVersion": "14.371",
+  "systemId": "dnd5e",
+  "systemVersion": "6.1.2"
+ },
+ "folders": [
+  {
+   "_id": "HBtIhI23UDacvgSa",
+   "name": "SKT",
+   "type": "JournalEntry",
+   "folder": null,
+   "sorting": "a",
+   "sort": 0,
+   "color": null
+  },
+  {
+   "_id": "st9fwz4AWBGs2Gkt",
+   "name": "Ato 6",
+   "type": "JournalEntry",
+   "folder": "HBtIhI23UDacvgSa",
+   "sorting": "a",
+   "sort": 0,
+   "color": null
+  },
+  {
+   "_id": "xKlMOiunlsyOH2yn",
+   "name": "SKT",
+   "type": "Scene",
+   "folder": null,
+   "sorting": "a",
+   "sort": 0,
+   "color": null
+  },
+  {
+   "_id": "1Q0nqAW7ClwnrzHQ",
+   "name": "Ato 6",
+   "type": "Scene",
+   "folder": "xKlMOiunlsyOH2yn",
+   "sorting": "a",
+   "sort": 0,
+   "color": null
+  },
+  {
+   "_id": "aiQBSy8KtEIHzdt1",
+   "name": "SKT",
+   "type": "Actor",
+   "folder": null,
+   "sorting": "a",
+   "sort": 0,
+   "color": null
+  },
+  {
+   "_id": "qdLWmGC9f97dtHH6",
+   "name": "Ato 3",
+   "type": "Actor",
+   "folder": "aiQBSy8KtEIHzdt1",
+   "sorting": "a",
+   "sort": 0,
+   "color": null
+  },
+  {
+   "_id": "UHh1k3k3pKQ4oqut",
+   "name": "PdMs",
+   "type": "Actor",
+   "folder": "qdLWmGC9f97dtHH6",
+   "sorting": "a",
+   "sort": 0,
+   "color": null
+  },
+  {
+   "_id": "YXKtEH9Fr1CQw7Yc",
+   "name": "Ato 4",
+   "type": "Actor",
+   "folder": "aiQBSy8KtEIHzdt1",
+   "sorting": "a",
+   "sort": 0,
+   "color": null
+  },
+  {
+   "_id": "FgCCosWc4jA8W1qF",
+   "name": "PdMs",
+   "type": "Actor",
+   "folder": "YXKtEH9Fr1CQw7Yc",
+   "sorting": "a",
+   "sort": 0,
+   "color": null
+  },
+  {
+   "_id": "x7mZHUH8vCd3LaYg",
+   "name": "Ato 6",
+   "type": "Actor",
+   "folder": "aiQBSy8KtEIHzdt1",
+   "sorting": "a",
+   "sort": 0,
+   "color": null
+  },
+  {
+   "_id": "O1jAtIyYV7E65Rfb",
+   "name": "Bestas e monstros",
+   "type": "Actor",
+   "folder": "x7mZHUH8vCd3LaYg",
+   "sorting": "a",
+   "sort": 0,
+   "color": null
+  },
+  {
+   "_id": "hBZ93I4etlJETyz7",
+   "name": "Elementais e construtos",
+   "type": "Actor",
+   "folder": "x7mZHUH8vCd3LaYg",
+   "sorting": "a",
+   "sort": 0,
+   "color": null
+  },
+  {
+   "_id": "pX0lW1ULlD2oMuIx",
+   "name": "Mortos-vivos",
+   "type": "Actor",
+   "folder": "x7mZHUH8vCd3LaYg",
+   "sorting": "a",
+   "sort": 0,
+   "color": null
+  }
+ ],
+ "actors": [
+  "../_comum/atores/elemental-ar-covil.json",
+  "../_comum/atores/erlin.json",
+  "../_comum/atores/gargula.json",
+  "../_comum/atores/iymrith.json",
+  "../_comum/atores/shaxan.json",
+  "../_comum/atores/wormling.json"
+ ],
+ "items": [],
+ "journal": [
+  {
+   "_id": "M6bio3F1QMPqXQYE",
+   "name": "J6.1 A caçada",
+   "pages": [
+    {
+     "_id": "tSo41Qs8X8bY4EAk",
+     "name": "O que os gigantes descobrem",
+     "type": "text",
+     "title": {
+      "show": true,
+      "level": 2
+     },
+     "text": {
+      "format": 1,
+      "content": "<p>O poço de adivinhação aponta o covil de Iymrith no deserto de Anauroch. Livro p. 227.</p>"
+     },
+     "sort": 100000,
+     "ownership": {
+      "default": -1
+     }
+    },
+    {
+     "_id": "Jl6LUtaOhR93bPqj",
+     "name": "Preparação",
+     "type": "text",
+     "title": {
+      "show": true,
+      "level": 2
+     },
+     "text": {
+      "format": 1,
+      "content": "<p>Os gigantes oferecem poções de tamanho gigante e a <em>claw of the wyrm rune</em>. Regras: livro p. 227 e 228 (conferir).</p>"
+     },
+     "sort": 200000,
+     "ownership": {
+      "default": -1
+     }
+    }
+   ],
+   "folder": "st9fwz4AWBGs2Gkt",
+   "ownership": {
+    "default": 0
+   },
+   "flags": {
+    "skt-remix-ptbr": {
+     "code": "J6.1"
+    }
+   },
+   "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "dnd5e",
+    "systemVersion": "6.1.2"
+   }
+  },
+  {
+   "_id": "YqRCaVqtsFfOoM4B",
+   "name": "J6.2 Covil de Iymrith",
+   "pages": [
+    {
+     "_id": "BmncH6goXNy3Frmf",
+     "name": "Visão geral",
+     "type": "text",
+     "title": {
+      "show": true,
+      "level": 2
+     },
+     "text": {
+      "format": 1,
+      "content": "<p>Ruínas de um anfiteatro na superfície (@UUID[Scene.0yMvV6hQ22WcvRTo]{S6-01 · Covil de Iymrith, superfície}) e cavernas abaixo (@UUID[Scene.Ul3jzN7vEr0Qy38z]{S6-02 · Covil de Iymrith, subterrâneo}). Há um acampamento de místicos do lado de fora, buracos no piso e escadas para baixo. Livro p. 228 a 232.</p>"
+     },
+     "sort": 100000,
+     "ownership": {
+      "default": -1
+     }
+    },
+    {
+     "_id": "VOSlbdP1i53t3iyw",
+     "name": "Gárgulas e trabucos",
+     "type": "text",
+     "title": {
+      "show": true,
+      "level": 2
+     },
+     "text": {
+      "format": 1,
+      "content": "<p>@UUID[Actor.ziOYC3vVbZUZtCiI]{Gárgulas} nos pedestais e dois trabucos no anfiteatro.</p>"
+     },
+     "sort": 200000,
+     "ownership": {
+      "default": -1
+     }
+    },
+    {
+     "_id": "qTDDPnnVSkVlDxzB",
+     "name": "Ações de covil",
+     "type": "text",
+     "title": {
+      "show": true,
+      "level": 2
+     },
+     "text": {
+      "format": 1,
+      "content": "<p>@UUID[Actor.mTgUHFT59IAYEyzR]{Iymrith} usa as ações de covil de dragão azul ancião. Ela tem magias inatas e muda de forma (p. 241). Os raios dela abrem buracos.</p>"
+     },
+     "sort": 300000,
+     "ownership": {
+      "default": -1
+     }
+    },
+    {
+     "_id": "WJsZXZw8UQO6ej7L",
+     "name": "1. Anfiteatro e arredores",
+     "type": "text",
+     "title": {
+      "show": true,
+      "level": 2
+     },
+     "text": {
+      "format": 1,
+      "content": "<p><strong>Local:</strong> Anfiteatro e arredores.</p>\n<p><strong>Ameaça ou interesse:</strong> Gárgulas; trabucos; buracos no piso.</p>\n<p><strong>Fichas:</strong> @UUID[Actor.ziOYC3vVbZUZtCiI]{Gárgula}.</p>"
+     },
+     "sort": 400000,
+     "ownership": {
+      "default": -1
+     }
+    },
+    {
+     "_id": "2BybvLfs1XvLPhtn",
+     "name": "2. Câmara de entrada",
+     "type": "text",
+     "title": {
+      "show": true,
+      "level": 2
+     },
+     "text": {
+      "format": 1,
+      "content": "<p><strong>Local:</strong> Câmara de entrada.</p>\n<p><strong>Ameaça ou interesse:</strong> Defesas.</p>"
+     },
+     "sort": 500000,
+     "ownership": {
+      "default": -1
+     }
+    },
+    {
+     "_id": "mSgad6naipR5OttJ",
+     "name": "3. Serpentes das areias",
+     "type": "text",
+     "title": {
+      "show": true,
+      "level": 2
+     },
+     "text": {
+      "format": 1,
+      "content": "<p><strong>Local:</strong> Serpentes das areias.</p>\n<p><strong>Ameaça ou interesse:</strong> Iymrith; estátua da serpente demoníaca e yuan-ti.</p>\n<p><strong>Fichas:</strong> @UUID[Actor.mTgUHFT59IAYEyzR]{Iymrith}.</p>"
+     },
+     "sort": 600000,
+     "ownership": {
+      "default": -1
+     }
+    },
+    {
+     "_id": "y9agSJMaiIG4CyC5",
+     "name": "4. Tesouro de Iymrith",
+     "type": "text",
+     "title": {
+      "show": true,
+      "level": 2
+     },
+     "text": {
+      "format": 1,
+      "content": "<p><strong>Local:</strong> Tesouro de Iymrith.</p>\n<p><strong>Ameaça ou interesse:</strong> Elementais do ar; seis sarcófagos; senhor das múmias.</p>\n<p><strong>Fichas:</strong> @UUID[Actor.hDqF1yGoGRriw2cr]{Elemental do ar do tesouro}, @UUID[Actor.T5iTtwWDbmEBMsbF]{Shaxan Kazraat (senhor das múmias)}.</p>"
+     },
+     "sort": 700000,
+     "ownership": {
+      "default": -1
+     }
+    },
+    {
+     "_id": "SV4763Sh5nCXdypA",
+     "name": "5. Berçário",
+     "type": "text",
+     "title": {
+      "show": true,
+      "level": 2
+     },
+     "text": {
+      "format": 1,
+      "content": "<p><strong>Local:</strong> Berçário.</p>\n<p><strong>Ameaça ou interesse:</strong> 30 filhotes de verme púrpura.</p>\n<p><strong>Fichas:</strong> @UUID[Actor.6KGvE5Ny3ZKDZB6V]{Filhote de verme púrpura}.</p>"
+     },
+     "sort": 800000,
+     "ownership": {
+      "default": -1
+     }
+    }
+   ],
+   "folder": "st9fwz4AWBGs2Gkt",
+   "ownership": {
+    "default": 0
+   },
+   "flags": {
+    "skt-remix-ptbr": {
+     "code": "J6.2"
+    }
+   },
+   "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "dnd5e",
+    "systemVersion": "6.1.2"
+   }
+  },
+  {
+   "_id": "Zw66JrDf4NnjFjoI",
+   "name": "J6.3 Tesouro da Perdição",
+   "pages": [
+    {
+     "_id": "LvcFRuESiPC6Xl6J",
+     "name": "Os seis sarcófagos",
+     "type": "text",
+     "title": {
+      "show": true,
+      "level": 2
+     },
+     "text": {
+      "format": 1,
+      "content": "<p>O tesouro guarda seis sarcófagos, @UUID[Actor.hDqF1yGoGRriw2cr]{elementais do ar} e @UUID[Actor.T5iTtwWDbmEBMsbF]{Shaxan Kazraat (senhor das múmias)}.</p>"
+     },
+     "sort": 100000,
+     "ownership": {
+      "default": -1
+     }
+    }
+   ],
+   "folder": "st9fwz4AWBGs2Gkt",
+   "ownership": {
+    "default": 0
+   },
+   "flags": {
+    "skt-remix-ptbr": {
+     "code": "J6.3"
+    }
+   },
+   "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "dnd5e",
+    "systemVersion": "6.1.2"
+   }
+  },
+  {
+   "_id": "s74oyIbAsl9qiRWu",
+   "name": "J6.4 A guerra",
+   "pages": [
+    {
+     "_id": "LSMIswgRrwL33NnN",
+     "name": "Estrutura [Remix]",
+     "type": "text",
+     "title": {
+      "show": true,
+      "level": 2
+     },
+     "text": {
+      "format": 1,
+      "content": "<ul>\n<li><strong>Guerra verdadeira:</strong> batalha em larga escala com regras de refrega.</li>\n<li><strong>Assalto aliado:</strong> recrutar, montar a força de ataque, jogadores controlam aliados.</li>\n<li><strong>Operações especiais:</strong> o grupo ataca pontos críticos enquanto os aliados seguram a linha.</li>\n<li><strong>Mista:</strong> as operações do grupo mudam o placar da batalha.</li>\n</ul>"
+     },
+     "sort": 100000,
+     "ownership": {
+      "default": -1
+     }
+    },
+    {
+     "_id": "EHFeZyaY2mxaw6O6",
+     "name": "Aliados e favor",
+     "type": "text",
+     "title": {
+      "show": true,
+      "level": 2
+     },
+     "text": {
+      "format": 1,
+      "content": "<p>Cada facção tem um relógio de 4 segmentos entre Inimizade e Favor. Degraus: recruta, recurso, grande recurso, liderança.</p>\n<table>\n<thead>\n<tr>\n<th>Facção ou aliado</th>\n<th>Gancho</th>\n<th>Ajuda</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>Harpers</td>\n<td>Entregar a rede de pistas</td>\n<td>Teleporte e informação</td>\n</tr>\n<tr>\n<td>Lords' Alliance</td>\n<td>Salvar uma cidade</td>\n<td>Tropas e navios</td>\n</tr>\n<tr>\n<td>Emerald Enclave</td>\n<td>Proteger Goldenfields ou Kryptgarden</td>\n<td>Druidas e entes</td>\n</tr>\n<tr>\n<td>Order of the Gauntlet</td>\n<td>Combater o Culto</td>\n<td>Cavaleiros</td>\n</tr>\n<tr>\n<td>Zhentarim</td>\n<td>Contrato lucrativo</td>\n<td>Mercenários</td>\n</tr>\n<tr>\n<td>Cidadelas anãs</td>\n<td>Derrubar Zalto</td>\n<td>Máquinas de cerco</td>\n</tr>\n<tr>\n<td>Gigantes da tempestade</td>\n<td>Resgatar Hekaton</td>\n<td>Força de choque</td>\n</tr>\n<tr>\n<td>Tribos Uthgardt</td>\n<td>Devolver ou respeitar os montes</td>\n<td>Batedores</td>\n</tr>\n<tr>\n<td>Dragões aliados</td>\n<td>Conforme o arco</td>\n<td>Um voo, um aviso ou um sopro</td>\n</tr>\n</tbody>\n</table>"
+     },
+     "sort": 200000,
+     "ownership": {
+      "default": -1
+     }
+    }
+   ],
+   "folder": "st9fwz4AWBGs2Gkt",
+   "ownership": {
+    "default": 0
+   },
+   "flags": {
+    "skt-remix-ptbr": {
+     "code": "J6.4"
+    }
+   },
+   "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "dnd5e",
+    "systemVersion": "6.1.2"
+   }
+  },
+  {
+   "_id": "Yiu3PXOQoRILdYQl",
+   "name": "J6.5 Caminhos finais",
+   "pages": [
+    {
+     "_id": "Je2d3STUbfuyGs9E",
+     "name": "Quatro saídas [Remix]",
+     "type": "text",
+     "title": {
+      "show": true,
+      "level": 2
+     },
+     "text": {
+      "format": 1,
+      "content": "<ul>\n<li><strong>Destruir a ameaça:</strong> matar Iymrith e encerrar.</li>\n<li><strong>Conquista:</strong> o grupo toma território e tesouro.</li>\n<li><strong>Cruzada dracônica:</strong> a queda dela abre guerra contra os outros dragões.</li>\n<li><strong>Liderar o futuro:</strong> o grupo ajuda a desenhar o novo Ordenamento.</li>\n</ul>"
+     },
+     "sort": 100000,
+     "ownership": {
+      "default": -1
+     }
+    },
+    {
+     "_id": "pfVa3smG1YzpBXZL",
+     "name": "O dilema de Erlin",
+     "type": "text",
+     "title": {
+      "show": true,
+      "level": 2
+     },
+     "text": {
+      "format": 1,
+      "content": "<p>Se ainda estiver preso, uma facção propõe soltá-lo contra os dragões. Se livre, @UUID[Actor.OatxxOnVqjsY5HJo]{Erlin the Great (Jotun)} quer vingança contra deuses, gigantes e dragões, e o grupo escolhe: guiar, aprisionar ou enfrentar.</p>"
+     },
+     "sort": 200000,
+     "ownership": {
+      "default": -1
+     }
+    }
+   ],
+   "folder": "st9fwz4AWBGs2Gkt",
+   "ownership": {
+    "default": 0
+   },
+   "flags": {
+    "skt-remix-ptbr": {
+     "code": "J6.5"
+    }
+   },
+   "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "dnd5e",
+    "systemVersion": "6.1.2"
+   }
+  },
+  {
+   "_id": "7m9r3YkTggjBoCXk",
+   "name": "J6.6 Relógios cobrados",
+   "pages": [
+    {
+     "_id": "L84ATHzCjKJMWQ4I",
+     "name": "O que cada relógio cheio traz",
+     "type": "text",
+     "title": {
+      "show": true,
+      "level": 2
+     },
+     "text": {
+      "format": 1,
+      "content": "<table>\n<thead>\n<tr>\n<th>Relógio</th>\n<th>Consequência no final [Novo]</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>Crânios de Ayla</td>\n<td>Erlin está livre</td>\n</tr>\n<tr>\n<td>Pacto das Escamas</td>\n<td>Um segundo dragão chega à batalha final</td>\n</tr>\n<tr>\n<td>Fúria: Guh</td>\n<td>Fome no Sul: sem tropas de suprimento</td>\n</tr>\n<tr>\n<td>Fúria: Kayalithica</td>\n<td>Uma cidade das colinas caiu</td>\n</tr>\n<tr>\n<td>Fúria: Storvald</td>\n<td>Sem navios aliados no litoral</td>\n</tr>\n<tr>\n<td>Fúria: Zalto</td>\n<td>O Vonindod anda</td>\n</tr>\n<tr>\n<td>Fúria: Sansuri</td>\n<td>O céu é inimigo: sem montarias voadoras seguras</td>\n</tr>\n<tr>\n<td>Trono em Ruínas</td>\n<td>Os gigantes da tempestade não lutam juntos</td>\n</tr>\n<tr>\n<td>Maré do Kraken</td>\n<td>Ataques na costa durante a guerra</td>\n</tr>\n</tbody>\n</table>"
+     },
+     "sort": 100000,
+     "ownership": {
+      "default": -1
+     }
+    }
+   ],
+   "folder": "st9fwz4AWBGs2Gkt",
+   "ownership": {
+    "default": 0
+   },
+   "flags": {
+    "skt-remix-ptbr": {
+     "code": "J6.6"
+    }
+   },
+   "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "dnd5e",
+    "systemVersion": "6.1.2"
+   }
+  },
+  {
+   "_id": "7AGZte89ci5EXLyy",
+   "name": "J6.7 Epílogos",
+   "pages": [
+    {
+     "_id": "d3756W6L3ohj3neg",
+     "name": "Por vínculo e cidade",
+     "type": "text",
+     "title": {
+      "show": true,
+      "level": 2
+     },
+     "text": {
+      "format": 1,
+      "content": "<p>Volte aos vínculos de cada personagem e às três cidades do Ato 2: quem reconstruiu, quem foi embora, quem lembra do grupo.</p>"
+     },
+     "sort": 100000,
+     "ownership": {
+      "default": -1
+     }
+    },
+    {
+     "_id": "8jDYTIyZRuNkrdBe",
+     "name": "Por aliado e dragão",
+     "type": "text",
+     "title": {
+      "show": true,
+      "level": 2
+     },
+     "text": {
+      "format": 1,
+      "content": "<p>Cada aliado recrutado ganha um destino. Hekaton pode jurar aliança com os pequenos contra os dragões (p. 232). O Ordenamento pode voltar com os gigantes da tempestade no topo, continuar aberto ou ganhar um Rei dos Gigantes entre os personagens [Remix].</p>"
+     },
+     "sort": 200000,
+     "ownership": {
+      "default": -1
+     }
+    }
+   ],
+   "folder": "st9fwz4AWBGs2Gkt",
+   "ownership": {
+    "default": 0
+   },
+   "flags": {
+    "skt-remix-ptbr": {
+     "code": "J6.7"
+    }
+   },
+   "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "dnd5e",
+    "systemVersion": "6.1.2"
+   }
+  }
+ ],
+ "scenes": [
+  {
+   "_id": "0yMvV6hQ22WcvRTo",
+   "name": "S6-01 · Covil de Iymrith, superfície",
+   "navigation": false,
+   "width": 7600,
+   "height": 5200,
+   "padding": 0,
+   "grid": {
+    "type": 1,
+    "size": 50,
+    "distance": 5,
+    "units": "ft",
+    "alpha": 0.15
+   },
+   "tokenVision": true,
+   "fog": {
+    "mode": 1
+   },
+   "environment": {
+    "darknessLevel": 0,
+    "globalLight": {
+     "enabled": true
+    }
+   },
+   "initialLevel": "NJKbxrnzVuoyMZuy",
+   "levels": [
+    {
+     "_id": "NJKbxrnzVuoyMZuy",
+     "name": "Térreo",
+     "elevation": {
+      "bottom": 0,
+      "top": 10
+     },
+     "background": {
+      "src": "modules/skt-remix-ptbr/assets/maps/oficiais/s6-01-covil-de-iymrith-superficie.webp"
+     },
+     "sort": 0
+    }
+   ],
+   "walls": [],
+   "lights": [],
+   "tokens": [
+    {
+     "_id": "8Td1nuJzfr7RHnzC",
+     "name": "Gárgula",
+     "actorId": "ziOYC3vVbZUZtCiI",
+     "actorLink": false,
+     "x": 2575,
+     "y": 1450,
+     "level": "NJKbxrnzVuoyMZuy",
+     "elevation": 0,
+     "width": 1.0,
+     "height": 1.0,
+     "texture": {
+      "src": "modules/skt-remix-ptbr/assets/tokens/gargoyle.webp"
+     },
+     "disposition": -1,
+     "hidden": true,
+     "displayName": 20,
+     "flags": {}
+    },
+    {
+     "_id": "TsjNOuHZrCvPubB3",
+     "name": "Gárgula",
+     "actorId": "ziOYC3vVbZUZtCiI",
+     "actorLink": false,
+     "x": 3025,
+     "y": 1350,
+     "level": "NJKbxrnzVuoyMZuy",
+     "elevation": 0,
+     "width": 1.0,
+     "height": 1.0,
+     "texture": {
+      "src": "modules/skt-remix-ptbr/assets/tokens/gargoyle.webp"
+     },
+     "disposition": -1,
+     "hidden": true,
+     "displayName": 20,
+     "flags": {}
+    },
+    {
+     "_id": "8Yk7SGsZUJdNa5we",
+     "name": "Gárgula",
+     "actorId": "ziOYC3vVbZUZtCiI",
+     "actorLink": false,
+     "x": 4525,
+     "y": 1350,
+     "level": "NJKbxrnzVuoyMZuy",
+     "elevation": 0,
+     "width": 1.0,
+     "height": 1.0,
+     "texture": {
+      "src": "modules/skt-remix-ptbr/assets/tokens/gargoyle.webp"
+     },
+     "disposition": -1,
+     "hidden": true,
+     "displayName": 20,
+     "flags": {}
+    },
+    {
+     "_id": "E3pCV7zppDIfSfx4",
+     "name": "Gárgula",
+     "actorId": "ziOYC3vVbZUZtCiI",
+     "actorLink": false,
+     "x": 5000,
+     "y": 1475,
+     "level": "NJKbxrnzVuoyMZuy",
+     "elevation": 0,
+     "width": 1.0,
+     "height": 1.0,
+     "texture": {
+      "src": "modules/skt-remix-ptbr/assets/tokens/gargoyle.webp"
+     },
+     "disposition": -1,
+     "hidden": true,
+     "displayName": 20,
+     "flags": {}
+    }
+   ],
+   "notes": [
+    {
+     "_id": "PKsiymjHM5VmeHVZ",
+     "entryId": "YqRCaVqtsFfOoM4B",
+     "pageId": "WJsZXZw8UQO6ej7L",
+     "text": "Área 1",
+     "x": 2727,
+     "y": 2522,
+     "levels": [
+      "NJKbxrnzVuoyMZuy"
+     ],
+     "texture": {
+      "src": "icons/svg/book.svg"
+     },
+     "iconSize": 40,
+     "fontSize": 28,
+     "global": false
+    },
+    {
+     "_id": "X56cJh6qPt2mg50j",
+     "entryId": "YqRCaVqtsFfOoM4B",
+     "pageId": "WJsZXZw8UQO6ej7L",
+     "text": "Área 1A",
+     "x": 2147,
+     "y": 4271,
+     "levels": [
+      "NJKbxrnzVuoyMZuy"
+     ],
+     "texture": {
+      "src": "icons/svg/book.svg"
+     },
+     "iconSize": 40,
+     "fontSize": 28,
+     "global": false
+    },
+    {
+     "_id": "L4ZNTM1Ijwlvnj6W",
+     "entryId": "YqRCaVqtsFfOoM4B",
+     "pageId": "WJsZXZw8UQO6ej7L",
+     "text": "Área 1B",
+     "x": 3844,
+     "y": 4623,
+     "levels": [
+      "NJKbxrnzVuoyMZuy"
+     ],
+     "texture": {
+      "src": "icons/svg/book.svg"
+     },
+     "iconSize": 40,
+     "fontSize": 28,
+     "global": false
+    },
+    {
+     "_id": "rBEq0ttZfx5VKmTO",
+     "entryId": "YqRCaVqtsFfOoM4B",
+     "pageId": "WJsZXZw8UQO6ej7L",
+     "text": "Área 1C",
+     "x": 5964,
+     "y": 2593,
+     "levels": [
+      "NJKbxrnzVuoyMZuy"
+     ],
+     "texture": {
+      "src": "icons/svg/book.svg"
+     },
+     "iconSize": 40,
+     "fontSize": 28,
+     "global": false
+    }
+   ],
+   "regions": [],
+   "tiles": [],
+   "drawings": [],
+   "sounds": [],
+   "thumb": "modules/skt-remix-ptbr/assets/thumbs/s6-01.webp",
+   "folder": "1Q0nqAW7ClwnrzHQ",
+   "sort": 0,
+   "ownership": {
+    "default": 0
+   },
+   "flags": {
+    "skt-remix-ptbr": {
+     "code": "S6-01"
+    }
+   },
+   "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "dnd5e",
+    "systemVersion": "6.1.2"
+   }
+  },
+  {
+   "_id": "Ul3jzN7vEr0Qy38z",
+   "name": "S6-02 · Covil de Iymrith, subterrâneo",
+   "navigation": false,
+   "width": 3350,
+   "height": 2400,
+   "padding": 0,
+   "grid": {
+    "type": 1,
+    "size": 50,
+    "distance": 10,
+    "units": "ft",
+    "alpha": 0.15
+   },
+   "tokenVision": true,
+   "fog": {
+    "mode": 1
+   },
+   "environment": {
+    "darknessLevel": 0,
+    "globalLight": {
+     "enabled": true
+    }
+   },
+   "initialLevel": "rJgYzoTegBJ8Hwgu",
+   "levels": [
+    {
+     "_id": "rJgYzoTegBJ8Hwgu",
+     "name": "Térreo",
+     "elevation": {
+      "bottom": 0,
+      "top": 10
+     },
+     "background": {
+      "src": "modules/skt-remix-ptbr/assets/maps/oficiais/s6-02-covil-de-iymrith-subterraneo.webp"
+     },
+     "sort": 0
+    }
+   ],
+   "walls": [],
+   "lights": [],
+   "tokens": [
+    {
+     "_id": "OQyRaa0ZD71K1WJe",
+     "name": "Iymrith",
+     "actorId": "mTgUHFT59IAYEyzR",
+     "actorLink": true,
+     "x": 1725,
+     "y": 425,
+     "level": "rJgYzoTegBJ8Hwgu",
+     "elevation": 0,
+     "width": 2.0,
+     "height": 2.0,
+     "texture": {
+      "src": "modules/skt-remix-ptbr/assets/tokens/iymrith.webp"
+     },
+     "disposition": -1,
+     "hidden": true,
+     "displayName": 20,
+     "flags": {}
+    },
+    {
+     "_id": "GroV9aYwoaO6IYVa",
+     "name": "Elemental do ar do tesouro",
+     "actorId": "hDqF1yGoGRriw2cr",
+     "actorLink": false,
+     "x": 825,
+     "y": 625,
+     "level": "rJgYzoTegBJ8Hwgu",
+     "elevation": 0,
+     "width": 1.0,
+     "height": 1.0,
+     "texture": {
+      "src": "modules/skt-remix-ptbr/assets/tokens/air-elemental.webp"
+     },
+     "disposition": -1,
+     "hidden": true,
+     "displayName": 20,
+     "flags": {}
+    },
+    {
+     "_id": "3oTmVtsEEV4TcDTR",
+     "name": "Elemental do ar do tesouro",
+     "actorId": "hDqF1yGoGRriw2cr",
+     "actorLink": false,
+     "x": 1075,
+     "y": 950,
+     "level": "rJgYzoTegBJ8Hwgu",
+     "elevation": 0,
+     "width": 1.0,
+     "height": 1.0,
+     "texture": {
+      "src": "modules/skt-remix-ptbr/assets/tokens/air-elemental.webp"
+     },
+     "disposition": -1,
+     "hidden": true,
+     "displayName": 20,
+     "flags": {}
+    },
+    {
+     "_id": "lTTOfIzu69Z0bweM",
+     "name": "Shaxan Kazraat (senhor das múmias)",
+     "actorId": "T5iTtwWDbmEBMsbF",
+     "actorLink": true,
+     "x": 1000,
+     "y": 750,
+     "level": "rJgYzoTegBJ8Hwgu",
+     "elevation": 0,
+     "width": 0.5,
+     "height": 0.5,
+     "texture": {
+      "src": "modules/skt-remix-ptbr/assets/tokens/mummy.webp"
+     },
+     "disposition": -1,
+     "hidden": true,
+     "displayName": 20,
+     "flags": {}
+    },
+    {
+     "_id": "svQmSqt7e20cA2PA",
+     "name": "Filhote de verme púrpura",
+     "actorId": "6KGvE5Ny3ZKDZB6V",
+     "actorLink": false,
+     "x": 1625,
+     "y": 2025,
+     "level": "rJgYzoTegBJ8Hwgu",
+     "elevation": 0,
+     "width": 1.0,
+     "height": 1.0,
+     "texture": {
+      "src": "modules/skt-remix-ptbr/assets/tokens/purple-worm.webp"
+     },
+     "disposition": -1,
+     "hidden": true,
+     "displayName": 20,
+     "flags": {}
+    },
+    {
+     "_id": "yPo2B7VqYc6wjm8S",
+     "name": "Filhote de verme púrpura",
+     "actorId": "6KGvE5Ny3ZKDZB6V",
+     "actorLink": false,
+     "x": 1875,
+     "y": 2025,
+     "level": "rJgYzoTegBJ8Hwgu",
+     "elevation": 0,
+     "width": 1.0,
+     "height": 1.0,
+     "texture": {
+      "src": "modules/skt-remix-ptbr/assets/tokens/purple-worm.webp"
+     },
+     "disposition": -1,
+     "hidden": true,
+     "displayName": 20,
+     "flags": {}
+    },
+    {
+     "_id": "XS3eFsrHRA6F94mX",
+     "name": "Filhote de verme púrpura",
+     "actorId": "6KGvE5Ny3ZKDZB6V",
+     "actorLink": false,
+     "x": 1750,
+     "y": 2200,
+     "level": "rJgYzoTegBJ8Hwgu",
+     "elevation": 0,
+     "width": 1.0,
+     "height": 1.0,
+     "texture": {
+      "src": "modules/skt-remix-ptbr/assets/tokens/purple-worm.webp"
+     },
+     "disposition": -1,
+     "hidden": true,
+     "displayName": 20,
+     "flags": {}
+    }
+   ],
+   "notes": [
+    {
+     "_id": "qPEEyzUWgMDU1VAk",
+     "entryId": "YqRCaVqtsFfOoM4B",
+     "pageId": "2BybvLfs1XvLPhtn",
+     "text": "Área 2",
+     "x": 1855,
+     "y": 1426,
+     "levels": [
+      "rJgYzoTegBJ8Hwgu"
+     ],
+     "texture": {
+      "src": "icons/svg/book.svg"
+     },
+     "iconSize": 40,
+     "fontSize": 28,
+     "global": false
+    },
+    {
+     "_id": "jZD0KoWJeiJqvnhb",
+     "entryId": "YqRCaVqtsFfOoM4B",
+     "pageId": "mSgad6naipR5OttJ",
+     "text": "Área 3",
+     "x": 1870,
+     "y": 604,
+     "levels": [
+      "rJgYzoTegBJ8Hwgu"
+     ],
+     "texture": {
+      "src": "icons/svg/book.svg"
+     },
+     "iconSize": 40,
+     "fontSize": 28,
+     "global": false
+    },
+    {
+     "_id": "Dehbt8l6SgjfkLDl",
+     "entryId": "YqRCaVqtsFfOoM4B",
+     "pageId": "y9agSJMaiIG4CyC5",
+     "text": "Área 4",
+     "x": 947,
+     "y": 812,
+     "levels": [
+      "rJgYzoTegBJ8Hwgu"
+     ],
+     "texture": {
+      "src": "icons/svg/book.svg"
+     },
+     "iconSize": 40,
+     "fontSize": 28,
+     "global": false
+    },
+    {
+     "_id": "2VZ2Gjw9mjAlOFTj",
+     "entryId": "YqRCaVqtsFfOoM4B",
+     "pageId": "SV4763Sh5nCXdypA",
+     "text": "Área 5",
+     "x": 1604,
+     "y": 2144,
+     "levels": [
+      "rJgYzoTegBJ8Hwgu"
+     ],
+     "texture": {
+      "src": "icons/svg/book.svg"
+     },
+     "iconSize": 40,
+     "fontSize": 28,
+     "global": false
+    }
+   ],
+   "regions": [],
+   "tiles": [],
+   "drawings": [],
+   "sounds": [],
+   "thumb": "modules/skt-remix-ptbr/assets/thumbs/s6-02.webp",
+   "folder": "1Q0nqAW7ClwnrzHQ",
+   "sort": 0,
+   "ownership": {
+    "default": 0
+   },
+   "flags": {
+    "skt-remix-ptbr": {
+     "code": "S6-02"
+    }
+   },
+   "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "dnd5e",
+    "systemVersion": "6.1.2"
+   }
+  }
+ ],
+ "tables": [],
+ "macros": [],
+ "playlists": [],
+ "cards": [],
+ "combats": []
+}

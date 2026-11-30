@@ -10,7 +10,7 @@ Módulo de mesa para Foundry VTT: a aventura oficial *Storm King's Thunder* reor
 | Foundry VTT | v14 (referência 14.371) |
 | Sistema | D&D Fifth Edition (`dnd5e`) 6.1.2, com **Rules Version** em **Legacy** (regras de 2014) |
 | Mesa | 4 jogadores, níveis 1 a 12 (pode começar no 5) |
-| Estado atual | Etapa 1 concluída. Etapas 1 a 4 prontas (Atos 0 a 3), aguardando teste na mesa |
+| Estado atual | Atos 0 a 3 prontos e base dos Atos 4 a 6 (sem paredes), aguardando teste na mesa |
 
 ## Instalação
 
@@ -36,15 +36,15 @@ Todos ficam na pasta **Storm King's Thunder** e só o Mestre os vê.
 | `skt-ato1` | A Grande Agitação: Nightstone, Dripping Caves, torre de Zephyros | 3 cenas, 36 atores, 5 itens, 9 journals |
 | `skt-ato2` | Rumores: Bryn Shander, Goldenfields, Triboar | 3 mapas de cidade, 46 atores, 8 journals |
 | `skt-ato3` | Fronteira Selvagem: atlas do Norte, Eye of the All-Father, dirigível | 15 cenas, atlas com 164 pinos, 13 tabelas, 49 atores |
-| `skt-ato4` | Lordes Gigantes: um documento por covil | vazio |
-| `skt-ato5` | O Rei Desaparecido: Maelstrom e a teia do Kraken | vazio |
-| `skt-ato6` | A Nova Ordning: covil de Iymrith e desfechos | vazio |
+| `skt-ato4` | Lordes Gigantes: um documento por covil | 6 covis: 12 cenas com pinos de área, lordes em 3 versões, macro M-04 |
+| `skt-ato5` | O Rei Desaparecido: Maelstrom e a teia do Kraken | 5 cenas, 27 atores, 13 journals |
+| `skt-ato6` | A Nova Ordning: covil de Iymrith e desfechos | 2 cenas, 6 atores, 7 journals |
 | `skt-dragoes` | A Corte das Escamas: um documento por dragão | vazio |
 | `skt-mapas-fronteira` | 100 mapas do Capítulo 3, em pastas por região | vazio |
 
 O que já vem no pacote: os 40 mapas oficiais (versão dos jogadores), 9 versões do Mestre e 196 tokens.
 
-**Como usar:** importe primeiro o `skt-ato0`, depois o `skt-ato1` (abra o compêndio, abra a aventura e use **Import**). Comece pelo journal `J1.1`. Os tokens das cenas entram escondidos. Em Nightstone, o interior das construções é jogado nas plantas à direita do mapa. Reimportar substitui os documentos de mesmo ID no mundo, então faça backup antes.
+**Como usar:** importe primeiro o `skt-ato0`, depois o `skt-ato1` (abra o compêndio, abra a aventura e use **Import**). Comece pelo journal `J1.1`. Os tokens das cenas entram escondidos. Em Nightstone, o interior das construções é jogado nas plantas à direita do mapa. Nos covis, a macro **Versão do lorde** (M-04) revela os tokens `n8`, `n10` ou `n12`. **As cenas dos Atos 4 a 6 ainda não têm paredes**: os jogadores veriam o mapa inteiro. Reimportar substitui os documentos de mesmo ID no mundo, então faça backup antes.
 
 ## Roteiro
 
@@ -53,8 +53,8 @@ O que já vem no pacote: os 40 mapas oficiais (versão dos jogadores), 9 versõe
 - [x] 3. Ato 2
 - [x] 4. Ato 3, base
 - [ ] 5. Mapas do Capítulo 3, por região
-- [ ] 6. Ato 4, um covil por vez
-- [ ] 7. Atos 5 e 6
+- [ ] 6. Ato 4: base pronta; faltam paredes, andares e mapas da pirâmide
+- [ ] 7. Atos 5 e 6: base pronta; faltam paredes, andares e as cenas R-01 a R-03
 - [ ] 8. Arcos de dragão
 
 Os documentos são gerados por código (`scripts/documentos.py`), sem arquivo modelo exportado do Foundry. O formato do v14 foi testado e aprovado no The Forge (v0.1.2). Os campos estão em `dados/formatos.md`.
@@ -82,7 +82,9 @@ skt-remix-ptbr/
     ├── atores_ato2.py           os 18 PdMs especiais e os monstros do Ato 2
     ├── atores_ato3.py           PdMs e monstros do Ato 3
     ├── paredes.py               coordenadas numeradas e prévia de paredes
+    ├── atores_ato456.py         lordes em 3 versões, aliados e PdMs dos Atos 4 a 6
     ├── montar.py                junta textos, paredes, tokens e imagens em fonte/
+    ├── atos456.py               aventuras, cenas e pinos dos Atos 4 a 6
     ├── importar_arte.py         arte gerada para o módulo
     ├── grade.py                 mede a grade, gera prévias e corta os mapas oficiais
     ├── validar.py               conferências antes de compilar
@@ -101,10 +103,11 @@ npm install
 pip install -r requirements.txt
 python scripts/importar_zips.py
 python scripts/importar_arte.py
-python scripts/grade.py aplicar S1-01 S1-02 S1-03
+python scripts/grade.py aplicar S1-01 S1-02 S1-03   # e os demais códigos de dados/mapas.yaml
 python scripts/atores.py
 python scripts/atores_ato2.py
 python scripts/atores_ato3.py
+python scripts/atores_ato456.py
 python scripts/montar.py
 python scripts/validar.py
 node scripts/compilar.mjs

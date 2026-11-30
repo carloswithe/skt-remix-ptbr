@@ -1,4 +1,4 @@
-"""Junta dados, textos e imagens em fonte/: aventuras dos Atos 0 e 1.
+"""Junta dados, textos e imagens em fonte/: aventuras dos Atos 0 a 6.
 
 Entradas: dados/texto/*.md, dados/paredes/*.yaml, dados/cenas.yaml, dados/mapas.yaml,
 fonte/_comum/ (scripts/atores.py) e o documento 01 (guia do Mestre).
@@ -17,6 +17,7 @@ from PIL import Image
 
 from documentos import ASSETS, MOD, Cena, aventura, journal, macro, pagina_texto, pasta, stats
 from ids import doc_id
+from importar_zips import ler_tabela_mapas
 
 RAIZ = Path(__file__).resolve().parent.parent
 MODULO = RAIZ / "modulo" / MOD
@@ -487,10 +488,15 @@ def main() -> None:
     print(f"ato3: {len(tabelas)} tabelas, {len(textos['J3.A']['paginas'])} locais no atlas, "
           f"{len(cenas[0]['notes'])} pinos")
 
-    for c in ato0["scenes"] + ato1["scenes"] + ato2["scenes"] + ato3["scenes"]:
+    # ---- Atos 4 a 6
+    import atos456
+    demais = [c for d in atos456.montar(textos, nomes_cenas) for c in d["scenes"]]
+
+    for c in ato0["scenes"] + ato1["scenes"] + ato2["scenes"] + ato3["scenes"] + demais:
         print(f"{c['name']}: {len(c['walls'])} paredes, {len(c['lights'])} luzes, {len(c['tokens'])} tokens, {len(c['notes'])} notas")
     print(f"journals: ato0 {len(ato0['journal'])}, ato1 {len(ato1['journal'])}")
 
 
 if __name__ == "__main__":
+    sys.modules["montar"] = sys.modules[__name__]  # atos456 importa este módulo
     main()

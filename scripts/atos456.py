@@ -1,0 +1,253 @@
+"""Aventuras dos Atos 4 (um covil por aventura), 5 e 6. Chamado por scripts/montar.py.
+
+Entradas: dados/atos456.yaml, dados/texto/J4.md a J6.md e as tabelas de área do documento 01.
+"""
+import json
+import re
+
+import yaml
+
+import montar as m
+from documentos import ASSETS, MOD, Cena, aventura, macro
+from ids import doc_id
+
+CATEGORIAS = ["PdMs", "Gigantes", "Dragões", "Humanoides", "Bestas e monstros", "Mortos-vivos",
+              "Elementais e construtos"]
+JOURNALS_ATO5 = [f"J5.{i}" for i in range(1, 13)]
+JOURNALS_ATO6 = [f"J6.{i}" for i in range(1, 8)]
+LADO_VISTA = 1600
+
+
+# ---------------------------------------------------------------- páginas de área
+
+def linhas_de_tabela(bloco: str) -> list[list[str]]:
+    """Linhas da primeira tabela do bloco, sem o cabeçalho e a régua."""
+    linhas = []
+    for linha in bloco.splitlines():
+        if linha.startswith("|"):
+            linhas.append([c.strip() for c in linha.strip().strip("|").split("|")])
+        elif linhas:
+            break
+    return linhas[2:]
+
+
+def areas_do_doc(codigo: str, cfg: dict) -> list[tuple[str, list[int], str, str]]:
+    """(slug, números cobertos, título, corpo) de cada página de área do journal."""
+    if codigo in cfg["areas_livro"]:
+        dados = cfg["areas_livro"][codigo]
+        return [(f"a{n}", [n], f"{n}. {nome}", f"**Local:** {nome}. Livro p. {dados['pagina']}.")
+                for n, nome in enumerate(dados["nomes"], 1)]
+    texto = m.DOC01.read_text(encoding="utf-8")
+    if codigo.startswith("J4."):
+        bloco = texto[texto.index(f"#### {codigo} "):]
+    elif codigo == "J5.2":
+        bloco = texto[texto.index("**Turbilhão: áreas**"):]
+    else:
+        bloco = texto[texto.index("### Ato 6: A Nova Ordning"):]
+        bloco = bloco[bloco.index("| Área | Local |") - 1:]
+    bloco = bloco[bloco.index("\n|") + 1:]
+    saida = []
+    for celulas in linhas_de_tabela(bloco):
+        rotulo = celulas[0]
+        numeros = [int(n) for n in re.findall(r"\d+", rotulo)]
+        if numeros:
+            faixa = list(range(numeros[0], numeros[-1] + 1))
+            slug = f"a{numeros[0]}"
+        else:
+            faixa, slug = [], rotulo.lower()
+        if codigo == "J5.2":
+            titulo, corpo = f"Áreas {rotulo}", f"**Locais:** {celulas[1]}."
+        elif codigo == "J4.6":
+            titulo = f"{rotulo}. {celulas[1]}"
+            corpo = f"**No suplemento:** {celulas[2] or 'sem ameaça'}\n\n**Para 4 personagens:** {celulas[3] or 'igual'}"
+        else:
+            titulo = f"{rotulo}. {celulas[1]}" if numeros else rotulo
+            corpo = f"**Local:** {celulas[1]}.\n\n**Ameaça ou interesse:** {celulas[2]}."
+        saida.append((slug, faixa, m.sem_travessao(titulo), corpo))
+    if not saida:
+        raise ValueError(f"{codigo}: tabela de áreas não encontrada no documento 01")
+    return saida
+
+
+def completar_areas(textos: dict, cfg: dict) -> dict[str, dict[str, str]]:
+    """Insere as páginas de área nos journals. Devolve rótulo de pino -> slug, por journal."""
+    mapa_pinos = {}
+    for codigo, fichas in cfg["areas"].items():
+        novas, indice = [], {}
+        for slug, faixa, titulo, corpo in areas_do_doc(codigo, cfg):
+            chave = faixa[0] if faixa else slug
+            nomes = fichas.get(chave, [])
+            if nomes:
+                corpo += "\n\n**Fichas:** " + ", ".join(f"[[ator:{s}]]" for s in nomes) + "."
+            novas.append((slug, titulo, corpo))
+            indice.update({str(n): slug for n in faixa})
+            indice[slug] = slug
+        paginas = textos[codigo]["paginas"]
+        corte = next((i + 1 for i, p in enumerate(paginas) if p[0] == "defesas"), len(paginas))
+        textos[codigo]["paginas"] = paginas[:corte] + novas + paginas[corte:]
+        mapa_pinos[codigo] = indice
+    return mapa_pinos
+
+
+# ---------------------------------------------------------------- cenas
+
+def conversor(mapa: dict):
+    """Da vista (lado maior 1600 px) para quadrados da cena cortada."""
+    medida = mapa["medida"]
+    q = medida["quadrado_foundry_origem"]
+    dx, dy = next(iter(medida["deslocamentos"].values()))
+    cena = mapa["cena"]
+    largura_original = cena["quadrados"][0] * q + dx % q
+    return lambda x, y, original: ((x * original / LADO_VISTA - dx % q) / q, (y * original / LADO_VISTA - dy % q) / q)
+
+
+def cena(codigo: str, cfg: dict, mapas: dict, originais: dict, journal_cod: str, indice: dict, textos: dict,
+         pasta_id: str) -> dict:
+    info = mapas[codigo]["cena"]
+    pes = mapas[codigo]["pes_impresso"] / mapas[codigo]["subdivisao"]
+    primeiro = f"{ASSETS}/{info['niveis'][0]['arquivo']}"
+    c = Cena(codigo, cfg["nome"], info["largura"], info["altura"], info["quadrado"], round(pes), 0, True,
+             m.miniatura(codigo, primeiro))
+    c.doc["folder"] = pasta_id
+    nivel = info["niveis"][0]
+    c.nivel(nivel["slug"], nivel["nome"], primeiro, *nivel["elevacao"])
+    converter = conversor(mapas[codigo])
+    original = originais[codigo]
+    maximo_x, maximo_y = info["quadrados"]
+
+    def ponto(x, y, folga=0.0):
+        px, py = converter(x, y, original)
+        return (min(max(px, 0), maximo_x - folga), min(max(py, 0), maximo_y - folga))
+
+    for rotulo, (x, y) in cfg.get("pinos", {}).items():
+        chave = re.match(r"\d+", rotulo)
+        slug = indice[chave.group(0) if chave else rotulo]
+        texto = "Krigvind" if rotulo == "krigvind" else f"Área {rotulo}"
+        c.nota(texto, ponto(x, y), nivel["slug"], doc_id("journal", journal_cod),
+               doc_id("page", f"{journal_cod}|{slug}"))
+
+    def largura(slug_ator):
+        """Lado do token em quadrados da cena: o prototipo conta quadrados de 5 pés."""
+        quadrados = m.ATORES[slug_ator]["prototypeToken"].get("width", 1) * 5 / round(pes)
+        return max(0.5, round(quadrados * 2) / 2)
+
+    def token(slug_ator, centro, versao=None, desvio=0.0):
+        ator = m.ATORES[slug_ator]
+        proto = ator["prototypeToken"]
+        lado = largura(slug_ator)
+        em = (centro[0] - lado / 2 + desvio, centro[1] - lado / 2)
+        em = tuple(min(max(round(v * 2) / 2, 0), maximo - lado) for v, maximo in zip(em, (maximo_x, maximo_y)))
+        c.token(proto.get("name") or ator["name"], proto["texture"]["src"], em, nivel["slug"], ator["_id"],
+                proto.get("disposition", -1), True, lado)
+        c.doc["tokens"][-1]["actorLink"] = proto.get("actorLink", False)
+        if versao:
+            c.doc["tokens"][-1]["flags"] = {MOD: {"versao": versao}}
+
+    for slug_ator, x, y in cfg.get("tokens", []):
+        token(slug_ator, ponto(x, y))
+    lorde = cfg.get("lorde")
+    if lorde:
+        centro = ponto(*lorde["em"])
+        for versao in ("n8", "n10", "n12"):
+            # o lorde no centro; os tenentes alternam à direita e à esquerda
+            direita = esquerda = largura(lorde[versao][0])
+            for i, slug_ator in enumerate(lorde[versao]):
+                desvio = 0.0
+                if i % 2 == 1:
+                    desvio, direita = direita, direita + largura(slug_ator)
+                elif i:
+                    desvio, esquerda = -esquerda, esquerda + largura(slug_ator)
+                token(slug_ator, centro, versao, desvio)
+    return c.doc
+
+
+# ---------------------------------------------------------------- aventuras
+
+def pastas_de_atores(slugs: list[str]) -> list[dict]:
+    """Pastas SKT / Ato N / categoria de todos os atores, inclusive os de atos anteriores."""
+    conhecidas = {doc_id("folder", f"ator|ato{n}|{c}"): (n, c) for n in range(1, 7) for c in CATEGORIAS}
+    usadas = {m.ATORES[s]["folder"] for s in slugs}
+    docs = {}
+    for ident in sorted(usadas, key=lambda i: conhecidas[i]):
+        n, categoria = conhecidas[ident]
+        raiz = m.pasta("Actor", "SKT", "Actor|SKT")
+        ato = m.pasta("Actor", f"Ato {n}", f"Actor|Ato {n}", raiz["_id"])
+        folha = m.pasta("Actor", categoria, f"ator|ato{n}|{categoria}", ato["_id"])
+        for doc in (raiz, ato, folha):
+            docs[doc["_id"]] = doc
+    return list(docs.values())
+
+
+def atores_citados(textos: dict, journals: list[str], cenas: list[dict]) -> list[str]:
+    citados = set()
+    for codigo in journals:
+        for _slug, _titulo, texto in textos[codigo]["paginas"]:
+            citados.update(re.findall(r"\[\[ator:([^\]|]+)", texto))
+    por_id = {a["_id"]: s for s, a in m.ATORES.items()}
+    for c in cenas:
+        citados.update(por_id[t["actorId"]] for t in c["tokens"])
+    return sorted(citados)
+
+
+def tabela_sarcofagos(pasta_id: str) -> dict:
+    tipos = ["ácido", "frio", "fogo", "força", "relâmpago", "necrótico", "radiante", "trovão"]
+    faixas = [[i, i, f"Explosão de {t}. Raio: 1d6 x 3 m. Destreza CD 15, 4d10, metade em sucesso.", None]
+              for i, t in enumerate(tipos, 1)]
+    return m.tabela_faixas("T-07", "T-07 · Armadilha dos sarcófagos", 8, faixas, pasta_id)
+
+
+def montar(textos: dict, nomes_cenas: dict) -> list[dict]:
+    cfg = yaml.safe_load((m.RAIZ / "dados" / "atos456.yaml").read_text(encoding="utf-8"))
+    mapas = yaml.safe_load((m.RAIZ / "dados" / "mapas.yaml").read_text(encoding="utf-8"))
+    originais = {x["codigo"]: max(x["pixels_previstos"]) for x in m.ler_tabela_mapas()}
+    indices = completar_areas(textos, cfg)
+    nomes_cenas.update({c: v["nome"] for c, v in cfg["cenas"].items()})
+    lig = m.Ligacoes(textos, nomes_cenas)
+
+    ajuste = macro("M-04", "M-04 Versão do lorde",
+                   (m.RAIZ / "scripts" / "macros" / "M-04.js").read_text(encoding="utf-8"), None)
+
+    planos = [(chave, d["ato"], d["nome"], d["ordem"], [d["journal"]], d.get("handouts", []), d.get("tabelas", []),
+               "<p>Covil de um lorde gigante. Tokens escondidos; use a macro M-04 para escolher a versão.</p>",
+               "<p>Níveis 8 a 12</p>", "skt-ato4", chave) for chave, d in cfg["aventuras"].items()]
+    planos.append(("ato5", 5, "SKT 5: O Rei Desaparecido", 500, JOURNALS_ATO5, ["H-03"], [],
+                   "<p>Níveis 9 a 10. Turbilhão, a Grande Dama e o Morkoth.</p>", "<p>Níveis 9 a 10</p>",
+                   "skt-ato5", "skt-ato5"))
+    planos.append(("ato6", 6, "SKT 6: A Nova Ordning", 600, JOURNALS_ATO6, [], [],
+                   "<p>Níveis 10 a 12. A caçada a Iymrith, a guerra e os epílogos.</p>", "<p>Níveis 10 a 12</p>",
+                   "skt-ato6", "skt-ato6"))
+
+    prontas = []
+    for chave, ato, nome, ordem, journals, handouts, tabelas, descricao, legenda, pacote, arquivo in planos:
+        tipos = {"JournalEntry": [], "Scene": []}
+        if tabelas:
+            tipos["RollTable"] = []
+        if ato == 4:
+            tipos["Macro"] = []
+        pastas, ids = m.pastas(f"Ato {ato}", tipos)
+        cenas = []
+        for codigo, c in cfg["cenas"].items():
+            if c["aventura"] != chave:
+                continue
+            journal_cod = c.get("journal") or ("J5.2" if ato == 5 else journals[0])
+            cenas.append(cena(codigo, c, mapas, originais, journal_cod, indices[journal_cod], textos, ids["Scene"]))
+        docs_journal = [m.montar_journal(c, textos[c], lig, ids["JournalEntry"]) for c in journals + handouts]
+        atores = atores_citados(textos, journals, cenas)
+        colecoes = dict(folders=pastas + pastas_de_atores(atores),
+                        actors=[f"../_comum/atores/{s}.json" for s in atores],
+                        journal=docs_journal, scenes=cenas)
+        if tabelas:
+            colecoes["tables"] = [tabela_sarcofagos(ids["RollTable"])]
+        if ato == 4:
+            colecoes["macros"] = [ajuste | {"folder": ids["Macro"]}]
+        doc = aventura(chave if ato == 4 else f"ato{ato}", nome, descricao, ordem, **colecoes)
+        capa = f"art/capas/capa-ato{ato}.webp"
+        if (m.MODULO / "assets" / capa).is_file():
+            doc["img"] = f"{ASSETS}/{capa}"
+        doc["caption"] = legenda
+        destino = m.FONTE / pacote / f"{arquivo}.json"
+        destino.parent.mkdir(parents=True, exist_ok=True)
+        destino.write_text(json.dumps(doc, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
+        print(f"{nome}: {len(cenas)} cenas, {len(docs_journal)} journals, {len(atores)} atores")
+        prontas.append(doc)
+    return prontas

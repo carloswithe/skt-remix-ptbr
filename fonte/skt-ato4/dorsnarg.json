@@ -1,0 +1,844 @@
+{
+ "_key": "!adventures!6ChRHk2d6ruNfcrK",
+ "_id": "6ChRHk2d6ruNfcrK",
+ "name": "SKT 4.6: Pirâmide de Dorsnarg",
+ "img": "icons/svg/book.svg",
+ "caption": "<p>Níveis 8 a 12</p>",
+ "description": "<p>Covil de um lorde gigante. Tokens escondidos; use a macro M-04 para escolher a versão.</p>",
+ "folder": null,
+ "sort": 450,
+ "flags": {},
+ "_stats": {
+  "coreVersion": "14.371",
+  "systemId": "dnd5e",
+  "systemVersion": "6.1.2"
+ },
+ "folders": [
+  {
+   "_id": "HBtIhI23UDacvgSa",
+   "name": "SKT",
+   "type": "JournalEntry",
+   "folder": null,
+   "sorting": "a",
+   "sort": 0,
+   "color": null
+  },
+  {
+   "_id": "Uw0myf6ADHomITMQ",
+   "name": "Ato 4",
+   "type": "JournalEntry",
+   "folder": "HBtIhI23UDacvgSa",
+   "sorting": "a",
+   "sort": 0,
+   "color": null
+  },
+  {
+   "_id": "xKlMOiunlsyOH2yn",
+   "name": "SKT",
+   "type": "Scene",
+   "folder": null,
+   "sorting": "a",
+   "sort": 0,
+   "color": null
+  },
+  {
+   "_id": "OnLRopj2ttMS2HpD",
+   "name": "Ato 4",
+   "type": "Scene",
+   "folder": "xKlMOiunlsyOH2yn",
+   "sorting": "a",
+   "sort": 0,
+   "color": null
+  },
+  {
+   "_id": "15Ki4EcrNKGRW2TY",
+   "name": "SKT",
+   "type": "RollTable",
+   "folder": null,
+   "sorting": "a",
+   "sort": 0,
+   "color": null
+  },
+  {
+   "_id": "5i9onjVFqTyXdfFa",
+   "name": "Ato 4",
+   "type": "RollTable",
+   "folder": "15Ki4EcrNKGRW2TY",
+   "sorting": "a",
+   "sort": 0,
+   "color": null
+  },
+  {
+   "_id": "LMHsMxzsXWRA2xws",
+   "name": "SKT",
+   "type": "Macro",
+   "folder": null,
+   "sorting": "a",
+   "sort": 0,
+   "color": null
+  },
+  {
+   "_id": "A82cLeVf8jlNJ6hH",
+   "name": "Ato 4",
+   "type": "Macro",
+   "folder": "LMHsMxzsXWRA2xws",
+   "sorting": "a",
+   "sort": 0,
+   "color": null
+  },
+  {
+   "_id": "aiQBSy8KtEIHzdt1",
+   "name": "SKT",
+   "type": "Actor",
+   "folder": null,
+   "sorting": "a",
+   "sort": 0,
+   "color": null
+  },
+  {
+   "_id": "qdLWmGC9f97dtHH6",
+   "name": "Ato 3",
+   "type": "Actor",
+   "folder": "aiQBSy8KtEIHzdt1",
+   "sorting": "a",
+   "sort": 0,
+   "color": null
+  },
+  {
+   "_id": "JNg53vBuzuVxNdnk",
+   "name": "Elementais e construtos",
+   "type": "Actor",
+   "folder": "qdLWmGC9f97dtHH6",
+   "sorting": "a",
+   "sort": 0,
+   "color": null
+  },
+  {
+   "_id": "YXKtEH9Fr1CQw7Yc",
+   "name": "Ato 4",
+   "type": "Actor",
+   "folder": "aiQBSy8KtEIHzdt1",
+   "sorting": "a",
+   "sort": 0,
+   "color": null
+  },
+  {
+   "_id": "HLNRwwSuDzngiM8V",
+   "name": "Bestas e monstros",
+   "type": "Actor",
+   "folder": "YXKtEH9Fr1CQw7Yc",
+   "sorting": "a",
+   "sort": 0,
+   "color": null
+  },
+  {
+   "_id": "PnwQ0ND9QXALAJa1",
+   "name": "Dragões",
+   "type": "Actor",
+   "folder": "YXKtEH9Fr1CQw7Yc",
+   "sorting": "a",
+   "sort": 0,
+   "color": null
+  },
+  {
+   "_id": "aQaYbqz9hEOihZds",
+   "name": "Gigantes",
+   "type": "Actor",
+   "folder": "YXKtEH9Fr1CQw7Yc",
+   "sorting": "a",
+   "sort": 0,
+   "color": null
+  },
+  {
+   "_id": "fIMiJI7OUs3vsqWd",
+   "name": "Mortos-vivos",
+   "type": "Actor",
+   "folder": "YXKtEH9Fr1CQw7Yc",
+   "sorting": "a",
+   "sort": 0,
+   "color": null
+  },
+  {
+   "_id": "FgCCosWc4jA8W1qF",
+   "name": "PdMs",
+   "type": "Actor",
+   "folder": "YXKtEH9Fr1CQw7Yc",
+   "sorting": "a",
+   "sort": 0,
+   "color": null
+  }
+ ],
+ "actors": [
+  "../_comum/atores/ayla-n10.json",
+  "../_comum/atores/ayla-n12.json",
+  "../_comum/atores/ayla-n8.json",
+  "../_comum/atores/calamed.json",
+  "../_comum/atores/corpse-mound.json",
+  "../_comum/atores/desert-giant.json",
+  "../_comum/atores/desert-mummy.json",
+  "../_comum/atores/dust-thirster.json",
+  "../_comum/atores/erlin.json",
+  "../_comum/atores/farragut.json",
+  "../_comum/atores/fire-elemental.json",
+  "../_comum/atores/giant-scorpion.json",
+  "../_comum/atores/oozasis.json",
+  "../_comum/atores/ulmay.json"
+ ],
+ "items": [],
+ "journal": [
+  {
+   "_id": "JWayTHEe4dyeOIiU",
+   "name": "J4.6 Pirâmide de Dorsnarg: Emira Ayla Zeif",
+   "pages": [
+    {
+     "_id": "OA0AK7eWYPLZxy69",
+     "name": "Visão geral",
+     "type": "text",
+     "title": {
+      "show": true,
+      "level": 2
+     },
+     "text": {
+      "format": 1,
+      "content": "<p>Pirâmide recém-desenterrada ao sul de Ascore, num fosso contido por tábuas. Portas de pedra de 6 m e runas stig iluminando tudo. Suplemento, capítulo 8.5.</p>\n<p><strong>Aviso:</strong> são 11 gigantes com nome, mais patrulhas. Em alerta total o grupo não sobrevive. A saída é <strong>infiltração</strong> e a oferta de @UUID[Actor.5VyM5uvV411kgP8F]{Calamed}.</p>\n<p>Os mapas desta pirâmide ainda serão desenhados pelo módulo.</p>"
+     },
+     "sort": 100000,
+     "ownership": {
+      "default": -1
+     }
+    },
+    {
+     "_id": "tUVwgWCaYCklU2k0",
+     "name": "Chegada",
+     "type": "text",
+     "title": {
+      "show": true,
+      "level": 2
+     },
+     "text": {
+      "format": 1,
+      "content": "<p>Descida pelo fosso até a entrada principal, onde uma gigante enterrada na areia faz a ronda a cada 15 minutos. Há também uma entrada falsa (área 16).</p>"
+     },
+     "sort": 200000,
+     "ownership": {
+      "default": -1
+     }
+    },
+    {
+     "_id": "GxVKuh60vfbH9gGj",
+     "name": "Defesas e alerta",
+     "type": "text",
+     "title": {
+      "show": true,
+      "level": 2
+     },
+     "text": {
+      "format": 1,
+      "content": "<p>Combate ou intrusos vistos põem o nível inferior inteiro em alerta. Se Ayla morrer, Calamed assume e leva a tribo de volta ao deserto. Se os dois morrerem, os gigantes fogem e os outros guardiões ficam.</p>"
+     },
+     "sort": 300000,
+     "ownership": {
+      "default": -1
+     }
+    },
+    {
+     "_id": "C0ptc1KIvVP1Vq19",
+     "name": "1. Entrada principal",
+     "type": "text",
+     "title": {
+      "show": true,
+      "level": 2
+     },
+     "text": {
+      "format": 1,
+      "content": "<p><strong>No suplemento:</strong> Zali enterrada, em ronda a cada 15 min; Dalla a rende</p>\n<p><strong>Para 4 personagens:</strong> Zali sozinha; Dalla chega em 1d4 rodadas se houver barulho</p>\n<p><strong>Fichas:</strong> @UUID[Actor.egc22muMQRGqSuSJ]{Gigante do Deserto}.</p>"
+     },
+     "sort": 400000,
+     "ownership": {
+      "default": -1
+     }
+    },
+    {
+     "_id": "t5YELJLQCI8PJtUW",
+     "name": "2. Preparo dos crânios",
+     "type": "text",
+     "title": {
+      "show": true,
+      "level": 2
+     },
+     "text": {
+      "format": 1,
+      "content": "<p><strong>No suplemento:</strong> Barabay e Harume; cabeças; xadrez gigante</p>\n<p><strong>Para 4 personagens:</strong> Só Barabay; Harume saiu para caçar</p>\n<p><strong>Fichas:</strong> @UUID[Actor.egc22muMQRGqSuSJ]{Gigante do Deserto}.</p>"
+     },
+     "sort": 500000,
+     "ownership": {
+      "default": -1
+     }
+    },
+    {
+     "_id": "6to6tspLxMMtv0fY",
+     "name": "3. Depósito",
+     "type": "text",
+     "title": {
+      "show": true,
+      "level": 2
+     },
+     "text": {
+      "format": 1,
+      "content": "<p><strong>No suplemento:</strong> 4 escorpiões gigantes</p>\n<p><strong>Para 4 personagens:</strong> 2 escorpiões</p>\n<p><strong>Fichas:</strong> @UUID[Actor.AQGjICQ85FeBCf48]{Giant Scorpion}.</p>"
+     },
+     "sort": 600000,
+     "ownership": {
+      "default": -1
+     }
+    },
+    {
+     "_id": "P4DUcVjmzOx4sg53",
+     "name": "4. Sala das estátuas",
+     "type": "text",
+     "title": {
+      "show": true,
+      "level": 2
+     },
+     "text": {
+      "format": 1,
+      "content": "<p><strong>No suplemento:</strong> Armadilha de areia</p>\n<p><strong>Para 4 personagens:</strong> Igual</p>"
+     },
+     "sort": 700000,
+     "ownership": {
+      "default": -1
+     }
+    },
+    {
+     "_id": "ZjYN1nkQVzJDmOBg",
+     "name": "5. Sala da fonte",
+     "type": "text",
+     "title": {
+      "show": true,
+      "level": 2
+     },
+     "text": {
+      "format": 1,
+      "content": "<p><strong>No suplemento:</strong> Fonte que definha (armadilha mágica)</p>\n<p><strong>Para 4 personagens:</strong> Igual</p>"
+     },
+     "sort": 800000,
+     "ownership": {
+      "default": -1
+     }
+    },
+    {
+     "_id": "DY6DLcVoCq9Hf3i9",
+     "name": "6. Templo de Grumbar",
+     "type": "text",
+     "title": {
+      "show": true,
+      "level": 2
+     },
+     "text": {
+      "format": 1,
+      "content": "<p><strong>No suplemento:</strong> Multama em prece</p>\n<p><strong>Para 4 personagens:</strong> Igual (abordável)</p>"
+     },
+     "sort": 900000,
+     "ownership": {
+      "default": -1
+     }
+    },
+    {
+     "_id": "oIeWAZ37mqLUHtxm",
+     "name": "7. Salão de banquete",
+     "type": "text",
+     "title": {
+      "show": true,
+      "level": 2
+     },
+     "text": {
+      "format": 1,
+      "content": "<p><strong>No suplemento:</strong> Ulmay, erudito descontente</p>\n<p><strong>Para 4 personagens:</strong> Aliado em potencial</p>\n<p><strong>Fichas:</strong> @UUID[Actor.nDEdaE6hrrAG58dr]{Ulmay}.</p>"
+     },
+     "sort": 1000000,
+     "ownership": {
+      "default": -1
+     }
+    },
+    {
+     "_id": "YYWdD7myK9lHvxA8",
+     "name": "8. Poço dos mortos",
+     "type": "text",
+     "title": {
+      "show": true,
+      "level": 2
+     },
+     "text": {
+      "format": 1,
+      "content": "<p><strong>No suplemento:</strong> Corpse mound</p>\n<p><strong>Para 4 personagens:</strong> Versão própria CR 9</p>\n<p><strong>Fichas:</strong> @UUID[Actor.0HAB8DQ5KsWbMdYV]{Monte de Cadáveres}.</p>"
+     },
+     "sort": 1100000,
+     "ownership": {
+      "default": -1
+     }
+    },
+    {
+     "_id": "FV2lDGZ2OkyUgUro",
+     "name": "9. Aposento da Emira",
+     "type": "text",
+     "title": {
+      "show": true,
+      "level": 2
+     },
+     "text": {
+      "format": 1,
+      "content": "<p><strong>No suplemento:</strong> Calamed (200 PV); senha \"sagrund\"</p>\n<p><strong>Para 4 personagens:</strong> Negociação</p>\n<p><strong>Fichas:</strong> @UUID[Actor.5VyM5uvV411kgP8F]{Calamed}.</p>"
+     },
+     "sort": 1200000,
+     "ownership": {
+      "default": -1
+     }
+    },
+    {
+     "_id": "aih1aCvi1LSn0Ki3",
+     "name": "10. Cripta dos sedentos",
+     "type": "text",
+     "title": {
+      "show": true,
+      "level": 2
+     },
+     "text": {
+      "format": 1,
+      "content": "<p><strong>No suplemento:</strong> 6 dust thirsters</p>\n<p><strong>Para 4 personagens:</strong> 3</p>\n<p><strong>Fichas:</strong> @UUID[Actor.6xYJu2Fy1zoFF8Or]{Sedento de Pó}.</p>"
+     },
+     "sort": 1300000,
+     "ownership": {
+      "default": -1
+     }
+    },
+    {
+     "_id": "FpUDgfAP3LrJrFMW",
+     "name": "11. Sala das poças",
+     "type": "text",
+     "title": {
+      "show": true,
+      "level": 2
+     },
+     "text": {
+      "format": 1,
+      "content": "<p><strong>No suplemento:</strong> Oozasis (falso oásis)</p>\n<p><strong>Para 4 personagens:</strong> Igual, com dica visual</p>\n<p><strong>Fichas:</strong> @UUID[Actor.8Dqw9K8AfKtwM65r]{Oozasis}.</p>"
+     },
+     "sort": 1400000,
+     "ownership": {
+      "default": -1
+     }
+    },
+    {
+     "_id": "RK0XVtQKXtaWgOH5",
+     "name": "12. Sala de areia",
+     "type": "text",
+     "title": {
+      "show": true,
+      "level": 2
+     },
+     "text": {
+      "format": 1,
+      "content": "<p><strong>No suplemento:</strong> Hadra dormindo; equação final sob a areia</p>\n<p><strong>Para 4 personagens:</strong> Igual</p>\n<p><strong>Fichas:</strong> @UUID[Actor.egc22muMQRGqSuSJ]{Gigante do Deserto}.</p>"
+     },
+     "sort": 1500000,
+     "ownership": {
+      "default": -1
+     }
+    },
+    {
+     "_id": "Q6M1QT1ThdFK7w0O",
+     "name": "13. Prisão de Farragut",
+     "type": "text",
+     "title": {
+      "show": true,
+      "level": 2
+     },
+     "text": {
+      "format": 1,
+      "content": "<p><strong>No suplemento:</strong> Dragão de cobre adulto com 20 PV</p>\n<p><strong>Para 4 personagens:</strong> Aliado</p>\n<p><strong>Fichas:</strong> @UUID[Actor.SWrrwK4VKsTPmeFq]{Farragut}.</p>"
+     },
+     "sort": 1600000,
+     "ownership": {
+      "default": -1
+     }
+    },
+    {
+     "_id": "22UDDWr90BAxKORq",
+     "name": "14 (A-C). Tumbas",
+     "type": "text",
+     "title": {
+      "show": true,
+      "level": 2
+     },
+     "text": {
+      "format": 1,
+      "content": "<p><strong>No suplemento:</strong> Mira Burma (A), Vikal (B), Dalla (C); sarcófagos armadilhados; enigma</p>\n<p><strong>Para 4 personagens:</strong> Um gigante em patrulha entre as três</p>\n<p><strong>Fichas:</strong> @UUID[Actor.egc22muMQRGqSuSJ]{Gigante do Deserto}.</p>"
+     },
+     "sort": 1700000,
+     "ownership": {
+      "default": -1
+     }
+    },
+    {
+     "_id": "3u88MLgceaMRG6aA",
+     "name": "15. Escada secreta",
+     "type": "text",
+     "title": {
+      "show": true,
+      "level": 2
+     },
+     "text": {
+      "format": 1,
+      "content": "<p><strong>No suplemento:</strong> Leva à área 18</p>\n<p><strong>Para 4 personagens:</strong> igual</p>"
+     },
+     "sort": 1800000,
+     "ownership": {
+      "default": -1
+     }
+    },
+    {
+     "_id": "sFgxXQeLRHKLq0bw",
+     "name": "16. Entrada falsa",
+     "type": "text",
+     "title": {
+      "show": true,
+      "level": 2
+     },
+     "text": {
+      "format": 1,
+      "content": "<p><strong>No suplemento:</strong> Múmia de gigante do deserto (CR 11)</p>\n<p><strong>Para 4 personagens:</strong> Opcional; prêmio alto, risco alto</p>\n<p><strong>Fichas:</strong> @UUID[Actor.ZdTYLlJIvM5M7dDL]{Múmia de Gigante do Deserto}.</p>"
+     },
+     "sort": 1900000,
+     "ownership": {
+      "default": -1
+     }
+    },
+    {
+     "_id": "cSUw68ANitz1sIQL",
+     "name": "17. Falso tesouro",
+     "type": "text",
+     "title": {
+      "show": true,
+      "level": 2
+     },
+     "text": {
+      "format": 1,
+      "content": "<p><strong>No suplemento:</strong> Armadilha de lava</p>\n<p><strong>Para 4 personagens:</strong> Igual</p>"
+     },
+     "sort": 2000000,
+     "ownership": {
+      "default": -1
+     }
+    },
+    {
+     "_id": "BazWDEgUGRwRzzop",
+     "name": "18. Câmara do ritual",
+     "type": "text",
+     "title": {
+      "show": true,
+      "level": 2
+     },
+     "text": {
+      "format": 1,
+      "content": "<p><strong>No suplemento:</strong> Ayla (217 PV, flame tongue) e elemental do fogo; 50 crânios</p>\n<p><strong>Para 4 personagens:</strong> Elemental só no 2º round</p>\n<p><strong>Fichas:</strong> @UUID[Actor.74RBe4UC0m1NvF4q]{Emira Ayla Zeif (n8)}, @UUID[Actor.TntycoIECQ6RfxQ7]{Fire Elemental}.</p>"
+     },
+     "sort": 2100000,
+     "ownership": {
+      "default": -1
+     }
+    },
+    {
+     "_id": "MCZMZhVVsfBqFuCp",
+     "name": "19. Cela de Erlin",
+     "type": "text",
+     "title": {
+      "show": true,
+      "level": 2
+     },
+     "text": {
+      "format": 1,
+      "content": "<p><strong>No suplemento:</strong> Erlin the Great (Jotun)</p>\n<p><strong>Para 4 personagens:</strong> Encontro de conversa, não de combate</p>\n<p><strong>Fichas:</strong> @UUID[Actor.OatxxOnVqjsY5HJo]{Erlin the Great (Jotun)}.</p>"
+     },
+     "sort": 2200000,
+     "ownership": {
+      "default": -1
+     }
+    },
+    {
+     "_id": "GxS8fQQkriu9WnOz",
+     "name": "O lorde",
+     "type": "text",
+     "title": {
+      "show": true,
+      "level": 2
+     },
+     "text": {
+      "format": 1,
+      "content": "<p>Ayla, 217 PV, falchion flame tongue e um @UUID[Actor.TntycoIECQ6RfxQ7]{Fire Elemental} escondido no braseiro oeste. Luta até a morte. Se estiver viva e entoando no fim do 5º round, @UUID[Actor.OatxxOnVqjsY5HJo]{Erlin the Great (Jotun)} sai da cela.</p>\n<p>Fichas: @UUID[Actor.74RBe4UC0m1NvF4q]{Emira Ayla Zeif (n8)}, @UUID[Actor.oMNKf8rO0mrydhWv]{Emira Ayla Zeif (n10)}, @UUID[Actor.a7TInui6lZFaisdA]{Emira Ayla Zeif (n12)}.</p>"
+     },
+     "sort": 2300000,
+     "ownership": {
+      "default": -1
+     }
+    },
+    {
+     "_id": "BeIfHE74UMVgdgPi",
+     "name": "Aliados internos",
+     "type": "text",
+     "title": {
+      "show": true,
+      "level": 2
+     },
+     "text": {
+      "format": 1,
+      "content": "<ul>\n<li>@UUID[Actor.5VyM5uvV411kgP8F]{Calamed}: leva o grupo até Ayla se prometerem matá-la. A senha dele é <em>sagrund</em>.</li>\n<li>@UUID[Actor.nDEdaE6hrrAG58dr]{Ulmay}, erudito no salão de banquete.</li>\n<li>@UUID[Actor.SWrrwK4VKsTPmeFq]{Farragut}, dragão de cobre acorrentado (6 correntes de 50 PV, CA 19; ferramentas de ladrão CD 15; a chave está com Ayla).</li>\n</ul>"
+     },
+     "sort": 2400000,
+     "ownership": {
+      "default": -1
+     }
+    },
+    {
+     "_id": "DjH8DCO7562ROXAm",
+     "name": "Enigma",
+     "type": "text",
+     "title": {
+      "show": true,
+      "level": 2
+     },
+     "text": {
+      "format": 1,
+      "content": "<p>Cada tumba tem uma equação de runas na parede leste: 14A resulta 9, 14B resulta 63 e 14C resulta 63 menos 54, isto é, 9. Sob a areia da área 12, o piso diz que a runa <em>kong</em> (9) somada à runa <em>uven</em> (9) aponta a escada: sarcófago <strong>18</strong>.</p>\n<p><strong>Sarcófagos armadilhados:</strong> quem não é gigante e toca um deles provoca uma explosão. Role @UUID[RollTable.xqnRFOHv769S1nXj]{T-07} para o tipo e 1d6 x 3 m para o raio; Destreza CD 15, 4d10, metade em sucesso.</p>"
+     },
+     "sort": 2500000,
+     "ownership": {
+      "default": -1
+     }
+    },
+    {
+     "_id": "G0Shwf5DttrF40yW",
+     "name": "Tesouro e concha",
+     "type": "text",
+     "title": {
+      "show": true,
+      "level": 2
+     },
+     "text": {
+      "format": 1,
+      "content": "<p>A falchion flame tongue (que encolhe para quem se sintoniza), a concha de teletransporte no cinto de Ayla e o diamante do turbante (7.500 po).</p>"
+     },
+     "sort": 2600000,
+     "ownership": {
+      "default": -1
+     }
+    },
+    {
+     "_id": "Gins934aF1NW89IX",
+     "name": "Ajuste 8, 10 e 12",
+     "type": "text",
+     "title": {
+      "show": true,
+      "level": 2
+     },
+     "text": {
+      "format": 1,
+      "content": "<ul>\n<li><strong>Nível 8:</strong> infiltração obrigatória.</li>\n<li><strong>Nível 10:</strong> como no suplemento, com as reduções das páginas de área; elemental só no 2º round.</li>\n<li><strong>Nível 12:</strong> suplemento completo.</li>\n</ul>"
+     },
+     "sort": 2700000,
+     "ownership": {
+      "default": -1
+     }
+    },
+    {
+     "_id": "rk5pLF3tDP9bn7WD",
+     "name": "Depois da queda",
+     "type": "text",
+     "title": {
+      "show": true,
+      "level": 2
+     },
+     "text": {
+      "format": 1,
+      "content": "<p>Ritual interrompido, Erlin preso ou livre. A concha de Ayla leva ao Turbilhão.</p>"
+     },
+     "sort": 2800000,
+     "ownership": {
+      "default": -1
+     }
+    }
+   ],
+   "folder": "Uw0myf6ADHomITMQ",
+   "ownership": {
+    "default": 0
+   },
+   "flags": {
+    "skt-remix-ptbr": {
+     "code": "J4.6"
+    }
+   },
+   "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "dnd5e",
+    "systemVersion": "6.1.2"
+   }
+  }
+ ],
+ "scenes": [],
+ "tables": [
+  {
+   "_id": "xqnRFOHv769S1nXj",
+   "name": "T-07 · Armadilha dos sarcófagos",
+   "formula": "1d8",
+   "replacement": true,
+   "displayRoll": true,
+   "folder": "5i9onjVFqTyXdfFa",
+   "sort": 0,
+   "ownership": {
+    "default": 0
+   },
+   "results": [
+    {
+     "_id": "7N5axw5LXHbCR9bY",
+     "type": "text",
+     "name": "",
+     "description": "Explosão de ácido. Raio: 1d6 x 3 m. Destreza CD 15, 4d10, metade em sucesso.",
+     "img": "icons/svg/d20-black.svg",
+     "weight": 1,
+     "range": [
+      1,
+      1
+     ],
+     "drawn": false
+    },
+    {
+     "_id": "y4TLb538fYax9sRw",
+     "type": "text",
+     "name": "",
+     "description": "Explosão de frio. Raio: 1d6 x 3 m. Destreza CD 15, 4d10, metade em sucesso.",
+     "img": "icons/svg/d20-black.svg",
+     "weight": 1,
+     "range": [
+      2,
+      2
+     ],
+     "drawn": false
+    },
+    {
+     "_id": "900s0XqdfBPIVzmL",
+     "type": "text",
+     "name": "",
+     "description": "Explosão de fogo. Raio: 1d6 x 3 m. Destreza CD 15, 4d10, metade em sucesso.",
+     "img": "icons/svg/d20-black.svg",
+     "weight": 1,
+     "range": [
+      3,
+      3
+     ],
+     "drawn": false
+    },
+    {
+     "_id": "j3eN1n90V9GghM0u",
+     "type": "text",
+     "name": "",
+     "description": "Explosão de força. Raio: 1d6 x 3 m. Destreza CD 15, 4d10, metade em sucesso.",
+     "img": "icons/svg/d20-black.svg",
+     "weight": 1,
+     "range": [
+      4,
+      4
+     ],
+     "drawn": false
+    },
+    {
+     "_id": "2OUfPu5RveNBwk23",
+     "type": "text",
+     "name": "",
+     "description": "Explosão de relâmpago. Raio: 1d6 x 3 m. Destreza CD 15, 4d10, metade em sucesso.",
+     "img": "icons/svg/d20-black.svg",
+     "weight": 1,
+     "range": [
+      5,
+      5
+     ],
+     "drawn": false
+    },
+    {
+     "_id": "tBSsYnB8cJLzZUZ0",
+     "type": "text",
+     "name": "",
+     "description": "Explosão de necrótico. Raio: 1d6 x 3 m. Destreza CD 15, 4d10, metade em sucesso.",
+     "img": "icons/svg/d20-black.svg",
+     "weight": 1,
+     "range": [
+      6,
+      6
+     ],
+     "drawn": false
+    },
+    {
+     "_id": "BSHAMoLXAmRF5PAN",
+     "type": "text",
+     "name": "",
+     "description": "Explosão de radiante. Raio: 1d6 x 3 m. Destreza CD 15, 4d10, metade em sucesso.",
+     "img": "icons/svg/d20-black.svg",
+     "weight": 1,
+     "range": [
+      7,
+      7
+     ],
+     "drawn": false
+    },
+    {
+     "_id": "nL66VBeehDi6jKyJ",
+     "type": "text",
+     "name": "",
+     "description": "Explosão de trovão. Raio: 1d6 x 3 m. Destreza CD 15, 4d10, metade em sucesso.",
+     "img": "icons/svg/d20-black.svg",
+     "weight": 1,
+     "range": [
+      8,
+      8
+     ],
+     "drawn": false
+    }
+   ],
+   "flags": {
+    "skt-remix-ptbr": {
+     "code": "T-07"
+    }
+   },
+   "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "dnd5e",
+    "systemVersion": "6.1.2"
+   }
+  }
+ ],
+ "macros": [
+  {
+   "_id": "Lrytf0bZDeUuiJLn",
+   "name": "M-04 Versão do lorde",
+   "type": "script",
+   "scope": "global",
+   "command": "// M-04 Versão do lorde: mostra o grupo de tokens da versão escolhida e esconde os outros dois.\nconst MOD = \"skt-remix-ptbr\";\nif (!canvas.scene) return ui.notifications.warn(\"Abra a cena do covil.\");\nconst doLorde = canvas.scene.tokens.filter(t => t.flags?.[MOD]?.versao);\nif (!doLorde.length) return ui.notifications.warn(\"Esta cena não tem tokens de lorde.\");\nconst escolha = await foundry.applications.api.DialogV2.wait({\n  window: { title: \"Versão do lorde\" },\n  content: \"<p>Qual versão revelar nesta cena?</p>\",\n  buttons: [\"n8\", \"n10\", \"n12\"].map(v => ({ action: v, label: v })),\n  rejectClose: false\n});\nif (!escolha) return;\nconst mudancas = doLorde.map(t => ({ _id: t.id, hidden: t.flags[MOD].versao !== escolha }));\nawait canvas.scene.updateEmbeddedDocuments(\"Token\", mudancas);\nui.notifications.info(`Versão ${escolha}: ${mudancas.filter(m => !m.hidden).length} tokens revelados.`);\n",
+   "img": "icons/svg/dice-target.svg",
+   "folder": "A82cLeVf8jlNJ6hH",
+   "ownership": {
+    "default": 0
+   },
+   "flags": {
+    "skt-remix-ptbr": {
+     "code": "M-04"
+    }
+   },
+   "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "dnd5e",
+    "systemVersion": "6.1.2"
+   }
+  }
+ ],
+ "playlists": [],
+ "cards": [],
+ "combats": []
+}

@@ -1,0 +1,1451 @@
+{
+ "_key": "!adventures!SMD51yhcgJFcEJG6",
+ "_id": "SMD51yhcgJFcEJG6",
+ "name": "SKT 4.5: Lyn Armaal",
+ "img": "icons/svg/book.svg",
+ "caption": "<p>Níveis 8 a 12</p>",
+ "description": "<p>Covil de um lorde gigante. Tokens escondidos; use a macro M-04 para escolher a versão.</p>",
+ "folder": null,
+ "sort": 440,
+ "flags": {},
+ "_stats": {
+  "coreVersion": "14.371",
+  "systemId": "dnd5e",
+  "systemVersion": "6.1.2"
+ },
+ "folders": [
+  {
+   "_id": "HBtIhI23UDacvgSa",
+   "name": "SKT",
+   "type": "JournalEntry",
+   "folder": null,
+   "sorting": "a",
+   "sort": 0,
+   "color": null
+  },
+  {
+   "_id": "Uw0myf6ADHomITMQ",
+   "name": "Ato 4",
+   "type": "JournalEntry",
+   "folder": "HBtIhI23UDacvgSa",
+   "sorting": "a",
+   "sort": 0,
+   "color": null
+  },
+  {
+   "_id": "xKlMOiunlsyOH2yn",
+   "name": "SKT",
+   "type": "Scene",
+   "folder": null,
+   "sorting": "a",
+   "sort": 0,
+   "color": null
+  },
+  {
+   "_id": "OnLRopj2ttMS2HpD",
+   "name": "Ato 4",
+   "type": "Scene",
+   "folder": "xKlMOiunlsyOH2yn",
+   "sorting": "a",
+   "sort": 0,
+   "color": null
+  },
+  {
+   "_id": "LMHsMxzsXWRA2xws",
+   "name": "SKT",
+   "type": "Macro",
+   "folder": null,
+   "sorting": "a",
+   "sort": 0,
+   "color": null
+  },
+  {
+   "_id": "A82cLeVf8jlNJ6hH",
+   "name": "Ato 4",
+   "type": "Macro",
+   "folder": "LMHsMxzsXWRA2xws",
+   "sorting": "a",
+   "sort": 0,
+   "color": null
+  },
+  {
+   "_id": "aiQBSy8KtEIHzdt1",
+   "name": "SKT",
+   "type": "Actor",
+   "folder": null,
+   "sorting": "a",
+   "sort": 0,
+   "color": null
+  },
+  {
+   "_id": "CqPbyme146jl3OVY",
+   "name": "Ato 1",
+   "type": "Actor",
+   "folder": "aiQBSy8KtEIHzdt1",
+   "sorting": "a",
+   "sort": 0,
+   "color": null
+  },
+  {
+   "_id": "s7uQwf6hllgpG6GL",
+   "name": "Elementais e construtos",
+   "type": "Actor",
+   "folder": "CqPbyme146jl3OVY",
+   "sorting": "a",
+   "sort": 0,
+   "color": null
+  },
+  {
+   "_id": "X2mTEAQkiiKHf3Tn",
+   "name": "Gigantes",
+   "type": "Actor",
+   "folder": "CqPbyme146jl3OVY",
+   "sorting": "a",
+   "sort": 0,
+   "color": null
+  },
+  {
+   "_id": "qdLWmGC9f97dtHH6",
+   "name": "Ato 3",
+   "type": "Actor",
+   "folder": "aiQBSy8KtEIHzdt1",
+   "sorting": "a",
+   "sort": 0,
+   "color": null
+  },
+  {
+   "_id": "JNg53vBuzuVxNdnk",
+   "name": "Elementais e construtos",
+   "type": "Actor",
+   "folder": "qdLWmGC9f97dtHH6",
+   "sorting": "a",
+   "sort": 0,
+   "color": null
+  },
+  {
+   "_id": "dUp9CZYqfzcZ2at8",
+   "name": "Gigantes",
+   "type": "Actor",
+   "folder": "qdLWmGC9f97dtHH6",
+   "sorting": "a",
+   "sort": 0,
+   "color": null
+  },
+  {
+   "_id": "YXKtEH9Fr1CQw7Yc",
+   "name": "Ato 4",
+   "type": "Actor",
+   "folder": "aiQBSy8KtEIHzdt1",
+   "sorting": "a",
+   "sort": 0,
+   "color": null
+  },
+  {
+   "_id": "HLNRwwSuDzngiM8V",
+   "name": "Bestas e monstros",
+   "type": "Actor",
+   "folder": "YXKtEH9Fr1CQw7Yc",
+   "sorting": "a",
+   "sort": 0,
+   "color": null
+  },
+  {
+   "_id": "PnwQ0ND9QXALAJa1",
+   "name": "Dragões",
+   "type": "Actor",
+   "folder": "YXKtEH9Fr1CQw7Yc",
+   "sorting": "a",
+   "sort": 0,
+   "color": null
+  },
+  {
+   "_id": "eFLkpxAC3QR64g9g",
+   "name": "Elementais e construtos",
+   "type": "Actor",
+   "folder": "YXKtEH9Fr1CQw7Yc",
+   "sorting": "a",
+   "sort": 0,
+   "color": null
+  },
+  {
+   "_id": "FgCCosWc4jA8W1qF",
+   "name": "PdMs",
+   "type": "Actor",
+   "folder": "YXKtEH9Fr1CQw7Yc",
+   "sorting": "a",
+   "sort": 0,
+   "color": null
+  }
+ ],
+ "actors": [
+  "../_comum/atores/air-elemental.json",
+  "../_comum/atores/cloud-giant.json",
+  "../_comum/atores/cressaro.json",
+  "../_comum/atores/felgolos.json",
+  "../_comum/atores/grifo-armaal.json",
+  "../_comum/atores/invisible-stalker.json",
+  "../_comum/atores/ogre.json",
+  "../_comum/atores/sansuri-n10.json",
+  "../_comum/atores/sansuri-n12.json",
+  "../_comum/atores/sansuri-n8.json",
+  "../_comum/atores/simulacro.json",
+  "../_comum/atores/thullen.json",
+  "../_comum/atores/water-elemental.json"
+ ],
+ "items": [],
+ "journal": [
+  {
+   "_id": "CUVCM3dBZxsP8VFL",
+   "name": "J4.5 Lyn Armaal: Countess Sansuri",
+   "pages": [
+    {
+     "_id": "jqgqP8sSOxwQSboh",
+     "name": "Visão geral",
+     "type": "text",
+     "title": {
+      "show": true,
+      "level": 2
+     },
+     "text": {
+      "format": 1,
+      "content": "<p>Castelo de três torres sobre uma nuvem. Livro p. 189 a 202.</p>\n<p><strong>Cenas:</strong> @UUID[Scene.TgyJeA4mvmyB9M4e]{S4-10 · Lyn Armaal, piso 1}, @UUID[Scene.CtBrYYRODMtiSPWE]{S4-11 · Lyn Armaal, piso 2} e @UUID[Scene.DxuDTE0UEm1alW5N]{S4-12 · Lyn Armaal, pisos 3 a 6} (pisos 3 a 6 na mesma imagem).</p>\n<p><strong>No Remix:</strong> o obelisco de Nightstone está na oficina (área 2).</p>"
+     },
+     "sort": 100000,
+     "ownership": {
+      "default": -1
+     }
+    },
+    {
+     "_id": "arVSfGI4eSBv8EsA",
+     "name": "Chegada",
+     "type": "text",
+     "title": {
+      "show": true,
+      "level": 2
+     },
+     "text": {
+      "format": 1,
+      "content": "<ul>\n<li><strong>Sem ameaça:</strong> Sansuri manda o castelão @UUID[Actor.RcKh7iV0bGHB2z18]{Cressaro} levar o grupo à sala de audiência.</li>\n<li><strong>Pela ponte e portaria</strong> (áreas 9 a 11), de frente.</li>\n<li><strong>Furtivo ou atacando:</strong> se forem pegos, o castelo sobe as defesas e ela tenta capturar quem se render.</li>\n</ul>"
+     },
+     "sort": 200000,
+     "ownership": {
+      "default": -1
+     }
+    },
+    {
+     "_id": "JhQpSCmn536dbaJO",
+     "name": "Defesas e alerta",
+     "type": "text",
+     "title": {
+      "show": true,
+      "level": 2
+     },
+     "text": {
+      "format": 1,
+      "content": "<p>Balistas nas baterias, elementais do ar no portão, caçadores invisíveis perto dela e simulacros de aarakocra, que viram neve ao cair (6 PV; dissipar magia CD 17). Se soar alarme, ela solta os grifos e vai para a bateria de popa. Livro p. 190 a 194.</p>"
+     },
+     "sort": 300000,
+     "ownership": {
+      "default": -1
+     }
+    },
+    {
+     "_id": "auzSFhy72fim95Xw",
+     "name": "1-4. Audiência, oficina, hóspedes, arsenal",
+     "type": "text",
+     "title": {
+      "show": true,
+      "level": 2
+     },
+     "text": {
+      "format": 1,
+      "content": "<p><strong>Local:</strong> Audiência, oficina, hóspedes, arsenal.</p>\n<p><strong>Ameaça ou interesse:</strong> Simulacros de aarakocra; <strong>obelisco de Nightstone na oficina</strong> [Novo].</p>\n<p><strong>Fichas:</strong> @UUID[Actor.4whjJBdVZNfcYyD3]{Simulacro de aarakocra}.</p>"
+     },
+     "sort": 400000,
+     "ownership": {
+      "default": -1
+     }
+    },
+    {
+     "_id": "mpBFlzVYc1EglTAo",
+     "name": "5-7. Alojamentos, bateria de popa, aviário",
+     "type": "text",
+     "title": {
+      "show": true,
+      "level": 2
+     },
+     "text": {
+      "format": 1,
+      "content": "<p><strong>Local:</strong> Alojamentos, bateria de popa, aviário.</p>\n<p><strong>Ameaça ou interesse:</strong> Gigantes das nuvens, grifos.</p>\n<p><strong>Fichas:</strong> @UUID[Actor.0jR53uxpfFONtup4]{Cloud Giant}, @UUID[Actor.TrnpewVCkqoL1gxW]{Grifo de Lyn Armaal}.</p>"
+     },
+     "sort": 500000,
+     "ownership": {
+      "default": -1
+     }
+    },
+    {
+     "_id": "14z2LwHnBVtGUk5f",
+     "name": "8. Masmorra",
+     "type": "text",
+     "title": {
+      "show": true,
+      "level": 2
+     },
+     "text": {
+      "format": 1,
+      "content": "<p><strong>Local:</strong> Masmorra.</p>\n<p><strong>Ameaça ou interesse:</strong> Dragão de bronze adulto <strong>Felgolos</strong>.</p>\n<p><strong>Fichas:</strong> @UUID[Actor.Pgc0ULRdYaVAwSRZ]{Felgolos}.</p>"
+     },
+     "sort": 600000,
+     "ownership": {
+      "default": -1
+     }
+    },
+    {
+     "_id": "SYO2LPE4JW7eccwl",
+     "name": "9-11. Escadaria das nuvens, portaria, portão",
+     "type": "text",
+     "title": {
+      "show": true,
+      "level": 2
+     },
+     "text": {
+      "format": 1,
+      "content": "<p><strong>Local:</strong> Escadaria das nuvens, portaria, portão.</p>\n<p><strong>Ameaça ou interesse:</strong> Elementais do ar.</p>\n<p><strong>Fichas:</strong> @UUID[Actor.9TaLADK1JsOQInHe]{Air Elemental}.</p>"
+     },
+     "sort": 700000,
+     "ownership": {
+      "default": -1
+     }
+    },
+    {
+     "_id": "AHmo7w52mn8HHGej",
+     "name": "12-15. Servos, cozinha, armazéns",
+     "type": "text",
+     "title": {
+      "show": true,
+      "level": 2
+     },
+     "text": {
+      "format": 1,
+      "content": "<p><strong>Local:</strong> Servos, cozinha, armazéns.</p>\n<p><strong>Ameaça ou interesse:</strong> Ogros, gigante das nuvens.</p>\n<p><strong>Fichas:</strong> @UUID[Actor.tkd6o6OtbUEYU7A7]{Ogre}, @UUID[Actor.0jR53uxpfFONtup4]{Cloud Giant}.</p>"
+     },
+     "sort": 800000,
+     "ownership": {
+      "default": -1
+     }
+    },
+    {
+     "_id": "GKLDvdfT0LGytcar",
+     "name": "16-19. Baterias, parapeito, galeria",
+     "type": "text",
+     "title": {
+      "show": true,
+      "level": 2
+     },
+     "text": {
+      "format": 1,
+      "content": "<p><strong>Local:</strong> Baterias, parapeito, galeria.</p>\n<p><strong>Ameaça ou interesse:</strong> Gigantes nas balistas.</p>\n<p><strong>Fichas:</strong> @UUID[Actor.0jR53uxpfFONtup4]{Cloud Giant}.</p>"
+     },
+     "sort": 900000,
+     "ownership": {
+      "default": -1
+     }
+    },
+    {
+     "_id": "82SXi7GSgqq55jTt",
+     "name": "20-24. Thullen, biblioteca, berçário, jogos, guarda",
+     "type": "text",
+     "title": {
+      "show": true,
+      "level": 2
+     },
+     "text": {
+      "format": 1,
+      "content": "<p><strong>Local:</strong> Thullen, biblioteca, berçário, jogos, guarda.</p>\n<p><strong>Ameaça ou interesse:</strong> Conde Thullen; gêmeos Alastrah e Kaaltar.</p>\n<p><strong>Fichas:</strong> @UUID[Actor.TcVSueE5fMu4KJdH]{Count Thullen}.</p>"
+     },
+     "sort": 1000000,
+     "ownership": {
+      "default": -1
+     }
+    },
+    {
+     "_id": "sSQD6EIZ7nlzzVnT",
+     "name": "25-29. Saguão, gramados, estufa",
+     "type": "text",
+     "title": {
+      "show": true,
+      "level": 2
+     },
+     "text": {
+      "format": 1,
+      "content": "<p><strong>Local:</strong> Saguão, gramados, estufa.</p>\n<p><strong>Ameaça ou interesse:</strong> Elemental da água, simulacros.</p>\n<p><strong>Fichas:</strong> @UUID[Actor.iaQRN7HOJwFsmnzw]{Water Elemental}, @UUID[Actor.4whjJBdVZNfcYyD3]{Simulacro de aarakocra}.</p>"
+     },
+     "sort": 1100000,
+     "ownership": {
+      "default": -1
+     }
+    },
+    {
+     "_id": "TzwWsiKEi8AF68st",
+     "name": "30-33. Domo de navegação, salão das máscaras, estudo, aposento",
+     "type": "text",
+     "title": {
+      "show": true,
+      "level": 2
+     },
+     "text": {
+      "format": 1,
+      "content": "<p><strong>Local:</strong> Domo de navegação, salão das máscaras, estudo, aposento.</p>\n<p><strong>Ameaça ou interesse:</strong> Orbe de navegação; caçadores invisíveis; Sansuri.</p>\n<p><strong>Fichas:</strong> @UUID[Actor.N9UoQdh3aiZlyLg9]{Invisible Stalker}, @UUID[Actor.WpXcEw2RJmnHxqK9]{Countess Sansuri (n8)}.</p>"
+     },
+     "sort": 1200000,
+     "ownership": {
+      "default": -1
+     }
+    },
+    {
+     "_id": "nTjwv82dIfEhAFSG",
+     "name": "O lorde",
+     "type": "text",
+     "title": {
+      "show": true,
+      "level": 2
+     },
+     "text": {
+      "format": 1,
+      "content": "<p>Sansuri, neutra e má, usa máscara e lança. Conjuradora de nível 13. Desconfia de quem diz conhecer marcos ostorianos, e testes para enganá-la têm desvantagem. Abaixo de meia vida, voa para a torre (áreas 31 a 33). Vencida, negocia a concha. Livro p. 190 e 194.</p>\n<p>Fichas: @UUID[Actor.WpXcEw2RJmnHxqK9]{Countess Sansuri (n8)}, @UUID[Actor.0CZRh5er81jsThku]{Countess Sansuri (n10)}, @UUID[Actor.wJx5mQnlVG1TvBH6]{Countess Sansuri (n12)}.</p>"
+     },
+     "sort": 1300000,
+     "ownership": {
+      "default": -1
+     }
+    },
+    {
+     "_id": "ZjlX0hYmt6bgLucU",
+     "name": "Aliados internos",
+     "type": "text",
+     "title": {
+      "show": true,
+      "level": 2
+     },
+     "text": {
+      "format": 1,
+      "content": "<ul>\n<li>@UUID[Actor.Pgc0ULRdYaVAwSRZ]{Felgolos}, preso na masmorra (área 8) com coleira e focinheira. Ela guarda a chave dos cadeados na oficina.</li>\n<li>@UUID[Actor.RcKh7iV0bGHB2z18]{Cressaro} e @UUID[Actor.TcVSueE5fMu4KJdH]{Count Thullen} podem ser negociados, assim como os servos.</li>\n</ul>"
+     },
+     "sort": 1400000,
+     "ownership": {
+      "default": -1
+     }
+    },
+    {
+     "_id": "KsIKAeA6Mw143sSb",
+     "name": "Tesouro e concha",
+     "type": "text",
+     "title": {
+      "show": true,
+      "level": 2
+     },
+     "text": {
+      "format": 1,
+      "content": "<p><strong>Pegadinha:</strong> a concha está numa arca secreta de Leomund que só Sansuri invoca. A máscara vale 250 po como arte. Livro p. 189 e 194.</p>"
+     },
+     "sort": 1500000,
+     "ownership": {
+      "default": -1
+     }
+    },
+    {
+     "_id": "elJ0zpssdrrS3xpf",
+     "name": "Ajuste 8, 10 e 12",
+     "type": "text",
+     "title": {
+      "show": true,
+      "level": 2
+     },
+     "text": {
+      "format": 1,
+      "content": "<ul>\n<li><strong>Nível 8:</strong> diplomacia ou furtividade.</li>\n<li><strong>Nível 10:</strong> castelo em alerta com balistas; 1 ação de covil.</li>\n<li><strong>Nível 12:</strong> Sansuri já usa um item de magia dracônica encontrado, além de +25% de PV e recursos lendários.</li>\n</ul>"
+     },
+     "sort": 1600000,
+     "ownership": {
+      "default": -1
+     }
+    },
+    {
+     "_id": "kHys319gnKytUvQi",
+     "name": "Depois da queda",
+     "type": "text",
+     "title": {
+      "show": true,
+      "level": 2
+     },
+     "text": {
+      "format": 1,
+      "content": "<p>O grupo pode ficar com a orbe de navegação e o castelo, uma base voadora para o Ato 6.</p>"
+     },
+     "sort": 1700000,
+     "ownership": {
+      "default": -1
+     }
+    }
+   ],
+   "folder": "Uw0myf6ADHomITMQ",
+   "ownership": {
+    "default": 0
+   },
+   "flags": {
+    "skt-remix-ptbr": {
+     "code": "J4.5"
+    }
+   },
+   "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "dnd5e",
+    "systemVersion": "6.1.2"
+   }
+  }
+ ],
+ "scenes": [
+  {
+   "_id": "TgyJeA4mvmyB9M4e",
+   "name": "S4-10 · Lyn Armaal, piso 1",
+   "navigation": false,
+   "width": 4536,
+   "height": 3132,
+   "padding": 0,
+   "grid": {
+    "type": 1,
+    "size": 54,
+    "distance": 10,
+    "units": "ft",
+    "alpha": 0.15
+   },
+   "tokenVision": true,
+   "fog": {
+    "mode": 1
+   },
+   "environment": {
+    "darknessLevel": 0,
+    "globalLight": {
+     "enabled": true
+    }
+   },
+   "initialLevel": "hLzriVWhQxYfoEUD",
+   "levels": [
+    {
+     "_id": "hLzriVWhQxYfoEUD",
+     "name": "Térreo",
+     "elevation": {
+      "bottom": 0,
+      "top": 10
+     },
+     "background": {
+      "src": "modules/skt-remix-ptbr/assets/maps/oficiais/s4-10-lyn-armaal-piso-1.webp"
+     },
+     "sort": 0
+    }
+   ],
+   "walls": [],
+   "lights": [],
+   "tokens": [
+    {
+     "_id": "Koz0MUp2SquoRxbU",
+     "name": "Felgolos",
+     "actorId": "Pgc0ULRdYaVAwSRZ",
+     "actorLink": true,
+     "x": 2160,
+     "y": 2133,
+     "level": "hLzriVWhQxYfoEUD",
+     "elevation": 0,
+     "width": 1.5,
+     "height": 1.5,
+     "texture": {
+      "src": "modules/skt-remix-ptbr/assets/tokens/bronze-dragon.webp"
+     },
+     "disposition": 1,
+     "hidden": true,
+     "displayName": 20,
+     "flags": {}
+    },
+    {
+     "_id": "qplI7ZUET4iefXoN",
+     "name": "Countess Sansuri",
+     "actorId": "WpXcEw2RJmnHxqK9",
+     "actorLink": true,
+     "x": 2079,
+     "y": 1377,
+     "level": "hLzriVWhQxYfoEUD",
+     "elevation": 0,
+     "width": 1.5,
+     "height": 1.5,
+     "texture": {
+      "src": "modules/skt-remix-ptbr/assets/tokens/countess-sansuri.webp"
+     },
+     "disposition": -1,
+     "hidden": true,
+     "displayName": 20,
+     "flags": {
+      "skt-remix-ptbr": {
+       "versao": "n8"
+      }
+     }
+    },
+    {
+     "_id": "8KPQQ7WeVVQuM7zH",
+     "name": "Countess Sansuri",
+     "actorId": "0CZRh5er81jsThku",
+     "actorLink": true,
+     "x": 2079,
+     "y": 1377,
+     "level": "hLzriVWhQxYfoEUD",
+     "elevation": 0,
+     "width": 1.5,
+     "height": 1.5,
+     "texture": {
+      "src": "modules/skt-remix-ptbr/assets/tokens/countess-sansuri.webp"
+     },
+     "disposition": -1,
+     "hidden": true,
+     "displayName": 20,
+     "flags": {
+      "skt-remix-ptbr": {
+       "versao": "n10"
+      }
+     }
+    },
+    {
+     "_id": "HtXhEhrP5PCcT7IB",
+     "name": "Cressaro",
+     "actorId": "RcKh7iV0bGHB2z18",
+     "actorLink": true,
+     "x": 2160,
+     "y": 1377,
+     "level": "hLzriVWhQxYfoEUD",
+     "elevation": 0,
+     "width": 1.5,
+     "height": 1.5,
+     "texture": {
+      "src": "modules/skt-remix-ptbr/assets/tokens/cloud-giant.webp"
+     },
+     "disposition": 0,
+     "hidden": true,
+     "displayName": 20,
+     "flags": {
+      "skt-remix-ptbr": {
+       "versao": "n10"
+      }
+     }
+    },
+    {
+     "_id": "XS2gVnnuJpZ3t3P7",
+     "name": "Countess Sansuri",
+     "actorId": "wJx5mQnlVG1TvBH6",
+     "actorLink": true,
+     "x": 2079,
+     "y": 1377,
+     "level": "hLzriVWhQxYfoEUD",
+     "elevation": 0,
+     "width": 1.5,
+     "height": 1.5,
+     "texture": {
+      "src": "modules/skt-remix-ptbr/assets/tokens/countess-sansuri.webp"
+     },
+     "disposition": -1,
+     "hidden": true,
+     "displayName": 20,
+     "flags": {
+      "skt-remix-ptbr": {
+       "versao": "n12"
+      }
+     }
+    },
+    {
+     "_id": "KSZ7fHC3aXdJZHOE",
+     "name": "Cressaro",
+     "actorId": "RcKh7iV0bGHB2z18",
+     "actorLink": true,
+     "x": 2160,
+     "y": 1377,
+     "level": "hLzriVWhQxYfoEUD",
+     "elevation": 0,
+     "width": 1.5,
+     "height": 1.5,
+     "texture": {
+      "src": "modules/skt-remix-ptbr/assets/tokens/cloud-giant.webp"
+     },
+     "disposition": 0,
+     "hidden": true,
+     "displayName": 20,
+     "flags": {
+      "skt-remix-ptbr": {
+       "versao": "n12"
+      }
+     }
+    },
+    {
+     "_id": "oqn3AdLiVezShOKS",
+     "name": "Count Thullen",
+     "actorId": "TcVSueE5fMu4KJdH",
+     "actorLink": true,
+     "x": 1998,
+     "y": 1377,
+     "level": "hLzriVWhQxYfoEUD",
+     "elevation": 0,
+     "width": 1.5,
+     "height": 1.5,
+     "texture": {
+      "src": "modules/skt-remix-ptbr/assets/tokens/cloud-giant.webp"
+     },
+     "disposition": 0,
+     "hidden": true,
+     "displayName": 20,
+     "flags": {
+      "skt-remix-ptbr": {
+       "versao": "n12"
+      }
+     }
+    }
+   ],
+   "notes": [
+    {
+     "_id": "ifaoW9j0gDRW1RnV",
+     "entryId": "CUVCM3dBZxsP8VFL",
+     "pageId": "auzSFhy72fim95Xw",
+     "text": "Área 1",
+     "x": 1947,
+     "y": 1479,
+     "levels": [
+      "hLzriVWhQxYfoEUD"
+     ],
+     "texture": {
+      "src": "icons/svg/book.svg"
+     },
+     "iconSize": 40,
+     "fontSize": 28,
+     "global": false
+    },
+    {
+     "_id": "YIEPGB5kuYUhVRxg",
+     "entryId": "CUVCM3dBZxsP8VFL",
+     "pageId": "auzSFhy72fim95Xw",
+     "text": "Área 2",
+     "x": 1687,
+     "y": 1123,
+     "levels": [
+      "hLzriVWhQxYfoEUD"
+     ],
+     "texture": {
+      "src": "icons/svg/book.svg"
+     },
+     "iconSize": 40,
+     "fontSize": 28,
+     "global": false
+    },
+    {
+     "_id": "R0AsaGrqSpj1KqaJ",
+     "entryId": "CUVCM3dBZxsP8VFL",
+     "pageId": "auzSFhy72fim95Xw",
+     "text": "Área 3",
+     "x": 1701,
+     "y": 1855,
+     "levels": [
+      "hLzriVWhQxYfoEUD"
+     ],
+     "texture": {
+      "src": "icons/svg/book.svg"
+     },
+     "iconSize": 40,
+     "fontSize": 28,
+     "global": false
+    },
+    {
+     "_id": "63GaRWhkiBL3hl5R",
+     "entryId": "CUVCM3dBZxsP8VFL",
+     "pageId": "auzSFhy72fim95Xw",
+     "text": "Área 4",
+     "x": 1582,
+     "y": 541,
+     "levels": [
+      "hLzriVWhQxYfoEUD"
+     ],
+     "texture": {
+      "src": "icons/svg/book.svg"
+     },
+     "iconSize": 40,
+     "fontSize": 28,
+     "global": false
+    },
+    {
+     "_id": "NqjK9H8OwecVie7f",
+     "entryId": "CUVCM3dBZxsP8VFL",
+     "pageId": "mpBFlzVYc1EglTAo",
+     "text": "Área 5",
+     "x": 2028,
+     "y": 726,
+     "levels": [
+      "hLzriVWhQxYfoEUD"
+     ],
+     "texture": {
+      "src": "icons/svg/book.svg"
+     },
+     "iconSize": 40,
+     "fontSize": 28,
+     "global": false
+    },
+    {
+     "_id": "S1SttuhR72xFPACr",
+     "entryId": "CUVCM3dBZxsP8VFL",
+     "pageId": "mpBFlzVYc1EglTAo",
+     "text": "Área 6",
+     "x": 737,
+     "y": 1511,
+     "levels": [
+      "hLzriVWhQxYfoEUD"
+     ],
+     "texture": {
+      "src": "icons/svg/book.svg"
+     },
+     "iconSize": 40,
+     "fontSize": 28,
+     "global": false
+    },
+    {
+     "_id": "hB9LN0Tf4XxKA5e3",
+     "entryId": "CUVCM3dBZxsP8VFL",
+     "pageId": "mpBFlzVYc1EglTAo",
+     "text": "Área 7",
+     "x": 1594,
+     "y": 2435,
+     "levels": [
+      "hLzriVWhQxYfoEUD"
+     ],
+     "texture": {
+      "src": "icons/svg/book.svg"
+     },
+     "iconSize": 40,
+     "fontSize": 28,
+     "global": false
+    },
+    {
+     "_id": "q4oWPcGlNV9cjKAS",
+     "entryId": "CUVCM3dBZxsP8VFL",
+     "pageId": "14z2LwHnBVtGUk5f",
+     "text": "Área 8",
+     "x": 2060,
+     "y": 2220,
+     "levels": [
+      "hLzriVWhQxYfoEUD"
+     ],
+     "texture": {
+      "src": "icons/svg/book.svg"
+     },
+     "iconSize": 40,
+     "fontSize": 28,
+     "global": false
+    }
+   ],
+   "regions": [],
+   "tiles": [],
+   "drawings": [],
+   "sounds": [],
+   "thumb": "modules/skt-remix-ptbr/assets/thumbs/s4-10.webp",
+   "folder": "OnLRopj2ttMS2HpD",
+   "sort": 0,
+   "ownership": {
+    "default": 0
+   },
+   "flags": {
+    "skt-remix-ptbr": {
+     "code": "S4-10"
+    }
+   },
+   "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "dnd5e",
+    "systemVersion": "6.1.2"
+   }
+  },
+  {
+   "_id": "CtBrYYRODMtiSPWE",
+   "name": "S4-11 · Lyn Armaal, piso 2",
+   "navigation": false,
+   "width": 4536,
+   "height": 3186,
+   "padding": 0,
+   "grid": {
+    "type": 1,
+    "size": 54,
+    "distance": 10,
+    "units": "ft",
+    "alpha": 0.15
+   },
+   "tokenVision": true,
+   "fog": {
+    "mode": 1
+   },
+   "environment": {
+    "darknessLevel": 0,
+    "globalLight": {
+     "enabled": true
+    }
+   },
+   "initialLevel": "eIEXs8I0y4qMQeRq",
+   "levels": [
+    {
+     "_id": "eIEXs8I0y4qMQeRq",
+     "name": "Térreo",
+     "elevation": {
+      "bottom": 0,
+      "top": 10
+     },
+     "background": {
+      "src": "modules/skt-remix-ptbr/assets/maps/oficiais/s4-11-lyn-armaal-piso-2.webp"
+     },
+     "sort": 0
+    }
+   ],
+   "walls": [],
+   "lights": [],
+   "tokens": [],
+   "notes": [
+    {
+     "_id": "8sj474mVctuw0cSN",
+     "entryId": "CUVCM3dBZxsP8VFL",
+     "pageId": "SYO2LPE4JW7eccwl",
+     "text": "Área 9",
+     "x": 4267,
+     "y": 1498,
+     "levels": [
+      "eIEXs8I0y4qMQeRq"
+     ],
+     "texture": {
+      "src": "icons/svg/book.svg"
+     },
+     "iconSize": 40,
+     "fontSize": 28,
+     "global": false
+    },
+    {
+     "_id": "L7oRiO9R36cySff6",
+     "entryId": "CUVCM3dBZxsP8VFL",
+     "pageId": "SYO2LPE4JW7eccwl",
+     "text": "Área 10",
+     "x": 3670,
+     "y": 1559,
+     "levels": [
+      "eIEXs8I0y4qMQeRq"
+     ],
+     "texture": {
+      "src": "icons/svg/book.svg"
+     },
+     "iconSize": 40,
+     "fontSize": 28,
+     "global": false
+    },
+    {
+     "_id": "yvzUcqcoc3OymEkJ",
+     "entryId": "CUVCM3dBZxsP8VFL",
+     "pageId": "SYO2LPE4JW7eccwl",
+     "text": "Área 11",
+     "x": 2352,
+     "y": 1452,
+     "levels": [
+      "eIEXs8I0y4qMQeRq"
+     ],
+     "texture": {
+      "src": "icons/svg/book.svg"
+     },
+     "iconSize": 40,
+     "fontSize": 28,
+     "global": false
+    },
+    {
+     "_id": "LC4CSC4p0ImXyPKR",
+     "entryId": "CUVCM3dBZxsP8VFL",
+     "pageId": "AHmo7w52mn8HHGej",
+     "text": "Área 12",
+     "x": 2039,
+     "y": 1991,
+     "levels": [
+      "eIEXs8I0y4qMQeRq"
+     ],
+     "texture": {
+      "src": "icons/svg/book.svg"
+     },
+     "iconSize": 40,
+     "fontSize": 28,
+     "global": false
+    },
+    {
+     "_id": "y8VKQ3lOZuSpcC9b",
+     "entryId": "CUVCM3dBZxsP8VFL",
+     "pageId": "AHmo7w52mn8HHGej",
+     "text": "Área 13",
+     "x": 2001,
+     "y": 1371,
+     "levels": [
+      "eIEXs8I0y4qMQeRq"
+     ],
+     "texture": {
+      "src": "icons/svg/book.svg"
+     },
+     "iconSize": 40,
+     "fontSize": 28,
+     "global": false
+    },
+    {
+     "_id": "KYOQXx7S78GIS2hC",
+     "entryId": "CUVCM3dBZxsP8VFL",
+     "pageId": "AHmo7w52mn8HHGej",
+     "text": "Área 14",
+     "x": 1694,
+     "y": 1863,
+     "levels": [
+      "eIEXs8I0y4qMQeRq"
+     ],
+     "texture": {
+      "src": "icons/svg/book.svg"
+     },
+     "iconSize": 40,
+     "fontSize": 28,
+     "global": false
+    },
+    {
+     "_id": "uTjRHEYz2o4aqjRQ",
+     "entryId": "CUVCM3dBZxsP8VFL",
+     "pageId": "AHmo7w52mn8HHGej",
+     "text": "Área 15",
+     "x": 1616,
+     "y": 1188,
+     "levels": [
+      "eIEXs8I0y4qMQeRq"
+     ],
+     "texture": {
+      "src": "icons/svg/book.svg"
+     },
+     "iconSize": 40,
+     "fontSize": 28,
+     "global": false
+    },
+    {
+     "_id": "D7fp5o20GVNOYDtm",
+     "entryId": "CUVCM3dBZxsP8VFL",
+     "pageId": "GKLDvdfT0LGytcar",
+     "text": "Área 16",
+     "x": 1714,
+     "y": 647,
+     "levels": [
+      "eIEXs8I0y4qMQeRq"
+     ],
+     "texture": {
+      "src": "icons/svg/book.svg"
+     },
+     "iconSize": 40,
+     "fontSize": 28,
+     "global": false
+    },
+    {
+     "_id": "47peEsSCGW91lMrq",
+     "entryId": "CUVCM3dBZxsP8VFL",
+     "pageId": "GKLDvdfT0LGytcar",
+     "text": "Área 17",
+     "x": 526,
+     "y": 1571,
+     "levels": [
+      "eIEXs8I0y4qMQeRq"
+     ],
+     "texture": {
+      "src": "icons/svg/book.svg"
+     },
+     "iconSize": 40,
+     "fontSize": 28,
+     "global": false
+    },
+    {
+     "_id": "oLN78CWiOvrpCvEF",
+     "entryId": "CUVCM3dBZxsP8VFL",
+     "pageId": "GKLDvdfT0LGytcar",
+     "text": "Área 18",
+     "x": 1743,
+     "y": 2504,
+     "levels": [
+      "eIEXs8I0y4qMQeRq"
+     ],
+     "texture": {
+      "src": "icons/svg/book.svg"
+     },
+     "iconSize": 40,
+     "fontSize": 28,
+     "global": false
+    }
+   ],
+   "regions": [],
+   "tiles": [],
+   "drawings": [],
+   "sounds": [],
+   "thumb": "modules/skt-remix-ptbr/assets/thumbs/s4-11.webp",
+   "folder": "OnLRopj2ttMS2HpD",
+   "sort": 0,
+   "ownership": {
+    "default": 0
+   },
+   "flags": {
+    "skt-remix-ptbr": {
+     "code": "S4-11"
+    }
+   },
+   "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "dnd5e",
+    "systemVersion": "6.1.2"
+   }
+  },
+  {
+   "_id": "DxuDTE0UEm1alW5N",
+   "name": "S4-12 · Lyn Armaal, pisos 3 a 6",
+   "navigation": false,
+   "width": 8250,
+   "height": 6100,
+   "padding": 0,
+   "grid": {
+    "type": 1,
+    "size": 50,
+    "distance": 5,
+    "units": "ft",
+    "alpha": 0.15
+   },
+   "tokenVision": true,
+   "fog": {
+    "mode": 1
+   },
+   "environment": {
+    "darknessLevel": 0,
+    "globalLight": {
+     "enabled": true
+    }
+   },
+   "initialLevel": "SURUZLljLh0b7uFg",
+   "levels": [
+    {
+     "_id": "SURUZLljLh0b7uFg",
+     "name": "Térreo",
+     "elevation": {
+      "bottom": 0,
+      "top": 10
+     },
+     "background": {
+      "src": "modules/skt-remix-ptbr/assets/maps/oficiais/s4-12-lyn-armaal-pisos-3-a-6.webp"
+     },
+     "sort": 0
+    }
+   ],
+   "walls": [],
+   "lights": [],
+   "tokens": [],
+   "notes": [
+    {
+     "_id": "8qL9URmnXYMTmEaX",
+     "entryId": "CUVCM3dBZxsP8VFL",
+     "pageId": "GKLDvdfT0LGytcar",
+     "text": "Área 19",
+     "x": 2058,
+     "y": 3844,
+     "levels": [
+      "SURUZLljLh0b7uFg"
+     ],
+     "texture": {
+      "src": "icons/svg/book.svg"
+     },
+     "iconSize": 40,
+     "fontSize": 28,
+     "global": false
+    },
+    {
+     "_id": "3GXyFXdu44VaXSds",
+     "entryId": "CUVCM3dBZxsP8VFL",
+     "pageId": "82SXi7GSgqq55jTt",
+     "text": "Área 20",
+     "x": 1041,
+     "y": 3896,
+     "levels": [
+      "SURUZLljLh0b7uFg"
+     ],
+     "texture": {
+      "src": "icons/svg/book.svg"
+     },
+     "iconSize": 40,
+     "fontSize": 28,
+     "global": false
+    },
+    {
+     "_id": "QyiUfNGwzLqsq3zo",
+     "entryId": "CUVCM3dBZxsP8VFL",
+     "pageId": "82SXi7GSgqq55jTt",
+     "text": "Área 21",
+     "x": 1051,
+     "y": 3227,
+     "levels": [
+      "SURUZLljLh0b7uFg"
+     ],
+     "texture": {
+      "src": "icons/svg/book.svg"
+     },
+     "iconSize": 40,
+     "fontSize": 28,
+     "global": false
+    },
+    {
+     "_id": "cc2whHoHOd8toWN7",
+     "entryId": "CUVCM3dBZxsP8VFL",
+     "pageId": "82SXi7GSgqq55jTt",
+     "text": "Área 22",
+     "x": 1015,
+     "y": 2500,
+     "levels": [
+      "SURUZLljLh0b7uFg"
+     ],
+     "texture": {
+      "src": "icons/svg/book.svg"
+     },
+     "iconSize": 40,
+     "fontSize": 28,
+     "global": false
+    },
+    {
+     "_id": "Lgr3kERneTt8snB0",
+     "entryId": "CUVCM3dBZxsP8VFL",
+     "pageId": "82SXi7GSgqq55jTt",
+     "text": "Área 23",
+     "x": 1736,
+     "y": 2345,
+     "levels": [
+      "SURUZLljLh0b7uFg"
+     ],
+     "texture": {
+      "src": "icons/svg/book.svg"
+     },
+     "iconSize": 40,
+     "fontSize": 28,
+     "global": false
+    },
+    {
+     "_id": "0cBiqSCFaYc87VNQ",
+     "entryId": "CUVCM3dBZxsP8VFL",
+     "pageId": "82SXi7GSgqq55jTt",
+     "text": "Área 24",
+     "x": 2089,
+     "y": 2905,
+     "levels": [
+      "SURUZLljLh0b7uFg"
+     ],
+     "texture": {
+      "src": "icons/svg/book.svg"
+     },
+     "iconSize": 40,
+     "fontSize": 28,
+     "global": false
+    },
+    {
+     "_id": "rGhOA7qUzMexxXdg",
+     "entryId": "CUVCM3dBZxsP8VFL",
+     "pageId": "sSQD6EIZ7nlzzVnT",
+     "text": "Área 25",
+     "x": 1508,
+     "y": 3118,
+     "levels": [
+      "SURUZLljLh0b7uFg"
+     ],
+     "texture": {
+      "src": "icons/svg/book.svg"
+     },
+     "iconSize": 40,
+     "fontSize": 28,
+     "global": false
+    },
+    {
+     "_id": "ol4hx7dhzBN5W1r3",
+     "entryId": "CUVCM3dBZxsP8VFL",
+     "pageId": "sSQD6EIZ7nlzzVnT",
+     "text": "Área 26",
+     "x": 1482,
+     "y": 1686,
+     "levels": [
+      "SURUZLljLh0b7uFg"
+     ],
+     "texture": {
+      "src": "icons/svg/book.svg"
+     },
+     "iconSize": 40,
+     "fontSize": 28,
+     "global": false
+    },
+    {
+     "_id": "TWgsuyRtSq4fREYe",
+     "entryId": "CUVCM3dBZxsP8VFL",
+     "pageId": "sSQD6EIZ7nlzzVnT",
+     "text": "Área 27",
+     "x": 1518,
+     "y": 4747,
+     "levels": [
+      "SURUZLljLh0b7uFg"
+     ],
+     "texture": {
+      "src": "icons/svg/book.svg"
+     },
+     "iconSize": 40,
+     "fontSize": 28,
+     "global": false
+    },
+    {
+     "_id": "e6SMMcwOTAUjrARQ",
+     "entryId": "CUVCM3dBZxsP8VFL",
+     "pageId": "sSQD6EIZ7nlzzVnT",
+     "text": "Área 28",
+     "x": 1217,
+     "y": 5219,
+     "levels": [
+      "SURUZLljLh0b7uFg"
+     ],
+     "texture": {
+      "src": "icons/svg/book.svg"
+     },
+     "iconSize": 40,
+     "fontSize": 28,
+     "global": false
+    },
+    {
+     "_id": "EujVgIsh7kxAqbY1",
+     "entryId": "CUVCM3dBZxsP8VFL",
+     "pageId": "sSQD6EIZ7nlzzVnT",
+     "text": "Área 29",
+     "x": 5186,
+     "y": 2013,
+     "levels": [
+      "SURUZLljLh0b7uFg"
+     ],
+     "texture": {
+      "src": "icons/svg/book.svg"
+     },
+     "iconSize": 40,
+     "fontSize": 28,
+     "global": false
+    },
+    {
+     "_id": "mkhJwBBhaQL7gnzy",
+     "entryId": "CUVCM3dBZxsP8VFL",
+     "pageId": "TzwWsiKEi8AF68st",
+     "text": "Área 30",
+     "x": 4491,
+     "y": 2433,
+     "levels": [
+      "SURUZLljLh0b7uFg"
+     ],
+     "texture": {
+      "src": "icons/svg/book.svg"
+     },
+     "iconSize": 40,
+     "fontSize": 28,
+     "global": false
+    },
+    {
+     "_id": "N9dDHz9rphxpP0VA",
+     "entryId": "CUVCM3dBZxsP8VFL",
+     "pageId": "TzwWsiKEi8AF68st",
+     "text": "Área 31",
+     "x": 5123,
+     "y": 3408,
+     "levels": [
+      "SURUZLljLh0b7uFg"
+     ],
+     "texture": {
+      "src": "icons/svg/book.svg"
+     },
+     "iconSize": 40,
+     "fontSize": 28,
+     "global": false
+    },
+    {
+     "_id": "Id5Xx9ff1vE1trwb",
+     "entryId": "CUVCM3dBZxsP8VFL",
+     "pageId": "TzwWsiKEi8AF68st",
+     "text": "Área 32",
+     "x": 6249,
+     "y": 3367,
+     "levels": [
+      "SURUZLljLh0b7uFg"
+     ],
+     "texture": {
+      "src": "icons/svg/book.svg"
+     },
+     "iconSize": 40,
+     "fontSize": 28,
+     "global": false
+    },
+    {
+     "_id": "3XeyglLOzCgxCQJN",
+     "entryId": "CUVCM3dBZxsP8VFL",
+     "pageId": "TzwWsiKEi8AF68st",
+     "text": "Área 33",
+     "x": 7587,
+     "y": 3346,
+     "levels": [
+      "SURUZLljLh0b7uFg"
+     ],
+     "texture": {
+      "src": "icons/svg/book.svg"
+     },
+     "iconSize": 40,
+     "fontSize": 28,
+     "global": false
+    }
+   ],
+   "regions": [],
+   "tiles": [],
+   "drawings": [],
+   "sounds": [],
+   "thumb": "modules/skt-remix-ptbr/assets/thumbs/s4-12.webp",
+   "folder": "OnLRopj2ttMS2HpD",
+   "sort": 0,
+   "ownership": {
+    "default": 0
+   },
+   "flags": {
+    "skt-remix-ptbr": {
+     "code": "S4-12"
+    }
+   },
+   "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "dnd5e",
+    "systemVersion": "6.1.2"
+   }
+  }
+ ],
+ "tables": [],
+ "macros": [
+  {
+   "_id": "Lrytf0bZDeUuiJLn",
+   "name": "M-04 Versão do lorde",
+   "type": "script",
+   "scope": "global",
+   "command": "// M-04 Versão do lorde: mostra o grupo de tokens da versão escolhida e esconde os outros dois.\nconst MOD = \"skt-remix-ptbr\";\nif (!canvas.scene) return ui.notifications.warn(\"Abra a cena do covil.\");\nconst doLorde = canvas.scene.tokens.filter(t => t.flags?.[MOD]?.versao);\nif (!doLorde.length) return ui.notifications.warn(\"Esta cena não tem tokens de lorde.\");\nconst escolha = await foundry.applications.api.DialogV2.wait({\n  window: { title: \"Versão do lorde\" },\n  content: \"<p>Qual versão revelar nesta cena?</p>\",\n  buttons: [\"n8\", \"n10\", \"n12\"].map(v => ({ action: v, label: v })),\n  rejectClose: false\n});\nif (!escolha) return;\nconst mudancas = doLorde.map(t => ({ _id: t.id, hidden: t.flags[MOD].versao !== escolha }));\nawait canvas.scene.updateEmbeddedDocuments(\"Token\", mudancas);\nui.notifications.info(`Versão ${escolha}: ${mudancas.filter(m => !m.hidden).length} tokens revelados.`);\n",
+   "img": "icons/svg/dice-target.svg",
+   "folder": "A82cLeVf8jlNJ6hH",
+   "ownership": {
+    "default": 0
+   },
+   "flags": {
+    "skt-remix-ptbr": {
+     "code": "M-04"
+    }
+   },
+   "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "dnd5e",
+    "systemVersion": "6.1.2"
+   }
+  }
+ ],
+ "playlists": [],
+ "cards": [],
+ "combats": []
+}

@@ -1,0 +1,1907 @@
+{
+ "_key": "!adventures!TycoLAyFMVKMxz1l",
+ "_id": "TycoLAyFMVKMxz1l",
+ "name": "SKT 4.4: Ironslag",
+ "img": "icons/svg/book.svg",
+ "caption": "<p>Níveis 8 a 12</p>",
+ "description": "<p>Covil de um lorde gigante. Tokens escondidos; use a macro M-04 para escolher a versão.</p>",
+ "folder": null,
+ "sort": 430,
+ "flags": {},
+ "_stats": {
+  "coreVersion": "14.371",
+  "systemId": "dnd5e",
+  "systemVersion": "6.1.2"
+ },
+ "folders": [
+  {
+   "_id": "HBtIhI23UDacvgSa",
+   "name": "SKT",
+   "type": "JournalEntry",
+   "folder": null,
+   "sorting": "a",
+   "sort": 0,
+   "color": null
+  },
+  {
+   "_id": "Uw0myf6ADHomITMQ",
+   "name": "Ato 4",
+   "type": "JournalEntry",
+   "folder": "HBtIhI23UDacvgSa",
+   "sorting": "a",
+   "sort": 0,
+   "color": null
+  },
+  {
+   "_id": "xKlMOiunlsyOH2yn",
+   "name": "SKT",
+   "type": "Scene",
+   "folder": null,
+   "sorting": "a",
+   "sort": 0,
+   "color": null
+  },
+  {
+   "_id": "OnLRopj2ttMS2HpD",
+   "name": "Ato 4",
+   "type": "Scene",
+   "folder": "xKlMOiunlsyOH2yn",
+   "sorting": "a",
+   "sort": 0,
+   "color": null
+  },
+  {
+   "_id": "LMHsMxzsXWRA2xws",
+   "name": "SKT",
+   "type": "Macro",
+   "folder": null,
+   "sorting": "a",
+   "sort": 0,
+   "color": null
+  },
+  {
+   "_id": "A82cLeVf8jlNJ6hH",
+   "name": "Ato 4",
+   "type": "Macro",
+   "folder": "LMHsMxzsXWRA2xws",
+   "sorting": "a",
+   "sort": 0,
+   "color": null
+  },
+  {
+   "_id": "aiQBSy8KtEIHzdt1",
+   "name": "SKT",
+   "type": "Actor",
+   "folder": null,
+   "sorting": "a",
+   "sort": 0,
+   "color": null
+  },
+  {
+   "_id": "CqPbyme146jl3OVY",
+   "name": "Ato 1",
+   "type": "Actor",
+   "folder": "aiQBSy8KtEIHzdt1",
+   "sorting": "a",
+   "sort": 0,
+   "color": null
+  },
+  {
+   "_id": "X2mTEAQkiiKHf3Tn",
+   "name": "Gigantes",
+   "type": "Actor",
+   "folder": "CqPbyme146jl3OVY",
+   "sorting": "a",
+   "sort": 0,
+   "color": null
+  },
+  {
+   "_id": "HNoampP99mEOpqAI",
+   "name": "Humanoides",
+   "type": "Actor",
+   "folder": "CqPbyme146jl3OVY",
+   "sorting": "a",
+   "sort": 0,
+   "color": null
+  },
+  {
+   "_id": "uhjm8GSN0wwUke2K",
+   "name": "Ato 2",
+   "type": "Actor",
+   "folder": "aiQBSy8KtEIHzdt1",
+   "sorting": "a",
+   "sort": 0,
+   "color": null
+  },
+  {
+   "_id": "361nhZPbNXlYEMsK",
+   "name": "Gigantes",
+   "type": "Actor",
+   "folder": "uhjm8GSN0wwUke2K",
+   "sorting": "a",
+   "sort": 0,
+   "color": null
+  },
+  {
+   "_id": "YXKtEH9Fr1CQw7Yc",
+   "name": "Ato 4",
+   "type": "Actor",
+   "folder": "aiQBSy8KtEIHzdt1",
+   "sorting": "a",
+   "sort": 0,
+   "color": null
+  },
+  {
+   "_id": "HLNRwwSuDzngiM8V",
+   "name": "Bestas e monstros",
+   "type": "Actor",
+   "folder": "YXKtEH9Fr1CQw7Yc",
+   "sorting": "a",
+   "sort": 0,
+   "color": null
+  },
+  {
+   "_id": "eFLkpxAC3QR64g9g",
+   "name": "Elementais e construtos",
+   "type": "Actor",
+   "folder": "YXKtEH9Fr1CQw7Yc",
+   "sorting": "a",
+   "sort": 0,
+   "color": null
+  },
+  {
+   "_id": "253d7X1tPYN2w34i",
+   "name": "Humanoides",
+   "type": "Actor",
+   "folder": "YXKtEH9Fr1CQw7Yc",
+   "sorting": "a",
+   "sort": 0,
+   "color": null
+  },
+  {
+   "_id": "FgCCosWc4jA8W1qF",
+   "name": "PdMs",
+   "type": "Actor",
+   "folder": "YXKtEH9Fr1CQw7Yc",
+   "sorting": "a",
+   "sort": 0,
+   "color": null
+  }
+ ],
+ "actors": [
+  "../_comum/atores/boar.json",
+  "../_comum/atores/brazalt.json",
+  "../_comum/atores/brimskarda.json",
+  "../_comum/atores/fire-giant.json",
+  "../_comum/atores/goblin.json",
+  "../_comum/atores/grishild.json",
+  "../_comum/atores/hell-hound.json",
+  "../_comum/atores/iaque-guerreiro.json",
+  "../_comum/atores/iaque-sacerdote.json",
+  "../_comum/atores/iron-golem.json",
+  "../_comum/atores/kartha-kaya.json",
+  "../_comum/atores/maegera.json",
+  "../_comum/atores/ogre.json",
+  "../_comum/atores/salamandra.json",
+  "../_comum/atores/smoke-mephit.json",
+  "../_comum/atores/zalto-n10.json",
+  "../_comum/atores/zalto-n12.json",
+  "../_comum/atores/zalto-n8.json"
+ ],
+ "items": [],
+ "journal": [
+  {
+   "_id": "4RNripwqxjYOvJy0",
+   "name": "J4.4 Ironslag: Duke Zalto",
+   "pages": [
+    {
+     "_id": "olDSUoJJiAwUzM1T",
+     "name": "Visão geral",
+     "type": "text",
+     "title": {
+      "show": true,
+      "level": 2
+     },
+     "text": {
+      "format": 1,
+      "content": "<p>A forja dos gigantes do fogo sob a aldeia do povo iaque. Livro p. 169 a 188.</p>\n<p><strong>Cenas:</strong> @UUID[Scene.hJwQNgPyj3yItEwv]{S4-07 · Aldeia do Povo Iaque}, @UUID[Scene.EmwLuVt7oIo3SKbQ]{S4-08 · Ironslag, nível superior} e @UUID[Scene.y9wA0ImLVrZd2CKV]{S4-09 · Ironslag, nível inferior}.</p>"
+     },
+     "sort": 100000,
+     "ownership": {
+      "default": -1
+     }
+    },
+    {
+     "_id": "MKFe2Pi9rF618BRU",
+     "name": "Chegada",
+     "type": "text",
+     "title": {
+      "show": true,
+      "level": 2
+     },
+     "text": {
+      "format": 1,
+      "content": "<ul>\n<li><strong>Pelos doze mil degraus e pela ponte</strong> até a aldeia.</li>\n<li><strong>Pela aldeia</strong>, negociando com o povo iaque, que finge amizade.</li>\n<li><strong>Pelas minas</strong>, onde há salamandras, descendo pelo poço ou pelo elevador.</li>\n</ul>"
+     },
+     "sort": 200000,
+     "ownership": {
+      "default": -1
+     }
+    },
+    {
+     "_id": "uFJyU9Xf4OjgLwO3",
+     "name": "Defesas e alerta",
+     "type": "text",
+     "title": {
+      "show": true,
+      "level": 2
+     },
+     "text": {
+      "format": 1,
+      "content": "<p>O chefe iaque tem um gongo. Dentro da forja, o elevador e a esteira ligam os níveis, e os patrulheiros são gigantes, ogros e @UUID[Actor.3bpeQoAAQ4TCblgY]{Hell Hound}.</p>\n<p><strong>Entrega especial:</strong> drows Xorlarrin chegam com o frasco de ferro que prende Maegera. Livro p. 188.</p>"
+     },
+     "sort": 300000,
+     "ownership": {
+      "default": -1
+     }
+    },
+    {
+     "_id": "aP26VT9f3pL8tUeL",
+     "name": "1-2. Doze mil degraus; ponte",
+     "type": "text",
+     "title": {
+      "show": true,
+      "level": 2
+     },
+     "text": {
+      "format": 1,
+      "content": "<p><strong>Local:</strong> Doze mil degraus; ponte.</p>\n<p><strong>Ameaça ou interesse:</strong> Aproximação.</p>"
+     },
+     "sort": 400000,
+     "ownership": {
+      "default": -1
+     }
+    },
+    {
+     "_id": "4p1yXUPJvHxEneaM",
+     "name": "3-7. Moinho, celeiro, cabanas, leiteria, campos",
+     "type": "text",
+     "title": {
+      "show": true,
+      "level": 2
+     },
+     "text": {
+      "format": 1,
+      "content": "<p><strong>Local:</strong> Moinho, celeiro, cabanas, leiteria, campos.</p>\n<p><strong>Ameaça ou interesse:</strong> Yakfolk, escravos, javalis.</p>\n<p><strong>Fichas:</strong> @UUID[Actor.cBbxUQD6UCmESHze]{Guerreiro iaque}, @UUID[Actor.Jqua7pUquN3u2c5y]{Javali}.</p>"
+     },
+     "sort": 500000,
+     "ownership": {
+      "default": -1
+     }
+    },
+    {
+     "_id": "fSAyIsrSpm0qvfUE",
+     "name": "8. Salão do chefe",
+     "type": "text",
+     "title": {
+      "show": true,
+      "level": 2
+     },
+     "text": {
+      "format": 1,
+      "content": "<p><strong>Local:</strong> Salão do chefe.</p>\n<p><strong>Ameaça ou interesse:</strong> Chefe Kartha-Kaya, sacerdotes iaque.</p>\n<p><strong>Fichas:</strong> @UUID[Actor.eV4D9R8hfZUIedK5]{Chefe Kartha-Kaya}, @UUID[Actor.i1jOlmQd2HiNg3r1]{Sacerdote iaque}.</p>"
+     },
+     "sort": 600000,
+     "ownership": {
+      "default": -1
+     }
+    },
+    {
+     "_id": "PXnAwfRjKGZA3dSt",
+     "name": "9-11. Poço, escadas, elevador superior",
+     "type": "text",
+     "title": {
+      "show": true,
+      "level": 2
+     },
+     "text": {
+      "format": 1,
+      "content": "<p><strong>Local:</strong> Poço, escadas, elevador superior.</p>\n<p><strong>Ameaça ou interesse:</strong> Salamandras nas minas.</p>\n<p><strong>Fichas:</strong> @UUID[Actor.pfdYFwLLk4P9aJ78]{Salamandra}.</p>"
+     },
+     "sort": 700000,
+     "ownership": {
+      "default": -1
+     }
+    },
+    {
+     "_id": "iJhppbCXlfYzeKzA",
+     "name": "12-14. Esteira, escritório, assembleia superior",
+     "type": "text",
+     "title": {
+      "show": true,
+      "level": 2
+     },
+     "text": {
+      "format": 1,
+      "content": "<p><strong>Local:</strong> Esteira, escritório, assembleia superior.</p>\n<p><strong>Ameaça ou interesse:</strong> Gigante do fogo.</p>\n<p><strong>Fichas:</strong> @UUID[Actor.mSEh4TnaAirvg2Ub]{Fire Giant}.</p>"
+     },
+     "sort": 800000,
+     "ownership": {
+      "default": -1
+     }
+    },
+    {
+     "_id": "KdIKXGaBrKgZInG6",
+     "name": "15-18. Reunião, alojamentos, minério",
+     "type": "text",
+     "title": {
+      "show": true,
+      "level": 2
+     },
+     "text": {
+      "format": 1,
+      "content": "<p><strong>Local:</strong> Reunião, alojamentos, minério.</p>\n<p><strong>Ameaça ou interesse:</strong> Ogros, gigantes, salamandra.</p>\n<p><strong>Fichas:</strong> @UUID[Actor.tkd6o6OtbUEYU7A7]{Ogre}, @UUID[Actor.mSEh4TnaAirvg2Ub]{Fire Giant}, @UUID[Actor.pfdYFwLLk4P9aJ78]{Salamandra}.</p>"
+     },
+     "sort": 900000,
+     "ownership": {
+      "default": -1
+     }
+    },
+    {
+     "_id": "lPqBkykYiBP6O6tH",
+     "name": "19-23. Escadas, roda de escravos, escritório, jaulas, celas",
+     "type": "text",
+     "title": {
+      "show": true,
+      "level": 2
+     },
+     "text": {
+      "format": 1,
+      "content": "<p><strong>Local:</strong> Escadas, roda de escravos, escritório, jaulas, celas.</p>\n<p><strong>Ameaça ou interesse:</strong> Gigante, hell hounds, escravos.</p>\n<p><strong>Fichas:</strong> @UUID[Actor.mSEh4TnaAirvg2Ub]{Fire Giant}, @UUID[Actor.3bpeQoAAQ4TCblgY]{Hell Hound}.</p>"
+     },
+     "sort": 1000000,
+     "ownership": {
+      "default": -1
+     }
+    },
+    {
+     "_id": "NgEtqdWuRUtvigHX",
+     "name": "24-28. Elevador, banquete, alojamentos ducais, sala de guerra, assembleia",
+     "type": "text",
+     "title": {
+      "show": true,
+      "level": 2
+     },
+     "text": {
+      "format": 1,
+      "content": "<p><strong>Local:</strong> Elevador, banquete, alojamentos ducais, sala de guerra, assembleia.</p>\n<p><strong>Ameaça ou interesse:</strong> Goblins, ogros, iron golem, Zalto.</p>\n<p><strong>Fichas:</strong> @UUID[Actor.3HB7J1nXIMxC1s7Z]{Goblin}, @UUID[Actor.tkd6o6OtbUEYU7A7]{Ogre}, @UUID[Actor.gy66Z5wznmVOEaEO]{Iron Golem}, @UUID[Actor.4fAGBTzIPphVH2GY]{Duke Zalto (n8)}.</p>"
+     },
+     "sort": 1100000,
+     "ownership": {
+      "default": -1
+     }
+    },
+    {
+     "_id": "kVqFYdbXEVHgmPE0",
+     "name": "29-32. Forja de adamantina, escritório, cozinha, armazém",
+     "type": "text",
+     "title": {
+      "show": true,
+      "level": 2
+     },
+     "text": {
+      "format": 1,
+      "content": "<p><strong>Local:</strong> Forja de adamantina, escritório, cozinha, armazém.</p>\n<p><strong>Ameaça ou interesse:</strong> Mephits de fumaça; prisioneiro (veteran).</p>\n<p><strong>Fichas:</strong> @UUID[Actor.mMhPAFuj5NxBLqkV]{Mephit de fumaça}.</p>"
+     },
+     "sort": 1200000,
+     "ownership": {
+      "default": -1
+     }
+    },
+    {
+     "_id": "o9l4N7IltZ2SWvwb",
+     "name": "33-37. Cisterna, fundição, forjas, arsenal, escada",
+     "type": "text",
+     "title": {
+      "show": true,
+      "level": 2
+     },
+     "text": {
+      "format": 1,
+      "content": "<p><strong>Local:</strong> Cisterna, fundição, forjas, arsenal, escada.</p>\n<p><strong>Ameaça ou interesse:</strong> Duquesa e gigantes do fogo.</p>\n<p><strong>Fichas:</strong> @UUID[Actor.iafefqanrpHSA5EG]{Duchess Brimskarda}, @UUID[Actor.mSEh4TnaAirvg2Ub]{Fire Giant}.</p>"
+     },
+     "sort": 1300000,
+     "ownership": {
+      "default": -1
+     }
+    },
+    {
+     "_id": "eUXobDz5OhXpJkNb",
+     "name": "O lorde",
+     "type": "text",
+     "title": {
+      "show": true,
+      "level": 2
+     },
+     "text": {
+      "format": 1,
+      "content": "<p>Zalto tem 221 PV, Inteligência 14, anel de resistência a relâmpago e um martelo de ferro cuja cabeça é uma gaiola (+11, 28 de dano, dois ataques). Livro p. 186.</p>\n<p><strong>Família:</strong> @UUID[Actor.iafefqanrpHSA5EG]{Duchess Brimskarda}, @UUID[Actor.32N3qLZHRgT7BsNK]{Grishild} e @UUID[Actor.zlxkLXqEJFstcZoy]{Brazalt}.</p>\n<p>Fichas: @UUID[Actor.4fAGBTzIPphVH2GY]{Duke Zalto (n8)}, @UUID[Actor.guPmMWpE7SO7oBjr]{Duke Zalto (n10)}, @UUID[Actor.0oOpUUtlTTIN8q9q]{Duke Zalto (n12)}.</p>"
+     },
+     "sort": 1400000,
+     "ownership": {
+      "default": -1
+     }
+    },
+    {
+     "_id": "t8u9SGq8BlkJ81t1",
+     "name": "Aliados internos",
+     "type": "text",
+     "title": {
+      "show": true,
+      "level": 2
+     },
+     "text": {
+      "format": 1,
+      "content": "<p>Os escravos, entre eles anões, e patrulhas de Citadel Adbar. No povo iaque, ninguém é de confiança: @UUID[Actor.eV4D9R8hfZUIedK5]{Chefe Kartha-Kaya}.</p>"
+     },
+     "sort": 1500000,
+     "ownership": {
+      "default": -1
+     }
+    },
+    {
+     "_id": "x9VnjHsfSGfNEwwn",
+     "name": "Tesouro e concha",
+     "type": "text",
+     "title": {
+      "show": true,
+      "level": 2
+     },
+     "text": {
+      "format": 1,
+      "content": "<p>A concha está com Zalto. A carta dele aos outros lordes está em @UUID[JournalEntry.TiDYr30okKuzvQ6h]{H-04 Carta de Zalto aos lordes}.</p>"
+     },
+     "sort": 1600000,
+     "ownership": {
+      "default": -1
+     }
+    },
+    {
+     "_id": "KKJdJPkUFG9nLdBa",
+     "name": "Ajuste 8, 10 e 12",
+     "type": "text",
+     "title": {
+      "show": true,
+      "level": 2
+     },
+     "text": {
+      "format": 1,
+      "content": "<ul>\n<li><strong>Nível 8:</strong> sabotagem em vez de guerra aberta.</li>\n<li><strong>Nível 10:</strong> os drows chegam durante a invasão; 1 ação de covil.</li>\n<li><strong>Nível 12:</strong> @UUID[Actor.8wtLfe61ZpSbGN4Z]{Maegera, the Dawn Titan} é libertado e todos precisam lidar com o primordial.</li>\n</ul>"
+     },
+     "sort": 1700000,
+     "ownership": {
+      "default": -1
+     }
+    },
+    {
+     "_id": "flolLZBOI6TZzjEP",
+     "name": "Depois da queda",
+     "type": "text",
+     "title": {
+      "show": true,
+      "level": 2
+     },
+     "text": {
+      "format": 1,
+      "content": "<p>O Vonindod para. As cidadelas anãs se aliam ao grupo no Ato 6.</p>"
+     },
+     "sort": 1800000,
+     "ownership": {
+      "default": -1
+     }
+    }
+   ],
+   "folder": "Uw0myf6ADHomITMQ",
+   "ownership": {
+    "default": 0
+   },
+   "flags": {
+    "skt-remix-ptbr": {
+     "code": "J4.4"
+    }
+   },
+   "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "dnd5e",
+    "systemVersion": "6.1.2"
+   }
+  },
+  {
+   "_id": "TiDYr30okKuzvQ6h",
+   "name": "H-04 Carta de Zalto aos lordes",
+   "pages": [
+    {
+     "_id": "86r2O6bVnRl58L6R",
+     "name": "A carta",
+     "type": "text",
+     "title": {
+      "show": true,
+      "level": 2
+     },
+     "text": {
+      "format": 1,
+      "content": "<blockquote>\n<p>Aos que ainda merecem o nome de lordes. Enquanto vocês disputam quem fala mais alto, eu forjo o que vai calar os dragões. A concha do rei não responde mais, e quem a tinha não volta. Não me procurem sem ferro, braços ou prisioneiros que saibam trabalhar. Zalto, duque.</p>\n</blockquote>"
+     },
+     "sort": 100000,
+     "ownership": {
+      "default": -1
+     }
+    }
+   ],
+   "folder": "Uw0myf6ADHomITMQ",
+   "ownership": {
+    "default": 0
+   },
+   "flags": {
+    "skt-remix-ptbr": {
+     "code": "H-04"
+    }
+   },
+   "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "dnd5e",
+    "systemVersion": "6.1.2"
+   }
+  }
+ ],
+ "scenes": [
+  {
+   "_id": "hJwQNgPyj3yItEwv",
+   "name": "S4-07 · Aldeia do Povo Iaque",
+   "navigation": false,
+   "width": 5450,
+   "height": 4000,
+   "padding": 0,
+   "grid": {
+    "type": 1,
+    "size": 50,
+    "distance": 5,
+    "units": "ft",
+    "alpha": 0.15
+   },
+   "tokenVision": true,
+   "fog": {
+    "mode": 1
+   },
+   "environment": {
+    "darknessLevel": 0,
+    "globalLight": {
+     "enabled": true
+    }
+   },
+   "initialLevel": "Mq9ROBCTIxTHUQUV",
+   "levels": [
+    {
+     "_id": "Mq9ROBCTIxTHUQUV",
+     "name": "Térreo",
+     "elevation": {
+      "bottom": 0,
+      "top": 10
+     },
+     "background": {
+      "src": "modules/skt-remix-ptbr/assets/maps/oficiais/s4-07-yakfolk-village.webp"
+     },
+     "sort": 0
+    }
+   ],
+   "walls": [],
+   "lights": [],
+   "tokens": [
+    {
+     "_id": "9uZuFeW8X0GUuUk1",
+     "name": "Chefe Kartha-Kaya",
+     "actorId": "eV4D9R8hfZUIedK5",
+     "actorLink": true,
+     "x": 1550,
+     "y": 2200,
+     "level": "Mq9ROBCTIxTHUQUV",
+     "elevation": 0,
+     "width": 1.0,
+     "height": 1.0,
+     "texture": {
+      "src": "modules/skt-remix-ptbr/assets/tokens/yakfolk.webp"
+     },
+     "disposition": -1,
+     "hidden": true,
+     "displayName": 20,
+     "flags": {}
+    },
+    {
+     "_id": "3y5ItgeppkxIA2qe",
+     "name": "Sacerdote iaque",
+     "actorId": "i1jOlmQd2HiNg3r1",
+     "actorLink": false,
+     "x": 1775,
+     "y": 2250,
+     "level": "Mq9ROBCTIxTHUQUV",
+     "elevation": 0,
+     "width": 1.0,
+     "height": 1.0,
+     "texture": {
+      "src": "modules/skt-remix-ptbr/assets/tokens/yakfolk.webp"
+     },
+     "disposition": -1,
+     "hidden": true,
+     "displayName": 20,
+     "flags": {}
+    },
+    {
+     "_id": "QyUNMWWCgVeYJ4Qb",
+     "name": "Sacerdote iaque",
+     "actorId": "i1jOlmQd2HiNg3r1",
+     "actorLink": false,
+     "x": 1475,
+     "y": 2000,
+     "level": "Mq9ROBCTIxTHUQUV",
+     "elevation": 0,
+     "width": 1.0,
+     "height": 1.0,
+     "texture": {
+      "src": "modules/skt-remix-ptbr/assets/tokens/yakfolk.webp"
+     },
+     "disposition": -1,
+     "hidden": true,
+     "displayName": 20,
+     "flags": {}
+    }
+   ],
+   "notes": [
+    {
+     "_id": "RBqYxMCtxChoC9l8",
+     "entryId": "4RNripwqxjYOvJy0",
+     "pageId": "aP26VT9f3pL8tUeL",
+     "text": "Área 1",
+     "x": 4497,
+     "y": 3656,
+     "levels": [
+      "Mq9ROBCTIxTHUQUV"
+     ],
+     "texture": {
+      "src": "icons/svg/book.svg"
+     },
+     "iconSize": 40,
+     "fontSize": 28,
+     "global": false
+    },
+    {
+     "_id": "Zcan5Md2EYSk9ktq",
+     "entryId": "4RNripwqxjYOvJy0",
+     "pageId": "aP26VT9f3pL8tUeL",
+     "text": "Área 2",
+     "x": 3364,
+     "y": 3091,
+     "levels": [
+      "Mq9ROBCTIxTHUQUV"
+     ],
+     "texture": {
+      "src": "icons/svg/book.svg"
+     },
+     "iconSize": 40,
+     "fontSize": 28,
+     "global": false
+    },
+    {
+     "_id": "6ejz7EaFULk4q2UD",
+     "entryId": "4RNripwqxjYOvJy0",
+     "pageId": "4p1yXUPJvHxEneaM",
+     "text": "Área 3",
+     "x": 4821,
+     "y": 1734,
+     "levels": [
+      "Mq9ROBCTIxTHUQUV"
+     ],
+     "texture": {
+      "src": "icons/svg/book.svg"
+     },
+     "iconSize": 40,
+     "fontSize": 28,
+     "global": false
+    },
+    {
+     "_id": "B50WGD9jYnkIqauV",
+     "entryId": "4RNripwqxjYOvJy0",
+     "pageId": "4p1yXUPJvHxEneaM",
+     "text": "Área 4A",
+     "x": 4532,
+     "y": 2867,
+     "levels": [
+      "Mq9ROBCTIxTHUQUV"
+     ],
+     "texture": {
+      "src": "icons/svg/book.svg"
+     },
+     "iconSize": 40,
+     "fontSize": 28,
+     "global": false
+    },
+    {
+     "_id": "Wu7sPISf14OKvbw1",
+     "entryId": "4RNripwqxjYOvJy0",
+     "pageId": "4p1yXUPJvHxEneaM",
+     "text": "Área 4B",
+     "x": 778,
+     "y": 2795,
+     "levels": [
+      "Mq9ROBCTIxTHUQUV"
+     ],
+     "texture": {
+      "src": "icons/svg/book.svg"
+     },
+     "iconSize": 40,
+     "fontSize": 28,
+     "global": false
+    },
+    {
+     "_id": "7nWF3bDoqNijkkuO",
+     "entryId": "4RNripwqxjYOvJy0",
+     "pageId": "4p1yXUPJvHxEneaM",
+     "text": "Área 4C",
+     "x": 2380,
+     "y": 1300,
+     "levels": [
+      "Mq9ROBCTIxTHUQUV"
+     ],
+     "texture": {
+      "src": "icons/svg/book.svg"
+     },
+     "iconSize": 40,
+     "fontSize": 28,
+     "global": false
+    },
+    {
+     "_id": "0MT6Rkv0scLZiqLu",
+     "entryId": "4RNripwqxjYOvJy0",
+     "pageId": "4p1yXUPJvHxEneaM",
+     "text": "Área 5A",
+     "x": 4749,
+     "y": 2364,
+     "levels": [
+      "Mq9ROBCTIxTHUQUV"
+     ],
+     "texture": {
+      "src": "icons/svg/book.svg"
+     },
+     "iconSize": 40,
+     "fontSize": 28,
+     "global": false
+    },
+    {
+     "_id": "a1Wp0GS7w6gFeK9f",
+     "entryId": "4RNripwqxjYOvJy0",
+     "pageId": "4p1yXUPJvHxEneaM",
+     "text": "Área 5B",
+     "x": 5007,
+     "y": 2843,
+     "levels": [
+      "Mq9ROBCTIxTHUQUV"
+     ],
+     "texture": {
+      "src": "icons/svg/book.svg"
+     },
+     "iconSize": 40,
+     "fontSize": 28,
+     "global": false
+    },
+    {
+     "_id": "LWIDnzqYTcjrhqvs",
+     "entryId": "4RNripwqxjYOvJy0",
+     "pageId": "4p1yXUPJvHxEneaM",
+     "text": "Área 5C",
+     "x": 2455,
+     "y": 2392,
+     "levels": [
+      "Mq9ROBCTIxTHUQUV"
+     ],
+     "texture": {
+      "src": "icons/svg/book.svg"
+     },
+     "iconSize": 40,
+     "fontSize": 28,
+     "global": false
+    },
+    {
+     "_id": "joTvwp0XQrQJGWXY",
+     "entryId": "4RNripwqxjYOvJy0",
+     "pageId": "4p1yXUPJvHxEneaM",
+     "text": "Área 5D",
+     "x": 2431,
+     "y": 2981,
+     "levels": [
+      "Mq9ROBCTIxTHUQUV"
+     ],
+     "texture": {
+      "src": "icons/svg/book.svg"
+     },
+     "iconSize": 40,
+     "fontSize": 28,
+     "global": false
+    },
+    {
+     "_id": "tbipxglnGXmZQkF3",
+     "entryId": "4RNripwqxjYOvJy0",
+     "pageId": "4p1yXUPJvHxEneaM",
+     "text": "Área 5E",
+     "x": 1667,
+     "y": 3149,
+     "levels": [
+      "Mq9ROBCTIxTHUQUV"
+     ],
+     "texture": {
+      "src": "icons/svg/book.svg"
+     },
+     "iconSize": 40,
+     "fontSize": 28,
+     "global": false
+    },
+    {
+     "_id": "eN2A3wwA8RtTdS6j",
+     "entryId": "4RNripwqxjYOvJy0",
+     "pageId": "4p1yXUPJvHxEneaM",
+     "text": "Área 5F",
+     "x": 1749,
+     "y": 1335,
+     "levels": [
+      "Mq9ROBCTIxTHUQUV"
+     ],
+     "texture": {
+      "src": "icons/svg/book.svg"
+     },
+     "iconSize": 40,
+     "fontSize": 28,
+     "global": false
+    },
+    {
+     "_id": "hIR69lYPuALPTL3J",
+     "entryId": "4RNripwqxjYOvJy0",
+     "pageId": "4p1yXUPJvHxEneaM",
+     "text": "Área 6",
+     "x": 486,
+     "y": 2227,
+     "levels": [
+      "Mq9ROBCTIxTHUQUV"
+     ],
+     "texture": {
+      "src": "icons/svg/book.svg"
+     },
+     "iconSize": 40,
+     "fontSize": 28,
+     "global": false
+    },
+    {
+     "_id": "LpyeatuSgHJkqh1N",
+     "entryId": "4RNripwqxjYOvJy0",
+     "pageId": "4p1yXUPJvHxEneaM",
+     "text": "Área 7",
+     "x": 1567,
+     "y": 705,
+     "levels": [
+      "Mq9ROBCTIxTHUQUV"
+     ],
+     "texture": {
+      "src": "icons/svg/book.svg"
+     },
+     "iconSize": 40,
+     "fontSize": 28,
+     "global": false
+    },
+    {
+     "_id": "JyVeWbpRjH7eiZ3E",
+     "entryId": "4RNripwqxjYOvJy0",
+     "pageId": "fSAyIsrSpm0qvfUE",
+     "text": "Área 8",
+     "x": 1698,
+     "y": 2092,
+     "levels": [
+      "Mq9ROBCTIxTHUQUV"
+     ],
+     "texture": {
+      "src": "icons/svg/book.svg"
+     },
+     "iconSize": 40,
+     "fontSize": 28,
+     "global": false
+    },
+    {
+     "_id": "GqdrCEoqN1evdGTJ",
+     "entryId": "4RNripwqxjYOvJy0",
+     "pageId": "PXnAwfRjKGZA3dSt",
+     "text": "Área 9",
+     "x": 4050,
+     "y": 828,
+     "levels": [
+      "Mq9ROBCTIxTHUQUV"
+     ],
+     "texture": {
+      "src": "icons/svg/book.svg"
+     },
+     "iconSize": 40,
+     "fontSize": 28,
+     "global": false
+    },
+    {
+     "_id": "krq0WJazbHONjqfk",
+     "entryId": "4RNripwqxjYOvJy0",
+     "pageId": "PXnAwfRjKGZA3dSt",
+     "text": "Área 10",
+     "x": 2652,
+     "y": 615,
+     "levels": [
+      "Mq9ROBCTIxTHUQUV"
+     ],
+     "texture": {
+      "src": "icons/svg/book.svg"
+     },
+     "iconSize": 40,
+     "fontSize": 28,
+     "global": false
+    }
+   ],
+   "regions": [],
+   "tiles": [],
+   "drawings": [],
+   "sounds": [],
+   "thumb": "modules/skt-remix-ptbr/assets/thumbs/s4-07.webp",
+   "folder": "OnLRopj2ttMS2HpD",
+   "sort": 0,
+   "ownership": {
+    "default": 0
+   },
+   "flags": {
+    "skt-remix-ptbr": {
+     "code": "S4-07"
+    }
+   },
+   "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "dnd5e",
+    "systemVersion": "6.1.2"
+   }
+  },
+  {
+   "_id": "EmwLuVt7oIo3SKbQ",
+   "name": "S4-08 · Ironslag, nível superior",
+   "navigation": false,
+   "width": 7800,
+   "height": 6050,
+   "padding": 0,
+   "grid": {
+    "type": 1,
+    "size": 50,
+    "distance": 5,
+    "units": "ft",
+    "alpha": 0.15
+   },
+   "tokenVision": true,
+   "fog": {
+    "mode": 1
+   },
+   "environment": {
+    "darknessLevel": 0,
+    "globalLight": {
+     "enabled": true
+    }
+   },
+   "initialLevel": "IbzNAUUqgtkzteaf",
+   "levels": [
+    {
+     "_id": "IbzNAUUqgtkzteaf",
+     "name": "Térreo",
+     "elevation": {
+      "bottom": 0,
+      "top": 10
+     },
+     "background": {
+      "src": "modules/skt-remix-ptbr/assets/maps/oficiais/s4-08-ironslag-superior.webp"
+     },
+     "sort": 0
+    }
+   ],
+   "walls": [],
+   "lights": [],
+   "tokens": [],
+   "notes": [
+    {
+     "_id": "WUQIIswqSfpGKjs0",
+     "entryId": "4RNripwqxjYOvJy0",
+     "pageId": "PXnAwfRjKGZA3dSt",
+     "text": "Área 11",
+     "x": 6294,
+     "y": 2716,
+     "levels": [
+      "IbzNAUUqgtkzteaf"
+     ],
+     "texture": {
+      "src": "icons/svg/book.svg"
+     },
+     "iconSize": 40,
+     "fontSize": 28,
+     "global": false
+    },
+    {
+     "_id": "jbg4jaNGbR0KcO47",
+     "entryId": "4RNripwqxjYOvJy0",
+     "pageId": "iJhppbCXlfYzeKzA",
+     "text": "Área 12",
+     "x": 7537,
+     "y": 2287,
+     "levels": [
+      "IbzNAUUqgtkzteaf"
+     ],
+     "texture": {
+      "src": "icons/svg/book.svg"
+     },
+     "iconSize": 40,
+     "fontSize": 28,
+     "global": false
+    },
+    {
+     "_id": "WvnacvvInN84x4hX",
+     "entryId": "4RNripwqxjYOvJy0",
+     "pageId": "iJhppbCXlfYzeKzA",
+     "text": "Área 13",
+     "x": 7200,
+     "y": 4325,
+     "levels": [
+      "IbzNAUUqgtkzteaf"
+     ],
+     "texture": {
+      "src": "icons/svg/book.svg"
+     },
+     "iconSize": 40,
+     "fontSize": 28,
+     "global": false
+    },
+    {
+     "_id": "dM6ZoefJ4FhbHRwS",
+     "entryId": "4RNripwqxjYOvJy0",
+     "pageId": "iJhppbCXlfYzeKzA",
+     "text": "Área 14",
+     "x": 4344,
+     "y": 3642,
+     "levels": [
+      "IbzNAUUqgtkzteaf"
+     ],
+     "texture": {
+      "src": "icons/svg/book.svg"
+     },
+     "iconSize": 40,
+     "fontSize": 28,
+     "global": false
+    },
+    {
+     "_id": "dfRE1V03QYjRX1Qr",
+     "entryId": "4RNripwqxjYOvJy0",
+     "pageId": "KdIKXGaBrKgZInG6",
+     "text": "Área 15",
+     "x": 4700,
+     "y": 552,
+     "levels": [
+      "IbzNAUUqgtkzteaf"
+     ],
+     "texture": {
+      "src": "icons/svg/book.svg"
+     },
+     "iconSize": 40,
+     "fontSize": 28,
+     "global": false
+    },
+    {
+     "_id": "zJxwlTbHr14ZPQAE",
+     "entryId": "4RNripwqxjYOvJy0",
+     "pageId": "KdIKXGaBrKgZInG6",
+     "text": "Área 16",
+     "x": 5952,
+     "y": 752,
+     "levels": [
+      "IbzNAUUqgtkzteaf"
+     ],
+     "texture": {
+      "src": "icons/svg/book.svg"
+     },
+     "iconSize": 40,
+     "fontSize": 28,
+     "global": false
+    },
+    {
+     "_id": "dgw0VGEaZhjNwH8S",
+     "entryId": "4RNripwqxjYOvJy0",
+     "pageId": "KdIKXGaBrKgZInG6",
+     "text": "Área 16A",
+     "x": 5592,
+     "y": 259,
+     "levels": [
+      "IbzNAUUqgtkzteaf"
+     ],
+     "texture": {
+      "src": "icons/svg/book.svg"
+     },
+     "iconSize": 40,
+     "fontSize": 28,
+     "global": false
+    },
+    {
+     "_id": "pzUMpV4zTMb3gPVb",
+     "entryId": "4RNripwqxjYOvJy0",
+     "pageId": "KdIKXGaBrKgZInG6",
+     "text": "Área 16B",
+     "x": 6464,
+     "y": 264,
+     "levels": [
+      "IbzNAUUqgtkzteaf"
+     ],
+     "texture": {
+      "src": "icons/svg/book.svg"
+     },
+     "iconSize": 40,
+     "fontSize": 28,
+     "global": false
+    },
+    {
+     "_id": "r5E7egR7od7RMfe1",
+     "entryId": "4RNripwqxjYOvJy0",
+     "pageId": "KdIKXGaBrKgZInG6",
+     "text": "Área 16C",
+     "x": 6386,
+     "y": 1234,
+     "levels": [
+      "IbzNAUUqgtkzteaf"
+     ],
+     "texture": {
+      "src": "icons/svg/book.svg"
+     },
+     "iconSize": 40,
+     "fontSize": 28,
+     "global": false
+    },
+    {
+     "_id": "b3p8kKLgv7cIX3SP",
+     "entryId": "4RNripwqxjYOvJy0",
+     "pageId": "KdIKXGaBrKgZInG6",
+     "text": "Área 17",
+     "x": 2145,
+     "y": 1624,
+     "levels": [
+      "IbzNAUUqgtkzteaf"
+     ],
+     "texture": {
+      "src": "icons/svg/book.svg"
+     },
+     "iconSize": 40,
+     "fontSize": 28,
+     "global": false
+    },
+    {
+     "_id": "9F2Vsqs6u0SL4RMI",
+     "entryId": "4RNripwqxjYOvJy0",
+     "pageId": "KdIKXGaBrKgZInG6",
+     "text": "Área 18",
+     "x": 917,
+     "y": 3413,
+     "levels": [
+      "IbzNAUUqgtkzteaf"
+     ],
+     "texture": {
+      "src": "icons/svg/book.svg"
+     },
+     "iconSize": 40,
+     "fontSize": 28,
+     "global": false
+    },
+    {
+     "_id": "V1xJihTDeZjVnlXQ",
+     "entryId": "4RNripwqxjYOvJy0",
+     "pageId": "lPqBkykYiBP6O6tH",
+     "text": "Área 19",
+     "x": 322,
+     "y": 4778,
+     "levels": [
+      "IbzNAUUqgtkzteaf"
+     ],
+     "texture": {
+      "src": "icons/svg/book.svg"
+     },
+     "iconSize": 40,
+     "fontSize": 28,
+     "global": false
+    },
+    {
+     "_id": "sNZWuVqgxjYn2MEf",
+     "entryId": "4RNripwqxjYOvJy0",
+     "pageId": "lPqBkykYiBP6O6tH",
+     "text": "Área 20",
+     "x": 2335,
+     "y": 4793,
+     "levels": [
+      "IbzNAUUqgtkzteaf"
+     ],
+     "texture": {
+      "src": "icons/svg/book.svg"
+     },
+     "iconSize": 40,
+     "fontSize": 28,
+     "global": false
+    },
+    {
+     "_id": "DnmkU67srEjnBdLZ",
+     "entryId": "4RNripwqxjYOvJy0",
+     "pageId": "lPqBkykYiBP6O6tH",
+     "text": "Área 21",
+     "x": 1277,
+     "y": 5300,
+     "levels": [
+      "IbzNAUUqgtkzteaf"
+     ],
+     "texture": {
+      "src": "icons/svg/book.svg"
+     },
+     "iconSize": 40,
+     "fontSize": 28,
+     "global": false
+    },
+    {
+     "_id": "QrWk6sxzA7ABw0Ir",
+     "entryId": "4RNripwqxjYOvJy0",
+     "pageId": "lPqBkykYiBP6O6tH",
+     "text": "Área 22",
+     "x": 3125,
+     "y": 4798,
+     "levels": [
+      "IbzNAUUqgtkzteaf"
+     ],
+     "texture": {
+      "src": "icons/svg/book.svg"
+     },
+     "iconSize": 40,
+     "fontSize": 28,
+     "global": false
+    },
+    {
+     "_id": "b2XZFOcUqj0IkkyO",
+     "entryId": "4RNripwqxjYOvJy0",
+     "pageId": "lPqBkykYiBP6O6tH",
+     "text": "Área 23",
+     "x": 3622,
+     "y": 5612,
+     "levels": [
+      "IbzNAUUqgtkzteaf"
+     ],
+     "texture": {
+      "src": "icons/svg/book.svg"
+     },
+     "iconSize": 40,
+     "fontSize": 28,
+     "global": false
+    }
+   ],
+   "regions": [],
+   "tiles": [],
+   "drawings": [],
+   "sounds": [],
+   "thumb": "modules/skt-remix-ptbr/assets/thumbs/s4-08.webp",
+   "folder": "OnLRopj2ttMS2HpD",
+   "sort": 0,
+   "ownership": {
+    "default": 0
+   },
+   "flags": {
+    "skt-remix-ptbr": {
+     "code": "S4-08"
+    }
+   },
+   "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "dnd5e",
+    "systemVersion": "6.1.2"
+   }
+  },
+  {
+   "_id": "y9wA0ImLVrZd2CKV",
+   "name": "S4-09 · Ironslag, nível inferior",
+   "navigation": false,
+   "width": 4450,
+   "height": 3200,
+   "padding": 0,
+   "grid": {
+    "type": 1,
+    "size": 50,
+    "distance": 10,
+    "units": "ft",
+    "alpha": 0.15
+   },
+   "tokenVision": true,
+   "fog": {
+    "mode": 1
+   },
+   "environment": {
+    "darknessLevel": 0,
+    "globalLight": {
+     "enabled": true
+    }
+   },
+   "initialLevel": "7MMz2uGI3YRrmoTk",
+   "levels": [
+    {
+     "_id": "7MMz2uGI3YRrmoTk",
+     "name": "Térreo",
+     "elevation": {
+      "bottom": 0,
+      "top": 10
+     },
+     "background": {
+      "src": "modules/skt-remix-ptbr/assets/maps/oficiais/s4-09-ironslag-inferior.webp"
+     },
+     "sort": 0
+    }
+   ],
+   "walls": [],
+   "lights": [],
+   "tokens": [
+    {
+     "_id": "z22Q2fZy5uokju0W",
+     "name": "Duchess Brimskarda",
+     "actorId": "iafefqanrpHSA5EG",
+     "actorLink": true,
+     "x": 1600,
+     "y": 425,
+     "level": "7MMz2uGI3YRrmoTk",
+     "elevation": 0,
+     "width": 1.5,
+     "height": 1.5,
+     "texture": {
+      "src": "modules/skt-remix-ptbr/assets/tokens/duchess-briskarda.webp"
+     },
+     "disposition": -1,
+     "hidden": true,
+     "displayName": 20,
+     "flags": {}
+    },
+    {
+     "_id": "gOfJ9MgEzYmAYHqQ",
+     "name": "Iron Golem",
+     "actorId": "gy66Z5wznmVOEaEO",
+     "actorLink": false,
+     "x": 2375,
+     "y": 1725,
+     "level": "7MMz2uGI3YRrmoTk",
+     "elevation": 0,
+     "width": 1.0,
+     "height": 1.0,
+     "texture": {
+      "src": "modules/skt-remix-ptbr/assets/tokens/iron-golem.webp"
+     },
+     "disposition": -1,
+     "hidden": true,
+     "displayName": 20,
+     "flags": {}
+    },
+    {
+     "_id": "MMPkFBcmgZ0IVkoZ",
+     "name": "Duke Zalto",
+     "actorId": "4fAGBTzIPphVH2GY",
+     "actorLink": true,
+     "x": 2300,
+     "y": 2175,
+     "level": "7MMz2uGI3YRrmoTk",
+     "elevation": 0,
+     "width": 1.5,
+     "height": 1.5,
+     "texture": {
+      "src": "modules/skt-remix-ptbr/assets/tokens/duke-zalto.webp"
+     },
+     "disposition": -1,
+     "hidden": true,
+     "displayName": 20,
+     "flags": {
+      "skt-remix-ptbr": {
+       "versao": "n8"
+      }
+     }
+    },
+    {
+     "_id": "NuD33yk2coV3r8FB",
+     "name": "Duke Zalto",
+     "actorId": "guPmMWpE7SO7oBjr",
+     "actorLink": true,
+     "x": 2300,
+     "y": 2175,
+     "level": "7MMz2uGI3YRrmoTk",
+     "elevation": 0,
+     "width": 1.5,
+     "height": 1.5,
+     "texture": {
+      "src": "modules/skt-remix-ptbr/assets/tokens/duke-zalto.webp"
+     },
+     "disposition": -1,
+     "hidden": true,
+     "displayName": 20,
+     "flags": {
+      "skt-remix-ptbr": {
+       "versao": "n10"
+      }
+     }
+    },
+    {
+     "_id": "f9KKK4YRwsguYosL",
+     "name": "Fire Giant",
+     "actorId": "mSEh4TnaAirvg2Ub",
+     "actorLink": false,
+     "x": 2375,
+     "y": 2175,
+     "level": "7MMz2uGI3YRrmoTk",
+     "elevation": 0,
+     "width": 1.5,
+     "height": 1.5,
+     "texture": {
+      "src": "modules/skt-remix-ptbr/assets/tokens/fire-giant.webp"
+     },
+     "disposition": -1,
+     "hidden": true,
+     "displayName": 20,
+     "flags": {
+      "skt-remix-ptbr": {
+       "versao": "n10"
+      }
+     }
+    },
+    {
+     "_id": "oSVXjE4CmrRJ0mnk",
+     "name": "Duke Zalto",
+     "actorId": "0oOpUUtlTTIN8q9q",
+     "actorLink": true,
+     "x": 2300,
+     "y": 2175,
+     "level": "7MMz2uGI3YRrmoTk",
+     "elevation": 0,
+     "width": 1.5,
+     "height": 1.5,
+     "texture": {
+      "src": "modules/skt-remix-ptbr/assets/tokens/duke-zalto.webp"
+     },
+     "disposition": -1,
+     "hidden": true,
+     "displayName": 20,
+     "flags": {
+      "skt-remix-ptbr": {
+       "versao": "n12"
+      }
+     }
+    },
+    {
+     "_id": "qajcZ1LIJAxWIwSi",
+     "name": "Fire Giant",
+     "actorId": "mSEh4TnaAirvg2Ub",
+     "actorLink": false,
+     "x": 2375,
+     "y": 2175,
+     "level": "7MMz2uGI3YRrmoTk",
+     "elevation": 0,
+     "width": 1.5,
+     "height": 1.5,
+     "texture": {
+      "src": "modules/skt-remix-ptbr/assets/tokens/fire-giant.webp"
+     },
+     "disposition": -1,
+     "hidden": true,
+     "displayName": 20,
+     "flags": {
+      "skt-remix-ptbr": {
+       "versao": "n12"
+      }
+     }
+    },
+    {
+     "_id": "MO7ylI83SYvoC4gZ",
+     "name": "Fire Giant",
+     "actorId": "mSEh4TnaAirvg2Ub",
+     "actorLink": false,
+     "x": 2225,
+     "y": 2175,
+     "level": "7MMz2uGI3YRrmoTk",
+     "elevation": 0,
+     "width": 1.5,
+     "height": 1.5,
+     "texture": {
+      "src": "modules/skt-remix-ptbr/assets/tokens/fire-giant.webp"
+     },
+     "disposition": -1,
+     "hidden": true,
+     "displayName": 20,
+     "flags": {
+      "skt-remix-ptbr": {
+       "versao": "n12"
+      }
+     }
+    },
+    {
+     "_id": "X2nv0pxvvLvZ5BEF",
+     "name": "Maegera, the Dawn Titan",
+     "actorId": "8wtLfe61ZpSbGN4Z",
+     "actorLink": true,
+     "x": 2450,
+     "y": 2150,
+     "level": "7MMz2uGI3YRrmoTk",
+     "elevation": 0,
+     "width": 2.0,
+     "height": 2.0,
+     "texture": {
+      "src": "modules/skt-remix-ptbr/assets/tokens/maegera-the-dawn-titan.webp"
+     },
+     "disposition": -1,
+     "hidden": true,
+     "displayName": 20,
+     "flags": {
+      "skt-remix-ptbr": {
+       "versao": "n12"
+      }
+     }
+    }
+   ],
+   "notes": [
+    {
+     "_id": "ecoFX9IB1WLnV0FS",
+     "entryId": "4RNripwqxjYOvJy0",
+     "pageId": "NgEtqdWuRUtvigHX",
+     "text": "Área 24",
+     "x": 3453,
+     "y": 1851,
+     "levels": [
+      "7MMz2uGI3YRrmoTk"
+     ],
+     "texture": {
+      "src": "icons/svg/book.svg"
+     },
+     "iconSize": 40,
+     "fontSize": 28,
+     "global": false
+    },
+    {
+     "_id": "QTaIkxLy3wxJOjdd",
+     "entryId": "4RNripwqxjYOvJy0",
+     "pageId": "NgEtqdWuRUtvigHX",
+     "text": "Área 25",
+     "x": 3439,
+     "y": 787,
+     "levels": [
+      "7MMz2uGI3YRrmoTk"
+     ],
+     "texture": {
+      "src": "icons/svg/book.svg"
+     },
+     "iconSize": 40,
+     "fontSize": 28,
+     "global": false
+    },
+    {
+     "_id": "IS25xYxGjMso2yf7",
+     "entryId": "4RNripwqxjYOvJy0",
+     "pageId": "NgEtqdWuRUtvigHX",
+     "text": "Área 26",
+     "x": 3973,
+     "y": 903,
+     "levels": [
+      "7MMz2uGI3YRrmoTk"
+     ],
+     "texture": {
+      "src": "icons/svg/book.svg"
+     },
+     "iconSize": 40,
+     "fontSize": 28,
+     "global": false
+    },
+    {
+     "_id": "xMB7Q0Il7gfT9Y3k",
+     "entryId": "4RNripwqxjYOvJy0",
+     "pageId": "NgEtqdWuRUtvigHX",
+     "text": "Área 26A",
+     "x": 4009,
+     "y": 605,
+     "levels": [
+      "7MMz2uGI3YRrmoTk"
+     ],
+     "texture": {
+      "src": "icons/svg/book.svg"
+     },
+     "iconSize": 40,
+     "fontSize": 28,
+     "global": false
+    },
+    {
+     "_id": "JCHJXxLk1Pap66ZL",
+     "entryId": "4RNripwqxjYOvJy0",
+     "pageId": "NgEtqdWuRUtvigHX",
+     "text": "Área 26B",
+     "x": 3995,
+     "y": 1218,
+     "levels": [
+      "7MMz2uGI3YRrmoTk"
+     ],
+     "texture": {
+      "src": "icons/svg/book.svg"
+     },
+     "iconSize": 40,
+     "fontSize": 28,
+     "global": false
+    },
+    {
+     "_id": "BRVcCd5lUS7waXpT",
+     "entryId": "4RNripwqxjYOvJy0",
+     "pageId": "NgEtqdWuRUtvigHX",
+     "text": "Área 27",
+     "x": 2764,
+     "y": 585,
+     "levels": [
+      "7MMz2uGI3YRrmoTk"
+     ],
+     "texture": {
+      "src": "icons/svg/book.svg"
+     },
+     "iconSize": 40,
+     "fontSize": 28,
+     "global": false
+    },
+    {
+     "_id": "NlMegSsBvgVrYCoo",
+     "entryId": "4RNripwqxjYOvJy0",
+     "pageId": "NgEtqdWuRUtvigHX",
+     "text": "Área 28",
+     "x": 2502,
+     "y": 2101,
+     "levels": [
+      "7MMz2uGI3YRrmoTk"
+     ],
+     "texture": {
+      "src": "icons/svg/book.svg"
+     },
+     "iconSize": 40,
+     "fontSize": 28,
+     "global": false
+    },
+    {
+     "_id": "fVvSHzutV8BickB8",
+     "entryId": "4RNripwqxjYOvJy0",
+     "pageId": "kVqFYdbXEVHgmPE0",
+     "text": "Área 29",
+     "x": 2741,
+     "y": 1462,
+     "levels": [
+      "7MMz2uGI3YRrmoTk"
+     ],
+     "texture": {
+      "src": "icons/svg/book.svg"
+     },
+     "iconSize": 40,
+     "fontSize": 28,
+     "global": false
+    },
+    {
+     "_id": "Wrab5migU09mOApo",
+     "entryId": "4RNripwqxjYOvJy0",
+     "pageId": "kVqFYdbXEVHgmPE0",
+     "text": "Área 30",
+     "x": 1647,
+     "y": 1971,
+     "levels": [
+      "7MMz2uGI3YRrmoTk"
+     ],
+     "texture": {
+      "src": "icons/svg/book.svg"
+     },
+     "iconSize": 40,
+     "fontSize": 28,
+     "global": false
+    },
+    {
+     "_id": "IyrzOvy4aYDn995g",
+     "entryId": "4RNripwqxjYOvJy0",
+     "pageId": "kVqFYdbXEVHgmPE0",
+     "text": "Área 31",
+     "x": 1698,
+     "y": 562,
+     "levels": [
+      "7MMz2uGI3YRrmoTk"
+     ],
+     "texture": {
+      "src": "icons/svg/book.svg"
+     },
+     "iconSize": 40,
+     "fontSize": 28,
+     "global": false
+    },
+    {
+     "_id": "8tHdX26FqBWERtwL",
+     "entryId": "4RNripwqxjYOvJy0",
+     "pageId": "kVqFYdbXEVHgmPE0",
+     "text": "Área 32",
+     "x": 1830,
+     "y": 1086,
+     "levels": [
+      "7MMz2uGI3YRrmoTk"
+     ],
+     "texture": {
+      "src": "icons/svg/book.svg"
+     },
+     "iconSize": 40,
+     "fontSize": 28,
+     "global": false
+    },
+    {
+     "_id": "KuUnpyyCgwHdZewF",
+     "entryId": "4RNripwqxjYOvJy0",
+     "pageId": "o9l4N7IltZ2SWvwb",
+     "text": "Área 33",
+     "x": 755,
+     "y": 441,
+     "levels": [
+      "7MMz2uGI3YRrmoTk"
+     ],
+     "texture": {
+      "src": "icons/svg/book.svg"
+     },
+     "iconSize": 40,
+     "fontSize": 28,
+     "global": false
+    },
+    {
+     "_id": "jxOq9e4AAtmmcdxv",
+     "entryId": "4RNripwqxjYOvJy0",
+     "pageId": "o9l4N7IltZ2SWvwb",
+     "text": "Área 34",
+     "x": 851,
+     "y": 1671,
+     "levels": [
+      "7MMz2uGI3YRrmoTk"
+     ],
+     "texture": {
+      "src": "icons/svg/book.svg"
+     },
+     "iconSize": 40,
+     "fontSize": 28,
+     "global": false
+    },
+    {
+     "_id": "eGk4ONiDQQzrABOt",
+     "entryId": "4RNripwqxjYOvJy0",
+     "pageId": "o9l4N7IltZ2SWvwb",
+     "text": "Área 35A",
+     "x": 1287,
+     "y": 1389,
+     "levels": [
+      "7MMz2uGI3YRrmoTk"
+     ],
+     "texture": {
+      "src": "icons/svg/book.svg"
+     },
+     "iconSize": 40,
+     "fontSize": 28,
+     "global": false
+    },
+    {
+     "_id": "Tgih9LX1mPXBiEAe",
+     "entryId": "4RNripwqxjYOvJy0",
+     "pageId": "o9l4N7IltZ2SWvwb",
+     "text": "Área 35B",
+     "x": 1287,
+     "y": 1791,
+     "levels": [
+      "7MMz2uGI3YRrmoTk"
+     ],
+     "texture": {
+      "src": "icons/svg/book.svg"
+     },
+     "iconSize": 40,
+     "fontSize": 28,
+     "global": false
+    },
+    {
+     "_id": "C4tvOYB4fXQJF5K7",
+     "entryId": "4RNripwqxjYOvJy0",
+     "pageId": "o9l4N7IltZ2SWvwb",
+     "text": "Área 35C",
+     "x": 1287,
+     "y": 2202,
+     "levels": [
+      "7MMz2uGI3YRrmoTk"
+     ],
+     "texture": {
+      "src": "icons/svg/book.svg"
+     },
+     "iconSize": 40,
+     "fontSize": 28,
+     "global": false
+    },
+    {
+     "_id": "IXJdN7iczYjJvW5S",
+     "entryId": "4RNripwqxjYOvJy0",
+     "pageId": "o9l4N7IltZ2SWvwb",
+     "text": "Área 36",
+     "x": 1453,
+     "y": 2846,
+     "levels": [
+      "7MMz2uGI3YRrmoTk"
+     ],
+     "texture": {
+      "src": "icons/svg/book.svg"
+     },
+     "iconSize": 40,
+     "fontSize": 28,
+     "global": false
+    },
+    {
+     "_id": "4HoG68EUSj2Mdkjl",
+     "entryId": "4RNripwqxjYOvJy0",
+     "pageId": "o9l4N7IltZ2SWvwb",
+     "text": "Área 37",
+     "x": 705,
+     "y": 2714,
+     "levels": [
+      "7MMz2uGI3YRrmoTk"
+     ],
+     "texture": {
+      "src": "icons/svg/book.svg"
+     },
+     "iconSize": 40,
+     "fontSize": 28,
+     "global": false
+    }
+   ],
+   "regions": [],
+   "tiles": [],
+   "drawings": [],
+   "sounds": [],
+   "thumb": "modules/skt-remix-ptbr/assets/thumbs/s4-09.webp",
+   "folder": "OnLRopj2ttMS2HpD",
+   "sort": 0,
+   "ownership": {
+    "default": 0
+   },
+   "flags": {
+    "skt-remix-ptbr": {
+     "code": "S4-09"
+    }
+   },
+   "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "dnd5e",
+    "systemVersion": "6.1.2"
+   }
+  }
+ ],
+ "tables": [],
+ "macros": [
+  {
+   "_id": "Lrytf0bZDeUuiJLn",
+   "name": "M-04 Versão do lorde",
+   "type": "script",
+   "scope": "global",
+   "command": "// M-04 Versão do lorde: mostra o grupo de tokens da versão escolhida e esconde os outros dois.\nconst MOD = \"skt-remix-ptbr\";\nif (!canvas.scene) return ui.notifications.warn(\"Abra a cena do covil.\");\nconst doLorde = canvas.scene.tokens.filter(t => t.flags?.[MOD]?.versao);\nif (!doLorde.length) return ui.notifications.warn(\"Esta cena não tem tokens de lorde.\");\nconst escolha = await foundry.applications.api.DialogV2.wait({\n  window: { title: \"Versão do lorde\" },\n  content: \"<p>Qual versão revelar nesta cena?</p>\",\n  buttons: [\"n8\", \"n10\", \"n12\"].map(v => ({ action: v, label: v })),\n  rejectClose: false\n});\nif (!escolha) return;\nconst mudancas = doLorde.map(t => ({ _id: t.id, hidden: t.flags[MOD].versao !== escolha }));\nawait canvas.scene.updateEmbeddedDocuments(\"Token\", mudancas);\nui.notifications.info(`Versão ${escolha}: ${mudancas.filter(m => !m.hidden).length} tokens revelados.`);\n",
+   "img": "icons/svg/dice-target.svg",
+   "folder": "A82cLeVf8jlNJ6hH",
+   "ownership": {
+    "default": 0
+   },
+   "flags": {
+    "skt-remix-ptbr": {
+     "code": "M-04"
+    }
+   },
+   "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "dnd5e",
+    "systemVersion": "6.1.2"
+   }
+  }
+ ],
+ "playlists": [],
+ "cards": [],
+ "combats": []
+}

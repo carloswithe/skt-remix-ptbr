@@ -1,0 +1,3142 @@
+{
+ "_key": "!adventures!aa6Ib5pu0SNAlK9q",
+ "_id": "aa6Ib5pu0SNAlK9q",
+ "name": "SKT 5: O Rei Desaparecido",
+ "img": "icons/svg/book.svg",
+ "caption": "<p>Níveis 9 a 10</p>",
+ "description": "<p>Níveis 9 a 10. Turbilhão, a Grande Dama e o Morkoth.</p>",
+ "folder": null,
+ "sort": 500,
+ "flags": {},
+ "_stats": {
+  "coreVersion": "14.371",
+  "systemId": "dnd5e",
+  "systemVersion": "6.1.2"
+ },
+ "folders": [
+  {
+   "_id": "HBtIhI23UDacvgSa",
+   "name": "SKT",
+   "type": "JournalEntry",
+   "folder": null,
+   "sorting": "a",
+   "sort": 0,
+   "color": null
+  },
+  {
+   "_id": "k3HXVaRYB3nZJ3C9",
+   "name": "Ato 5",
+   "type": "JournalEntry",
+   "folder": "HBtIhI23UDacvgSa",
+   "sorting": "a",
+   "sort": 0,
+   "color": null
+  },
+  {
+   "_id": "xKlMOiunlsyOH2yn",
+   "name": "SKT",
+   "type": "Scene",
+   "folder": null,
+   "sorting": "a",
+   "sort": 0,
+   "color": null
+  },
+  {
+   "_id": "jDAnNgnGLGtldmp2",
+   "name": "Ato 5",
+   "type": "Scene",
+   "folder": "xKlMOiunlsyOH2yn",
+   "sorting": "a",
+   "sort": 0,
+   "color": null
+  },
+  {
+   "_id": "aiQBSy8KtEIHzdt1",
+   "name": "SKT",
+   "type": "Actor",
+   "folder": null,
+   "sorting": "a",
+   "sort": 0,
+   "color": null
+  },
+  {
+   "_id": "qdLWmGC9f97dtHH6",
+   "name": "Ato 3",
+   "type": "Actor",
+   "folder": "aiQBSy8KtEIHzdt1",
+   "sorting": "a",
+   "sort": 0,
+   "color": null
+  },
+  {
+   "_id": "dUp9CZYqfzcZ2at8",
+   "name": "Gigantes",
+   "type": "Actor",
+   "folder": "qdLWmGC9f97dtHH6",
+   "sorting": "a",
+   "sort": 0,
+   "color": null
+  },
+  {
+   "_id": "UHh1k3k3pKQ4oqut",
+   "name": "PdMs",
+   "type": "Actor",
+   "folder": "qdLWmGC9f97dtHH6",
+   "sorting": "a",
+   "sort": 0,
+   "color": null
+  },
+  {
+   "_id": "YXKtEH9Fr1CQw7Yc",
+   "name": "Ato 4",
+   "type": "Actor",
+   "folder": "aiQBSy8KtEIHzdt1",
+   "sorting": "a",
+   "sort": 0,
+   "color": null
+  },
+  {
+   "_id": "HLNRwwSuDzngiM8V",
+   "name": "Bestas e monstros",
+   "type": "Actor",
+   "folder": "YXKtEH9Fr1CQw7Yc",
+   "sorting": "a",
+   "sort": 0,
+   "color": null
+  },
+  {
+   "_id": "b5zvwOxCCpWfENTI",
+   "name": "Ato 5",
+   "type": "Actor",
+   "folder": "aiQBSy8KtEIHzdt1",
+   "sorting": "a",
+   "sort": 0,
+   "color": null
+  },
+  {
+   "_id": "Bmxf2X0dEUPMGthd",
+   "name": "Bestas e monstros",
+   "type": "Actor",
+   "folder": "b5zvwOxCCpWfENTI",
+   "sorting": "a",
+   "sort": 0,
+   "color": null
+  },
+  {
+   "_id": "vfWi6cWyEqYdK51a",
+   "name": "Humanoides",
+   "type": "Actor",
+   "folder": "b5zvwOxCCpWfENTI",
+   "sorting": "a",
+   "sort": 0,
+   "color": null
+  },
+  {
+   "_id": "ptCFnQfL2gCv9qXy",
+   "name": "PdMs",
+   "type": "Actor",
+   "folder": "b5zvwOxCCpWfENTI",
+   "sorting": "a",
+   "sort": 0,
+   "color": null
+  }
+ ],
+ "actors": [
+  "../_comum/atores/braxow.json",
+  "../_comum/atores/cog.json",
+  "../_comum/atores/drylund.json",
+  "../_comum/atores/giant-crab.json",
+  "../_comum/atores/hekaton.json",
+  "../_comum/atores/hellenhild.json",
+  "../_comum/atores/hunter-shark.json",
+  "../_comum/atores/iymrith.json",
+  "../_comum/atores/iymrith-gigante.json",
+  "../_comum/atores/killer-whale.json",
+  "../_comum/atores/kraken-cultist.json",
+  "../_comum/atores/marinheiro.json",
+  "../_comum/atores/mirran.json",
+  "../_comum/atores/nelvin.json",
+  "../_comum/atores/nym.json",
+  "../_comum/atores/pow-ming.json",
+  "../_comum/atores/rool.json",
+  "../_comum/atores/roper.json",
+  "../_comum/atores/serissa.json",
+  "../_comum/atores/slarkrethel.json",
+  "../_comum/atores/storm-giant.json",
+  "../_comum/atores/tartha.json",
+  "../_comum/atores/tholtz.json",
+  "../_comum/atores/tug.json",
+  "../_comum/atores/uthor.json",
+  "../_comum/atores/vaal.json"
+ ],
+ "items": [],
+ "journal": [
+  {
+   "_id": "zIetg21vq7K66ABk",
+   "name": "J5.1 Turbilhão: regras",
+   "pages": [
+    {
+     "_id": "2RwcOw7NP8LqGcWu",
+     "name": "Ar e água",
+     "type": "text",
+     "title": {
+      "show": true,
+      "level": 2
+     },
+     "text": {
+      "format": 1,
+      "content": "<p>A fortaleza de Hekaton é esculpida num recife, com quatro torres e um poço central que desce até o coração dela. Há salas com ar e salas alagadas. Barulho alto é ouvido nas áreas vizinhas, mesmo com água ou porta no meio. Livro p. 204 e 205.</p>"
+     },
+     "sort": 100000,
+     "ownership": {
+      "default": -1
+     }
+    },
+    {
+     "_id": "qXLOf2YzTHA1XZ37",
+     "name": "Combate submerso e pressão",
+     "type": "text",
+     "title": {
+      "show": true,
+      "level": 2
+     },
+     "text": {
+      "format": 1,
+      "content": "<p>Use as regras de combate subaquático do livro básico: desvantagem em ataques corpo a corpo sem certas armas, resistência a fogo para quem está submerso. Respiração e pressão: livro p. 205 (conferir).</p>"
+     },
+     "sort": 200000,
+     "ownership": {
+      "default": -1
+     }
+    },
+    {
+     "_id": "OXoMvLqEAM7tdcl8",
+     "name": "Anêmonas, janelas e portas",
+     "type": "text",
+     "title": {
+      "show": true,
+      "level": 2
+     },
+     "text": {
+      "format": 1,
+      "content": "<p>Os baús-anêmona guardam objetos. As janelas de cristal dão para o mar. Há portas secretas marcadas no mapa. Cenas: @UUID[Scene.ZVMtNYBZsyyfBNbu]{S5-01 · Turbilhão, nível 1}, @UUID[Scene.7bh6OI2tGZv6SA3j]{S5-02 · Turbilhão, nível 2}, @UUID[Scene.IJzULAdpej8E0U78]{S5-03 · Turbilhão, nível 3}.</p>"
+     },
+     "sort": 300000,
+     "ownership": {
+      "default": -1
+     }
+    }
+   ],
+   "folder": "k3HXVaRYB3nZJ3C9",
+   "ownership": {
+    "default": 0
+   },
+   "flags": {
+    "skt-remix-ptbr": {
+     "code": "J5.1"
+    }
+   },
+   "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "dnd5e",
+    "systemVersion": "6.1.2"
+   }
+  },
+  {
+   "_id": "6zP8ecCTdEY3HakM",
+   "name": "J5.2 Turbilhão: áreas",
+   "pages": [
+    {
+     "_id": "irDoAjSDMja0Svuv",
+     "name": "Como usar",
+     "type": "text",
+     "title": {
+      "show": true,
+      "level": 2
+     },
+     "text": {
+      "format": 1,
+      "content": "<p>São 34 áreas em três níveis. Os pinos das cenas abrem a página de cada grupo de áreas. Livro p. 205 a 216.</p>"
+     },
+     "sort": 100000,
+     "ownership": {
+      "default": -1
+     }
+    },
+    {
+     "_id": "ZX9TtpAVCrYJHfC7",
+     "name": "Áreas 1-4",
+     "type": "text",
+     "title": {
+      "show": true,
+      "level": 2
+     },
+     "text": {
+      "format": 1,
+      "content": "<p><strong>Locais:</strong> Vórtice, câmara do portal, hóspedes pequenos e gigantes.</p>"
+     },
+     "sort": 200000,
+     "ownership": {
+      "default": -1
+     }
+    },
+    {
+     "_id": "iW3awDAUn1cDVrUU",
+     "name": "Áreas 5-8",
+     "type": "text",
+     "title": {
+      "show": true,
+      "level": 2
+     },
+     "text": {
+      "format": 1,
+      "content": "<p><strong>Locais:</strong> Baia dos caranguejos, baleia de Nym, jardim de coral (roper), baleia de Mirran.</p>\n<p><strong>Fichas:</strong> @UUID[Actor.ZumQt5v0fepb77I2]{Giant Crab}, @UUID[Actor.J0R19Om7BcpuiDvt]{Roper}, @UUID[Actor.CWRKRtfeT6hXwu5g]{Killer Whale}.</p>"
+     },
+     "sort": 300000,
+     "ownership": {
+      "default": -1
+     }
+    },
+    {
+     "_id": "j5l3kP0B1BhJpbD9",
+     "name": "Áreas 9-13",
+     "type": "text",
+     "title": {
+      "show": true,
+      "level": 2
+     },
+     "text": {
+      "format": 1,
+      "content": "<p><strong>Locais:</strong> Câmara de luta, guardas, baleia de Serissa, estudo.</p>\n<p><strong>Fichas:</strong> @UUID[Actor.2bpfeDjdwCMD4zBa]{Storm Giant}, @UUID[Actor.CWRKRtfeT6hXwu5g]{Killer Whale}.</p>"
+     },
+     "sort": 400000,
+     "ownership": {
+      "default": -1
+     }
+    },
+    {
+     "_id": "HwEqxxJn4TYqS8Ca",
+     "name": "Áreas 14-17",
+     "type": "text",
+     "title": {
+      "show": true,
+      "level": 2
+     },
+     "text": {
+      "format": 1,
+      "content": "<p><strong>Locais:</strong> Grande Salão, sala do trono, tesouro real, conselho.</p>\n<p><strong>Fichas:</strong> @UUID[Actor.2bpfeDjdwCMD4zBa]{Storm Giant}.</p>"
+     },
+     "sort": 500000,
+     "ownership": {
+      "default": -1
+     }
+    },
+    {
+     "_id": "fcVzP4KRxkQ3IkUD",
+     "name": "Áreas 18-23",
+     "type": "text",
+     "title": {
+      "show": true,
+      "level": 2
+     },
+     "text": {
+      "format": 1,
+      "content": "<p><strong>Locais:</strong> Meditação, tubarões, arsenal, templo de Stronmaus, tumba real, piscina de vidência.</p>\n<p><strong>Fichas:</strong> @UUID[Actor.YIZzJfY5nhf8OJh8]{Hunter Shark}.</p>"
+     },
+     "sort": 600000,
+     "ownership": {
+      "default": -1
+     }
+    },
+    {
+     "_id": "JJ4mprTNqqZeyT5o",
+     "name": "Áreas 24-29",
+     "type": "text",
+     "title": {
+      "show": true,
+      "level": 2
+     },
+     "text": {
+      "format": 1,
+      "content": "<p><strong>Locais:</strong> Estudo, biblioteca, aposentos de Uthor, provisões, cozinha, guardas.</p>\n<p><strong>Fichas:</strong> @UUID[Actor.J9tfFPnr8DEROkm7]{Imperator Uthor}.</p>"
+     },
+     "sort": 700000,
+     "ownership": {
+      "default": -1
+     }
+    },
+    {
+     "_id": "32fYJaepkY4FKTti",
+     "name": "Áreas 30-34",
+     "type": "text",
+     "title": {
+      "show": true,
+      "level": 2
+     },
+     "text": {
+      "format": 1,
+      "content": "<p><strong>Locais:</strong> Torres de Mirran, Nym, Serissa e do Rei; posto de guarda.</p>\n<p><strong>Fichas:</strong> @UUID[Actor.WZ3gHGLUibqBs09m]{Princess Mirran}, @UUID[Actor.9UmK8rITebmYUaFs]{Princess Nym}, @UUID[Actor.zAQ74cXtSz618VMv]{Princess Serissa}.</p>"
+     },
+     "sort": 800000,
+     "ownership": {
+      "default": -1
+     }
+    }
+   ],
+   "folder": "k3HXVaRYB3nZJ3C9",
+   "ownership": {
+    "default": 0
+   },
+   "flags": {
+    "skt-remix-ptbr": {
+     "code": "J5.2"
+    }
+   },
+   "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "dnd5e",
+    "systemVersion": "6.1.2"
+   }
+  },
+  {
+   "_id": "CuufMX9BsdzfG4EK",
+   "name": "J5.3 A corte",
+   "pages": [
+    {
+     "_id": "4qveC0vU0zBhqzKy",
+     "name": "Serissa",
+     "type": "text",
+     "title": {
+      "show": true,
+      "level": 2
+     },
+     "text": {
+      "format": 1,
+      "content": "<p>@UUID[Actor.zAQ74cXtSz618VMv]{Princess Serissa} governa na ausência do pai. 200 PV, gibão de peles e um martelo feito de mastro. Usa o Cetro de Korolnor como pingente. Livro p. 211.</p>"
+     },
+     "sort": 100000,
+     "ownership": {
+      "default": -1
+     }
+    },
+    {
+     "_id": "XHbHBN1s8751UC1F",
+     "name": "Uthor e a guarnição",
+     "type": "text",
+     "title": {
+      "show": true,
+      "level": 2
+     },
+     "text": {
+      "format": 1,
+      "content": "<p>@UUID[Actor.J9tfFPnr8DEROkm7]{Imperator Uthor}, tio das princesas, comanda a guarnição. Num ataque, o primeiro dever dele é proteger Serissa. Guardas: @UUID[Actor.Fp2dfrm7TNeqJufU]{Tug} e @UUID[Actor.yYNShKxV3eJmZkiI]{Cog}.</p>"
+     },
+     "sort": 200000,
+     "ownership": {
+      "default": -1
+     }
+    },
+    {
+     "_id": "Ptqjeud39X8iSJrv",
+     "name": "Iymrith",
+     "type": "text",
+     "title": {
+      "show": true,
+      "level": 2
+     },
+     "text": {
+      "format": 1,
+      "content": "<p>A conselheira de confiança é a dragoa azul: @UUID[Actor.iUpSwC4B3LHYqc58]{Iymrith (forma de gigante)}. Revelada, volta à forma verdadeira (@UUID[Actor.mTgUHFT59IAYEyzR]{Iymrith}) ou foge para o covil.</p>"
+     },
+     "sort": 300000,
+     "ownership": {
+      "default": -1
+     }
+    },
+    {
+     "_id": "ivmWTOoqCjgR8V0z",
+     "name": "Mirran e Nym",
+     "type": "text",
+     "title": {
+      "show": true,
+      "level": 2
+     },
+     "text": {
+      "format": 1,
+      "content": "<p>@UUID[Actor.WZ3gHGLUibqBs09m]{Princess Mirran} e @UUID[Actor.9UmK8rITebmYUaFs]{Princess Nym} recebem os nobres visitantes. Matá-las sem prova é vitória de Iymrith.</p>"
+     },
+     "sort": 400000,
+     "ownership": {
+      "default": -1
+     }
+    }
+   ],
+   "folder": "k3HXVaRYB3nZJ3C9",
+   "ownership": {
+    "default": 0
+   },
+   "flags": {
+    "skt-remix-ptbr": {
+     "code": "J5.3"
+    }
+   },
+   "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "dnd5e",
+    "systemVersion": "6.1.2"
+   }
+  },
+  {
+   "_id": "r0Vs5WPZVeEjeV0E",
+   "name": "J5.4 Nobres visitantes",
+   "pages": [
+    {
+     "_id": "fbJGSRayGZHuwnNP",
+     "name": "O que eles querem",
+     "type": "text",
+     "title": {
+      "show": true,
+      "level": 2
+     },
+     "text": {
+      "format": 1,
+      "content": "<p>Vieram com as próprias conchas descobrir o que Serissa fará sobre o fim do Ordenamento e medir o poder dela. Cada um espera audiência. Livro p. 209.</p>"
+     },
+     "sort": 100000,
+     "ownership": {
+      "default": -1
+     }
+    },
+    {
+     "_id": "zpYqjH3mLvR78cJt",
+     "name": "Vaal",
+     "type": "text",
+     "title": {
+      "show": true,
+      "level": 2
+     },
+     "text": {
+      "format": 1,
+      "content": "<p>@UUID[Actor.85l8JKMGdoNNaV2C]{Count Vaal}, neutro e mau. Respeita riqueza e posição: mostre o que a casa de Serissa ainda controla.</p>"
+     },
+     "sort": 200000,
+     "ownership": {
+      "default": -1
+     }
+    },
+    {
+     "_id": "5I1pxt5RyoNj2u4I",
+     "name": "Tartha",
+     "type": "text",
+     "title": {
+      "show": true,
+      "level": 2
+     },
+     "text": {
+      "format": 1,
+      "content": "<p>@UUID[Actor.uIXQZqfSa8TZX9U6]{Duchess Tartha}, leal e má. Respeita acordo escrito e força organizada.</p>"
+     },
+     "sort": 300000,
+     "ownership": {
+      "default": -1
+     }
+    },
+    {
+     "_id": "xVVaIVJgLNwYUZKW",
+     "name": "Hellenhild",
+     "type": "text",
+     "title": {
+      "show": true,
+      "level": 2
+     },
+     "text": {
+      "format": 1,
+      "content": "<p>@UUID[Actor.nwsPBjqgzSuWUPI9]{Baron Hellenhild}, neutro e mau. Respeita façanha: conte (e prove) o que o grupo já derrubou.</p>"
+     },
+     "sort": 400000,
+     "ownership": {
+      "default": -1
+     }
+    },
+    {
+     "_id": "ndA8FKdleM6JZ1nj",
+     "name": "Braxow",
+     "type": "text",
+     "title": {
+      "show": true,
+      "level": 2
+     },
+     "text": {
+      "format": 1,
+      "content": "<p>@UUID[Actor.q9yFqXqTLRsjFTIV]{Baron Braxow}, neutro. Quer saber o que muda para o povo dele. Escute antes de falar.</p>"
+     },
+     "sort": 500000,
+     "ownership": {
+      "default": -1
+     }
+    }
+   ],
+   "folder": "k3HXVaRYB3nZJ3C9",
+   "ownership": {
+    "default": 0
+   },
+   "flags": {
+    "skt-remix-ptbr": {
+     "code": "J5.4"
+    }
+   },
+   "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "dnd5e",
+    "systemVersion": "6.1.2"
+   }
+  },
+  {
+   "_id": "2jM13gmni4pd7wId",
+   "name": "J5.5 Provas contra Iymrith",
+   "pages": [
+    {
+     "_id": "L6Bbs956IBpUG10G",
+     "name": "Árvore de evidências",
+     "type": "text",
+     "title": {
+      "show": true,
+      "level": 2
+     },
+     "text": {
+      "format": 1,
+      "content": "<p>Junte as pistas que o grupo traz: o que viu nos covis, a moeda do Ganso Dourado, o que Drylund confessa e o que o Morkoth guarda. Três provas independentes bastam para Serissa agir [Novo].</p>"
+     },
+     "sort": 100000,
+     "ownership": {
+      "default": -1
+     }
+    },
+    {
+     "_id": "LmlsQHZMlc2TEFN1",
+     "name": "Quando falha",
+     "type": "text",
+     "title": {
+      "show": true,
+      "level": 2
+     },
+     "text": {
+      "format": 1,
+      "content": "<ul>\n<li><strong>Acusação sem prova:</strong> Serissa se ofende, Iymrith ganha crédito.</li>\n<li><strong>Violência na corte:</strong> a guarnição trata o grupo como inimigo.</li>\n<li><strong>Matar Mirran ou Nym sem prova:</strong> vitória de Iymrith.</li>\n<li><strong>Exposta com prova:</strong> a dragoa foge, e o confronto final é no covil.</li>\n</ul>"
+     },
+     "sort": 200000,
+     "ownership": {
+      "default": -1
+     }
+    }
+   ],
+   "folder": "k3HXVaRYB3nZJ3C9",
+   "ownership": {
+    "default": 0
+   },
+   "flags": {
+    "skt-remix-ptbr": {
+     "code": "J5.5"
+    }
+   },
+   "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "dnd5e",
+    "systemVersion": "6.1.2"
+   }
+  },
+  {
+   "_id": "mbJKFS7tFTy8i9by",
+   "name": "J5.6 O Ganso Dourado",
+   "pages": [
+    {
+     "_id": "GdvAncvXqud5nELM",
+     "name": "Investigação em Yartar",
+     "type": "text",
+     "title": {
+      "show": true,
+      "level": 2
+     },
+     "text": {
+      "format": 1,
+      "content": "<p>A ficha de madeira que Serissa entrega parece comum e é fácil de falsificar. Não é mágica, e <em>conhecimento lendário</em> não diz nada sobre ela. Ela leva ao barco-cassino Grande Dama. Livro p. 217. Handout: @UUID[JournalEntry.vqWeS7KDff4O32Y4]{H-03 Moeda do Ganso Dourado}.</p>"
+     },
+     "sort": 100000,
+     "ownership": {
+      "default": -1
+     }
+    },
+    {
+     "_id": "pfC6lFJJA9U83kj1",
+     "name": "Por tipo de local",
+     "type": "text",
+     "title": {
+      "show": true,
+      "level": 2
+     },
+     "text": {
+      "format": 1,
+      "content": "<table>\n<thead>\n<tr>\n<th>Onde perguntar</th>\n<th>Teste</th>\n<th>Custo</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>Docas</td>\n<td>Persuasão CD 13</td>\n<td>uma rodada de bebida</td>\n</tr>\n<tr>\n<td>Tavernas</td>\n<td>Investigação CD 12</td>\n<td>5 po</td>\n</tr>\n<tr>\n<td>Casas de jogo</td>\n<td>Enganação ou Intuição CD 15</td>\n<td>uma aposta de 25 po</td>\n</tr>\n<tr>\n<td>Autoridades</td>\n<td>Persuasão CD 17</td>\n<td>um favor</td>\n</tr>\n</tbody>\n</table>\n<p>Números desta tabela: [Novo].</p>"
+     },
+     "sort": 200000,
+     "ownership": {
+      "default": -1
+     }
+    }
+   ],
+   "folder": "k3HXVaRYB3nZJ3C9",
+   "ownership": {
+    "default": 0
+   },
+   "flags": {
+    "skt-remix-ptbr": {
+     "code": "J5.6"
+    }
+   },
+   "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "dnd5e",
+    "systemVersion": "6.1.2"
+   }
+  },
+  {
+   "_id": "A8yoRKQ9jwY5mIol",
+   "name": "J5.7 A Grande Dama",
+   "pages": [
+    {
+     "_id": "UVigEUOmfnP7xuj3",
+     "name": "O barco",
+     "type": "text",
+     "title": {
+      "show": true,
+      "level": 2
+     },
+     "text": {
+      "format": 1,
+      "content": "<p>Cassino flutuante de @UUID[Actor.jmNhVUWfqJ29kHSy]{Lord Khaspere Drylund}, com três conveses na cena @UUID[Scene.xxZUuVwdJ9GwgB6o]{S5-04 · Grande Dama}. Os convidados jantam, conversam e jogam sob o olhar de @UUID[Actor.eGLCb0XkFAtzhGky]{Pow Ming}, banqueira e chefe de segurança. O capitão é @UUID[Actor.xbwL7KrZ3fe276Hn]{Captain Nelvin Storn}, com oito @UUID[Actor.37w58rEmJDZGZDdJ]{marinheiros}, além de remadores e criados. Livro p. 218.</p>"
+     },
+     "sort": 100000,
+     "ownership": {
+      "default": -1
+     }
+    },
+    {
+     "_id": "my5co8apozAH9x3G",
+     "name": "Drylund",
+     "type": "text",
+     "title": {
+      "show": true,
+      "level": 2
+     },
+     "text": {
+      "format": 1,
+      "content": "<p>Sem armadura (CA 11), rapieira com punho de polvo (2.500 po). Intimidado, conta que Hekaton está no Morkoth. Em seguida a ligação telepática com o kraken o mata. Livro p. 218 e 219.</p>"
+     },
+     "sort": 200000,
+     "ownership": {
+      "default": -1
+     }
+    },
+    {
+     "_id": "POtnsyfu0fSS9utR",
+     "name": "1. Despensa",
+     "type": "text",
+     "title": {
+      "show": true,
+      "level": 2
+     },
+     "text": {
+      "format": 1,
+      "content": "<p><strong>Local:</strong> Despensa. Livro p. 218 a 219.</p>\n<p><strong>Fichas:</strong> @UUID[Actor.37w58rEmJDZGZDdJ]{Marinheiro da Grande Dama}.</p>"
+     },
+     "sort": 300000,
+     "ownership": {
+      "default": -1
+     }
+    },
+    {
+     "_id": "oAGlrN2DfKsbUiGK",
+     "name": "2. Cabeceira",
+     "type": "text",
+     "title": {
+      "show": true,
+      "level": 2
+     },
+     "text": {
+      "format": 1,
+      "content": "<p><strong>Local:</strong> Cabeceira. Livro p. 218 a 219.</p>"
+     },
+     "sort": 400000,
+     "ownership": {
+      "default": -1
+     }
+    },
+    {
+     "_id": "B0HtEVpJJ5CuJiF0",
+     "name": "3. Escadas de proa",
+     "type": "text",
+     "title": {
+      "show": true,
+      "level": 2
+     },
+     "text": {
+      "format": 1,
+      "content": "<p><strong>Local:</strong> Escadas de proa. Livro p. 218 a 219.</p>"
+     },
+     "sort": 500000,
+     "ownership": {
+      "default": -1
+     }
+    },
+    {
+     "_id": "2Jv6XPSOTZrcr17S",
+     "name": "4. Convés inferior",
+     "type": "text",
+     "title": {
+      "show": true,
+      "level": 2
+     },
+     "text": {
+      "format": 1,
+      "content": "<p><strong>Local:</strong> Convés inferior. Livro p. 218 a 219.</p>"
+     },
+     "sort": 600000,
+     "ownership": {
+      "default": -1
+     }
+    },
+    {
+     "_id": "Jg2oIwIpHUhHUkF0",
+     "name": "5. Escadas de popa",
+     "type": "text",
+     "title": {
+      "show": true,
+      "level": 2
+     },
+     "text": {
+      "format": 1,
+      "content": "<p><strong>Local:</strong> Escadas de popa. Livro p. 218 a 219.</p>"
+     },
+     "sort": 700000,
+     "ownership": {
+      "default": -1
+     }
+    },
+    {
+     "_id": "EDE36xCRcEcJNO9O",
+     "name": "6. Proa do convés principal",
+     "type": "text",
+     "title": {
+      "show": true,
+      "level": 2
+     },
+     "text": {
+      "format": 1,
+      "content": "<p><strong>Local:</strong> Proa do convés principal. Livro p. 218 a 219.</p>\n<p><strong>Fichas:</strong> @UUID[Actor.37w58rEmJDZGZDdJ]{Marinheiro da Grande Dama}.</p>"
+     },
+     "sort": 800000,
+     "ownership": {
+      "default": -1
+     }
+    },
+    {
+     "_id": "K0XVWPCxW14EH09g",
+     "name": "7. Sala de jantar",
+     "type": "text",
+     "title": {
+      "show": true,
+      "level": 2
+     },
+     "text": {
+      "format": 1,
+      "content": "<p><strong>Local:</strong> Sala de jantar. Livro p. 218 a 219.</p>"
+     },
+     "sort": 900000,
+     "ownership": {
+      "default": -1
+     }
+    },
+    {
+     "_id": "l17X7xUcw4iYvGEx",
+     "name": "8. Cozinha",
+     "type": "text",
+     "title": {
+      "show": true,
+      "level": 2
+     },
+     "text": {
+      "format": 1,
+      "content": "<p><strong>Local:</strong> Cozinha. Livro p. 218 a 219.</p>"
+     },
+     "sort": 1000000,
+     "ownership": {
+      "default": -1
+     }
+    },
+    {
+     "_id": "6I9YoOdMb4bvuKCZ",
+     "name": "9. Cassino Ganso Dourado",
+     "type": "text",
+     "title": {
+      "show": true,
+      "level": 2
+     },
+     "text": {
+      "format": 1,
+      "content": "<p><strong>Local:</strong> Cassino Ganso Dourado. Livro p. 218 a 219.</p>\n<p><strong>Fichas:</strong> @UUID[Actor.eGLCb0XkFAtzhGky]{Pow Ming}.</p>"
+     },
+     "sort": 1100000,
+     "ownership": {
+      "default": -1
+     }
+    },
+    {
+     "_id": "FGYYgEls2MEqYsp3",
+     "name": "10. Popa do convés principal",
+     "type": "text",
+     "title": {
+      "show": true,
+      "level": 2
+     },
+     "text": {
+      "format": 1,
+      "content": "<p><strong>Local:</strong> Popa do convés principal. Livro p. 218 a 219.</p>"
+     },
+     "sort": 1200000,
+     "ownership": {
+      "default": -1
+     }
+    },
+    {
+     "_id": "DWgrorja96CFVLOq",
+     "name": "11. Ponte",
+     "type": "text",
+     "title": {
+      "show": true,
+      "level": 2
+     },
+     "text": {
+      "format": 1,
+      "content": "<p><strong>Local:</strong> Ponte. Livro p. 218 a 219.</p>\n<p><strong>Fichas:</strong> @UUID[Actor.xbwL7KrZ3fe276Hn]{Captain Nelvin Storn}.</p>"
+     },
+     "sort": 1300000,
+     "ownership": {
+      "default": -1
+     }
+    },
+    {
+     "_id": "yVAJsiUMYQSvDGqK",
+     "name": "12. Cabines da tripulação",
+     "type": "text",
+     "title": {
+      "show": true,
+      "level": 2
+     },
+     "text": {
+      "format": 1,
+      "content": "<p><strong>Local:</strong> Cabines da tripulação. Livro p. 218 a 219.</p>"
+     },
+     "sort": 1400000,
+     "ownership": {
+      "default": -1
+     }
+    },
+    {
+     "_id": "W6RFc4mtC1x4Ac0t",
+     "name": "13. Cabine do Lorde Drylund",
+     "type": "text",
+     "title": {
+      "show": true,
+      "level": 2
+     },
+     "text": {
+      "format": 1,
+      "content": "<p><strong>Local:</strong> Cabine do Lorde Drylund. Livro p. 218 a 219.</p>\n<p><strong>Fichas:</strong> @UUID[Actor.jmNhVUWfqJ29kHSy]{Lord Khaspere Drylund}.</p>"
+     },
+     "sort": 1500000,
+     "ownership": {
+      "default": -1
+     }
+    },
+    {
+     "_id": "ufKoOy2V97Udyoev",
+     "name": "14. Salão de dança",
+     "type": "text",
+     "title": {
+      "show": true,
+      "level": 2
+     },
+     "text": {
+      "format": 1,
+      "content": "<p><strong>Local:</strong> Salão de dança. Livro p. 218 a 219.</p>"
+     },
+     "sort": 1600000,
+     "ownership": {
+      "default": -1
+     }
+    },
+    {
+     "_id": "y6Nx2tYYe5DIP1Ww",
+     "name": "15. Sacada de popa",
+     "type": "text",
+     "title": {
+      "show": true,
+      "level": 2
+     },
+     "text": {
+      "format": 1,
+      "content": "<p><strong>Local:</strong> Sacada de popa. Livro p. 218 a 219.</p>"
+     },
+     "sort": 1700000,
+     "ownership": {
+      "default": -1
+     }
+    }
+   ],
+   "folder": "k3HXVaRYB3nZJ3C9",
+   "ownership": {
+    "default": 0
+   },
+   "flags": {
+    "skt-remix-ptbr": {
+     "code": "J5.7"
+    }
+   },
+   "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "dnd5e",
+    "systemVersion": "6.1.2"
+   }
+  },
+  {
+   "_id": "QLHa3WMHbwzvIW0t",
+   "name": "J5.8 A teia do Kraken",
+   "pages": [
+    {
+     "_id": "jHYjEXDLbgm97KBe",
+     "name": "Células",
+     "type": "text",
+     "title": {
+      "show": true,
+      "level": 2
+     },
+     "text": {
+      "format": 1,
+      "content": "<p>A Sociedade Kraken tem células em Waterdeep, Neverwinter e Yartar. Cada uma sabe pouco das outras: @UUID[Actor.gX5W7fSO8TGtOixh]{Cultista da Sociedade Kraken}.</p>"
+     },
+     "sort": 100000,
+     "ownership": {
+      "default": -1
+     }
+    },
+    {
+     "_id": "tH5J8kX4EAdFV7ed",
+     "name": "Luskan, Thornhold e o Vale do Dessarin",
+     "type": "text",
+     "title": {
+      "show": true,
+      "level": 2
+     },
+     "text": {
+      "format": 1,
+      "content": "<p>Postos de contrabando e vigia que o grupo pode fechar para atrasar a Maré do Kraken [Remix].</p>"
+     },
+     "sort": 200000,
+     "ownership": {
+      "default": -1
+     }
+    },
+    {
+     "_id": "nL6824tOvOLKK4Hz",
+     "name": "Ascarle",
+     "type": "text",
+     "title": {
+      "show": true,
+      "level": 2
+     },
+     "text": {
+      "format": 1,
+      "content": "<p>A cidade submersa é o coração da teia [Remix]. As cenas de Ascarle, Skullport e do Salão do Luar Refletido entram quando as imagens estiverem prontas.</p>"
+     },
+     "sort": 300000,
+     "ownership": {
+      "default": -1
+     }
+    }
+   ],
+   "folder": "k3HXVaRYB3nZJ3C9",
+   "ownership": {
+    "default": 0
+   },
+   "flags": {
+    "skt-remix-ptbr": {
+     "code": "J5.8"
+    }
+   },
+   "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "dnd5e",
+    "systemVersion": "6.1.2"
+   }
+  },
+  {
+   "_id": "0OKWlneXXVQY87Ks",
+   "name": "J5.9 Caçada ao Morkoth",
+   "pages": [
+    {
+     "_id": "DCiIVbef93SXnRab",
+     "name": "Como chegar",
+     "type": "text",
+     "title": {
+      "show": true,
+      "level": 2
+     },
+     "text": {
+      "format": 1,
+      "content": "<p>O Morkoth circula pelas ilhas do norte do Mar Sem Rastros. Sem <em>teletransporte</em> ou algo parecido, é preciso viajar. Livro p. 220.</p>\n<ul>\n<li><strong>Dirigível:</strong> acha o navio do alto e paira ao lado ou em cima, fora da linha das balistas. Não pousa nele.</li>\n<li><strong>Castelo nas nuvens:</strong> os telescópios gigantes ajudam a procurar, e tempestades não o tiram do rumo.</li>\n<li><strong>Montarias voadoras:</strong> grifos e hipogrifos não servem, não há onde descansar. Um dragão metálico amigo pode ser convencido: um item raro ou 10.000 po por passageiro.</li>\n<li><strong>Barco:</strong> possível, em águas perigosas.</li>\n</ul>"
+     },
+     "sort": 100000,
+     "ownership": {
+      "default": -1
+     }
+    },
+    {
+     "_id": "MoYj5ptbHYID42Be",
+     "name": "Clima e tempestades",
+     "type": "text",
+     "title": {
+      "show": true,
+      "level": 2
+     },
+     "text": {
+      "format": 1,
+      "content": "<p>Com vento forte e chuva pesada, a tempestade dura 1d6 horas. Depois dela, o navegador faz Sabedoria (Sobrevivência) CD 15; se falhar, o grupo perde 1 dia e tenta de novo.</p>"
+     },
+     "sort": 200000,
+     "ownership": {
+      "default": -1
+     }
+    }
+   ],
+   "folder": "k3HXVaRYB3nZJ3C9",
+   "ownership": {
+    "default": 0
+   },
+   "flags": {
+    "skt-remix-ptbr": {
+     "code": "J5.9"
+    }
+   },
+   "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "dnd5e",
+    "systemVersion": "6.1.2"
+   }
+  },
+  {
+   "_id": "EES5ia7dF0p2QjZe",
+   "name": "J5.10 O Morkoth",
+   "pages": [
+    {
+     "_id": "A7ezNz8DUP0OJcdr",
+     "name": "O navio",
+     "type": "text",
+     "title": {
+      "show": true,
+      "level": 2
+     },
+     "text": {
+      "format": 1,
+      "content": "<p>Navio em forma de lula, cena @UUID[Scene.rSIw2y1wrWRoCSNd]{S5-05 · Morkoth}. Estatísticas de navio a vela. O capitão @UUID[Actor.KXKtv24tcp4zcguK]{Captain Tholtz Daggerdark} diz falar com o kraken, mas só recebe mensagens. O primeiro imediato, @UUID[Actor.hq3h1yOR62dzIqzl]{Rool}, o odeia e quer matá-lo. Livro p. 221.</p>"
+     },
+     "sort": 100000,
+     "ownership": {
+      "default": -1
+     }
+    },
+    {
+     "_id": "wtXrsPzPT3uEXAyN",
+     "name": "Acordar o rei",
+     "type": "text",
+     "title": {
+      "show": true,
+      "level": 2
+     },
+     "text": {
+      "format": 1,
+      "content": "<p>@UUID[Actor.DMo6znm6d3kGisXi]{King Hekaton} está preso e inconsciente no meio do navio. Acorda confuso e hostil; um teste de Persuasão o acalma. Com 330 PV, luta com um pedaço de corrente e pode usar uma balista do navio. Livro p. 222.</p>"
+     },
+     "sort": 200000,
+     "ownership": {
+      "default": -1
+     }
+    },
+    {
+     "_id": "GqgYuBSTlCLTVm9W",
+     "name": "1. Castelo de proa",
+     "type": "text",
+     "title": {
+      "show": true,
+      "level": 2
+     },
+     "text": {
+      "format": 1,
+      "content": "<p><strong>Local:</strong> Castelo de proa. Livro p. 221 a 223.</p>"
+     },
+     "sort": 300000,
+     "ownership": {
+      "default": -1
+     }
+    },
+    {
+     "_id": "W6FWWFHvnPjAfI6y",
+     "name": "2. Castelo de popa",
+     "type": "text",
+     "title": {
+      "show": true,
+      "level": 2
+     },
+     "text": {
+      "format": 1,
+      "content": "<p><strong>Local:</strong> Castelo de popa. Livro p. 221 a 223.</p>"
+     },
+     "sort": 400000,
+     "ownership": {
+      "default": -1
+     }
+    },
+    {
+     "_id": "yxCJdKDGAlFKB8hF",
+     "name": "3. Hekaton acorrentado",
+     "type": "text",
+     "title": {
+      "show": true,
+      "level": 2
+     },
+     "text": {
+      "format": 1,
+      "content": "<p><strong>Local:</strong> Hekaton acorrentado. Livro p. 221 a 223.</p>\n<p><strong>Fichas:</strong> @UUID[Actor.DMo6znm6d3kGisXi]{King Hekaton}.</p>"
+     },
+     "sort": 500000,
+     "ownership": {
+      "default": -1
+     }
+    },
+    {
+     "_id": "YeVDWZg4E45rThLJ",
+     "name": "4. Cabine da tripulação",
+     "type": "text",
+     "title": {
+      "show": true,
+      "level": 2
+     },
+     "text": {
+      "format": 1,
+      "content": "<p><strong>Local:</strong> Cabine da tripulação. Livro p. 221 a 223.</p>\n<p><strong>Fichas:</strong> @UUID[Actor.gX5W7fSO8TGtOixh]{Cultista da Sociedade Kraken}.</p>"
+     },
+     "sort": 600000,
+     "ownership": {
+      "default": -1
+     }
+    },
+    {
+     "_id": "IRC7Ex6DBI7GwHPM",
+     "name": "5. Cabine do capitão",
+     "type": "text",
+     "title": {
+      "show": true,
+      "level": 2
+     },
+     "text": {
+      "format": 1,
+      "content": "<p><strong>Local:</strong> Cabine do capitão. Livro p. 221 a 223.</p>\n<p><strong>Fichas:</strong> @UUID[Actor.KXKtv24tcp4zcguK]{Captain Tholtz Daggerdark}.</p>"
+     },
+     "sort": 700000,
+     "ownership": {
+      "default": -1
+     }
+    },
+    {
+     "_id": "kqUezMODKxhj3kxW",
+     "name": "6. Cabine do primeiro imediato",
+     "type": "text",
+     "title": {
+      "show": true,
+      "level": 2
+     },
+     "text": {
+      "format": 1,
+      "content": "<p><strong>Local:</strong> Cabine do primeiro imediato. Livro p. 221 a 223.</p>\n<p><strong>Fichas:</strong> @UUID[Actor.hq3h1yOR62dzIqzl]{Rool}.</p>"
+     },
+     "sort": 800000,
+     "ownership": {
+      "default": -1
+     }
+    },
+    {
+     "_id": "1KJ4mhnrrYlMSJ3d",
+     "name": "7. Cela",
+     "type": "text",
+     "title": {
+      "show": true,
+      "level": 2
+     },
+     "text": {
+      "format": 1,
+      "content": "<p><strong>Local:</strong> Cela. Livro p. 221 a 223.</p>"
+     },
+     "sort": 900000,
+     "ownership": {
+      "default": -1
+     }
+    }
+   ],
+   "folder": "k3HXVaRYB3nZJ3C9",
+   "ownership": {
+    "default": 0
+   },
+   "flags": {
+    "skt-remix-ptbr": {
+     "code": "J5.10"
+    }
+   },
+   "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "dnd5e",
+    "systemVersion": "6.1.2"
+   }
+  },
+  {
+   "_id": "68WO0DFDxLKWPYgT",
+   "name": "J5.11 A chegada do kraken",
+   "pages": [
+    {
+     "_id": "36t7r8wwBI0g37n2",
+     "name": "Relógio",
+     "type": "text",
+     "title": {
+      "show": true,
+      "level": 2
+     },
+     "text": {
+      "format": 1,
+      "content": "<p>Se o grupo ficar mais de 1 hora, @UUID[Actor.EZLlc9eFIRuYcIGB]{Slarkrethel} chega.</p>"
+     },
+     "sort": 100000,
+     "ownership": {
+      "default": -1
+     }
+    },
+    {
+     "_id": "LX9vhp9Itbphxfbr",
+     "name": "Fuga",
+     "type": "text",
+     "title": {
+      "show": true,
+      "level": 2
+     },
+     "text": {
+      "format": 1,
+      "content": "<p>Não é para vencer no braço. Dê rotas: o dirigível, um barco solto, o próprio Hekaton abrindo caminho.</p>"
+     },
+     "sort": 200000,
+     "ownership": {
+      "default": -1
+     }
+    }
+   ],
+   "folder": "k3HXVaRYB3nZJ3C9",
+   "ownership": {
+    "default": 0
+   },
+   "flags": {
+    "skt-remix-ptbr": {
+     "code": "J5.11"
+    }
+   },
+   "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "dnd5e",
+    "systemVersion": "6.1.2"
+   }
+  },
+  {
+   "_id": "nxG5DPPsTB3t2Iaq",
+   "name": "J5.12 De volta a Turbilhão",
+   "pages": [
+    {
+     "_id": "oB5owW9Y4GlCYKYd",
+     "name": "Julgamento",
+     "type": "text",
+     "title": {
+      "show": true,
+      "level": 2
+     },
+     "text": {
+      "format": 1,
+      "content": "<p>Com Hekaton vivo, ele lidera o assalto ao covil. Morto, Serissa jura vingança. O trono pode ficar com Serissa, com Hekaton ou ruir.</p>"
+     },
+     "sort": 100000,
+     "ownership": {
+      "default": -1
+     }
+    },
+    {
+     "_id": "Q9OCvZ7V8IxFti4A",
+     "name": "Rumo ao deserto",
+     "type": "text",
+     "title": {
+      "show": true,
+      "level": 2
+     },
+     "text": {
+      "format": 1,
+      "content": "<p>Hekaton usa o poço de adivinhação para achar Iymrith e convoca o grupo ao Trono do Crânio de Dragão. Livro p. 225. O grupo chega ao nível 10.</p>"
+     },
+     "sort": 200000,
+     "ownership": {
+      "default": -1
+     }
+    }
+   ],
+   "folder": "k3HXVaRYB3nZJ3C9",
+   "ownership": {
+    "default": 0
+   },
+   "flags": {
+    "skt-remix-ptbr": {
+     "code": "J5.12"
+    }
+   },
+   "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "dnd5e",
+    "systemVersion": "6.1.2"
+   }
+  },
+  {
+   "_id": "vqWeS7KDff4O32Y4",
+   "name": "H-03 Moeda do Ganso Dourado",
+   "pages": [
+    {
+     "_id": "S9gOlhCKsnJjgNhe",
+     "name": "A moeda",
+     "type": "text",
+     "title": {
+      "show": true,
+      "level": 2
+     },
+     "text": {
+      "format": 1,
+      "content": "<blockquote>\n<p>Uma ficha de madeira do tamanho de meia moeda de ouro, com um ganso pintado de dourado já gasto nas bordas.</p>\n</blockquote>"
+     },
+     "sort": 100000,
+     "ownership": {
+      "default": -1
+     }
+    }
+   ],
+   "folder": "k3HXVaRYB3nZJ3C9",
+   "ownership": {
+    "default": 0
+   },
+   "flags": {
+    "skt-remix-ptbr": {
+     "code": "H-03"
+    }
+   },
+   "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "dnd5e",
+    "systemVersion": "6.1.2"
+   }
+  }
+ ],
+ "scenes": [
+  {
+   "_id": "ZVMtNYBZsyyfBNbu",
+   "name": "S5-01 · Turbilhão, nível 1",
+   "navigation": false,
+   "width": 8300,
+   "height": 5400,
+   "padding": 0,
+   "grid": {
+    "type": 1,
+    "size": 50,
+    "distance": 5,
+    "units": "ft",
+    "alpha": 0.15
+   },
+   "tokenVision": true,
+   "fog": {
+    "mode": 1
+   },
+   "environment": {
+    "darknessLevel": 0,
+    "globalLight": {
+     "enabled": true
+    }
+   },
+   "initialLevel": "5dovDQr8Q6eUple0",
+   "levels": [
+    {
+     "_id": "5dovDQr8Q6eUple0",
+     "name": "Térreo",
+     "elevation": {
+      "bottom": 0,
+      "top": 10
+     },
+     "background": {
+      "src": "modules/skt-remix-ptbr/assets/maps/oficiais/s5-01-maelstrom-nivel-1.webp"
+     },
+     "sort": 0
+    }
+   ],
+   "walls": [],
+   "lights": [],
+   "tokens": [
+    {
+     "_id": "AceBchT3i55B4nCP",
+     "name": "Giant Crab",
+     "actorId": "ZumQt5v0fepb77I2",
+     "actorLink": false,
+     "x": 3400,
+     "y": 1800,
+     "level": "5dovDQr8Q6eUple0",
+     "elevation": 0,
+     "width": 1.0,
+     "height": 1.0,
+     "texture": {
+      "src": "modules/skt-remix-ptbr/assets/tokens/crab.webp"
+     },
+     "disposition": -1,
+     "hidden": true,
+     "displayName": 20,
+     "flags": {}
+    },
+    {
+     "_id": "vSje1SG5E0qatDMB",
+     "name": "Giant Crab",
+     "actorId": "ZumQt5v0fepb77I2",
+     "actorLink": false,
+     "x": 3775,
+     "y": 1800,
+     "level": "5dovDQr8Q6eUple0",
+     "elevation": 0,
+     "width": 1.0,
+     "height": 1.0,
+     "texture": {
+      "src": "modules/skt-remix-ptbr/assets/tokens/crab.webp"
+     },
+     "disposition": -1,
+     "hidden": true,
+     "displayName": 20,
+     "flags": {}
+    },
+    {
+     "_id": "h6qLc8AAS5PrtrWG",
+     "name": "Roper",
+     "actorId": "J0R19Om7BcpuiDvt",
+     "actorLink": false,
+     "x": 1700,
+     "y": 3325,
+     "level": "5dovDQr8Q6eUple0",
+     "elevation": 0,
+     "width": 2.0,
+     "height": 2.0,
+     "texture": {
+      "src": "modules/skt-remix-ptbr/assets/tokens/roper.webp"
+     },
+     "disposition": -1,
+     "hidden": true,
+     "displayName": 20,
+     "flags": {}
+    },
+    {
+     "_id": "0zf3bNRXSFuWXAJw",
+     "name": "Killer Whale",
+     "actorId": "CWRKRtfeT6hXwu5g",
+     "actorLink": false,
+     "x": 2200,
+     "y": 2400,
+     "level": "5dovDQr8Q6eUple0",
+     "elevation": 0,
+     "width": 3.0,
+     "height": 3.0,
+     "texture": {
+      "src": "modules/skt-remix-ptbr/assets/tokens/killer-whale.webp"
+     },
+     "disposition": 0,
+     "hidden": true,
+     "displayName": 20,
+     "flags": {}
+    },
+    {
+     "_id": "FIxQIBnrbKQBYCYM",
+     "name": "Killer Whale",
+     "actorId": "CWRKRtfeT6hXwu5g",
+     "actorLink": false,
+     "x": 2500,
+     "y": 4175,
+     "level": "5dovDQr8Q6eUple0",
+     "elevation": 0,
+     "width": 3.0,
+     "height": 3.0,
+     "texture": {
+      "src": "modules/skt-remix-ptbr/assets/tokens/killer-whale.webp"
+     },
+     "disposition": 0,
+     "hidden": true,
+     "displayName": 20,
+     "flags": {}
+    },
+    {
+     "_id": "MTEzekVsHpfBX0ZW",
+     "name": "Killer Whale",
+     "actorId": "CWRKRtfeT6hXwu5g",
+     "actorLink": false,
+     "x": 4600,
+     "y": 4500,
+     "level": "5dovDQr8Q6eUple0",
+     "elevation": 0,
+     "width": 3.0,
+     "height": 3.0,
+     "texture": {
+      "src": "modules/skt-remix-ptbr/assets/tokens/killer-whale.webp"
+     },
+     "disposition": 0,
+     "hidden": true,
+     "displayName": 20,
+     "flags": {}
+    }
+   ],
+   "notes": [
+    {
+     "_id": "GdibjYSuVjQi0846",
+     "entryId": "6zP8ecCTdEY3HakM",
+     "pageId": "ZX9TtpAVCrYJHfC7",
+     "text": "Área 1",
+     "x": 4142,
+     "y": 3206,
+     "levels": [
+      "5dovDQr8Q6eUple0"
+     ],
+     "texture": {
+      "src": "icons/svg/book.svg"
+     },
+     "iconSize": 40,
+     "fontSize": 28,
+     "global": false
+    },
+    {
+     "_id": "EYhSHGU3V4vZfuft",
+     "entryId": "6zP8ecCTdEY3HakM",
+     "pageId": "ZX9TtpAVCrYJHfC7",
+     "text": "Área 2",
+     "x": 5243,
+     "y": 1936,
+     "levels": [
+      "5dovDQr8Q6eUple0"
+     ],
+     "texture": {
+      "src": "icons/svg/book.svg"
+     },
+     "iconSize": 40,
+     "fontSize": 28,
+     "global": false
+    },
+    {
+     "_id": "vfvgssBsq9pimhJt",
+     "entryId": "6zP8ecCTdEY3HakM",
+     "pageId": "ZX9TtpAVCrYJHfC7",
+     "text": "Área 3",
+     "x": 6376,
+     "y": 2335,
+     "levels": [
+      "5dovDQr8Q6eUple0"
+     ],
+     "texture": {
+      "src": "icons/svg/book.svg"
+     },
+     "iconSize": 40,
+     "fontSize": 28,
+     "global": false
+    },
+    {
+     "_id": "TaCjHQvP7IoSjf5J",
+     "entryId": "6zP8ecCTdEY3HakM",
+     "pageId": "ZX9TtpAVCrYJHfC7",
+     "text": "Área 4",
+     "x": 4493,
+     "y": 1008,
+     "levels": [
+      "5dovDQr8Q6eUple0"
+     ],
+     "texture": {
+      "src": "icons/svg/book.svg"
+     },
+     "iconSize": 40,
+     "fontSize": 28,
+     "global": false
+    },
+    {
+     "_id": "kwiqlG33QwHUkjum",
+     "entryId": "6zP8ecCTdEY3HakM",
+     "pageId": "iW3awDAUn1cDVrUU",
+     "text": "Área 5",
+     "x": 3654,
+     "y": 1727,
+     "levels": [
+      "5dovDQr8Q6eUple0"
+     ],
+     "texture": {
+      "src": "icons/svg/book.svg"
+     },
+     "iconSize": 40,
+     "fontSize": 28,
+     "global": false
+    },
+    {
+     "_id": "V4r1DELOIuczHbey",
+     "entryId": "6zP8ecCTdEY3HakM",
+     "pageId": "iW3awDAUn1cDVrUU",
+     "text": "Área 6",
+     "x": 1892,
+     "y": 2246,
+     "levels": [
+      "5dovDQr8Q6eUple0"
+     ],
+     "texture": {
+      "src": "icons/svg/book.svg"
+     },
+     "iconSize": 40,
+     "fontSize": 28,
+     "global": false
+    },
+    {
+     "_id": "2HglNxqk08pHaGyx",
+     "entryId": "6zP8ecCTdEY3HakM",
+     "pageId": "iW3awDAUn1cDVrUU",
+     "text": "Área 7",
+     "x": 1556,
+     "y": 3248,
+     "levels": [
+      "5dovDQr8Q6eUple0"
+     ],
+     "texture": {
+      "src": "icons/svg/book.svg"
+     },
+     "iconSize": 40,
+     "fontSize": 28,
+     "global": false
+    },
+    {
+     "_id": "3B0xINnAWfuzwm8K",
+     "entryId": "6zP8ecCTdEY3HakM",
+     "pageId": "iW3awDAUn1cDVrUU",
+     "text": "Área 8",
+     "x": 2207,
+     "y": 4317,
+     "levels": [
+      "5dovDQr8Q6eUple0"
+     ],
+     "texture": {
+      "src": "icons/svg/book.svg"
+     },
+     "iconSize": 40,
+     "fontSize": 28,
+     "global": false
+    },
+    {
+     "_id": "cK1Bfbe6IZN0UW1W",
+     "entryId": "6zP8ecCTdEY3HakM",
+     "pageId": "j5l3kP0B1BhJpbD9",
+     "text": "Área 9",
+     "x": 1179,
+     "y": 4186,
+     "levels": [
+      "5dovDQr8Q6eUple0"
+     ],
+     "texture": {
+      "src": "icons/svg/book.svg"
+     },
+     "iconSize": 40,
+     "fontSize": 28,
+     "global": false
+    },
+    {
+     "_id": "IwWbsgPmWshUnRbx",
+     "entryId": "6zP8ecCTdEY3HakM",
+     "pageId": "j5l3kP0B1BhJpbD9",
+     "text": "Área 10",
+     "x": 3287,
+     "y": 4905,
+     "levels": [
+      "5dovDQr8Q6eUple0"
+     ],
+     "texture": {
+      "src": "icons/svg/book.svg"
+     },
+     "iconSize": 40,
+     "fontSize": 28,
+     "global": false
+    },
+    {
+     "_id": "nrU5kFs68cQzHVP9",
+     "entryId": "6zP8ecCTdEY3HakM",
+     "pageId": "j5l3kP0B1BhJpbD9",
+     "text": "Área 11",
+     "x": 5117,
+     "y": 4590,
+     "levels": [
+      "5dovDQr8Q6eUple0"
+     ],
+     "texture": {
+      "src": "icons/svg/book.svg"
+     },
+     "iconSize": 40,
+     "fontSize": 28,
+     "global": false
+    },
+    {
+     "_id": "H6TQfglJtiDR9kez",
+     "entryId": "6zP8ecCTdEY3HakM",
+     "pageId": "j5l3kP0B1BhJpbD9",
+     "text": "Área 12",
+     "x": 6119,
+     "y": 4407,
+     "levels": [
+      "5dovDQr8Q6eUple0"
+     ],
+     "texture": {
+      "src": "icons/svg/book.svg"
+     },
+     "iconSize": 40,
+     "fontSize": 28,
+     "global": false
+    },
+    {
+     "_id": "7EPtOS4k08ClDtQ5",
+     "entryId": "6zP8ecCTdEY3HakM",
+     "pageId": "j5l3kP0B1BhJpbD9",
+     "text": "Área 13",
+     "x": 5322,
+     "y": 3599,
+     "levels": [
+      "5dovDQr8Q6eUple0"
+     ],
+     "texture": {
+      "src": "icons/svg/book.svg"
+     },
+     "iconSize": 40,
+     "fontSize": 28,
+     "global": false
+    }
+   ],
+   "regions": [],
+   "tiles": [],
+   "drawings": [],
+   "sounds": [],
+   "thumb": "modules/skt-remix-ptbr/assets/thumbs/s5-01.webp",
+   "folder": "jDAnNgnGLGtldmp2",
+   "sort": 0,
+   "ownership": {
+    "default": 0
+   },
+   "flags": {
+    "skt-remix-ptbr": {
+     "code": "S5-01"
+    }
+   },
+   "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "dnd5e",
+    "systemVersion": "6.1.2"
+   }
+  },
+  {
+   "_id": "7bh6OI2tGZv6SA3j",
+   "name": "S5-02 · Turbilhão, nível 2",
+   "navigation": false,
+   "width": 8300,
+   "height": 5650,
+   "padding": 0,
+   "grid": {
+    "type": 1,
+    "size": 50,
+    "distance": 5,
+    "units": "ft",
+    "alpha": 0.15
+   },
+   "tokenVision": true,
+   "fog": {
+    "mode": 1
+   },
+   "environment": {
+    "darknessLevel": 0,
+    "globalLight": {
+     "enabled": true
+    }
+   },
+   "initialLevel": "tOG5nPnkgmvRE1Rm",
+   "levels": [
+    {
+     "_id": "tOG5nPnkgmvRE1Rm",
+     "name": "Térreo",
+     "elevation": {
+      "bottom": 0,
+      "top": 10
+     },
+     "background": {
+      "src": "modules/skt-remix-ptbr/assets/maps/oficiais/s5-02-maelstrom-nivel-2.webp"
+     },
+     "sort": 0
+    }
+   ],
+   "walls": [],
+   "lights": [],
+   "tokens": [
+    {
+     "_id": "jexwcJOGEwiwswSa",
+     "name": "Princess Serissa",
+     "actorId": "zAQ74cXtSz618VMv",
+     "actorLink": true,
+     "x": 5600,
+     "y": 4025,
+     "level": "tOG5nPnkgmvRE1Rm",
+     "elevation": 0,
+     "width": 3.0,
+     "height": 3.0,
+     "texture": {
+      "src": "modules/skt-remix-ptbr/assets/tokens/serissa.webp"
+     },
+     "disposition": 0,
+     "hidden": true,
+     "displayName": 20,
+     "flags": {}
+    },
+    {
+     "_id": "unYvXks0m8mNeAiJ",
+     "name": "Imperator Uthor",
+     "actorId": "J9tfFPnr8DEROkm7",
+     "actorLink": true,
+     "x": 5850,
+     "y": 3925,
+     "level": "tOG5nPnkgmvRE1Rm",
+     "elevation": 0,
+     "width": 3.0,
+     "height": 3.0,
+     "texture": {
+      "src": "modules/skt-remix-ptbr/assets/tokens/storm-giant.webp"
+     },
+     "disposition": 0,
+     "hidden": true,
+     "displayName": 20,
+     "flags": {}
+    },
+    {
+     "_id": "bfQLEYMrcdqJUH5m",
+     "name": "Iymrith (forma de gigante)",
+     "actorId": "iUpSwC4B3LHYqc58",
+     "actorLink": true,
+     "x": 5325,
+     "y": 3925,
+     "level": "tOG5nPnkgmvRE1Rm",
+     "elevation": 0,
+     "width": 3.0,
+     "height": 3.0,
+     "texture": {
+      "src": "modules/skt-remix-ptbr/assets/tokens/storm-giant.webp"
+     },
+     "disposition": 0,
+     "hidden": true,
+     "displayName": 20,
+     "flags": {}
+    },
+    {
+     "_id": "al7rBpBO1PqDLxcT",
+     "name": "Count Vaal",
+     "actorId": "85l8JKMGdoNNaV2C",
+     "actorLink": true,
+     "x": 5125,
+     "y": 1450,
+     "level": "tOG5nPnkgmvRE1Rm",
+     "elevation": 0,
+     "width": 3.0,
+     "height": 3.0,
+     "texture": {
+      "src": "modules/skt-remix-ptbr/assets/tokens/vaal.webp"
+     },
+     "disposition": 0,
+     "hidden": true,
+     "displayName": 20,
+     "flags": {}
+    },
+    {
+     "_id": "JU41TsfyF3DU1pmG",
+     "name": "Duchess Tartha",
+     "actorId": "uIXQZqfSa8TZX9U6",
+     "actorLink": true,
+     "x": 6075,
+     "y": 1450,
+     "level": "tOG5nPnkgmvRE1Rm",
+     "elevation": 0,
+     "width": 3.0,
+     "height": 3.0,
+     "texture": {
+      "src": "modules/skt-remix-ptbr/assets/tokens/fire-giant.webp"
+     },
+     "disposition": 0,
+     "hidden": true,
+     "displayName": 20,
+     "flags": {}
+    },
+    {
+     "_id": "C0hTl56aGE4CCyMN",
+     "name": "Baron Hellenhild",
+     "actorId": "nwsPBjqgzSuWUPI9",
+     "actorLink": true,
+     "x": 5125,
+     "y": 2075,
+     "level": "tOG5nPnkgmvRE1Rm",
+     "elevation": 0,
+     "width": 3.0,
+     "height": 3.0,
+     "texture": {
+      "src": "modules/skt-remix-ptbr/assets/tokens/hellenhild.webp"
+     },
+     "disposition": 0,
+     "hidden": true,
+     "displayName": 20,
+     "flags": {}
+    },
+    {
+     "_id": "toch12eKvrAmA4GN",
+     "name": "Baron Braxow",
+     "actorId": "q9yFqXqTLRsjFTIV",
+     "actorLink": true,
+     "x": 6075,
+     "y": 2075,
+     "level": "tOG5nPnkgmvRE1Rm",
+     "elevation": 0,
+     "width": 3.0,
+     "height": 3.0,
+     "texture": {
+      "src": "modules/skt-remix-ptbr/assets/tokens/braxow.webp"
+     },
+     "disposition": 0,
+     "hidden": true,
+     "displayName": 20,
+     "flags": {}
+    }
+   ],
+   "notes": [
+    {
+     "_id": "2xodjozfvLwKyOUx",
+     "entryId": "6zP8ecCTdEY3HakM",
+     "pageId": "HwEqxxJn4TYqS8Ca",
+     "text": "Área 14",
+     "x": 5731,
+     "y": 1838,
+     "levels": [
+      "tOG5nPnkgmvRE1Rm"
+     ],
+     "texture": {
+      "src": "icons/svg/book.svg"
+     },
+     "iconSize": 40,
+     "fontSize": 28,
+     "global": false
+    },
+    {
+     "_id": "Z89G2Mf9Q5xeUf8D",
+     "entryId": "6zP8ecCTdEY3HakM",
+     "pageId": "HwEqxxJn4TYqS8Ca",
+     "text": "Área 15",
+     "x": 5736,
+     "y": 3632,
+     "levels": [
+      "tOG5nPnkgmvRE1Rm"
+     ],
+     "texture": {
+      "src": "icons/svg/book.svg"
+     },
+     "iconSize": 40,
+     "fontSize": 28,
+     "global": false
+    },
+    {
+     "_id": "YoNosg4D74MVGWxb",
+     "entryId": "6zP8ecCTdEY3HakM",
+     "pageId": "HwEqxxJn4TYqS8Ca",
+     "text": "Área 16",
+     "x": 5652,
+     "y": 5154,
+     "levels": [
+      "tOG5nPnkgmvRE1Rm"
+     ],
+     "texture": {
+      "src": "icons/svg/book.svg"
+     },
+     "iconSize": 40,
+     "fontSize": 28,
+     "global": false
+    },
+    {
+     "_id": "f6UpwDmImL1GlXaK",
+     "entryId": "6zP8ecCTdEY3HakM",
+     "pageId": "HwEqxxJn4TYqS8Ca",
+     "text": "Área 17",
+     "x": 4981,
+     "y": 4613,
+     "levels": [
+      "tOG5nPnkgmvRE1Rm"
+     ],
+     "texture": {
+      "src": "icons/svg/book.svg"
+     },
+     "iconSize": 40,
+     "fontSize": 28,
+     "global": false
+    },
+    {
+     "_id": "05TvC7awHWbTspC4",
+     "entryId": "6zP8ecCTdEY3HakM",
+     "pageId": "fcVzP4KRxkQ3IkUD",
+     "text": "Área 18",
+     "x": 6292,
+     "y": 4613,
+     "levels": [
+      "tOG5nPnkgmvRE1Rm"
+     ],
+     "texture": {
+      "src": "icons/svg/book.svg"
+     },
+     "iconSize": 40,
+     "fontSize": 28,
+     "global": false
+    },
+    {
+     "_id": "iFnhlvsO1WZ8H186",
+     "entryId": "6zP8ecCTdEY3HakM",
+     "pageId": "fcVzP4KRxkQ3IkUD",
+     "text": "Área 19",
+     "x": 3213,
+     "y": 4692,
+     "levels": [
+      "tOG5nPnkgmvRE1Rm"
+     ],
+     "texture": {
+      "src": "icons/svg/book.svg"
+     },
+     "iconSize": 40,
+     "fontSize": 28,
+     "global": false
+    },
+    {
+     "_id": "h8WGM6URUQXXVboZ",
+     "entryId": "6zP8ecCTdEY3HakM",
+     "pageId": "fcVzP4KRxkQ3IkUD",
+     "text": "Área 20",
+     "x": 2074,
+     "y": 4194,
+     "levels": [
+      "tOG5nPnkgmvRE1Rm"
+     ],
+     "texture": {
+      "src": "icons/svg/book.svg"
+     },
+     "iconSize": 40,
+     "fontSize": 28,
+     "global": false
+    },
+    {
+     "_id": "XCucugaP8akMyIDO",
+     "entryId": "6zP8ecCTdEY3HakM",
+     "pageId": "fcVzP4KRxkQ3IkUD",
+     "text": "Área 21",
+     "x": 2200,
+     "y": 3113,
+     "levels": [
+      "tOG5nPnkgmvRE1Rm"
+     ],
+     "texture": {
+      "src": "icons/svg/book.svg"
+     },
+     "iconSize": 40,
+     "fontSize": 28,
+     "global": false
+    },
+    {
+     "_id": "obp3bnnyXjvQLlfW",
+     "entryId": "6zP8ecCTdEY3HakM",
+     "pageId": "fcVzP4KRxkQ3IkUD",
+     "text": "Área 22",
+     "x": 1057,
+     "y": 3113,
+     "levels": [
+      "tOG5nPnkgmvRE1Rm"
+     ],
+     "texture": {
+      "src": "icons/svg/book.svg"
+     },
+     "iconSize": 40,
+     "fontSize": 28,
+     "global": false
+    },
+    {
+     "_id": "m7bqhON4KVCltkN5",
+     "entryId": "6zP8ecCTdEY3HakM",
+     "pageId": "fcVzP4KRxkQ3IkUD",
+     "text": "Área 23",
+     "x": 2169,
+     "y": 2037,
+     "levels": [
+      "tOG5nPnkgmvRE1Rm"
+     ],
+     "texture": {
+      "src": "icons/svg/book.svg"
+     },
+     "iconSize": 40,
+     "fontSize": 28,
+     "global": false
+    },
+    {
+     "_id": "XxOSAfgtcDrAtS3D",
+     "entryId": "6zP8ecCTdEY3HakM",
+     "pageId": "JJ4mprTNqqZeyT5o",
+     "text": "Área 24",
+     "x": 1308,
+     "y": 2195,
+     "levels": [
+      "tOG5nPnkgmvRE1Rm"
+     ],
+     "texture": {
+      "src": "icons/svg/book.svg"
+     },
+     "iconSize": 40,
+     "fontSize": 28,
+     "global": false
+    },
+    {
+     "_id": "0pvvNlvSKxiEryCl",
+     "entryId": "6zP8ecCTdEY3HakM",
+     "pageId": "JJ4mprTNqqZeyT5o",
+     "text": "Área 25",
+     "x": 1088,
+     "y": 1634,
+     "levels": [
+      "tOG5nPnkgmvRE1Rm"
+     ],
+     "texture": {
+      "src": "icons/svg/book.svg"
+     },
+     "iconSize": 40,
+     "fontSize": 28,
+     "global": false
+    },
+    {
+     "_id": "SOO9ObmMB9Qbleov",
+     "entryId": "6zP8ecCTdEY3HakM",
+     "pageId": "JJ4mprTNqqZeyT5o",
+     "text": "Área 26",
+     "x": 1728,
+     "y": 1014,
+     "levels": [
+      "tOG5nPnkgmvRE1Rm"
+     ],
+     "texture": {
+      "src": "icons/svg/book.svg"
+     },
+     "iconSize": 40,
+     "fontSize": 28,
+     "global": false
+    },
+    {
+     "_id": "iVwinGG3OrvrcUJe",
+     "entryId": "6zP8ecCTdEY3HakM",
+     "pageId": "JJ4mprTNqqZeyT5o",
+     "text": "Área 27",
+     "x": 3386,
+     "y": 983,
+     "levels": [
+      "tOG5nPnkgmvRE1Rm"
+     ],
+     "texture": {
+      "src": "icons/svg/book.svg"
+     },
+     "iconSize": 40,
+     "fontSize": 28,
+     "global": false
+    },
+    {
+     "_id": "iUAKiOTPtEuWD4Ff",
+     "entryId": "6zP8ecCTdEY3HakM",
+     "pageId": "JJ4mprTNqqZeyT5o",
+     "text": "Área 28",
+     "x": 4498,
+     "y": 1130,
+     "levels": [
+      "tOG5nPnkgmvRE1Rm"
+     ],
+     "texture": {
+      "src": "icons/svg/book.svg"
+     },
+     "iconSize": 40,
+     "fontSize": 28,
+     "global": false
+    },
+    {
+     "_id": "cYiQkJTL51tt4DXp",
+     "entryId": "6zP8ecCTdEY3HakM",
+     "pageId": "JJ4mprTNqqZeyT5o",
+     "text": "Área 29",
+     "x": 3187,
+     "y": 1675,
+     "levels": [
+      "tOG5nPnkgmvRE1Rm"
+     ],
+     "texture": {
+      "src": "icons/svg/book.svg"
+     },
+     "iconSize": 40,
+     "fontSize": 28,
+     "global": false
+    }
+   ],
+   "regions": [],
+   "tiles": [],
+   "drawings": [],
+   "sounds": [],
+   "thumb": "modules/skt-remix-ptbr/assets/thumbs/s5-02.webp",
+   "folder": "jDAnNgnGLGtldmp2",
+   "sort": 0,
+   "ownership": {
+    "default": 0
+   },
+   "flags": {
+    "skt-remix-ptbr": {
+     "code": "S5-02"
+    }
+   },
+   "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "dnd5e",
+    "systemVersion": "6.1.2"
+   }
+  },
+  {
+   "_id": "IJzULAdpej8E0U78",
+   "name": "S5-03 · Turbilhão, nível 3",
+   "navigation": false,
+   "width": 8050,
+   "height": 5550,
+   "padding": 0,
+   "grid": {
+    "type": 1,
+    "size": 50,
+    "distance": 5,
+    "units": "ft",
+    "alpha": 0.15
+   },
+   "tokenVision": true,
+   "fog": {
+    "mode": 1
+   },
+   "environment": {
+    "darknessLevel": 0,
+    "globalLight": {
+     "enabled": true
+    }
+   },
+   "initialLevel": "0GiVd8QvzU1ZZ90Z",
+   "levels": [
+    {
+     "_id": "0GiVd8QvzU1ZZ90Z",
+     "name": "Térreo",
+     "elevation": {
+      "bottom": 0,
+      "top": 10
+     },
+     "background": {
+      "src": "modules/skt-remix-ptbr/assets/maps/oficiais/s5-03-maelstrom-nivel-3.webp"
+     },
+     "sort": 0
+    }
+   ],
+   "walls": [],
+   "lights": [],
+   "tokens": [],
+   "notes": [
+    {
+     "_id": "jmmYvwRv6V4CcyOQ",
+     "entryId": "6zP8ecCTdEY3HakM",
+     "pageId": "32fYJaepkY4FKTti",
+     "text": "Área 30",
+     "x": 1947,
+     "y": 4237,
+     "levels": [
+      "0GiVd8QvzU1ZZ90Z"
+     ],
+     "texture": {
+      "src": "icons/svg/book.svg"
+     },
+     "iconSize": 40,
+     "fontSize": 28,
+     "global": false
+    },
+    {
+     "_id": "OihcVe227m1gotK2",
+     "entryId": "6zP8ecCTdEY3HakM",
+     "pageId": "32fYJaepkY4FKTti",
+     "text": "Área 31",
+     "x": 1795,
+     "y": 2165,
+     "levels": [
+      "0GiVd8QvzU1ZZ90Z"
+     ],
+     "texture": {
+      "src": "icons/svg/book.svg"
+     },
+     "iconSize": 40,
+     "fontSize": 28,
+     "global": false
+    },
+    {
+     "_id": "HsoAi8vTllYXX2r6",
+     "entryId": "6zP8ecCTdEY3HakM",
+     "pageId": "32fYJaepkY4FKTti",
+     "text": "Área 32",
+     "x": 4747,
+     "y": 4556,
+     "levels": [
+      "0GiVd8QvzU1ZZ90Z"
+     ],
+     "texture": {
+      "src": "icons/svg/book.svg"
+     },
+     "iconSize": 40,
+     "fontSize": 28,
+     "global": false
+    },
+    {
+     "_id": "QwuPzPuNLF2bbnyv",
+     "entryId": "6zP8ecCTdEY3HakM",
+     "pageId": "32fYJaepkY4FKTti",
+     "text": "Área 33",
+     "x": 5649,
+     "y": 1461,
+     "levels": [
+      "0GiVd8QvzU1ZZ90Z"
+     ],
+     "texture": {
+      "src": "icons/svg/book.svg"
+     },
+     "iconSize": 40,
+     "fontSize": 28,
+     "global": false
+    },
+    {
+     "_id": "A9wT0wdMLvzbroql",
+     "entryId": "6zP8ecCTdEY3HakM",
+     "pageId": "32fYJaepkY4FKTti",
+     "text": "Área 34",
+     "x": 5719,
+     "y": 2955,
+     "levels": [
+      "0GiVd8QvzU1ZZ90Z"
+     ],
+     "texture": {
+      "src": "icons/svg/book.svg"
+     },
+     "iconSize": 40,
+     "fontSize": 28,
+     "global": false
+    }
+   ],
+   "regions": [],
+   "tiles": [],
+   "drawings": [],
+   "sounds": [],
+   "thumb": "modules/skt-remix-ptbr/assets/thumbs/s5-03.webp",
+   "folder": "jDAnNgnGLGtldmp2",
+   "sort": 0,
+   "ownership": {
+    "default": 0
+   },
+   "flags": {
+    "skt-remix-ptbr": {
+     "code": "S5-03"
+    }
+   },
+   "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "dnd5e",
+    "systemVersion": "6.1.2"
+   }
+  },
+  {
+   "_id": "xxZUuVwdJ9GwgB6o",
+   "name": "S5-04 · Grande Dama",
+   "navigation": false,
+   "width": 2500,
+   "height": 1800,
+   "padding": 0,
+   "grid": {
+    "type": 1,
+    "size": 50,
+    "distance": 5,
+    "units": "ft",
+    "alpha": 0.15
+   },
+   "tokenVision": true,
+   "fog": {
+    "mode": 1
+   },
+   "environment": {
+    "darknessLevel": 0,
+    "globalLight": {
+     "enabled": true
+    }
+   },
+   "initialLevel": "a0oTcEVPKCSCtSVB",
+   "levels": [
+    {
+     "_id": "a0oTcEVPKCSCtSVB",
+     "name": "Térreo",
+     "elevation": {
+      "bottom": 0,
+      "top": 10
+     },
+     "background": {
+      "src": "modules/skt-remix-ptbr/assets/maps/oficiais/s5-04-grand-dame.webp"
+     },
+     "sort": 0
+    }
+   ],
+   "walls": [],
+   "lights": [],
+   "tokens": [
+    {
+     "_id": "vRGj2wigfMxOf0vV",
+     "name": "Pow Ming",
+     "actorId": "eGLCb0XkFAtzhGky",
+     "actorLink": true,
+     "x": 1200,
+     "y": 1175,
+     "level": "a0oTcEVPKCSCtSVB",
+     "elevation": 0,
+     "width": 1.0,
+     "height": 1.0,
+     "texture": {
+      "src": "modules/skt-remix-ptbr/assets/tokens/pow-ming.webp"
+     },
+     "disposition": 0,
+     "hidden": true,
+     "displayName": 20,
+     "flags": {}
+    },
+    {
+     "_id": "7VS7rKvMQTUwYqP9",
+     "name": "Lord Khaspere Drylund",
+     "actorId": "jmNhVUWfqJ29kHSy",
+     "actorLink": true,
+     "x": 1875,
+     "y": 1050,
+     "level": "a0oTcEVPKCSCtSVB",
+     "elevation": 0,
+     "width": 1.0,
+     "height": 1.0,
+     "texture": {
+      "src": "modules/skt-remix-ptbr/assets/tokens/khaspere-drylund.webp"
+     },
+     "disposition": 0,
+     "hidden": true,
+     "displayName": 20,
+     "flags": {}
+    },
+    {
+     "_id": "8SipbEM97ixNTEwH",
+     "name": "Captain Nelvin Storn",
+     "actorId": "xbwL7KrZ3fe276Hn",
+     "actorLink": true,
+     "x": 1950,
+     "y": 600,
+     "level": "a0oTcEVPKCSCtSVB",
+     "elevation": 0,
+     "width": 1.0,
+     "height": 1.0,
+     "texture": {
+      "src": "modules/skt-remix-ptbr/assets/tokens/bandit-captain.webp"
+     },
+     "disposition": -1,
+     "hidden": true,
+     "displayName": 20,
+     "flags": {}
+    },
+    {
+     "_id": "Ksj5oxaNRSi66Kgp",
+     "name": "Marinheiro da Grande Dama",
+     "actorId": "37w58rEmJDZGZDdJ",
+     "actorLink": false,
+     "x": 1200,
+     "y": 450,
+     "level": "a0oTcEVPKCSCtSVB",
+     "elevation": 0,
+     "width": 1.0,
+     "height": 1.0,
+     "texture": {
+      "src": "modules/skt-remix-ptbr/assets/tokens/bandit.webp"
+     },
+     "disposition": -1,
+     "hidden": true,
+     "displayName": 20,
+     "flags": {}
+    },
+    {
+     "_id": "zWB8SOdhLNp3P7da",
+     "name": "Marinheiro da Grande Dama",
+     "actorId": "37w58rEmJDZGZDdJ",
+     "actorLink": false,
+     "x": 1275,
+     "y": 450,
+     "level": "a0oTcEVPKCSCtSVB",
+     "elevation": 0,
+     "width": 1.0,
+     "height": 1.0,
+     "texture": {
+      "src": "modules/skt-remix-ptbr/assets/tokens/bandit.webp"
+     },
+     "disposition": -1,
+     "hidden": true,
+     "displayName": 20,
+     "flags": {}
+    }
+   ],
+   "notes": [
+    {
+     "_id": "4AiF6ndTzYOXUf8U",
+     "entryId": "A8yoRKQ9jwY5mIol",
+     "pageId": "POtnsyfu0fSS9utR",
+     "text": "Área 1",
+     "x": 541,
+     "y": 338,
+     "levels": [
+      "a0oTcEVPKCSCtSVB"
+     ],
+     "texture": {
+      "src": "icons/svg/book.svg"
+     },
+     "iconSize": 40,
+     "fontSize": 28,
+     "global": false
+    },
+    {
+     "_id": "i73E8iRot8idtso0",
+     "entryId": "A8yoRKQ9jwY5mIol",
+     "pageId": "oAGlrN2DfKsbUiGK",
+     "text": "Área 2",
+     "x": 445,
+     "y": 443,
+     "levels": [
+      "a0oTcEVPKCSCtSVB"
+     ],
+     "texture": {
+      "src": "icons/svg/book.svg"
+     },
+     "iconSize": 40,
+     "fontSize": 28,
+     "global": false
+    },
+    {
+     "_id": "ZatyAF4OWhqApQv3",
+     "entryId": "A8yoRKQ9jwY5mIol",
+     "pageId": "B0HtEVpJJ5CuJiF0",
+     "text": "Área 3",
+     "x": 543,
+     "y": 544,
+     "levels": [
+      "a0oTcEVPKCSCtSVB"
+     ],
+     "texture": {
+      "src": "icons/svg/book.svg"
+     },
+     "iconSize": 40,
+     "fontSize": 28,
+     "global": false
+    },
+    {
+     "_id": "1T2jYjv3ztuNvgUz",
+     "entryId": "A8yoRKQ9jwY5mIol",
+     "pageId": "2Jv6XPSOTZrcr17S",
+     "text": "Área 4",
+     "x": 540,
+     "y": 952,
+     "levels": [
+      "a0oTcEVPKCSCtSVB"
+     ],
+     "texture": {
+      "src": "icons/svg/book.svg"
+     },
+     "iconSize": 40,
+     "fontSize": 28,
+     "global": false
+    },
+    {
+     "_id": "5Ewugf4QMhuQyA2m",
+     "entryId": "A8yoRKQ9jwY5mIol",
+     "pageId": "Jg2oIwIpHUhHUkF0",
+     "text": "Área 5",
+     "x": 541,
+     "y": 1466,
+     "levels": [
+      "a0oTcEVPKCSCtSVB"
+     ],
+     "texture": {
+      "src": "icons/svg/book.svg"
+     },
+     "iconSize": 40,
+     "fontSize": 28,
+     "global": false
+    },
+    {
+     "_id": "f2g8gqP7uE84CHZ1",
+     "entryId": "A8yoRKQ9jwY5mIol",
+     "pageId": "EDE36xCRcEcJNO9O",
+     "text": "Área 6",
+     "x": 1249,
+     "y": 445,
+     "levels": [
+      "a0oTcEVPKCSCtSVB"
+     ],
+     "texture": {
+      "src": "icons/svg/book.svg"
+     },
+     "iconSize": 40,
+     "fontSize": 28,
+     "global": false
+    },
+    {
+     "_id": "vXjfvTv2lxYCG0nF",
+     "entryId": "A8yoRKQ9jwY5mIol",
+     "pageId": "K0XVWPCxW14EH09g",
+     "text": "Área 7",
+     "x": 1243,
+     "y": 647,
+     "levels": [
+      "a0oTcEVPKCSCtSVB"
+     ],
+     "texture": {
+      "src": "icons/svg/book.svg"
+     },
+     "iconSize": 40,
+     "fontSize": 28,
+     "global": false
+    },
+    {
+     "_id": "UCiA3veyuOnhQsEr",
+     "entryId": "A8yoRKQ9jwY5mIol",
+     "pageId": "l17X7xUcw4iYvGEx",
+     "text": "Área 8",
+     "x": 1256,
+     "y": 855,
+     "levels": [
+      "a0oTcEVPKCSCtSVB"
+     ],
+     "texture": {
+      "src": "icons/svg/book.svg"
+     },
+     "iconSize": 40,
+     "fontSize": 28,
+     "global": false
+    },
+    {
+     "_id": "G99haOzHTcBPYxQg",
+     "entryId": "A8yoRKQ9jwY5mIol",
+     "pageId": "6I9YoOdMb4bvuKCZ",
+     "text": "Área 9",
+     "x": 1246,
+     "y": 1156,
+     "levels": [
+      "a0oTcEVPKCSCtSVB"
+     ],
+     "texture": {
+      "src": "icons/svg/book.svg"
+     },
+     "iconSize": 40,
+     "fontSize": 28,
+     "global": false
+    },
+    {
+     "_id": "vupeDy4bxSt95qxI",
+     "entryId": "A8yoRKQ9jwY5mIol",
+     "pageId": "FGYYgEls2MEqYsp3",
+     "text": "Área 10",
+     "x": 1243,
+     "y": 1466,
+     "levels": [
+      "a0oTcEVPKCSCtSVB"
+     ],
+     "texture": {
+      "src": "icons/svg/book.svg"
+     },
+     "iconSize": 40,
+     "fontSize": 28,
+     "global": false
+    },
+    {
+     "_id": "KFeRZANFCP0Ikznn",
+     "entryId": "A8yoRKQ9jwY5mIol",
+     "pageId": "DWgrorja96CFVLOq",
+     "text": "Área 11",
+     "x": 1949,
+     "y": 665,
+     "levels": [
+      "a0oTcEVPKCSCtSVB"
+     ],
+     "texture": {
+      "src": "icons/svg/book.svg"
+     },
+     "iconSize": 40,
+     "fontSize": 28,
+     "global": false
+    },
+    {
+     "_id": "bw8g5bvAX9gY0yPN",
+     "entryId": "A8yoRKQ9jwY5mIol",
+     "pageId": "yVAJsiUMYQSvDGqK",
+     "text": "Área 12",
+     "x": 1930,
+     "y": 837,
+     "levels": [
+      "a0oTcEVPKCSCtSVB"
+     ],
+     "texture": {
+      "src": "icons/svg/book.svg"
+     },
+     "iconSize": 40,
+     "fontSize": 28,
+     "global": false
+    },
+    {
+     "_id": "Ri7LtpOb9sT8Ej5r",
+     "entryId": "A8yoRKQ9jwY5mIol",
+     "pageId": "W6RFc4mtC1x4Ac0t",
+     "text": "Área 13",
+     "x": 1929,
+     "y": 1126,
+     "levels": [
+      "a0oTcEVPKCSCtSVB"
+     ],
+     "texture": {
+      "src": "icons/svg/book.svg"
+     },
+     "iconSize": 40,
+     "fontSize": 28,
+     "global": false
+    },
+    {
+     "_id": "bOApng9tOz4EmCb8",
+     "entryId": "A8yoRKQ9jwY5mIol",
+     "pageId": "ufKoOy2V97Udyoev",
+     "text": "Área 14",
+     "x": 1948,
+     "y": 1269,
+     "levels": [
+      "a0oTcEVPKCSCtSVB"
+     ],
+     "texture": {
+      "src": "icons/svg/book.svg"
+     },
+     "iconSize": 40,
+     "fontSize": 28,
+     "global": false
+    },
+    {
+     "_id": "ptPLf4Dk3ABDsINX",
+     "entryId": "A8yoRKQ9jwY5mIol",
+     "pageId": "y6Nx2tYYe5DIP1Ww",
+     "text": "Área 15",
+     "x": 1946,
+     "y": 1454,
+     "levels": [
+      "a0oTcEVPKCSCtSVB"
+     ],
+     "texture": {
+      "src": "icons/svg/book.svg"
+     },
+     "iconSize": 40,
+     "fontSize": 28,
+     "global": false
+    }
+   ],
+   "regions": [],
+   "tiles": [],
+   "drawings": [],
+   "sounds": [],
+   "thumb": "modules/skt-remix-ptbr/assets/thumbs/s5-04.webp",
+   "folder": "jDAnNgnGLGtldmp2",
+   "sort": 0,
+   "ownership": {
+    "default": 0
+   },
+   "flags": {
+    "skt-remix-ptbr": {
+     "code": "S5-04"
+    }
+   },
+   "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "dnd5e",
+    "systemVersion": "6.1.2"
+   }
+  },
+  {
+   "_id": "rSIw2y1wrWRoCSNd",
+   "name": "S5-05 · Morkoth",
+   "navigation": false,
+   "width": 2150,
+   "height": 1300,
+   "padding": 0,
+   "grid": {
+    "type": 1,
+    "size": 50,
+    "distance": 5,
+    "units": "ft",
+    "alpha": 0.15
+   },
+   "tokenVision": true,
+   "fog": {
+    "mode": 1
+   },
+   "environment": {
+    "darknessLevel": 0,
+    "globalLight": {
+     "enabled": true
+    }
+   },
+   "initialLevel": "UFD8FN4wgA21lPoZ",
+   "levels": [
+    {
+     "_id": "UFD8FN4wgA21lPoZ",
+     "name": "Térreo",
+     "elevation": {
+      "bottom": 0,
+      "top": 10
+     },
+     "background": {
+      "src": "modules/skt-remix-ptbr/assets/maps/oficiais/s5-05-morkoth.webp"
+     },
+     "sort": 0
+    }
+   ],
+   "walls": [],
+   "lights": [],
+   "tokens": [
+    {
+     "_id": "V5D02AP0A9mJgTY0",
+     "name": "King Hekaton",
+     "actorId": "DMo6znm6d3kGisXi",
+     "actorLink": true,
+     "x": 1500,
+     "y": 775,
+     "level": "UFD8FN4wgA21lPoZ",
+     "elevation": 0,
+     "width": 3.0,
+     "height": 3.0,
+     "texture": {
+      "src": "modules/skt-remix-ptbr/assets/tokens/king-hekaton.webp"
+     },
+     "disposition": 0,
+     "hidden": true,
+     "displayName": 20,
+     "flags": {}
+    },
+    {
+     "_id": "z9vkzzY3EPyWVfNk",
+     "name": "Captain Tholtz Daggerdark",
+     "actorId": "KXKtv24tcp4zcguK",
+     "actorLink": true,
+     "x": 1350,
+     "y": 825,
+     "level": "UFD8FN4wgA21lPoZ",
+     "elevation": 0,
+     "width": 1.0,
+     "height": 1.0,
+     "texture": {
+      "src": "modules/skt-remix-ptbr/assets/tokens/tholtz-daggerdark.webp"
+     },
+     "disposition": -1,
+     "hidden": true,
+     "displayName": 20,
+     "flags": {}
+    },
+    {
+     "_id": "GMKAqHEbidQFaGYs",
+     "name": "Rool",
+     "actorId": "hq3h1yOR62dzIqzl",
+     "actorLink": true,
+     "x": 1925,
+     "y": 1100,
+     "level": "UFD8FN4wgA21lPoZ",
+     "elevation": 0,
+     "width": 1.0,
+     "height": 1.0,
+     "texture": {
+      "src": "modules/skt-remix-ptbr/assets/tokens/assassin.webp"
+     },
+     "disposition": -1,
+     "hidden": true,
+     "displayName": 20,
+     "flags": {}
+    }
+   ],
+   "notes": [
+    {
+     "_id": "Fzr5zIgaUCITfLR7",
+     "entryId": "EES5ia7dF0p2QjZe",
+     "pageId": "GqgYuBSTlCLTVm9W",
+     "text": "Área 1",
+     "x": 1711,
+     "y": 440,
+     "levels": [
+      "UFD8FN4wgA21lPoZ"
+     ],
+     "texture": {
+      "src": "icons/svg/book.svg"
+     },
+     "iconSize": 40,
+     "fontSize": 28,
+     "global": false
+    },
+    {
+     "_id": "T1ToeqQc2FWdon2J",
+     "entryId": "EES5ia7dF0p2QjZe",
+     "pageId": "W6FWWFHvnPjAfI6y",
+     "text": "Área 2",
+     "x": 1099,
+     "y": 442,
+     "levels": [
+      "UFD8FN4wgA21lPoZ"
+     ],
+     "texture": {
+      "src": "icons/svg/book.svg"
+     },
+     "iconSize": 40,
+     "fontSize": 28,
+     "global": false
+    },
+    {
+     "_id": "ASERjfRCntJyi9Fq",
+     "entryId": "EES5ia7dF0p2QjZe",
+     "pageId": "yxCJdKDGAlFKB8hF",
+     "text": "Área 3",
+     "x": 1706,
+     "y": 859,
+     "levels": [
+      "UFD8FN4wgA21lPoZ"
+     ],
+     "texture": {
+      "src": "icons/svg/book.svg"
+     },
+     "iconSize": 40,
+     "fontSize": 28,
+     "global": false
+    },
+    {
+     "_id": "TvMfwJ3p2OIp2LE3",
+     "entryId": "EES5ia7dF0p2QjZe",
+     "pageId": "YeVDWZg4E45rThLJ",
+     "text": "Área 4",
+     "x": 1964,
+     "y": 856,
+     "levels": [
+      "UFD8FN4wgA21lPoZ"
+     ],
+     "texture": {
+      "src": "icons/svg/book.svg"
+     },
+     "iconSize": 40,
+     "fontSize": 28,
+     "global": false
+    },
+    {
+     "_id": "RvFmGKgKu502gz9G",
+     "entryId": "EES5ia7dF0p2QjZe",
+     "pageId": "IRC7Ex6DBI7GwHPM",
+     "text": "Área 5",
+     "x": 1398,
+     "y": 856,
+     "levels": [
+      "UFD8FN4wgA21lPoZ"
+     ],
+     "texture": {
+      "src": "icons/svg/book.svg"
+     },
+     "iconSize": 40,
+     "fontSize": 28,
+     "global": false
+    },
+    {
+     "_id": "wVfEb1B8K5VX1Mvy",
+     "entryId": "EES5ia7dF0p2QjZe",
+     "pageId": "kqUezMODKxhj3kxW",
+     "text": "Área 6",
+     "x": 1976,
+     "y": 1143,
+     "levels": [
+      "UFD8FN4wgA21lPoZ"
+     ],
+     "texture": {
+      "src": "icons/svg/book.svg"
+     },
+     "iconSize": 40,
+     "fontSize": 28,
+     "global": false
+    },
+    {
+     "_id": "MwMplPIdVQQyCCJL",
+     "entryId": "EES5ia7dF0p2QjZe",
+     "pageId": "1KJ4mhnrrYlMSJ3d",
+     "text": "Área 7",
+     "x": 1380,
+     "y": 1143,
+     "levels": [
+      "UFD8FN4wgA21lPoZ"
+     ],
+     "texture": {
+      "src": "icons/svg/book.svg"
+     },
+     "iconSize": 40,
+     "fontSize": 28,
+     "global": false
+    }
+   ],
+   "regions": [],
+   "tiles": [],
+   "drawings": [],
+   "sounds": [],
+   "thumb": "modules/skt-remix-ptbr/assets/thumbs/s5-05.webp",
+   "folder": "jDAnNgnGLGtldmp2",
+   "sort": 0,
+   "ownership": {
+    "default": 0
+   },
+   "flags": {
+    "skt-remix-ptbr": {
+     "code": "S5-05"
+    }
+   },
+   "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "dnd5e",
+    "systemVersion": "6.1.2"
+   }
+  }
+ ],
+ "tables": [],
+ "macros": [],
+ "playlists": [],
+ "cards": [],
+ "combats": []
+}

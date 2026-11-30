@@ -1,0 +1,1269 @@
+{
+ "_key": "!adventures!1cy4Bbw8USG93XN5",
+ "_id": "1cy4Bbw8USG93XN5",
+ "name": "SKT 4.1: Grudd Haug",
+ "img": "icons/svg/book.svg",
+ "caption": "<p>Níveis 8 a 12</p>",
+ "description": "<p>Covil de um lorde gigante. Tokens escondidos; use a macro M-04 para escolher a versão.</p>",
+ "folder": null,
+ "sort": 400,
+ "flags": {},
+ "_stats": {
+  "coreVersion": "14.371",
+  "systemId": "dnd5e",
+  "systemVersion": "6.1.2"
+ },
+ "folders": [
+  {
+   "_id": "HBtIhI23UDacvgSa",
+   "name": "SKT",
+   "type": "JournalEntry",
+   "folder": null,
+   "sorting": "a",
+   "sort": 0,
+   "color": null
+  },
+  {
+   "_id": "Uw0myf6ADHomITMQ",
+   "name": "Ato 4",
+   "type": "JournalEntry",
+   "folder": "HBtIhI23UDacvgSa",
+   "sorting": "a",
+   "sort": 0,
+   "color": null
+  },
+  {
+   "_id": "xKlMOiunlsyOH2yn",
+   "name": "SKT",
+   "type": "Scene",
+   "folder": null,
+   "sorting": "a",
+   "sort": 0,
+   "color": null
+  },
+  {
+   "_id": "OnLRopj2ttMS2HpD",
+   "name": "Ato 4",
+   "type": "Scene",
+   "folder": "xKlMOiunlsyOH2yn",
+   "sorting": "a",
+   "sort": 0,
+   "color": null
+  },
+  {
+   "_id": "LMHsMxzsXWRA2xws",
+   "name": "SKT",
+   "type": "Macro",
+   "folder": null,
+   "sorting": "a",
+   "sort": 0,
+   "color": null
+  },
+  {
+   "_id": "A82cLeVf8jlNJ6hH",
+   "name": "Ato 4",
+   "type": "Macro",
+   "folder": "LMHsMxzsXWRA2xws",
+   "sorting": "a",
+   "sort": 0,
+   "color": null
+  },
+  {
+   "_id": "aiQBSy8KtEIHzdt1",
+   "name": "SKT",
+   "type": "Actor",
+   "folder": null,
+   "sorting": "a",
+   "sort": 0,
+   "color": null
+  },
+  {
+   "_id": "CqPbyme146jl3OVY",
+   "name": "Ato 1",
+   "type": "Actor",
+   "folder": "aiQBSy8KtEIHzdt1",
+   "sorting": "a",
+   "sort": 0,
+   "color": null
+  },
+  {
+   "_id": "X2mTEAQkiiKHf3Tn",
+   "name": "Gigantes",
+   "type": "Actor",
+   "folder": "CqPbyme146jl3OVY",
+   "sorting": "a",
+   "sort": 0,
+   "color": null
+  },
+  {
+   "_id": "HNoampP99mEOpqAI",
+   "name": "Humanoides",
+   "type": "Actor",
+   "folder": "CqPbyme146jl3OVY",
+   "sorting": "a",
+   "sort": 0,
+   "color": null
+  },
+  {
+   "_id": "uhjm8GSN0wwUke2K",
+   "name": "Ato 2",
+   "type": "Actor",
+   "folder": "aiQBSy8KtEIHzdt1",
+   "sorting": "a",
+   "sort": 0,
+   "color": null
+  },
+  {
+   "_id": "361nhZPbNXlYEMsK",
+   "name": "Gigantes",
+   "type": "Actor",
+   "folder": "uhjm8GSN0wwUke2K",
+   "sorting": "a",
+   "sort": 0,
+   "color": null
+  },
+  {
+   "_id": "WkJbSPOv7vI9ylFu",
+   "name": "Humanoides",
+   "type": "Actor",
+   "folder": "uhjm8GSN0wwUke2K",
+   "sorting": "a",
+   "sort": 0,
+   "color": null
+  },
+  {
+   "_id": "qdLWmGC9f97dtHH6",
+   "name": "Ato 3",
+   "type": "Actor",
+   "folder": "aiQBSy8KtEIHzdt1",
+   "sorting": "a",
+   "sort": 0,
+   "color": null
+  },
+  {
+   "_id": "EBLnfNLAeI0Z4icl",
+   "name": "Bestas e monstros",
+   "type": "Actor",
+   "folder": "qdLWmGC9f97dtHH6",
+   "sorting": "a",
+   "sort": 0,
+   "color": null
+  },
+  {
+   "_id": "dUp9CZYqfzcZ2at8",
+   "name": "Gigantes",
+   "type": "Actor",
+   "folder": "qdLWmGC9f97dtHH6",
+   "sorting": "a",
+   "sort": 0,
+   "color": null
+  },
+  {
+   "_id": "UHh1k3k3pKQ4oqut",
+   "name": "PdMs",
+   "type": "Actor",
+   "folder": "qdLWmGC9f97dtHH6",
+   "sorting": "a",
+   "sort": 0,
+   "color": null
+  },
+  {
+   "_id": "YXKtEH9Fr1CQw7Yc",
+   "name": "Ato 4",
+   "type": "Actor",
+   "folder": "aiQBSy8KtEIHzdt1",
+   "sorting": "a",
+   "sort": 0,
+   "color": null
+  },
+  {
+   "_id": "HLNRwwSuDzngiM8V",
+   "name": "Bestas e monstros",
+   "type": "Actor",
+   "folder": "YXKtEH9Fr1CQw7Yc",
+   "sorting": "a",
+   "sort": 0,
+   "color": null
+  },
+  {
+   "_id": "aQaYbqz9hEOihZds",
+   "name": "Gigantes",
+   "type": "Actor",
+   "folder": "YXKtEH9Fr1CQw7Yc",
+   "sorting": "a",
+   "sort": 0,
+   "color": null
+  },
+  {
+   "_id": "FgCCosWc4jA8W1qF",
+   "name": "PdMs",
+   "type": "Actor",
+   "folder": "YXKtEH9Fr1CQw7Yc",
+   "sorting": "a",
+   "sort": 0,
+   "color": null
+  }
+ ],
+ "actors": [
+  "../_comum/atores/boar.json",
+  "../_comum/atores/bugbear.json",
+  "../_comum/atores/ettin.json",
+  "../_comum/atores/exilada.json",
+  "../_comum/atores/goblin.json",
+  "../_comum/atores/gryhawk.json",
+  "../_comum/atores/guh-n10.json",
+  "../_comum/atores/guh-n12.json",
+  "../_comum/atores/guh-n8.json",
+  "../_comum/atores/hill-giant.json",
+  "../_comum/atores/hobgoblin.json",
+  "../_comum/atores/moog.json",
+  "../_comum/atores/ogre.json",
+  "../_comum/atores/orc.json",
+  "../_comum/atores/otyugh.json",
+  "../_comum/atores/slub.json",
+  "../_comum/atores/wolf.json"
+ ],
+ "items": [],
+ "journal": [
+  {
+   "_id": "Kojs2gJX9lPWtu7X",
+   "name": "J4.1 Grudd Haug: Chief Guh",
+   "pages": [
+    {
+     "_id": "TM74BsuOitTxPC2y",
+     "name": "Visão geral",
+     "type": "text",
+     "title": {
+      "show": true,
+      "level": 2
+     },
+     "text": {
+      "format": 1,
+      "content": "<p>Covil dos gigantes da colina, numa represa de troncos sobre o rio. Livro p. 139 a 146.</p>\n<p><strong>Objetivo do grupo:</strong> tomar a concha de teletransporte de @UUID[Actor.YcfzdznJKcczVcot]{Chief Guh}. Derrotada, o relógio de fúria dela se apaga.</p>\n<p><strong>Cenas:</strong> @UUID[Scene.SpFilpjGzfODipfL]{S4-01 · Grudd Haug, nível superior} e @UUID[Scene.y2rT3mAHJFMQBkrJ]{S4-02 · Grudd Haug, nível inferior}. Os pinos das cenas abrem as páginas das áreas.</p>"
+     },
+     "sort": 100000,
+     "ownership": {
+      "default": -1
+     }
+    },
+    {
+     "_id": "R4axZuQF4H8cuOEr",
+     "name": "Chegada",
+     "type": "text",
+     "title": {
+      "show": true,
+      "level": 2
+     },
+     "text": {
+      "format": 1,
+      "content": "<ul>\n<li><strong>Pela entrada principal</strong> (área 1): franca e vigiada.</li>\n<li><strong>Pelo curral</strong> (área 9) e pelas cavernas dos gigantes: caminho de baixo, com orcs e animais.</li>\n<li><strong>Pelo rio e pela represa:</strong> furtivo, com risco de correnteza.</li>\n<li><strong>Pelo ar:</strong> dirigível ou montarias. A torre do gongo (área 8) é quem dá o alarme.</li>\n</ul>"
+     },
+     "sort": 200000,
+     "ownership": {
+      "default": -1
+     }
+    },
+    {
+     "_id": "T9PGufusi9hgNJg7",
+     "name": "Defesas e alerta",
+     "type": "text",
+     "title": {
+      "show": true,
+      "level": 2
+     },
+     "text": {
+      "format": 1,
+      "content": "<p>O gongo da área 8 põe o covil inteiro em alerta, e os lobos da área 3 fazem o mesmo ao uivar. Com alerta geral, os gigantes chegam ao salão em ondas.</p>"
+     },
+     "sort": 300000,
+     "ownership": {
+      "default": -1
+     }
+    },
+    {
+     "_id": "J3VEU0MMh65BB9bE",
+     "name": "1. Entrada principal",
+     "type": "text",
+     "title": {
+      "show": true,
+      "level": 2
+     },
+     "text": {
+      "format": 1,
+      "content": "<p><strong>Local:</strong> Entrada principal.</p>\n<p><strong>Ameaça ou interesse:</strong> Gigante da colina.</p>\n<p><strong>Fichas:</strong> @UUID[Actor.gxBozqg2llEShzji]{Hill Giant}.</p>"
+     },
+     "sort": 400000,
+     "ownership": {
+      "default": -1
+     }
+    },
+    {
+     "_id": "AVDruZaiM1qTjhPs",
+     "name": "2. Salão de festas",
+     "type": "text",
+     "title": {
+      "show": true,
+      "level": 2
+     },
+     "text": {
+      "format": 1,
+      "content": "<p><strong>Local:</strong> Salão de festas.</p>\n<p><strong>Ameaça ou interesse:</strong> Gigantes da colina, ogros, goblins.</p>\n<p><strong>Fichas:</strong> @UUID[Actor.gxBozqg2llEShzji]{Hill Giant}, @UUID[Actor.tkd6o6OtbUEYU7A7]{Ogre}, @UUID[Actor.3HB7J1nXIMxC1s7Z]{Goblin}.</p>"
+     },
+     "sort": 500000,
+     "ownership": {
+      "default": -1
+     }
+    },
+    {
+     "_id": "I43kRC6nqjMocrHC",
+     "name": "3. Baia dos lobos",
+     "type": "text",
+     "title": {
+      "show": true,
+      "level": 2
+     },
+     "text": {
+      "format": 1,
+      "content": "<p><strong>Local:</strong> Baia dos lobos.</p>\n<p><strong>Ameaça ou interesse:</strong> Lobos.</p>\n<p><strong>Fichas:</strong> @UUID[Actor.Gvz1YJ6f1xCRMKX8]{Wolf}.</p>"
+     },
+     "sort": 600000,
+     "ownership": {
+      "default": -1
+     }
+    },
+    {
+     "_id": "a5Rg9iaIzrvq5sOY",
+     "name": "4. Sala da guarda",
+     "type": "text",
+     "title": {
+      "show": true,
+      "level": 2
+     },
+     "text": {
+      "format": 1,
+      "content": "<p><strong>Local:</strong> Sala da guarda.</p>\n<p><strong>Ameaça ou interesse:</strong> Guarnição.</p>"
+     },
+     "sort": 700000,
+     "ownership": {
+      "default": -1
+     }
+    },
+    {
+     "_id": "zpc8vX2xuZTcCyzR",
+     "name": "5. Cozinha",
+     "type": "text",
+     "title": {
+      "show": true,
+      "level": 2
+     },
+     "text": {
+      "format": 1,
+      "content": "<p><strong>Local:</strong> Cozinha.</p>\n<p><strong>Ameaça ou interesse:</strong> Goblins.</p>\n<p><strong>Fichas:</strong> @UUID[Actor.3HB7J1nXIMxC1s7Z]{Goblin}.</p>"
+     },
+     "sort": 800000,
+     "ownership": {
+      "default": -1
+     }
+    },
+    {
+     "_id": "95R8gkPBToLWX7fN",
+     "name": "6. Despensa",
+     "type": "text",
+     "title": {
+      "show": true,
+      "level": 2
+     },
+     "text": {
+      "format": 1,
+      "content": "<p><strong>Local:</strong> Despensa.</p>\n<p><strong>Ameaça ou interesse:</strong> Provisões.</p>"
+     },
+     "sort": 900000,
+     "ownership": {
+      "default": -1
+     }
+    },
+    {
+     "_id": "MZF4ft3ESB9wAHIN",
+     "name": "7. Mestre das águas",
+     "type": "text",
+     "title": {
+      "show": true,
+      "level": 2
+     },
+     "text": {
+      "format": 1,
+      "content": "<p><strong>Local:</strong> Mestre das águas.</p>\n<p><strong>Ameaça ou interesse:</strong> Hobgoblin.</p>\n<p><strong>Fichas:</strong> @UUID[Actor.KWCac9Xgvp80ZpJV]{Hobgoblin}.</p>"
+     },
+     "sort": 1000000,
+     "ownership": {
+      "default": -1
+     }
+    },
+    {
+     "_id": "AxWE36X4818COBSp",
+     "name": "8. Torre do gongo",
+     "type": "text",
+     "title": {
+      "show": true,
+      "level": 2
+     },
+     "text": {
+      "format": 1,
+      "content": "<p><strong>Local:</strong> Torre do gongo.</p>\n<p><strong>Ameaça ou interesse:</strong> Hobgoblins (alarme geral).</p>\n<p><strong>Fichas:</strong> @UUID[Actor.KWCac9Xgvp80ZpJV]{Hobgoblin}.</p>"
+     },
+     "sort": 1100000,
+     "ownership": {
+      "default": -1
+     }
+    },
+    {
+     "_id": "i2AiaKAs4T2YShdZ",
+     "name": "9. Curral",
+     "type": "text",
+     "title": {
+      "show": true,
+      "level": 2
+     },
+     "text": {
+      "format": 1,
+      "content": "<p><strong>Local:</strong> Curral.</p>\n<p><strong>Ameaça ou interesse:</strong> Orcs, bode.</p>\n<p><strong>Fichas:</strong> @UUID[Actor.ePG5Ou4yzarG6DHa]{Orc Ear Seeker}.</p>"
+     },
+     "sort": 1200000,
+     "ownership": {
+      "default": -1
+     }
+    },
+    {
+     "_id": "ks9xCxpGhnfCZk5g",
+     "name": "10. Cavernas dos gigantes",
+     "type": "text",
+     "title": {
+      "show": true,
+      "level": 2
+     },
+     "text": {
+      "format": 1,
+      "content": "<p><strong>Local:</strong> Cavernas dos gigantes.</p>\n<p><strong>Ameaça ou interesse:</strong> Gigantes da colina.</p>\n<p><strong>Fichas:</strong> @UUID[Actor.gxBozqg2llEShzji]{Hill Giant}.</p>"
+     },
+     "sort": 1300000,
+     "ownership": {
+      "default": -1
+     }
+    },
+    {
+     "_id": "beY0gQIEDHrJSkan",
+     "name": "11-12. Tratador e chiqueiro",
+     "type": "text",
+     "title": {
+      "show": true,
+      "level": 2
+     },
+     "text": {
+      "format": 1,
+      "content": "<p><strong>Local:</strong> Tratador e chiqueiro.</p>\n<p><strong>Ameaça ou interesse:</strong> Javali, bugbears, ettin.</p>\n<p><strong>Fichas:</strong> @UUID[Actor.Jqua7pUquN3u2c5y]{Javali}, @UUID[Actor.bYGhZ4Lx0vlB388o]{Bugbear}, @UUID[Actor.Wn1eqv5DZugBpFeL]{Ettin}.</p>"
+     },
+     "sort": 1400000,
+     "ownership": {
+      "default": -1
+     }
+    },
+    {
+     "_id": "rEoRKetStVE1grxy",
+     "name": "13. Prisão",
+     "type": "text",
+     "title": {
+      "show": true,
+      "level": 2
+     },
+     "text": {
+      "format": 1,
+      "content": "<p><strong>Local:</strong> Prisão.</p>\n<p><strong>Ameaça ou interesse:</strong> Bugbears; prisioneiros (inclua Gryhawk, Blue Bear que espiona para Kayalithica [Remix]).</p>\n<p><strong>Fichas:</strong> @UUID[Actor.bYGhZ4Lx0vlB388o]{Bugbear}, @UUID[Actor.ejx8hktsb40UfrCG]{Gryhawk (Blue Bear)}.</p>"
+     },
+     "sort": 1500000,
+     "ownership": {
+      "default": -1
+     }
+    },
+    {
+     "_id": "8F5FkhZJqYnl56xW",
+     "name": "14. Abatedouro",
+     "type": "text",
+     "title": {
+      "show": true,
+      "level": 2
+     },
+     "text": {
+      "format": 1,
+      "content": "<p><strong>Local:</strong> Abatedouro.</p>\n<p><strong>Ameaça ou interesse:</strong> Gigante da colina, otyugh.</p>\n<p><strong>Fichas:</strong> @UUID[Actor.gxBozqg2llEShzji]{Hill Giant}, @UUID[Actor.j3xunPRoFslOKLrU]{Otyugh}.</p>"
+     },
+     "sort": 1600000,
+     "ownership": {
+      "default": -1
+     }
+    },
+    {
+     "_id": "slySnijVXpqPQQzo",
+     "name": "15. Covil de Slub",
+     "type": "text",
+     "title": {
+      "show": true,
+      "level": 2
+     },
+     "text": {
+      "format": 1,
+      "content": "<p><strong>Local:</strong> Covil de Slub.</p>\n<p><strong>Ameaça ou interesse:</strong> Interação.</p>\n<p><strong>Fichas:</strong> @UUID[Actor.4whua1MiWBIVAGzV]{Slub}.</p>"
+     },
+     "sort": 1700000,
+     "ownership": {
+      "default": -1
+     }
+    },
+    {
+     "_id": "jgRFk7nrSZ5zg45K",
+     "name": "16. Forja",
+     "type": "text",
+     "title": {
+      "show": true,
+      "level": 2
+     },
+     "text": {
+      "format": 1,
+      "content": "<p><strong>Local:</strong> Forja.</p>\n<p><strong>Ameaça ou interesse:</strong> Hobgoblin, goblins.</p>\n<p><strong>Fichas:</strong> @UUID[Actor.KWCac9Xgvp80ZpJV]{Hobgoblin}, @UUID[Actor.3HB7J1nXIMxC1s7Z]{Goblin}.</p>"
+     },
+     "sort": 1800000,
+     "ownership": {
+      "default": -1
+     }
+    },
+    {
+     "_id": "UyMMZ2Pq4DRQSy99",
+     "name": "O lorde",
+     "type": "text",
+     "title": {
+      "show": true,
+      "level": 2
+     },
+     "text": {
+      "format": 1,
+      "content": "<p>Guh fica recostada numa carroça no salão de festas, empanturrando-se. Na versão do livro tem 160 PV, não sai do lugar e fala por monossílabos. Quebrar um eixo da carroça a derruba (Inteligência CD 10 para perceber como). Um goblin preso nas dobras dela fica solto quando ela cai. Se os subordinados forem derrotados, ela troca a concha pela vida. Livro p. 142.</p>\n<p>Fichas: @UUID[Actor.YcfzdznJKcczVcot]{Chief Guh (n8)}, @UUID[Actor.bOIHtx2GOJUJ1X1l]{Chief Guh (n10)}, @UUID[Actor.AVZhuq9DrbSVXCfi]{Chief Guh (n12)}.</p>"
+     },
+     "sort": 1900000,
+     "ownership": {
+      "default": -1
+     }
+    },
+    {
+     "_id": "qG438wai79avJdSl",
+     "name": "Aliados internos",
+     "type": "text",
+     "title": {
+      "show": true,
+      "level": 2
+     },
+     "text": {
+      "format": 1,
+      "content": "<ul>\n<li>Gigantas exiladas por Guh: @UUID[Actor.lCNxTGLxeAmmVthC]{Giganta exilada}.</li>\n<li>@UUID[Actor.vHHolny63oTwZdDP]{Moog}, se o grupo a trouxe da Torre Antiga.</li>\n<li>@UUID[Actor.ejx8hktsb40UfrCG]{Gryhawk (Blue Bear)}, preso na área 13: luta ao lado de quem o solta, mas espiona para Kayalithica [Remix].</li>\n</ul>"
+     },
+     "sort": 2000000,
+     "ownership": {
+      "default": -1
+     }
+    },
+    {
+     "_id": "oZwQJkTjL3PsMtJl",
+     "name": "Tesouro e concha",
+     "type": "text",
+     "title": {
+      "show": true,
+      "level": 2
+     },
+     "text": {
+      "format": 1,
+      "content": "<p>A concha de Guh e os objetos de valor ficam no \"trono\" dela. Cada estrado das cavernas tem uma sacola com moedas. Valores: livro p. 142 a 146.</p>\n<p><strong>Vitória sem combate:</strong> envenenar ou subornar com comida, soltar a represa, virar os maridos contra ela.</p>"
+     },
+     "sort": 2100000,
+     "ownership": {
+      "default": -1
+     }
+    },
+    {
+     "_id": "ELSkNHMQyWtuHlLe",
+     "name": "Ajuste 8, 10 e 12",
+     "type": "text",
+     "title": {
+      "show": true,
+      "level": 2
+     },
+     "text": {
+      "format": 1,
+      "content": "<p>Use a macro <strong>Versão do lorde</strong> para revelar o grupo de tokens certo.</p>\n<ul>\n<li><strong>Nível 8:</strong> ficha do livro, no máximo 2 gigantes por onda.</li>\n<li><strong>Nível 10:</strong> um marido tenente ao lado dela e 1 ação de covil por rodada.</li>\n<li><strong>Nível 12:</strong> Guh se levanta da carroça, +25% de PV, ogros protegem a retaguarda, resistência e ação lendárias.</li>\n</ul>"
+     },
+     "sort": 2200000,
+     "ownership": {
+      "default": -1
+     }
+    },
+    {
+     "_id": "1pwu7w4prgXmTZWt",
+     "name": "Depois da queda",
+     "type": "text",
+     "title": {
+      "show": true,
+      "level": 2
+     },
+     "text": {
+      "format": 1,
+      "content": "<p>Goldenfields reabre. As gigantas retomam a tribo e podem virar aliadas no Ato 6.</p>"
+     },
+     "sort": 2300000,
+     "ownership": {
+      "default": -1
+     }
+    }
+   ],
+   "folder": "Uw0myf6ADHomITMQ",
+   "ownership": {
+    "default": 0
+   },
+   "flags": {
+    "skt-remix-ptbr": {
+     "code": "J4.1"
+    }
+   },
+   "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "dnd5e",
+    "systemVersion": "6.1.2"
+   }
+  }
+ ],
+ "scenes": [
+  {
+   "_id": "SpFilpjGzfODipfL",
+   "name": "S4-01 · Grudd Haug, nível superior",
+   "navigation": false,
+   "width": 4600,
+   "height": 2300,
+   "padding": 0,
+   "grid": {
+    "type": 1,
+    "size": 50,
+    "distance": 10,
+    "units": "ft",
+    "alpha": 0.15
+   },
+   "tokenVision": true,
+   "fog": {
+    "mode": 1
+   },
+   "environment": {
+    "darknessLevel": 0,
+    "globalLight": {
+     "enabled": true
+    }
+   },
+   "initialLevel": "a4zK0mjYUHznMU64",
+   "levels": [
+    {
+     "_id": "a4zK0mjYUHznMU64",
+     "name": "Térreo",
+     "elevation": {
+      "bottom": 0,
+      "top": 10
+     },
+     "background": {
+      "src": "modules/skt-remix-ptbr/assets/maps/oficiais/s4-01-grudd-haug-superior.webp"
+     },
+     "sort": 0
+    }
+   ],
+   "walls": [],
+   "lights": [],
+   "tokens": [
+    {
+     "_id": "In9ALbdjZs9ye8gi",
+     "name": "Chief Guh",
+     "actorId": "YcfzdznJKcczVcot",
+     "actorLink": true,
+     "x": 1875,
+     "y": 950,
+     "level": "a4zK0mjYUHznMU64",
+     "elevation": 0,
+     "width": 1.5,
+     "height": 1.5,
+     "texture": {
+      "src": "modules/skt-remix-ptbr/assets/tokens/chief-guh.webp"
+     },
+     "disposition": -1,
+     "hidden": true,
+     "displayName": 20,
+     "flags": {
+      "skt-remix-ptbr": {
+       "versao": "n8"
+      }
+     }
+    },
+    {
+     "_id": "W4yCi5o41OH9f0nn",
+     "name": "Chief Guh",
+     "actorId": "bOIHtx2GOJUJ1X1l",
+     "actorLink": true,
+     "x": 1875,
+     "y": 950,
+     "level": "a4zK0mjYUHznMU64",
+     "elevation": 0,
+     "width": 1.5,
+     "height": 1.5,
+     "texture": {
+      "src": "modules/skt-remix-ptbr/assets/tokens/chief-guh.webp"
+     },
+     "disposition": -1,
+     "hidden": true,
+     "displayName": 20,
+     "flags": {
+      "skt-remix-ptbr": {
+       "versao": "n10"
+      }
+     }
+    },
+    {
+     "_id": "QLMMmdUzpcVnnbXj",
+     "name": "Hill Giant",
+     "actorId": "gxBozqg2llEShzji",
+     "actorLink": false,
+     "x": 1950,
+     "y": 950,
+     "level": "a4zK0mjYUHznMU64",
+     "elevation": 0,
+     "width": 1.5,
+     "height": 1.5,
+     "texture": {
+      "src": "modules/skt-remix-ptbr/assets/tokens/hill-giant.webp"
+     },
+     "disposition": -1,
+     "hidden": true,
+     "displayName": 20,
+     "flags": {
+      "skt-remix-ptbr": {
+       "versao": "n10"
+      }
+     }
+    },
+    {
+     "_id": "RBnklfOzaoWOIeA5",
+     "name": "Chief Guh",
+     "actorId": "AVZhuq9DrbSVXCfi",
+     "actorLink": true,
+     "x": 1875,
+     "y": 950,
+     "level": "a4zK0mjYUHznMU64",
+     "elevation": 0,
+     "width": 1.5,
+     "height": 1.5,
+     "texture": {
+      "src": "modules/skt-remix-ptbr/assets/tokens/chief-guh.webp"
+     },
+     "disposition": -1,
+     "hidden": true,
+     "displayName": 20,
+     "flags": {
+      "skt-remix-ptbr": {
+       "versao": "n12"
+      }
+     }
+    },
+    {
+     "_id": "rSaE5jH939gSsC9h",
+     "name": "Ogre",
+     "actorId": "tkd6o6OtbUEYU7A7",
+     "actorLink": false,
+     "x": 1975,
+     "y": 975,
+     "level": "a4zK0mjYUHznMU64",
+     "elevation": 0,
+     "width": 1.0,
+     "height": 1.0,
+     "texture": {
+      "src": "modules/skt-remix-ptbr/assets/tokens/ogre.webp"
+     },
+     "disposition": -1,
+     "hidden": true,
+     "displayName": 20,
+     "flags": {
+      "skt-remix-ptbr": {
+       "versao": "n12"
+      }
+     }
+    },
+    {
+     "_id": "lI9wKjmYfUHJh4kX",
+     "name": "Ogre",
+     "actorId": "tkd6o6OtbUEYU7A7",
+     "actorLink": false,
+     "x": 1825,
+     "y": 975,
+     "level": "a4zK0mjYUHznMU64",
+     "elevation": 0,
+     "width": 1.0,
+     "height": 1.0,
+     "texture": {
+      "src": "modules/skt-remix-ptbr/assets/tokens/ogre.webp"
+     },
+     "disposition": -1,
+     "hidden": true,
+     "displayName": 20,
+     "flags": {
+      "skt-remix-ptbr": {
+       "versao": "n12"
+      }
+     }
+    }
+   ],
+   "notes": [
+    {
+     "_id": "HkHcBG9wx2aIIhCc",
+     "entryId": "Kojs2gJX9lPWtu7X",
+     "pageId": "J3VEU0MMh65BB9bE",
+     "text": "Área 1",
+     "x": 2970,
+     "y": 1000,
+     "levels": [
+      "a4zK0mjYUHznMU64"
+     ],
+     "texture": {
+      "src": "icons/svg/book.svg"
+     },
+     "iconSize": 40,
+     "fontSize": 28,
+     "global": false
+    },
+    {
+     "_id": "hGbbmSbQ7ti9Qyua",
+     "entryId": "Kojs2gJX9lPWtu7X",
+     "pageId": "AVDruZaiM1qTjhPs",
+     "text": "Área 2",
+     "x": 2317,
+     "y": 953,
+     "levels": [
+      "a4zK0mjYUHznMU64"
+     ],
+     "texture": {
+      "src": "icons/svg/book.svg"
+     },
+     "iconSize": 40,
+     "fontSize": 28,
+     "global": false
+    },
+    {
+     "_id": "DiXjUKytTf93RxSo",
+     "entryId": "Kojs2gJX9lPWtu7X",
+     "pageId": "I43kRC6nqjMocrHC",
+     "text": "Área 3",
+     "x": 3025,
+     "y": 755,
+     "levels": [
+      "a4zK0mjYUHznMU64"
+     ],
+     "texture": {
+      "src": "icons/svg/book.svg"
+     },
+     "iconSize": 40,
+     "fontSize": 28,
+     "global": false
+    },
+    {
+     "_id": "SNw41IED2t6u2ls7",
+     "entryId": "Kojs2gJX9lPWtu7X",
+     "pageId": "a5Rg9iaIzrvq5sOY",
+     "text": "Área 4",
+     "x": 2927,
+     "y": 1239,
+     "levels": [
+      "a4zK0mjYUHznMU64"
+     ],
+     "texture": {
+      "src": "icons/svg/book.svg"
+     },
+     "iconSize": 40,
+     "fontSize": 28,
+     "global": false
+    },
+    {
+     "_id": "jjuQgPdqaaQFNDBB",
+     "entryId": "Kojs2gJX9lPWtu7X",
+     "pageId": "zpc8vX2xuZTcCyzR",
+     "text": "Área 5",
+     "x": 1533,
+     "y": 1190,
+     "levels": [
+      "a4zK0mjYUHznMU64"
+     ],
+     "texture": {
+      "src": "icons/svg/book.svg"
+     },
+     "iconSize": 40,
+     "fontSize": 28,
+     "global": false
+    },
+    {
+     "_id": "32ODb3L3GJXU5mde",
+     "entryId": "Kojs2gJX9lPWtu7X",
+     "pageId": "95R8gkPBToLWX7fN",
+     "text": "Área 6",
+     "x": 1188,
+     "y": 1351,
+     "levels": [
+      "a4zK0mjYUHznMU64"
+     ],
+     "texture": {
+      "src": "icons/svg/book.svg"
+     },
+     "iconSize": 40,
+     "fontSize": 28,
+     "global": false
+    },
+    {
+     "_id": "vJqd3VkXPqZpYLn5",
+     "entryId": "Kojs2gJX9lPWtu7X",
+     "pageId": "MZF4ft3ESB9wAHIN",
+     "text": "Área 7",
+     "x": 1637,
+     "y": 847,
+     "levels": [
+      "a4zK0mjYUHznMU64"
+     ],
+     "texture": {
+      "src": "icons/svg/book.svg"
+     },
+     "iconSize": 40,
+     "fontSize": 28,
+     "global": false
+    },
+    {
+     "_id": "6wnZPrXgxNdzlImQ",
+     "entryId": "Kojs2gJX9lPWtu7X",
+     "pageId": "AxWE36X4818COBSp",
+     "text": "Área 8",
+     "x": 900,
+     "y": 645,
+     "levels": [
+      "a4zK0mjYUHznMU64"
+     ],
+     "texture": {
+      "src": "icons/svg/book.svg"
+     },
+     "iconSize": 40,
+     "fontSize": 28,
+     "global": false
+    }
+   ],
+   "regions": [],
+   "tiles": [],
+   "drawings": [],
+   "sounds": [],
+   "thumb": "modules/skt-remix-ptbr/assets/thumbs/s4-01.webp",
+   "folder": "OnLRopj2ttMS2HpD",
+   "sort": 0,
+   "ownership": {
+    "default": 0
+   },
+   "flags": {
+    "skt-remix-ptbr": {
+     "code": "S4-01"
+    }
+   },
+   "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "dnd5e",
+    "systemVersion": "6.1.2"
+   }
+  },
+  {
+   "_id": "y2rT3mAHJFMQBkrJ",
+   "name": "S4-02 · Grudd Haug, nível inferior",
+   "navigation": false,
+   "width": 4600,
+   "height": 2350,
+   "padding": 0,
+   "grid": {
+    "type": 1,
+    "size": 50,
+    "distance": 10,
+    "units": "ft",
+    "alpha": 0.15
+   },
+   "tokenVision": true,
+   "fog": {
+    "mode": 1
+   },
+   "environment": {
+    "darknessLevel": 0,
+    "globalLight": {
+     "enabled": true
+    }
+   },
+   "initialLevel": "5WJuCTf3nGzm2OaY",
+   "levels": [
+    {
+     "_id": "5WJuCTf3nGzm2OaY",
+     "name": "Térreo",
+     "elevation": {
+      "bottom": 0,
+      "top": 10
+     },
+     "background": {
+      "src": "modules/skt-remix-ptbr/assets/maps/oficiais/s4-02-grudd-haug-inferior.webp"
+     },
+     "sort": 0
+    }
+   ],
+   "walls": [],
+   "lights": [],
+   "tokens": [
+    {
+     "_id": "mXtBSzvL5sdsi8k3",
+     "name": "Gryhawk (Blue Bear)",
+     "actorId": "ejx8hktsb40UfrCG",
+     "actorLink": true,
+     "x": 2125,
+     "y": 475,
+     "level": "5WJuCTf3nGzm2OaY",
+     "elevation": 0,
+     "width": 0.5,
+     "height": 0.5,
+     "texture": {
+      "src": "modules/skt-remix-ptbr/assets/tokens/tribal-warrior.webp"
+     },
+     "disposition": 0,
+     "hidden": true,
+     "displayName": 20,
+     "flags": {}
+    },
+    {
+     "_id": "7uBIRKgZGOfUaFqm",
+     "name": "Otyugh",
+     "actorId": "j3xunPRoFslOKLrU",
+     "actorLink": false,
+     "x": 1250,
+     "y": 1100,
+     "level": "5WJuCTf3nGzm2OaY",
+     "elevation": 0,
+     "width": 1.0,
+     "height": 1.0,
+     "texture": {
+      "src": "modules/skt-remix-ptbr/assets/tokens/otyugh.webp"
+     },
+     "disposition": -1,
+     "hidden": true,
+     "displayName": 20,
+     "flags": {}
+    },
+    {
+     "_id": "U4b1fqX44oIefuVp",
+     "name": "Ettin",
+     "actorId": "Wn1eqv5DZugBpFeL",
+     "actorLink": false,
+     "x": 2275,
+     "y": 1225,
+     "level": "5WJuCTf3nGzm2OaY",
+     "elevation": 0,
+     "width": 1.0,
+     "height": 1.0,
+     "texture": {
+      "src": "modules/skt-remix-ptbr/assets/tokens/ettin.webp"
+     },
+     "disposition": -1,
+     "hidden": true,
+     "displayName": 20,
+     "flags": {}
+    }
+   ],
+   "notes": [
+    {
+     "_id": "71uRf4gxW6v0aW9u",
+     "entryId": "Kojs2gJX9lPWtu7X",
+     "pageId": "i2AiaKAs4T2YShdZ",
+     "text": "Área 9",
+     "x": 3812,
+     "y": 1496,
+     "levels": [
+      "5WJuCTf3nGzm2OaY"
+     ],
+     "texture": {
+      "src": "icons/svg/book.svg"
+     },
+     "iconSize": 40,
+     "fontSize": 28,
+     "global": false
+    },
+    {
+     "_id": "vo7AkWNpfX4nFsVg",
+     "entryId": "Kojs2gJX9lPWtu7X",
+     "pageId": "ks9xCxpGhnfCZk5g",
+     "text": "Área 10",
+     "x": 3643,
+     "y": 669,
+     "levels": [
+      "5WJuCTf3nGzm2OaY"
+     ],
+     "texture": {
+      "src": "icons/svg/book.svg"
+     },
+     "iconSize": 40,
+     "fontSize": 28,
+     "global": false
+    },
+    {
+     "_id": "8QvsDr7hNxN8x85i",
+     "entryId": "Kojs2gJX9lPWtu7X",
+     "pageId": "beY0gQIEDHrJSkan",
+     "text": "Área 11",
+     "x": 3340,
+     "y": 492,
+     "levels": [
+      "5WJuCTf3nGzm2OaY"
+     ],
+     "texture": {
+      "src": "icons/svg/book.svg"
+     },
+     "iconSize": 40,
+     "fontSize": 28,
+     "global": false
+    },
+    {
+     "_id": "9JFT4LiIYEJ9rICq",
+     "entryId": "Kojs2gJX9lPWtu7X",
+     "pageId": "beY0gQIEDHrJSkan",
+     "text": "Área 12",
+     "x": 2331,
+     "y": 1141,
+     "levels": [
+      "5WJuCTf3nGzm2OaY"
+     ],
+     "texture": {
+      "src": "icons/svg/book.svg"
+     },
+     "iconSize": 40,
+     "fontSize": 28,
+     "global": false
+    },
+    {
+     "_id": "Q8Y2VGXZNr1e1QLx",
+     "entryId": "Kojs2gJX9lPWtu7X",
+     "pageId": "rEoRKetStVE1grxy",
+     "text": "Área 13",
+     "x": 2185,
+     "y": 404,
+     "levels": [
+      "5WJuCTf3nGzm2OaY"
+     ],
+     "texture": {
+      "src": "icons/svg/book.svg"
+     },
+     "iconSize": 40,
+     "fontSize": 28,
+     "global": false
+    },
+    {
+     "_id": "KVCY956RYyzcbAv9",
+     "entryId": "Kojs2gJX9lPWtu7X",
+     "pageId": "8F5FkhZJqYnl56xW",
+     "text": "Área 14",
+     "x": 1501,
+     "y": 1307,
+     "levels": [
+      "5WJuCTf3nGzm2OaY"
+     ],
+     "texture": {
+      "src": "icons/svg/book.svg"
+     },
+     "iconSize": 40,
+     "fontSize": 28,
+     "global": false
+    },
+    {
+     "_id": "O8hPhoGocJUHdlA6",
+     "entryId": "Kojs2gJX9lPWtu7X",
+     "pageId": "slySnijVXpqPQQzo",
+     "text": "Área 15",
+     "x": 1501,
+     "y": 599,
+     "levels": [
+      "5WJuCTf3nGzm2OaY"
+     ],
+     "texture": {
+      "src": "icons/svg/book.svg"
+     },
+     "iconSize": 40,
+     "fontSize": 28,
+     "global": false
+    },
+    {
+     "_id": "ISsH6myL3BKc21qf",
+     "entryId": "Kojs2gJX9lPWtu7X",
+     "pageId": "jgRFk7nrSZ5zg45K",
+     "text": "Área 16",
+     "x": 1003,
+     "y": 1772,
+     "levels": [
+      "5WJuCTf3nGzm2OaY"
+     ],
+     "texture": {
+      "src": "icons/svg/book.svg"
+     },
+     "iconSize": 40,
+     "fontSize": 28,
+     "global": false
+    }
+   ],
+   "regions": [],
+   "tiles": [],
+   "drawings": [],
+   "sounds": [],
+   "thumb": "modules/skt-remix-ptbr/assets/thumbs/s4-02.webp",
+   "folder": "OnLRopj2ttMS2HpD",
+   "sort": 0,
+   "ownership": {
+    "default": 0
+   },
+   "flags": {
+    "skt-remix-ptbr": {
+     "code": "S4-02"
+    }
+   },
+   "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "dnd5e",
+    "systemVersion": "6.1.2"
+   }
+  }
+ ],
+ "tables": [],
+ "macros": [
+  {
+   "_id": "Lrytf0bZDeUuiJLn",
+   "name": "M-04 Versão do lorde",
+   "type": "script",
+   "scope": "global",
+   "command": "// M-04 Versão do lorde: mostra o grupo de tokens da versão escolhida e esconde os outros dois.\nconst MOD = \"skt-remix-ptbr\";\nif (!canvas.scene) return ui.notifications.warn(\"Abra a cena do covil.\");\nconst doLorde = canvas.scene.tokens.filter(t => t.flags?.[MOD]?.versao);\nif (!doLorde.length) return ui.notifications.warn(\"Esta cena não tem tokens de lorde.\");\nconst escolha = await foundry.applications.api.DialogV2.wait({\n  window: { title: \"Versão do lorde\" },\n  content: \"<p>Qual versão revelar nesta cena?</p>\",\n  buttons: [\"n8\", \"n10\", \"n12\"].map(v => ({ action: v, label: v })),\n  rejectClose: false\n});\nif (!escolha) return;\nconst mudancas = doLorde.map(t => ({ _id: t.id, hidden: t.flags[MOD].versao !== escolha }));\nawait canvas.scene.updateEmbeddedDocuments(\"Token\", mudancas);\nui.notifications.info(`Versão ${escolha}: ${mudancas.filter(m => !m.hidden).length} tokens revelados.`);\n",
+   "img": "icons/svg/dice-target.svg",
+   "folder": "A82cLeVf8jlNJ6hH",
+   "ownership": {
+    "default": 0
+   },
+   "flags": {
+    "skt-remix-ptbr": {
+     "code": "M-04"
+    }
+   },
+   "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "dnd5e",
+    "systemVersion": "6.1.2"
+   }
+  }
+ ],
+ "playlists": [],
+ "cards": [],
+ "combats": []
+}

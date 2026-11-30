@@ -1,0 +1,1146 @@
+{
+ "_key": "!adventures!pW4vuuVufPHptXh9",
+ "_id": "pW4vuuVufPHptXh9",
+ "name": "SKT 4.3: Svardborg",
+ "img": "icons/svg/book.svg",
+ "caption": "<p>Níveis 8 a 12</p>",
+ "description": "<p>Covil de um lorde gigante. Tokens escondidos; use a macro M-04 para escolher a versão.</p>",
+ "folder": null,
+ "sort": 420,
+ "flags": {},
+ "_stats": {
+  "coreVersion": "14.371",
+  "systemId": "dnd5e",
+  "systemVersion": "6.1.2"
+ },
+ "folders": [
+  {
+   "_id": "HBtIhI23UDacvgSa",
+   "name": "SKT",
+   "type": "JournalEntry",
+   "folder": null,
+   "sorting": "a",
+   "sort": 0,
+   "color": null
+  },
+  {
+   "_id": "Uw0myf6ADHomITMQ",
+   "name": "Ato 4",
+   "type": "JournalEntry",
+   "folder": "HBtIhI23UDacvgSa",
+   "sorting": "a",
+   "sort": 0,
+   "color": null
+  },
+  {
+   "_id": "xKlMOiunlsyOH2yn",
+   "name": "SKT",
+   "type": "Scene",
+   "folder": null,
+   "sorting": "a",
+   "sort": 0,
+   "color": null
+  },
+  {
+   "_id": "OnLRopj2ttMS2HpD",
+   "name": "Ato 4",
+   "type": "Scene",
+   "folder": "xKlMOiunlsyOH2yn",
+   "sorting": "a",
+   "sort": 0,
+   "color": null
+  },
+  {
+   "_id": "LMHsMxzsXWRA2xws",
+   "name": "SKT",
+   "type": "Macro",
+   "folder": null,
+   "sorting": "a",
+   "sort": 0,
+   "color": null
+  },
+  {
+   "_id": "A82cLeVf8jlNJ6hH",
+   "name": "Ato 4",
+   "type": "Macro",
+   "folder": "LMHsMxzsXWRA2xws",
+   "sorting": "a",
+   "sort": 0,
+   "color": null
+  },
+  {
+   "_id": "aiQBSy8KtEIHzdt1",
+   "name": "SKT",
+   "type": "Actor",
+   "folder": null,
+   "sorting": "a",
+   "sort": 0,
+   "color": null
+  },
+  {
+   "_id": "uhjm8GSN0wwUke2K",
+   "name": "Ato 2",
+   "type": "Actor",
+   "folder": "aiQBSy8KtEIHzdt1",
+   "sorting": "a",
+   "sort": 0,
+   "color": null
+  },
+  {
+   "_id": "ol6mHgd8jCl0Mx0a",
+   "name": "Bestas e monstros",
+   "type": "Actor",
+   "folder": "uhjm8GSN0wwUke2K",
+   "sorting": "a",
+   "sort": 0,
+   "color": null
+  },
+  {
+   "_id": "361nhZPbNXlYEMsK",
+   "name": "Gigantes",
+   "type": "Actor",
+   "folder": "uhjm8GSN0wwUke2K",
+   "sorting": "a",
+   "sort": 0,
+   "color": null
+  },
+  {
+   "_id": "qdLWmGC9f97dtHH6",
+   "name": "Ato 3",
+   "type": "Actor",
+   "folder": "aiQBSy8KtEIHzdt1",
+   "sorting": "a",
+   "sort": 0,
+   "color": null
+  },
+  {
+   "_id": "EBLnfNLAeI0Z4icl",
+   "name": "Bestas e monstros",
+   "type": "Actor",
+   "folder": "qdLWmGC9f97dtHH6",
+   "sorting": "a",
+   "sort": 0,
+   "color": null
+  },
+  {
+   "_id": "YbXxhX9xhh9JtYgV",
+   "name": "Dragões",
+   "type": "Actor",
+   "folder": "qdLWmGC9f97dtHH6",
+   "sorting": "a",
+   "sort": 0,
+   "color": null
+  },
+  {
+   "_id": "wXR9SzyfbkytZLQZ",
+   "name": "Humanoides",
+   "type": "Actor",
+   "folder": "qdLWmGC9f97dtHH6",
+   "sorting": "a",
+   "sort": 0,
+   "color": null
+  },
+  {
+   "_id": "YXKtEH9Fr1CQw7Yc",
+   "name": "Ato 4",
+   "type": "Actor",
+   "folder": "aiQBSy8KtEIHzdt1",
+   "sorting": "a",
+   "sort": 0,
+   "color": null
+  },
+  {
+   "_id": "PnwQ0ND9QXALAJa1",
+   "name": "Dragões",
+   "type": "Actor",
+   "folder": "YXKtEH9Fr1CQw7Yc",
+   "sorting": "a",
+   "sort": 0,
+   "color": null
+  },
+  {
+   "_id": "eFLkpxAC3QR64g9g",
+   "name": "Elementais e construtos",
+   "type": "Actor",
+   "folder": "YXKtEH9Fr1CQw7Yc",
+   "sorting": "a",
+   "sort": 0,
+   "color": null
+  },
+  {
+   "_id": "FgCCosWc4jA8W1qF",
+   "name": "PdMs",
+   "type": "Actor",
+   "folder": "YXKtEH9Fr1CQw7Yc",
+   "sorting": "a",
+   "sort": 0,
+   "color": null
+  }
+ ],
+ "actors": [
+  "../_comum/atores/cryovain.json",
+  "../_comum/atores/frost-giant.json",
+  "../_comum/atores/harpy.json",
+  "../_comum/atores/ice-mephit.json",
+  "../_comum/atores/isendraug.json",
+  "../_comum/atores/nilraun.json",
+  "../_comum/atores/storvald-n10.json",
+  "../_comum/atores/storvald-n12.json",
+  "../_comum/atores/storvald-n8.json",
+  "../_comum/atores/tribal-warrior.json",
+  "../_comum/atores/winter-wolf.json",
+  "../_comum/atores/yeti.json",
+  "../_comum/atores/young-white-dragon.json"
+ ],
+ "items": [],
+ "journal": [
+  {
+   "_id": "sHsGWX3u9FPQar2G",
+   "name": "J4.3 Svardborg: Jarl Storvald",
+   "pages": [
+    {
+     "_id": "QGfJaPhqDnpoB6M8",
+     "name": "Visão geral",
+     "type": "text",
+     "title": {
+      "show": true,
+      "level": 2
+     },
+     "text": {
+      "format": 1,
+      "content": "<p>Aldeia dos gigantes do gelo escavada num iceberg, com uma lagoa no meio. Livro p. 157 a 168.</p>\n<p><strong>Cenas:</strong> @UUID[Scene.hEJXrtlPQBncVmB8]{S4-04 · Svardborg}, @UUID[Scene.n91YiHa12EmjpyYI]{S4-05 · Cabanas de Svardborg} e @UUID[Scene.taujpLNoASBL9vxu]{S4-06 · Krigvind}.</p>\n<p><strong>Cuidado:</strong> o Ring of Winter e Artus Cimber não são encontrados nesta aventura (p. 158).</p>"
+     },
+     "sort": 100000,
+     "ownership": {
+      "default": -1
+     }
+    },
+    {
+     "_id": "J9LJOc1udIjoXiiB",
+     "name": "Chegada",
+     "type": "text",
+     "title": {
+      "show": true,
+      "level": 2
+     },
+     "text": {
+      "format": 1,
+      "content": "<ul>\n<li><strong>Pelas docas e pelos portões</strong> da corrente.</li>\n<li><strong>Pelo ar:</strong> há áreas de pouso para dirigível marcadas com estrelas no mapa.</li>\n<li><strong>Pela passagem submersa</strong> (área 8), furtiva.</li>\n<li><strong>Pelo gelo:</strong> as paredes têm de 9 a 15 m.</li>\n</ul>"
+     },
+     "sort": 200000,
+     "ownership": {
+      "default": -1
+     }
+    },
+    {
+     "_id": "ngt8X1shBlehKUEw",
+     "name": "Defesas e alerta",
+     "type": "text",
+     "title": {
+      "show": true,
+      "level": 2
+     },
+     "text": {
+      "format": 1,
+      "content": "<p>A trombeta da cabana dos gigantes dá o alarme. Quando o grupo chega, Storvald está caçando, e o Krigvind volta enquanto eles procuram. Na volta, parte dos gigantes vai à cabana dos gigantes, parte ao templo e parte fica no navio. Livro p. 157 e 167.</p>"
+     },
+     "sort": 300000,
+     "ownership": {
+      "default": -1
+     }
+    },
+    {
+     "_id": "dq5rpN8kazWFXdDs",
+     "name": "1 (a-h). Cabana do Jarl",
+     "type": "text",
+     "title": {
+      "show": true,
+      "level": 2
+     },
+     "text": {
+      "format": 1,
+      "content": "<p><strong>Local:</strong> Cabana do Jarl.</p>\n<p><strong>Ameaça ou interesse:</strong> Mephits de gelo; escritório do mago; trono com gigantes do gelo, lobos invernais, filhote branco; tesouro.</p>\n<p><strong>Fichas:</strong> @UUID[Actor.YiaKHd5FDnkm0cSl]{Mephit de gelo}, @UUID[Actor.ALjx2nvcnLaz9Afr]{Frost Giant}, @UUID[Actor.z8X301WYWD6UjCg6]{Winter Wolf}, @UUID[Actor.xHy0jckS8b14SJMT]{Young White Dragon}.</p>"
+     },
+     "sort": 400000,
+     "ownership": {
+      "default": -1
+     }
+    },
+    {
+     "_id": "FNXl9NFOorVDMEPL",
+     "name": "2 (a-c). Cabana dos gigantes",
+     "type": "text",
+     "title": {
+      "show": true,
+      "level": 2
+     },
+     "text": {
+      "format": 1,
+      "content": "<p><strong>Local:</strong> Cabana dos gigantes.</p>\n<p><strong>Ameaça ou interesse:</strong> Gigantes do gelo; trombeta de alarme.</p>\n<p><strong>Fichas:</strong> @UUID[Actor.ALjx2nvcnLaz9Afr]{Frost Giant}.</p>"
+     },
+     "sort": 500000,
+     "ownership": {
+      "default": -1
+     }
+    },
+    {
+     "_id": "tDlHTj4HUNzCBuDr",
+     "name": "3. Cabana doca seca",
+     "type": "text",
+     "title": {
+      "show": true,
+      "level": 2
+     },
+     "text": {
+      "format": 1,
+      "content": "<p><strong>Local:</strong> Cabana doca seca.</p>\n<p><strong>Ameaça ou interesse:</strong> Reparos de navios.</p>"
+     },
+     "sort": 600000,
+     "ownership": {
+      "default": -1
+     }
+    },
+    {
+     "_id": "YVpukrSl1WSNyaSp",
+     "name": "4 (a-h). Templo de Thrym",
+     "type": "text",
+     "title": {
+      "show": true,
+      "level": 2
+     },
+     "text": {
+      "format": 1,
+      "content": "<p><strong>Local:</strong> Templo de Thrym.</p>\n<p><strong>Ameaça ou interesse:</strong> Gigantes; dragão branco adulto Isendraug no campanário; harpias.</p>\n<p><strong>Fichas:</strong> @UUID[Actor.ALjx2nvcnLaz9Afr]{Frost Giant}, @UUID[Actor.RjDb6vjrgVYKJJGK]{Isendraug}, @UUID[Actor.V06GP0tOaDzw56Nt]{Harpy}.</p>"
+     },
+     "sort": 700000,
+     "ownership": {
+      "default": -1
+     }
+    },
+    {
+     "_id": "Adar6xVKdNia8sfa",
+     "name": "5. Caverna dos yetis",
+     "type": "text",
+     "title": {
+      "show": true,
+      "level": 2
+     },
+     "text": {
+      "format": 1,
+      "content": "<p><strong>Local:</strong> Caverna dos yetis.</p>\n<p><strong>Ameaça ou interesse:</strong> Yetis.</p>\n<p><strong>Fichas:</strong> @UUID[Actor.YORd0Jv6ufn3Hi01]{Yeti}.</p>"
+     },
+     "sort": 800000,
+     "ownership": {
+      "default": -1
+     }
+    },
+    {
+     "_id": "fK3MIpqaWMEwUhrR",
+     "name": "6. Casinha",
+     "type": "text",
+     "title": {
+      "show": true,
+      "level": 2
+     },
+     "text": {
+      "format": 1,
+      "content": "<p><strong>Local:</strong> Casinha.</p>\n<p><strong>Ameaça ou interesse:</strong> Exploração.</p>"
+     },
+     "sort": 900000,
+     "ownership": {
+      "default": -1
+     }
+    },
+    {
+     "_id": "cfdUuWspANyiS8Pa",
+     "name": "7. Navio enterrado",
+     "type": "text",
+     "title": {
+      "show": true,
+      "level": 2
+     },
+     "text": {
+      "format": 1,
+      "content": "<p><strong>Local:</strong> Navio enterrado.</p>\n<p><strong>Ameaça ou interesse:</strong> Gigante do gelo, guerreiros tribais, yeti.</p>\n<p><strong>Fichas:</strong> @UUID[Actor.ALjx2nvcnLaz9Afr]{Frost Giant}, @UUID[Actor.h8sQ792DZ6OD1lY7]{Tribal Warrior}, @UUID[Actor.YORd0Jv6ufn3Hi01]{Yeti}.</p>"
+     },
+     "sort": 1000000,
+     "ownership": {
+      "default": -1
+     }
+    },
+    {
+     "_id": "9u7BGhJbGR069lsc",
+     "name": "8. Passagem subaquática",
+     "type": "text",
+     "title": {
+      "show": true,
+      "level": 2
+     },
+     "text": {
+      "format": 1,
+      "content": "<p><strong>Local:</strong> Passagem subaquática.</p>\n<p><strong>Ameaça ou interesse:</strong> Rota furtiva.</p>"
+     },
+     "sort": 1100000,
+     "ownership": {
+      "default": -1
+     }
+    },
+    {
+     "_id": "aSW5WI0zMBDS90QP",
+     "name": "9. Navios gigantes",
+     "type": "text",
+     "title": {
+      "show": true,
+      "level": 2
+     },
+     "text": {
+      "format": 1,
+      "content": "<p><strong>Local:</strong> Navios gigantes.</p>\n<p><strong>Ameaça ou interesse:</strong> Gigante do gelo.</p>\n<p><strong>Fichas:</strong> @UUID[Actor.ALjx2nvcnLaz9Afr]{Frost Giant}.</p>"
+     },
+     "sort": 1200000,
+     "ownership": {
+      "default": -1
+     }
+    },
+    {
+     "_id": "DJWRvWy0P3Vlfi4m",
+     "name": "Krigvind",
+     "type": "text",
+     "title": {
+      "show": true,
+      "level": 2
+     },
+     "text": {
+      "format": 1,
+      "content": "<p><strong>Local:</strong> Navio capitânia.</p>\n<p><strong>Ameaça ou interesse:</strong> Storvald, gigantes, dragão branco Cryovain acorrentado.</p>\n<p><strong>Fichas:</strong> @UUID[Actor.9MdorC065lrTplnY]{Jarl Storvald (n8)}, @UUID[Actor.ALjx2nvcnLaz9Afr]{Frost Giant}, @UUID[Actor.BzWeNgfhNNa4otWK]{Cryovain}.</p>"
+     },
+     "sort": 1300000,
+     "ownership": {
+      "default": -1
+     }
+    },
+    {
+     "_id": "k1qsbhXN7LAhV9l1",
+     "name": "O lorde",
+     "type": "text",
+     "title": {
+      "show": true,
+      "level": 2
+     },
+     "text": {
+      "format": 1,
+      "content": "<p>Storvald tem 189 PV, Sabedoria e Carisma 16, magias de patrulheiro e uma blood stone presa a uma corrente. Livro p. 167.</p>\n<p>Fichas: @UUID[Actor.9MdorC065lrTplnY]{Jarl Storvald (n8)}, @UUID[Actor.02lkReTHZ6K0ZYQy]{Jarl Storvald (n10)}, @UUID[Actor.k7waK50wdyqPaxrz]{Jarl Storvald (n12)}.</p>"
+     },
+     "sort": 1400000,
+     "ownership": {
+      "default": -1
+     }
+    },
+    {
+     "_id": "vU7mfcHgt5sOhohl",
+     "name": "Aliados internos",
+     "type": "text",
+     "title": {
+      "show": true,
+      "level": 2
+     },
+     "text": {
+      "format": 1,
+      "content": "<ul>\n<li>@UUID[Actor.RjDb6vjrgVYKJJGK]{Isendraug} e @UUID[Actor.BzWeNgfhNNa4otWK]{Cryovain} servem porque os ovos são reféns.</li>\n<li>@UUID[Actor.cC5o6NDSR0gxxuYE]{Nilraun Dhaerlost}, mago Zhentarim, trai o jarl quando convier.</li>\n</ul>\n<p><strong>Dragão acorrentado:</strong> a palavra de comando <em>uvenfetter</em>, dita com uma ação bônus a até 18 m, solta as quatro correntes. Só Storvald e Nilraun a sabem. Cada corrente: CA 20, 20 PV, limiar 20; ou Força CD 27. Livro p. 168.</p>"
+     },
+     "sort": 1500000,
+     "ownership": {
+      "default": -1
+     }
+    },
+    {
+     "_id": "E0tMNf0geUWTOiMf",
+     "name": "Tesouro e concha",
+     "type": "text",
+     "title": {
+      "show": true,
+      "level": 2
+     },
+     "text": {
+      "format": 1,
+      "content": "<p>Tesouro na cabana do jarl. A concha está com Storvald. Há sete ovos de dragão branco guardados no trono (CA 14, 20 PV). Livro p. 161 a 167.</p>"
+     },
+     "sort": 1600000,
+     "ownership": {
+      "default": -1
+     }
+    },
+    {
+     "_id": "1FX1LaUJG5TJwaA5",
+     "name": "Ajuste 8, 10 e 12",
+     "type": "text",
+     "title": {
+      "show": true,
+      "level": 2
+     },
+     "text": {
+      "format": 1,
+      "content": "<ul>\n<li><strong>Nível 8:</strong> invadir antes do retorno.</li>\n<li><strong>Nível 10:</strong> Storvald chega com Cryovain; 1 ação de covil.</li>\n<li><strong>Nível 12:</strong> Cryovain e Isendraug lutam pelo jarl. Libertar Cryovain e devolver os ovos vira o combate.</li>\n</ul>"
+     },
+     "sort": 1700000,
+     "ownership": {
+      "default": -1
+     }
+    },
+    {
+     "_id": "wCGUdzij9SzKuBuZ",
+     "name": "Depois da queda",
+     "type": "text",
+     "title": {
+      "show": true,
+      "level": 2
+     },
+     "text": {
+      "format": 1,
+      "content": "<p>O litoral volta ao normal. Os dragões brancos cobram ou fogem (gancho para o arco A4).</p>"
+     },
+     "sort": 1800000,
+     "ownership": {
+      "default": -1
+     }
+    }
+   ],
+   "folder": "Uw0myf6ADHomITMQ",
+   "ownership": {
+    "default": 0
+   },
+   "flags": {
+    "skt-remix-ptbr": {
+     "code": "J4.3"
+    }
+   },
+   "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "dnd5e",
+    "systemVersion": "6.1.2"
+   }
+  }
+ ],
+ "scenes": [
+  {
+   "_id": "hEJXrtlPQBncVmB8",
+   "name": "S4-04 · Svardborg",
+   "navigation": false,
+   "width": 4536,
+   "height": 6272,
+   "padding": 0,
+   "grid": {
+    "type": 1,
+    "size": 56,
+    "distance": 20,
+    "units": "ft",
+    "alpha": 0.15
+   },
+   "tokenVision": true,
+   "fog": {
+    "mode": 1
+   },
+   "environment": {
+    "darknessLevel": 0,
+    "globalLight": {
+     "enabled": true
+    }
+   },
+   "initialLevel": "t16SWpvPihl2roxe",
+   "levels": [
+    {
+     "_id": "t16SWpvPihl2roxe",
+     "name": "Térreo",
+     "elevation": {
+      "bottom": 0,
+      "top": 10
+     },
+     "background": {
+      "src": "modules/skt-remix-ptbr/assets/maps/oficiais/s4-04-svardborg.webp"
+     },
+     "sort": 0
+    }
+   ],
+   "walls": [],
+   "lights": [],
+   "tokens": [
+    {
+     "_id": "vxKA13KOsqcv9WZn",
+     "name": "Isendraug",
+     "actorId": "RjDb6vjrgVYKJJGK",
+     "actorLink": true,
+     "x": 3416,
+     "y": 1568,
+     "level": "t16SWpvPihl2roxe",
+     "elevation": 0,
+     "width": 1.0,
+     "height": 1.0,
+     "texture": {
+      "src": "modules/skt-remix-ptbr/assets/tokens/white-dragon.webp"
+     },
+     "disposition": -1,
+     "hidden": true,
+     "displayName": 20,
+     "flags": {}
+    }
+   ],
+   "notes": [
+    {
+     "_id": "30RS7EFJvJw1ltK2",
+     "entryId": "sHsGWX3u9FPQar2G",
+     "pageId": "dq5rpN8kazWFXdDs",
+     "text": "Área 1",
+     "x": 2282,
+     "y": 4775,
+     "levels": [
+      "t16SWpvPihl2roxe"
+     ],
+     "texture": {
+      "src": "icons/svg/book.svg"
+     },
+     "iconSize": 40,
+     "fontSize": 28,
+     "global": false
+    },
+    {
+     "_id": "AgaCQtIlkgMSAJQ8",
+     "entryId": "sHsGWX3u9FPQar2G",
+     "pageId": "FNXl9NFOorVDMEPL",
+     "text": "Área 2",
+     "x": 930,
+     "y": 4039,
+     "levels": [
+      "t16SWpvPihl2roxe"
+     ],
+     "texture": {
+      "src": "icons/svg/book.svg"
+     },
+     "iconSize": 40,
+     "fontSize": 28,
+     "global": false
+    },
+    {
+     "_id": "Y4vlPGpOq9HMOkWY",
+     "entryId": "sHsGWX3u9FPQar2G",
+     "pageId": "tDlHTj4HUNzCBuDr",
+     "text": "Área 3",
+     "x": 3481,
+     "y": 4206,
+     "levels": [
+      "t16SWpvPihl2roxe"
+     ],
+     "texture": {
+      "src": "icons/svg/book.svg"
+     },
+     "iconSize": 40,
+     "fontSize": 28,
+     "global": false
+    },
+    {
+     "_id": "Uo34azugzrCF0bID",
+     "entryId": "sHsGWX3u9FPQar2G",
+     "pageId": "YVpukrSl1WSNyaSp",
+     "text": "Área 4",
+     "x": 3536,
+     "y": 1738,
+     "levels": [
+      "t16SWpvPihl2roxe"
+     ],
+     "texture": {
+      "src": "icons/svg/book.svg"
+     },
+     "iconSize": 40,
+     "fontSize": 28,
+     "global": false
+    },
+    {
+     "_id": "UMkDOZRPd9qbRDeY",
+     "entryId": "sHsGWX3u9FPQar2G",
+     "pageId": "Adar6xVKdNia8sfa",
+     "text": "Área 5",
+     "x": 898,
+     "y": 2691,
+     "levels": [
+      "t16SWpvPihl2roxe"
+     ],
+     "texture": {
+      "src": "icons/svg/book.svg"
+     },
+     "iconSize": 40,
+     "fontSize": 28,
+     "global": false
+    },
+    {
+     "_id": "04CvkWMkalWaxLuM",
+     "entryId": "sHsGWX3u9FPQar2G",
+     "pageId": "fK3MIpqaWMEwUhrR",
+     "text": "Área 6",
+     "x": 3971,
+     "y": 3498,
+     "levels": [
+      "t16SWpvPihl2roxe"
+     ],
+     "texture": {
+      "src": "icons/svg/book.svg"
+     },
+     "iconSize": 40,
+     "fontSize": 28,
+     "global": false
+    },
+    {
+     "_id": "869OKP6PA18Exe76",
+     "entryId": "sHsGWX3u9FPQar2G",
+     "pageId": "cfdUuWspANyiS8Pa",
+     "text": "Área 7",
+     "x": 2021,
+     "y": 2343,
+     "levels": [
+      "t16SWpvPihl2roxe"
+     ],
+     "texture": {
+      "src": "icons/svg/book.svg"
+     },
+     "iconSize": 40,
+     "fontSize": 28,
+     "global": false
+    },
+    {
+     "_id": "fqUFxuOWoCmei8mT",
+     "entryId": "sHsGWX3u9FPQar2G",
+     "pageId": "9u7BGhJbGR069lsc",
+     "text": "Área 8",
+     "x": 2571,
+     "y": 2833,
+     "levels": [
+      "t16SWpvPihl2roxe"
+     ],
+     "texture": {
+      "src": "icons/svg/book.svg"
+     },
+     "iconSize": 40,
+     "fontSize": 28,
+     "global": false
+    },
+    {
+     "_id": "69GPXSpJBJWTc1dD",
+     "entryId": "sHsGWX3u9FPQar2G",
+     "pageId": "aSW5WI0zMBDS90QP",
+     "text": "Área 9",
+     "x": 2057,
+     "y": 3565,
+     "levels": [
+      "t16SWpvPihl2roxe"
+     ],
+     "texture": {
+      "src": "icons/svg/book.svg"
+     },
+     "iconSize": 40,
+     "fontSize": 28,
+     "global": false
+    }
+   ],
+   "regions": [],
+   "tiles": [],
+   "drawings": [],
+   "sounds": [],
+   "thumb": "modules/skt-remix-ptbr/assets/thumbs/s4-04.webp",
+   "folder": "OnLRopj2ttMS2HpD",
+   "sort": 0,
+   "ownership": {
+    "default": 0
+   },
+   "flags": {
+    "skt-remix-ptbr": {
+     "code": "S4-04"
+    }
+   },
+   "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "dnd5e",
+    "systemVersion": "6.1.2"
+   }
+  },
+  {
+   "_id": "n91YiHa12EmjpyYI",
+   "name": "S4-05 · Cabanas de Svardborg",
+   "navigation": false,
+   "width": 4374,
+   "height": 6264,
+   "padding": 0,
+   "grid": {
+    "type": 1,
+    "size": 54,
+    "distance": 10,
+    "units": "ft",
+    "alpha": 0.15
+   },
+   "tokenVision": true,
+   "fog": {
+    "mode": 1
+   },
+   "environment": {
+    "darknessLevel": 0,
+    "globalLight": {
+     "enabled": true
+    }
+   },
+   "initialLevel": "5jawZEAg1eYR3v3O",
+   "levels": [
+    {
+     "_id": "5jawZEAg1eYR3v3O",
+     "name": "Térreo",
+     "elevation": {
+      "bottom": 0,
+      "top": 10
+     },
+     "background": {
+      "src": "modules/skt-remix-ptbr/assets/maps/oficiais/s4-05-svardborg-alojamentos.webp"
+     },
+     "sort": 0
+    }
+   ],
+   "walls": [],
+   "lights": [],
+   "tokens": [],
+   "notes": [
+    {
+     "_id": "dVqPqKrQOufXiQWo",
+     "entryId": "sHsGWX3u9FPQar2G",
+     "pageId": "dq5rpN8kazWFXdDs",
+     "text": "Área 1",
+     "x": 1421,
+     "y": 2514,
+     "levels": [
+      "5jawZEAg1eYR3v3O"
+     ],
+     "texture": {
+      "src": "icons/svg/book.svg"
+     },
+     "iconSize": 40,
+     "fontSize": 28,
+     "global": false
+    },
+    {
+     "_id": "3mP0en4MHJSlq4iD",
+     "entryId": "sHsGWX3u9FPQar2G",
+     "pageId": "FNXl9NFOorVDMEPL",
+     "text": "Área 2",
+     "x": 1184,
+     "y": 5396,
+     "levels": [
+      "5jawZEAg1eYR3v3O"
+     ],
+     "texture": {
+      "src": "icons/svg/book.svg"
+     },
+     "iconSize": 40,
+     "fontSize": 28,
+     "global": false
+    },
+    {
+     "_id": "mYtdzWTdSqZuQCmI",
+     "entryId": "sHsGWX3u9FPQar2G",
+     "pageId": "tDlHTj4HUNzCBuDr",
+     "text": "Área 3",
+     "x": 3454,
+     "y": 1724,
+     "levels": [
+      "5jawZEAg1eYR3v3O"
+     ],
+     "texture": {
+      "src": "icons/svg/book.svg"
+     },
+     "iconSize": 40,
+     "fontSize": 28,
+     "global": false
+    },
+    {
+     "_id": "PRTSA0p25K5EQoRu",
+     "entryId": "sHsGWX3u9FPQar2G",
+     "pageId": "YVpukrSl1WSNyaSp",
+     "text": "Área 4",
+     "x": 3454,
+     "y": 4251,
+     "levels": [
+      "5jawZEAg1eYR3v3O"
+     ],
+     "texture": {
+      "src": "icons/svg/book.svg"
+     },
+     "iconSize": 40,
+     "fontSize": 28,
+     "global": false
+    }
+   ],
+   "regions": [],
+   "tiles": [],
+   "drawings": [],
+   "sounds": [],
+   "thumb": "modules/skt-remix-ptbr/assets/thumbs/s4-05.webp",
+   "folder": "OnLRopj2ttMS2HpD",
+   "sort": 0,
+   "ownership": {
+    "default": 0
+   },
+   "flags": {
+    "skt-remix-ptbr": {
+     "code": "S4-05"
+    }
+   },
+   "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "dnd5e",
+    "systemVersion": "6.1.2"
+   }
+  },
+  {
+   "_id": "taujpLNoASBL9vxu",
+   "name": "S4-06 · Krigvind",
+   "navigation": false,
+   "width": 5550,
+   "height": 3000,
+   "padding": 0,
+   "grid": {
+    "type": 1,
+    "size": 50,
+    "distance": 5,
+    "units": "ft",
+    "alpha": 0.15
+   },
+   "tokenVision": true,
+   "fog": {
+    "mode": 1
+   },
+   "environment": {
+    "darknessLevel": 0,
+    "globalLight": {
+     "enabled": true
+    }
+   },
+   "initialLevel": "RS0OO092Kjmt5vZj",
+   "levels": [
+    {
+     "_id": "RS0OO092Kjmt5vZj",
+     "name": "Térreo",
+     "elevation": {
+      "bottom": 0,
+      "top": 10
+     },
+     "background": {
+      "src": "modules/skt-remix-ptbr/assets/maps/oficiais/s4-06-krigvind-dracar.webp"
+     },
+     "sort": 0
+    }
+   ],
+   "walls": [],
+   "lights": [],
+   "tokens": [
+    {
+     "_id": "8BdkPLtMkysaEhui",
+     "name": "Jarl Storvald",
+     "actorId": "9MdorC065lrTplnY",
+     "actorLink": true,
+     "x": 3225,
+     "y": 1650,
+     "level": "RS0OO092Kjmt5vZj",
+     "elevation": 0,
+     "width": 3.0,
+     "height": 3.0,
+     "texture": {
+      "src": "modules/skt-remix-ptbr/assets/tokens/jarl-storvald.webp"
+     },
+     "disposition": -1,
+     "hidden": true,
+     "displayName": 20,
+     "flags": {
+      "skt-remix-ptbr": {
+       "versao": "n8"
+      }
+     }
+    },
+    {
+     "_id": "vR5uuIHutsoUcvd8",
+     "name": "Jarl Storvald",
+     "actorId": "02lkReTHZ6K0ZYQy",
+     "actorLink": true,
+     "x": 3225,
+     "y": 1650,
+     "level": "RS0OO092Kjmt5vZj",
+     "elevation": 0,
+     "width": 3.0,
+     "height": 3.0,
+     "texture": {
+      "src": "modules/skt-remix-ptbr/assets/tokens/jarl-storvald.webp"
+     },
+     "disposition": -1,
+     "hidden": true,
+     "displayName": 20,
+     "flags": {
+      "skt-remix-ptbr": {
+       "versao": "n10"
+      }
+     }
+    },
+    {
+     "_id": "8bVynZuFtT2KH9sl",
+     "name": "Cryovain",
+     "actorId": "BzWeNgfhNNa4otWK",
+     "actorLink": true,
+     "x": 3375,
+     "y": 1650,
+     "level": "RS0OO092Kjmt5vZj",
+     "elevation": 0,
+     "width": 3.0,
+     "height": 3.0,
+     "texture": {
+      "src": "modules/skt-remix-ptbr/assets/tokens/white-dragon.webp"
+     },
+     "disposition": -1,
+     "hidden": true,
+     "displayName": 20,
+     "flags": {
+      "skt-remix-ptbr": {
+       "versao": "n10"
+      }
+     }
+    },
+    {
+     "_id": "Kje6f2bHrfTDhaTw",
+     "name": "Jarl Storvald",
+     "actorId": "k7waK50wdyqPaxrz",
+     "actorLink": true,
+     "x": 3225,
+     "y": 1650,
+     "level": "RS0OO092Kjmt5vZj",
+     "elevation": 0,
+     "width": 3.0,
+     "height": 3.0,
+     "texture": {
+      "src": "modules/skt-remix-ptbr/assets/tokens/jarl-storvald.webp"
+     },
+     "disposition": -1,
+     "hidden": true,
+     "displayName": 20,
+     "flags": {
+      "skt-remix-ptbr": {
+       "versao": "n12"
+      }
+     }
+    },
+    {
+     "_id": "2rsHNJkDHTK0bsh4",
+     "name": "Cryovain",
+     "actorId": "BzWeNgfhNNa4otWK",
+     "actorLink": true,
+     "x": 3375,
+     "y": 1650,
+     "level": "RS0OO092Kjmt5vZj",
+     "elevation": 0,
+     "width": 3.0,
+     "height": 3.0,
+     "texture": {
+      "src": "modules/skt-remix-ptbr/assets/tokens/white-dragon.webp"
+     },
+     "disposition": -1,
+     "hidden": true,
+     "displayName": 20,
+     "flags": {
+      "skt-remix-ptbr": {
+       "versao": "n12"
+      }
+     }
+    },
+    {
+     "_id": "RypnZzkb3pCKxBgK",
+     "name": "Isendraug",
+     "actorId": "RjDb6vjrgVYKJJGK",
+     "actorLink": true,
+     "x": 3075,
+     "y": 1650,
+     "level": "RS0OO092Kjmt5vZj",
+     "elevation": 0,
+     "width": 3.0,
+     "height": 3.0,
+     "texture": {
+      "src": "modules/skt-remix-ptbr/assets/tokens/white-dragon.webp"
+     },
+     "disposition": -1,
+     "hidden": true,
+     "displayName": 20,
+     "flags": {
+      "skt-remix-ptbr": {
+       "versao": "n12"
+      }
+     }
+    }
+   ],
+   "notes": [
+    {
+     "_id": "x0gCBnD55eAN8kDe",
+     "entryId": "sHsGWX3u9FPQar2G",
+     "pageId": "DJWRvWy0P3Vlfi4m",
+     "text": "Krigvind",
+     "x": 2704,
+     "y": 1505,
+     "levels": [
+      "RS0OO092Kjmt5vZj"
+     ],
+     "texture": {
+      "src": "icons/svg/book.svg"
+     },
+     "iconSize": 40,
+     "fontSize": 28,
+     "global": false
+    }
+   ],
+   "regions": [],
+   "tiles": [],
+   "drawings": [],
+   "sounds": [],
+   "thumb": "modules/skt-remix-ptbr/assets/thumbs/s4-06.webp",
+   "folder": "OnLRopj2ttMS2HpD",
+   "sort": 0,
+   "ownership": {
+    "default": 0
+   },
+   "flags": {
+    "skt-remix-ptbr": {
+     "code": "S4-06"
+    }
+   },
+   "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "dnd5e",
+    "systemVersion": "6.1.2"
+   }
+  }
+ ],
+ "tables": [],
+ "macros": [
+  {
+   "_id": "Lrytf0bZDeUuiJLn",
+   "name": "M-04 Versão do lorde",
+   "type": "script",
+   "scope": "global",
+   "command": "// M-04 Versão do lorde: mostra o grupo de tokens da versão escolhida e esconde os outros dois.\nconst MOD = \"skt-remix-ptbr\";\nif (!canvas.scene) return ui.notifications.warn(\"Abra a cena do covil.\");\nconst doLorde = canvas.scene.tokens.filter(t => t.flags?.[MOD]?.versao);\nif (!doLorde.length) return ui.notifications.warn(\"Esta cena não tem tokens de lorde.\");\nconst escolha = await foundry.applications.api.DialogV2.wait({\n  window: { title: \"Versão do lorde\" },\n  content: \"<p>Qual versão revelar nesta cena?</p>\",\n  buttons: [\"n8\", \"n10\", \"n12\"].map(v => ({ action: v, label: v })),\n  rejectClose: false\n});\nif (!escolha) return;\nconst mudancas = doLorde.map(t => ({ _id: t.id, hidden: t.flags[MOD].versao !== escolha }));\nawait canvas.scene.updateEmbeddedDocuments(\"Token\", mudancas);\nui.notifications.info(`Versão ${escolha}: ${mudancas.filter(m => !m.hidden).length} tokens revelados.`);\n",
+   "img": "icons/svg/dice-target.svg",
+   "folder": "A82cLeVf8jlNJ6hH",
+   "ownership": {
+    "default": 0
+   },
+   "flags": {
+    "skt-remix-ptbr": {
+     "code": "M-04"
+    }
+   },
+   "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "dnd5e",
+    "systemVersion": "6.1.2"
+   }
+  }
+ ],
+ "playlists": [],
+ "cards": [],
+ "combats": []
+}

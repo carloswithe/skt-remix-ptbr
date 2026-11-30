@@ -10,7 +10,7 @@ Módulo de mesa para Foundry VTT: a aventura oficial *Storm King's Thunder* reor
 | Foundry VTT | v14 (referência 14.371) |
 | Sistema | D&D Fifth Edition (`dnd5e`) 6.1.2, com **Rules Version** em **Legacy** (regras de 2014) |
 | Mesa | 4 jogadores, níveis 1 a 12 (pode começar no 5) |
-| Estado atual | Atos 0 a 3 prontos e base dos Atos 4 a 6 (sem paredes), aguardando teste na mesa |
+| Estado atual | Atos 0 a 3 prontos e Atos 4 a 6 com paredes e portas, aguardando teste na mesa |
 
 ## Instalação
 
@@ -44,7 +44,7 @@ Todos ficam na pasta **Storm King's Thunder** e só o Mestre os vê.
 
 O que já vem no pacote: os 40 mapas oficiais (versão dos jogadores), 9 versões do Mestre e 196 tokens.
 
-**Como usar:** importe primeiro o `skt-ato0`, depois o `skt-ato1` (abra o compêndio, abra a aventura e use **Import**). Comece pelo journal `J1.1`. Os tokens das cenas entram escondidos. Em Nightstone, o interior das construções é jogado nas plantas à direita do mapa. Nos covis, a macro **Versão do lorde** (M-04) revela os tokens `n8`, `n10` ou `n12`. **As cenas dos Atos 4 a 6 ainda não têm paredes**: os jogadores veriam o mapa inteiro. Reimportar substitui os documentos de mesmo ID no mundo, então faça backup antes.
+**Como usar:** importe primeiro o `skt-ato0`, depois o `skt-ato1` (abra o compêndio, abra a aventura e use **Import**). Comece pelo journal `J1.1`. Os tokens das cenas entram escondidos. Em Nightstone, o interior das construções é jogado nas plantas à direita do mapa. Nos covis, a macro **Versão do lorde** (M-04) revela os tokens `n8`, `n10` ou `n12`. As cenas dos Atos 4 a 6 têm paredes e portas, mas não têm fontes de luz. Reimportar substitui os documentos de mesmo ID no mundo, então faça backup antes.
 
 ## Roteiro
 
@@ -53,8 +53,8 @@ O que já vem no pacote: os 40 mapas oficiais (versão dos jogadores), 9 versõe
 - [x] 3. Ato 2
 - [x] 4. Ato 3, base
 - [ ] 5. Mapas do Capítulo 3, por região
-- [ ] 6. Ato 4: base pronta; faltam paredes, andares e mapas da pirâmide
-- [ ] 7. Atos 5 e 6: base pronta; faltam paredes, andares e as cenas R-01 a R-03
+- [ ] 6. Ato 4: base e paredes prontas; faltam andares e mapas da pirâmide
+- [ ] 7. Atos 5 e 6: base e paredes prontas; faltam andares e as cenas R-01 a R-03
 - [ ] 8. Arcos de dragão
 
 Os documentos são gerados por código (`scripts/documentos.py`), sem arquivo modelo exportado do Foundry. O formato do v14 foi testado e aprovado no The Forge (v0.1.2). Os campos estão em `dados/formatos.md`.
@@ -108,6 +108,7 @@ python scripts/atores.py
 python scripts/atores_ato2.py
 python scripts/atores_ato3.py
 python scripts/atores_ato456.py
+python scripts/paredes_auto.py
 python scripts/montar.py
 python scripts/validar.py
 node scripts/compilar.mjs

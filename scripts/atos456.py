@@ -111,6 +111,12 @@ def cena(codigo: str, cfg: dict, mapas: dict, originais: dict, journal_cod: str,
     c.doc["folder"] = pasta_id
     nivel = info["niveis"][0]
     c.nivel(nivel["slug"], nivel["nome"], primeiro, *nivel["elevacao"])
+    arquivo = m.RAIZ / "dados" / "paredes" / f"{codigo}.yaml"
+    if arquivo.is_file():
+        for p in yaml.safe_load(arquivo.read_text(encoding="utf-8"))["niveis"]["terreo"]["paredes"] or []:
+            for de, para in zip(p["caminho"], p["caminho"][1:]):
+                if de != para:
+                    c.parede(p["tipo"], de, para, nivel["slug"])
     converter = conversor(mapas[codigo])
     original = originais[codigo]
     maximo_x, maximo_y = info["quadrados"]

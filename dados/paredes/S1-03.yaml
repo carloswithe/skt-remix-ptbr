@@ -1,0 +1,58 @@
+# Gerado a partir do traçado sobre o mapa; coordenadas em quadrados da grade.
+code: S1-03
+niveis:
+  primeiro_andar:
+    paredes:
+      - {tipo: parede, caminho: [[16.95, 13.62], [25.38, 13.62], [29.49, 20.85], [25.32, 28.2], [23.04, 28.2], [23.04, 32.52], [22.65, 32.52]]}
+      - {tipo: parede, caminho: [[19.65, 32.52], [19.2, 32.52], [19.2, 28.2], [16.5, 28.2], [12.78, 20.85], [16.95, 13.62]]}
+      - {tipo: cortina, caminho: [[19.2, 28.62], [23.04, 28.62]]}
+      - {tipo: parede, caminho: [[3.3, 20.88], [7.74, 20.88]]}
+      - {tipo: parede, caminho: [[10.56, 20.88], [12.78, 20.85]]}
+      - {tipo: parede, caminho: [[29.49, 20.85], [31.71, 20.88]]}
+      - {tipo: parede, caminho: [[34.56, 20.88], [39.0, 20.88]]}
+      - {tipo: parede, caminho: [[12.3, 5.52], [14.4, 9.21]]}
+      - {tipo: parede, caminho: [[15.84, 11.76], [16.95, 13.62]]}
+      - {tipo: parede, caminho: [[29.94, 5.52], [27.9, 9.21]]}
+      - {tipo: parede, caminho: [[26.4, 11.76], [25.38, 13.62]]}
+    luzes:
+      - {em: [17.49, 14.73], claro: 20, penumbra: 40, cor: '#ffd27a'}
+      - {em: [24.75, 14.73], claro: 20, penumbra: 40, cor: '#ffd27a'}
+      - {em: [13.89, 21.06], claro: 20, penumbra: 40, cor: '#ffd27a'}
+      - {em: [28.35, 21.06], claro: 20, penumbra: 40, cor: '#ffd27a'}
+      - {em: [17.46, 27.21], claro: 20, penumbra: 40, cor: '#ffd27a'}
+      - {em: [24.78, 27.21], claro: 20, penumbra: 40, cor: '#ffd27a'}
+  segundo_andar:
+    paredes:
+      - {tipo: parede, caminho: [[17.8, 15.5], [24.03, 15.4], [24.62, 16.28], [25.33, 15.73], [25.92, 15.47]]}
+      - {tipo: janela, caminho: [[25.92, 15.47], [26.42, 15.47]]}
+      - {tipo: parede, caminho: [[26.42, 15.47], [27.67, 15.95], [28.1, 16.28]]}
+      - {tipo: janela, caminho: [[28.1, 16.28], [28.43, 16.87]]}
+      - {tipo: parede, caminho: [[28.43, 16.87], [28.53, 17.87], [28.47, 18.78]]}
+      - {tipo: janela, caminho: [[28.47, 18.78], [28.2, 19.28]]}
+      - {tipo: parede, caminho: [[28.2, 19.28], [27.75, 19.7], [26.83, 20.03], [27.2, 20.7], [27.23, 21.03], [24.2, 26.2], [17.92, 26.2], [14.75, 21.03], [14.77, 20.7], [15.08, 20.37], [14.2, 19.7], [13.8, 19.28]]}
+      - {tipo: janela, caminho: [[13.8, 19.28], [13.5, 18.78]]}
+      - {tipo: parede, caminho: [[13.5, 18.78], [13.37, 17.87], [13.47, 16.78]]}
+      - {tipo: janela, caminho: [[13.47, 16.78], [13.87, 16.23]]}
+      - {tipo: parede, caminho: [[13.87, 16.23], [14.5, 15.78], [15.53, 15.47]]}
+      - {tipo: janela, caminho: [[15.53, 15.47], [16.03, 15.47]]}
+      - {tipo: parede, caminho: [[16.03, 15.47], [16.58, 15.53], [17.33, 16.28], [17.8, 15.5]]}
+    luzes:
+      - {em: [26.02, 17.9], claro: 10, penumbra: 20, cor: '#7fb2ff'}
+  ninho:
+    paredes:
+      - {tipo: invisivel, caminho: [[17.5, 15.53], [24.0, 15.45]]}
+      - {tipo: invisivel, caminho: [[24.0, 15.45], [27.53, 20.87]]}
+      - {tipo: invisivel, caminho: [[27.53, 20.87], [24.13, 26.78]]}
+      - {tipo: invisivel, caminho: [[24.13, 26.78], [17.92, 26.78]]}
+      - {tipo: invisivel, caminho: [[17.92, 26.78], [14.58, 20.95]]}
+      - {tipo: invisivel, caminho: [[14.58, 20.95], [17.5, 15.53]]}
+      - {tipo: parede, caminho: [[17.5, 15.53], [18.42, 15.28]]}
+      - {tipo: parede, caminho: [[23.8, 15.23], [24.5, 15.28], [24.7, 15.7]]}
+      - {tipo: parede, caminho: [[27.25, 20.5], [27.92, 20.9], [27.5, 21.45]]}
+      - {tipo: parede, caminho: [[24.7, 26.28], [24.13, 26.78]]}
+      - {tipo: parede, caminho: [[17.92, 26.78], [17.33, 26.28]]}
+      - {tipo: parede, caminho: [[14.63, 21.45], [14.17, 21.0], [14.7, 20.5]]}
+    luzes: []
+# vão central: um só ponto de troca entre os três andares
+escadas:
+  - {retangulo: [19.5, 21.5, 3, 3], liga: [primeiro_andar, segundo_andar, ninho]}

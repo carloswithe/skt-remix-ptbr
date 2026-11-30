@@ -1,0 +1,1513 @@
+{
+ "_key": "!adventures!lzMbbu2iXKIHThLZ",
+ "_id": "lzMbbu2iXKIHThLZ",
+ "name": "SKT 0: Sessão Zero e Guia",
+ "img": "modules/skt-remix-ptbr/assets/art/capas/capa-ato0.webp",
+ "caption": "<p>Preparação</p>",
+ "description": "<p>Importe primeiro. Guia do jogador, guia do Mestre, relógios, pistas e o mapa do Norte.</p>",
+ "folder": null,
+ "sort": 0,
+ "flags": {},
+ "_stats": {
+  "coreVersion": "14.371",
+  "systemId": "dnd5e",
+  "systemVersion": "6.1.2"
+ },
+ "folders": [
+  {
+   "_id": "HBtIhI23UDacvgSa",
+   "name": "SKT",
+   "type": "JournalEntry",
+   "folder": null,
+   "sorting": "a",
+   "sort": 0,
+   "color": null
+  },
+  {
+   "_id": "EF2Kq1aEjc8DRQto",
+   "name": "Ato 0",
+   "type": "JournalEntry",
+   "folder": "HBtIhI23UDacvgSa",
+   "sorting": "a",
+   "sort": 0,
+   "color": null
+  },
+  {
+   "_id": "xKlMOiunlsyOH2yn",
+   "name": "SKT",
+   "type": "Scene",
+   "folder": null,
+   "sorting": "a",
+   "sort": 0,
+   "color": null
+  },
+  {
+   "_id": "tLDwlyo6M6Fpb7kk",
+   "name": "Ato 0",
+   "type": "Scene",
+   "folder": "xKlMOiunlsyOH2yn",
+   "sorting": "a",
+   "sort": 0,
+   "color": null
+  },
+  {
+   "_id": "LMHsMxzsXWRA2xws",
+   "name": "SKT",
+   "type": "Macro",
+   "folder": null,
+   "sorting": "a",
+   "sort": 0,
+   "color": null
+  },
+  {
+   "_id": "WMVJB0PAeCLdKowQ",
+   "name": "Ato 0",
+   "type": "Macro",
+   "folder": "LMHsMxzsXWRA2xws",
+   "sorting": "a",
+   "sort": 0,
+   "color": null
+  },
+  {
+   "_id": "KFUXfHRQtaxCb9b8",
+   "name": "SKT",
+   "type": "Playlist",
+   "folder": null,
+   "sorting": "a",
+   "sort": 0,
+   "color": null
+  },
+  {
+   "_id": "xwSc0nNxZJcv0DbP",
+   "name": "Ato 0",
+   "type": "Playlist",
+   "folder": "KFUXfHRQtaxCb9b8",
+   "sorting": "a",
+   "sort": 0,
+   "color": null
+  }
+ ],
+ "actors": [],
+ "items": [],
+ "journal": [
+  {
+   "_id": "BGCzSAilv9VZFBND",
+   "name": "J0.1 Guia do Jogador",
+   "pages": [
+    {
+     "_id": "zdhlBzrLsMmTt95k",
+     "name": "O Norte em uma página",
+     "type": "text",
+     "title": {
+      "show": true,
+      "level": 2
+     },
+     "text": {
+      "format": 1,
+      "content": "<p>O Norte (the North) é a fronteira entre as grandes cidades da Costa da Espada e as terras selvagens. Há estradas patrulhadas, vilas muradas, cidadelas anãs, montes sagrados dos Uthgardt e, entre tudo isso, dias de caminhada sem ninguém.</p>\n<p>Quem viaja leva provisões, combina vigias e pergunta antes de entrar em floresta alheia.</p>"
+     },
+     "sort": 100000,
+     "ownership": {
+      "default": -1
+     }
+    },
+    {
+     "_id": "1BbraHqIpnOC7yUG",
+     "name": "O que se sabe sobre gigantes",
+     "type": "text",
+     "title": {
+      "show": true,
+      "level": 2
+     },
+     "text": {
+      "format": 1,
+      "content": "<p>Gigantes quase não se metiam com os povos pequenos. Há seis linhagens conhecidas: da colina, de pedra, do gelo, do fogo, das nuvens e das tempestades. Contam os mais velhos que existia entre elas uma ordem de importância, o Ordenamento (Ordning).</p>\n<p>Nos últimos meses os boatos mudaram: castelos nas nuvens voando baixo, fazendas esvaziadas, pegadas onde não deveria haver nada.</p>"
+     },
+     "sort": 200000,
+     "ownership": {
+      "default": -1
+     }
+    },
+    {
+     "_id": "JX3Ebm58d6SyAuzb",
+     "name": "Mapa do Norte",
+     "type": "text",
+     "title": {
+      "show": true,
+      "level": 2
+     },
+     "text": {
+      "format": 1,
+      "content": "<p>Veja o handout @UUID[JournalEntry.p1POQE4eJ4PVwT9H]{H-01 Mapa do Norte}.</p>"
+     },
+     "sort": 300000,
+     "ownership": {
+      "default": -1
+     }
+    },
+    {
+     "_id": "7yosXgaNVfEeOKvs",
+     "name": "Como funciona a viagem",
+     "type": "text",
+     "title": {
+      "show": true,
+      "level": 2
+     },
+     "text": {
+      "format": 1,
+      "content": "<ol>\n<li>O grupo escolhe destino e modo de viajar.</li>\n<li>Cada um assume um papel: guia, vigia ou provisões.</li>\n<li>Por trecho, o Mestre verifica encontros e conta os dias.</li>\n<li>Descanso longo na estrada exige abrigo ou vigia.</li>\n</ol>"
+     },
+     "sort": 400000,
+     "ownership": {
+      "default": -1
+     }
+    }
+   ],
+   "folder": "EF2Kq1aEjc8DRQto",
+   "ownership": {
+    "default": 0
+   },
+   "flags": {
+    "skt-remix-ptbr": {
+     "code": "J0.1"
+    }
+   },
+   "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "dnd5e",
+    "systemVersion": "6.1.2"
+   }
+  },
+  {
+   "_id": "md4hk1n2F5BEYOfj",
+   "name": "J0.2 Ganchos e vínculos",
+   "pages": [
+    {
+     "_id": "Drcx7rOhhzCfXOXD",
+     "name": "Oito vínculos",
+     "type": "text",
+     "title": {
+      "show": true,
+      "level": 2
+     },
+     "text": {
+      "format": 1,
+      "content": "<p>Escolha um, ou role um d8. Dois personagens não precisam repetir.</p>\n<table>\n<thead>\n<tr>\n<th>d8</th>\n<th>Vínculo</th>\n<th>Liga com</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>1</td>\n<td>Lady Velrosa Nandar contratou você para mediar a disputa com os elfos de Ardeep Forest</td>\n<td>Nightstone, elfos</td>\n</tr>\n<tr>\n<td>2</td>\n<td>Você é amigo dos Xelbrin, que têm um filho, Miros, em Goldenfields</td>\n<td>Goldenfields</td>\n</tr>\n<tr>\n<td>3</td>\n<td>Você prometeu a Semile, irmã de Markham Southwell, ir visitá-la</td>\n<td>Bryn Shander</td>\n</tr>\n<tr>\n<td>4</td>\n<td>Você deve um favor aos Lionshield e precisa falar com Darthag Ulgar</td>\n<td>Triboar</td>\n</tr>\n<tr>\n<td>5</td>\n<td>Você veio caçar com nobres de Waterdeep e guarda um segredo de um deles</td>\n<td>Waterdeep</td>\n</tr>\n<tr>\n<td>6</td>\n<td>Você é agente dos Harpers e investiga sombras de castelos nas nuvens</td>\n<td>Everlund</td>\n</tr>\n<tr>\n<td>7</td>\n<td>Você é escudeiro da Order of the Gauntlet e perdeu contato com seu mentor</td>\n<td>Neverwinter, Helm's Hold</td>\n</tr>\n<tr>\n<td>8</td>\n<td>Você, druida ou patrulheiro do Emerald Enclave, segue um rastro de árvores arrancadas</td>\n<td>Kryptgarden</td>\n</tr>\n</tbody>\n</table>"
+     },
+     "sort": 100000,
+     "ownership": {
+      "default": -1
+     }
+    },
+    {
+     "_id": "1mkQOp2pE3J1igzN",
+     "name": "Perguntas de grupo",
+     "type": "text",
+     "title": {
+      "show": true,
+      "level": 2
+     },
+     "text": {
+      "format": 1,
+      "content": "<ul>\n<li>Quem do grupo você já conhecia antes desta estrada, e como?</li>\n<li>O que cada um ouviu sobre gigantes na infância?</li>\n<li>Qual das três cidades (Bryn Shander, Goldenfields, Triboar) importa para você, e por quê?</li>\n<li>O que faria seu personagem desistir de uma missão?</li>\n</ul>"
+     },
+     "sort": 200000,
+     "ownership": {
+      "default": -1
+     }
+    }
+   ],
+   "folder": "EF2Kq1aEjc8DRQto",
+   "ownership": {
+    "default": 0
+   },
+   "flags": {
+    "skt-remix-ptbr": {
+     "code": "J0.2"
+    }
+   },
+   "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "dnd5e",
+    "systemVersion": "6.1.2"
+   }
+  },
+  {
+   "_id": "qJu2g093pIJZm9AR",
+   "name": "J0.3 Facções para jogadores",
+   "pages": [
+    {
+     "_id": "O9bgtQZXkupFesud",
+     "name": "Harpers",
+     "type": "text",
+     "title": {
+      "show": true,
+      "level": 2
+     },
+     "text": {
+      "format": 1,
+      "content": "<p>Rede discreta que junta informação e age antes que o problema vire guerra. Pagam com notícias e passagem.</p>"
+     },
+     "sort": 100000,
+     "ownership": {
+      "default": -1
+     }
+    },
+    {
+     "_id": "3GVYhygZFVwrGv22",
+     "name": "Lords' Alliance",
+     "type": "text",
+     "title": {
+      "show": true,
+      "level": 2
+     },
+     "text": {
+      "format": 1,
+      "content": "<p>Aliança de governantes que protege cidades e rotas. Oferece soldados, navios e portas abertas em Waterdeep.</p>"
+     },
+     "sort": 200000,
+     "ownership": {
+      "default": -1
+     }
+    },
+    {
+     "_id": "diZlCpQNgwSwyVKS",
+     "name": "Emerald Enclave",
+     "type": "text",
+     "title": {
+      "show": true,
+      "level": 2
+     },
+     "text": {
+      "format": 1,
+      "content": "<p>Guardiões do equilíbrio entre os ermos e a civilização. Oferecem guias, druidas e abrigo.</p>"
+     },
+     "sort": 300000,
+     "ownership": {
+      "default": -1
+     }
+    },
+    {
+     "_id": "jwC9Z6arpTXLiHZo",
+     "name": "Order of the Gauntlet",
+     "type": "text",
+     "title": {
+      "show": true,
+      "level": 2
+     },
+     "text": {
+      "format": 1,
+      "content": "<p>Fiéis armados que caçam o mal. Oferecem cavaleiros e cura.</p>"
+     },
+     "sort": 400000,
+     "ownership": {
+      "default": -1
+     }
+    },
+    {
+     "_id": "iXzfYmsaz4CDZwGI",
+     "name": "Zhentarim",
+     "type": "text",
+     "title": {
+      "show": true,
+      "level": 2
+     },
+     "text": {
+      "format": 1,
+      "content": "<p>A Black Network: mercenários e comerciantes que lucram com o caos. Oferecem dinheiro, montarias e silêncio.</p>"
+     },
+     "sort": 500000,
+     "ownership": {
+      "default": -1
+     }
+    }
+   ],
+   "folder": "EF2Kq1aEjc8DRQto",
+   "ownership": {
+    "default": 0
+   },
+   "flags": {
+    "skt-remix-ptbr": {
+     "code": "J0.3"
+    }
+   },
+   "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "dnd5e",
+    "systemVersion": "6.1.2"
+   }
+  },
+  {
+   "_id": "oze8FZ0fWnMKLwui",
+   "name": "J0.4 Regras da mesa",
+   "pages": [
+    {
+     "_id": "41uoKkJYI7NOSt2t",
+     "name": "Segurança e limites",
+     "type": "text",
+     "title": {
+      "show": true,
+      "level": 2
+     },
+     "text": {
+      "format": 1,
+      "content": "<p>Antes da primeira sessão, combinem o que não deve aparecer no jogo e um sinal para pausar uma cena sem precisar explicar.</p>"
+     },
+     "sort": 100000,
+     "ownership": {
+      "default": -1
+     }
+    },
+    {
+     "_id": "EPkbapJx5lZ5YB90",
+     "name": "Regras da casa",
+     "type": "text",
+     "title": {
+      "show": true,
+      "level": 2
+     },
+     "text": {
+      "format": 1,
+      "content": "<p>Registrem aqui as regras combinadas pela mesa.</p>"
+     },
+     "sort": 200000,
+     "ownership": {
+      "default": -1
+     }
+    },
+    {
+     "_id": "WVDOGAPERUXmbmB9",
+     "name": "Combate contra gigantes",
+     "type": "text",
+     "title": {
+      "show": true,
+      "level": 2
+     },
+     "text": {
+      "format": 1,
+      "content": "<ul>\n<li>Cobertura salva vidas: árvores, muros e pedras contam.</li>\n<li>Subir em um gigante é possível quando a mesa e o Mestre concordarem com um teste, usando as regras opcionais do sistema.</li>\n<li>Itens de gigante são enormes: carregar um já é um problema, vender é outro.</li>\n<li>Fugir é uma tática, não uma derrota.</li>\n</ul>"
+     },
+     "sort": 300000,
+     "ownership": {
+      "default": -1
+     }
+    }
+   ],
+   "folder": "EF2Kq1aEjc8DRQto",
+   "ownership": {
+    "default": 0
+   },
+   "flags": {
+    "skt-remix-ptbr": {
+     "code": "J0.4"
+    }
+   },
+   "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "dnd5e",
+    "systemVersion": "6.1.2"
+   }
+  },
+  {
+   "_id": "1KT4kEck9cTyPygL",
+   "name": "J0.G1 Guia do Mestre: o drive",
+   "pages": [
+    {
+     "_id": "K8CKOTKCFZYyOaiv",
+     "name": "2.1 Pergunta central",
+     "type": "text",
+     "title": {
+      "show": true,
+      "level": 2
+     },
+     "text": {
+      "format": 1,
+      "content": "<p><strong>Quem vai escrever a nova ordem do Norte: os gigantes, os dragões ou os pequenos?</strong></p>\n<p>Annam, o Pai de Todos, desfez o Ordenamento que mantinha as raças de gigantes em hierarquia [Livro p.131]. Sem regra, cada senhor gigante tenta provar aos deuses que merece o topo. O único que poderia contê-los, o rei Hekaton dos gigantes da tempestade, desapareceu depois do assassinato da rainha Neri [Livro p.203]. Quem lucra com isso é um dragão.</p>"
+     },
+     "sort": 100000,
+     "ownership": {
+      "default": -1
+     }
+    },
+    {
+     "_id": "mAY3Z5wQ9HW3omXH",
+     "name": "2.2 As quatro frentes de pressão",
+     "type": "text",
+     "title": {
+      "show": true,
+      "level": 2
+     },
+     "text": {
+      "format": 1,
+      "content": "<p>Os jogadores precisam sentir quatro frentes ao mesmo tempo. Cada sessão deve mostrar ao menos uma delas avançando.</p>\n<table>\n<thead>\n<tr>\n<th>Frente</th>\n<th>Quem move</th>\n<th>Como o grupo percebe</th>\n<th>Se ninguém agir</th>\n<th>Como se detém</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td><strong>Terra</strong> (os saques)</td>\n<td>Guh, Kayalithica, Storvald, Zalto, Sansuri</td>\n<td>Vilas atacadas, refugiados, preços, rotas fechadas</td>\n<td>Cada lorde completa seu plano (relógio Fúria)</td>\n<td>Derrotar ou neutralizar o lorde no covil</td>\n</tr>\n<tr>\n<td><strong>Mar</strong> (o rei sumido)</td>\n<td>Mirran, Nym, Sociedade Kraken</td>\n<td>Navios afundados, corte em crise, gigantes da tempestade agressivos</td>\n<td>Serissa cai e Turbilhão declara guerra ao povo pequeno</td>\n<td>Chegar a Turbilhão, expor a traidora, resgatar Hekaton</td>\n</tr>\n<tr>\n<td><strong>Céu</strong> (os dragões)</td>\n<td>Iymrith e a Corte das Escamas</td>\n<td>Cultistas, avistamentos, favores oferecidos com preço</td>\n<td>Os anciões se alinham à cruzada do Culto</td>\n<td>Arcos de dragão (seção 7) e a caçada a Iymrith</td>\n</tr>\n<tr>\n<td><strong>Areia</strong> (o selo) [Zeif]</td>\n<td>Emira Ayla Zeif</td>\n<td>Corpos de gigantes sem cabeça nas estradas</td>\n<td>Erlin the Great é libertado</td>\n<td>Invadir a Pirâmide de Dorsnarg antes do ritual</td>\n</tr>\n</tbody>\n</table>"
+     },
+     "sort": 200000,
+     "ownership": {
+      "default": -1
+     }
+    },
+    {
+     "_id": "IAIkPHJuoXEPefp7",
+     "name": "2.3 Planos dos antagonistas",
+     "type": "text",
+     "title": {
+      "show": true,
+      "level": 2
+     },
+     "text": {
+      "format": 1,
+      "content": "<table>\n<thead>\n<tr>\n<th>Antagonista</th>\n<th>Quer</th>\n<th>Plano</th>\n<th>Fraqueza para explorar</th>\n<th>Fonte</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>Chief Guh (colina)</td>\n<td>Ser a maior gigante do mundo</td>\n<td>Comer sem parar; maridos e aliados saqueiam o Vale do Dessarin</td>\n<td>Gula, preguiça, gigantas exiladas que a odeiam</td>\n<td>[Livro p.139]</td>\n</tr>\n<tr>\n<td>Thane Kayalithica (pedra)</td>\n<td>Apagar as obras da superfície</td>\n<td>Ataques a Orlbar e Llorkh; próximo alvo escolhido por \"oráculo\" de pedra</td>\n<td>O oráculo dela é um primordial mentiroso; clã dividido</td>\n<td>[Livro p.147-148]</td>\n</tr>\n<tr>\n<td>Jarl Storvald (gelo)</td>\n<td>Era do Gelo Eterno</td>\n<td>Caçar o Ring of Winter (Anel do Inverno) com navios e pedra de sangue</td>\n<td>Sai de casa; aliança falsa com a Rede Negra; dragões escravizados</td>\n<td>[Livro p.157-158]</td>\n</tr>\n<tr>\n<td>Duke Zalto (fogo)</td>\n<td>Guerra contra os dragões</td>\n<td>Reerguer o colosso Vonindod com o fogo do primordial Maegera</td>\n<td>Depende de escravos e dos drow Xorlarrin; Klauth interessado em detê-lo</td>\n<td>[Livro p.169-170]</td>\n</tr>\n<tr>\n<td>Countess Sansuri (nuvem)</td>\n<td>Tesouro de magia dracônica perdida</td>\n<td>Caçar marcos de Ostoria; tortura o dragão de bronze Felgolos</td>\n<td>Vaidade, desprezo pelos pequenos, família ressentida</td>\n<td>[Livro p.189-190]</td>\n</tr>\n<tr>\n<td>Emira Ayla Zeif (deserto)</td>\n<td>Ser rainha de todos os gigantes</td>\n<td>Ritual com 50 crânios para soltar o Jotun Erlin</td>\n<td>Marido apaixonado por outra; ignora o próprio clã</td>\n<td>[Zeif]</td>\n</tr>\n<tr>\n<td>Iymrith (azul anciã)</td>\n<td>Fim do domínio dos gigantes da tempestade</td>\n<td>Disfarçada de conselheira; manipula Mirran e Nym</td>\n<td>Orgulho; teme ser exposta; os próprios filhos disputam herança</td>\n<td>[Livro p.132, 227] [Novo: filhos]</td>\n</tr>\n<tr>\n<td>Slarkrethel e a Kraken Society</td>\n<td>Controlar o mar e as cidades</td>\n<td>Guardar Hekaton no Morkoth; rede de agentes em três cidades</td>\n<td>Células que apontam umas para as outras</td>\n<td>[Livro p.217] [Remix]</td>\n</tr>\n<tr>\n<td>Ysolde Varkas, a Voz Púrpura</td>\n<td>Cortejar os dragões enquanto a Ordning está quebrada</td>\n<td>Oferecer pactos, dracoliches e cruzada</td>\n<td>Precisa de todos; um dragão que a recuse derruba o prestígio</td>\n<td>[Novo]</td>\n</tr>\n</tbody>\n</table>"
+     },
+     "sort": 300000,
+     "ownership": {
+      "default": -1
+     }
+    },
+    {
+     "_id": "9gEBdRJb8bGX5byX",
+     "name": "2.4 O que os heróis fazem (a espinha)",
+     "type": "text",
+     "title": {
+      "show": true,
+      "level": 2
+     },
+     "text": {
+      "format": 1,
+      "content": "<ol>\n<li><strong>Chegar</strong> a Nightstone, salvar os aldeões, descobrir que gigantes estão fora de controle.</li>\n<li><strong>Defender</strong> uma das três cidades e sair de lá com missões que abrem o mapa.</li>\n<li><strong>Explorar</strong> o Norte juntando pistas, aliados e relíquias, até o Eye of the All-Father.</li>\n<li><strong>Escolher</strong> qual lorde derrubar para tomar uma concha de teletransporte.</li>\n<li><strong>Entrar</strong> em Turbilhão, expor a traição e resgatar o rei.</li>\n<li><strong>Caçar</strong> Iymrith no deserto e decidir como fica o Norte depois.</li>\n</ol>"
+     },
+     "sort": 400000,
+     "ownership": {
+      "default": -1
+     }
+    },
+    {
+     "_id": "XaKYsXWTmBrXCRVC",
+     "name": "2.5 Fios que costuram os extras à trama principal [Novo]",
+     "type": "text",
+     "title": {
+      "show": true,
+      "level": 2
+     },
+     "text": {
+      "format": 1,
+      "content": "<ul>\n<li><strong>Anauroch</strong> concentra duas ameaças: o covil de Iymrith e a Pirâmide de Dorsnarg. Uma viagem pode servir às duas.</li>\n<li><strong>Farragut</strong>, o dragão de cobre preso na pirâmide, estudou lendas de gigantes e conhece o apelido \"Dragão das Estátuas\". Libertá-lo rende uma pista direta contra Iymrith.</li>\n<li><strong>Zalto quer matar dragões</strong> e <strong>Sansuri quer a magia deles</strong>: os arcos de dragão podem virar moeda de troca ou arma contra esses dois.</li>\n<li><strong>Storvald caça o anel</strong> com navios no mesmo mar onde Arveiaturace faz ninho.</li>\n<li><strong>O objeto negro de Nightstone</strong> (o obelisco levado pelos gigantes das nuvens [Livro p.22]) aparece na oficina de Lyn Armaal, fechando o mistério do Ato 1. O livro não diz quem o levou: ligar à Sansuri é escolha deste módulo.</li>\n<li><strong>Erlin</strong> é a última decisão moral: um Jotun livre odeia dragões e deuses. Alguém pode querer soltá-lo de propósito.</li>\n</ul>"
+     },
+     "sort": 500000,
+     "ownership": {
+      "default": -1
+     }
+    },
+    {
+     "_id": "5TS8qXWiaSMbR32U",
+     "name": "4.1 Orçamento para 4 personagens (regras de 2014, XP do grupo)",
+     "type": "text",
+     "title": {
+      "show": true,
+      "level": 2
+     },
+     "text": {
+      "format": 1,
+      "content": "<table>\n<thead>\n<tr>\n<th>Nível</th>\n<th>Fácil</th>\n<th>Médio</th>\n<th>Difícil</th>\n<th>Mortal</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>5</td>\n<td>1.000</td>\n<td>2.000</td>\n<td>3.000</td>\n<td>4.400</td>\n</tr>\n<tr>\n<td>6</td>\n<td>1.200</td>\n<td>2.400</td>\n<td>3.600</td>\n<td>5.600</td>\n</tr>\n<tr>\n<td>7</td>\n<td>1.400</td>\n<td>3.000</td>\n<td>4.400</td>\n<td>6.800</td>\n</tr>\n<tr>\n<td>8</td>\n<td>1.800</td>\n<td>3.600</td>\n<td>5.600</td>\n<td>8.400</td>\n</tr>\n<tr>\n<td>9</td>\n<td>2.200</td>\n<td>4.400</td>\n<td>6.400</td>\n<td>9.600</td>\n</tr>\n<tr>\n<td>10</td>\n<td>2.400</td>\n<td>4.800</td>\n<td>7.600</td>\n<td>11.200</td>\n</tr>\n<tr>\n<td>11</td>\n<td>3.200</td>\n<td>6.400</td>\n<td>9.600</td>\n<td>14.400</td>\n</tr>\n<tr>\n<td>12</td>\n<td>4.000</td>\n<td>8.000</td>\n<td>12.000</td>\n<td>18.000</td>\n</tr>\n</tbody>\n</table>\n<p>Multiplicador por número de inimigos: 1 = x1; 2 = x1,5; 3 a 6 = x2; 7 a 10 = x2,5; 11 a 14 = x3; 15 ou mais = x4.</p>\n<p><strong>Gigantes em XP:</strong> hill CR 5 (1.800), stone CR 7 (2.900), frost CR 8 (3.900), fire e cloud CR 9 (5.000), desert CR 9 (5.000, Tome of Beasts ou versão própria), storm CR 13 (10.000).</p>\n<p>Leitura prática: com 4 personagens no nível 8, <strong>um</strong> gigante de gelo é um encontro médio folgado; <strong>dois</strong> gigantes de fogo (15.000 ajustados) são muito acima de mortal. Todo covil precisa dar caminho para dividir os inimigos: furtividade, distração, aliados internos e informação.</p>"
+     },
+     "sort": 600000,
+     "ownership": {
+      "default": -1
+     }
+    },
+    {
+     "_id": "YpsUuvOjDeQLegx4",
+     "name": "4.2 Regras de ajuste para 4 jogadores [Novo]",
+     "type": "text",
+     "title": {
+      "show": true,
+      "level": 2
+     },
+     "text": {
+      "format": 1,
+      "content": "<p>O livro foi escrito para 4 a 6 personagens. Em todas as cenas de combate, o journal traz a linha \"Para 4 jogadores\":</p>\n<ul>\n<li>Nível 1 e 2: reduzir grupos de goblins em um quarto; nunca colocar o bugbear ou o ogro sem rota de fuga.</li>\n<li>Ataques do Ato 2: cada PdM especial controlado por jogador conta como meio personagem. Se um jogador não quiser controlar PdM, retire um inimigo menor por PdM ausente.</li>\n<li>Covis: no máximo um combate com dois gigantes por dia de aventura; ofereça sempre descanso curto possível.</li>\n<li>Alerta geral: se o covil inteiro reagir, os inimigos chegam em <strong>ondas</strong> a cada 2 rodadas, nunca todos de uma vez.</li>\n</ul>"
+     },
+     "sort": 700000,
+     "ownership": {
+      "default": -1
+     }
+    }
+   ],
+   "folder": "EF2Kq1aEjc8DRQto",
+   "ownership": {
+    "default": 0
+   },
+   "flags": {
+    "skt-remix-ptbr": {
+     "code": "J0.G1"
+    }
+   },
+   "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "dnd5e",
+    "systemVersion": "6.1.2"
+   }
+  },
+  {
+   "_id": "1vgYFA6cNLv3gGl6",
+   "name": "J0.G2 Guia do Mestre: relógios",
+   "pages": [
+    {
+     "_id": "X7jf3NnvpToDVLzU",
+     "name": "3.1 Linha do tempo fixa",
+     "type": "text",
+     "title": {
+      "show": true,
+      "level": 2
+     },
+     "text": {
+      "format": 1,
+      "content": "<table>\n<thead>\n<tr>\n<th>Momento</th>\n<th>Evento</th>\n<th>Fonte</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>Dia -3</td>\n<td>Castelo de nuvens bombardeia Nightstone e leva o obelisco; sobreviventes fogem para as cavernas</td>\n<td>[Livro p.22]</td>\n</tr>\n<tr>\n<td>Dia 0</td>\n<td>O grupo chega a Nightstone</td>\n<td>[Livro p.21]</td>\n</tr>\n<tr>\n<td>Após o resgate</td>\n<td>Morak oferece uma missão; Zephyros aparece com a torre</td>\n<td>[Livro p.34]</td>\n</tr>\n<tr>\n<td>Viagem, dia 3</td>\n<td>Cultistas do Ar atacam a torre voadora</td>\n<td>[Livro p.36]</td>\n</tr>\n<tr>\n<td>Viagem, dia 10 (rumo a Bryn Shander ou Triboar)</td>\n<td>Operação \"Ataque à Orbe\": dragão de prata e anões da Aliança dos Lordes</td>\n<td>[Livro p.38]</td>\n</tr>\n<tr>\n<td>Viagem rumo a Goldenfields, dia 2</td>\n<td>O gigante do deserto Alitook e sua roca interceptam a torre. <strong>(conferir)</strong> o suplemento marca \"dia 10\", mas essa viagem dura 3 dias [Livro p.36], por isso antecipamos</td>\n<td>[Zeif/Novo]</td>\n</tr>\n<tr>\n<td>Chegada</td>\n<td>Ataque à cidade escolhida</td>\n<td>[Livro p.39-64]</td>\n</tr>\n<tr>\n<td>Ato 3 em diante</td>\n<td>Tempo livre; relógios passam a valer</td>\n<td>[Novo]</td>\n</tr>\n</tbody>\n</table>"
+     },
+     "sort": 100000,
+     "ownership": {
+      "default": -1
+     }
+    },
+    {
+     "_id": "lXlirtkZ0RGZHG37",
+     "name": "3.2 Relógios",
+     "type": "text",
+     "title": {
+      "show": true,
+      "level": 2
+     },
+     "text": {
+      "format": 1,
+      "content": "<p>Use um journal \"Painel de Relógios\" com caixas marcáveis e a macro <code>M-01</code>.</p>\n<table>\n<thead>\n<tr>\n<th>Relógio</th>\n<th>Tamanho</th>\n<th>Avança quando</th>\n<th>Ao encher</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>Crânios de Ayla [Zeif/Novo]</td>\n<td>6</td>\n<td>A cada corpo sem cabeça encontrado; a cada covil concluído</td>\n<td>O ritual se completa: Erlin está livre quando o grupo chegar</td>\n</tr>\n<tr>\n<td>Pacto das Escamas [Novo]</td>\n<td>6</td>\n<td>Fim de um marco sem o grupo agir contra o Culto</td>\n<td>Cruzada dracônica no Ato 6 e risco de dracolich</td>\n</tr>\n<tr>\n<td>Fúria do Lorde (um por lorde vivo) [Remix/Novo]</td>\n<td>4</td>\n<td>Fim de cada marco</td>\n<td>O plano daquele lorde se realiza (ver abaixo)</td>\n</tr>\n<tr>\n<td>Trono em Ruínas [Remix/Novo]</td>\n<td>6</td>\n<td>A cada marco após a primeira concha</td>\n<td>Serissa é deposta; Turbilhão fica hostil</td>\n</tr>\n<tr>\n<td>Maré do Kraken [Remix]</td>\n<td>4</td>\n<td>Quando uma célula descobre o grupo</td>\n<td>Morkoth muda de posição e as pistas precisam ser refeitas</td>\n</tr>\n</tbody>\n</table>\n<p><strong>Marco</strong> = concluir uma cidade, um monte espiritual, um covil, um arco de dragão, ou gastar mais de dez dias em viagem e descanso.</p>\n<p><strong>O plano que se realiza:</strong></p>\n<table>\n<thead>\n<tr>\n<th>Lorde</th>\n<th>Efeito no mundo ao encher o relógio</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>Guh</td>\n<td>Goldenfields passa fome; Uluvin é abandonada</td>\n</tr>\n<tr>\n<td>Kayalithica</td>\n<td>Orlbar e Llorkh viram entulho</td>\n</tr>\n<tr>\n<td>Storvald</td>\n<td>Acha uma pista real do anel; o litoral congela fora de época</td>\n</tr>\n<tr>\n<td>Zalto</td>\n<td>O Vonindod se move: encontro final possível no Ato 6</td>\n</tr>\n<tr>\n<td>Sansuri</td>\n<td>Encontra um depósito de magia dracônica; ganha um item lendário</td>\n</tr>\n<tr>\n<td>Ayla</td>\n<td>Erlin livre</td>\n</tr>\n</tbody>\n</table>\n<p>Se os heróis derrotam o lorde, o relógio é apagado e o local ganha uma página \"Depois da queda\".</p>"
+     },
+     "sort": 200000,
+     "ownership": {
+      "default": -1
+     }
+    }
+   ],
+   "folder": "EF2Kq1aEjc8DRQto",
+   "ownership": {
+    "default": 0
+   },
+   "flags": {
+    "skt-remix-ptbr": {
+     "code": "J0.G2"
+    }
+   },
+   "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "dnd5e",
+    "systemVersion": "6.1.2"
+   }
+  },
+  {
+   "_id": "Zu1BAZTNBgVln0DW",
+   "name": "J0.G3 Guia do Mestre: pistas",
+   "pages": [
+    {
+     "_id": "LoNMcpz3g8ibMOF6",
+     "name": "RV01. O Ordenamento foi desfeito",
+     "type": "text",
+     "title": {
+      "show": true,
+      "level": 2
+     },
+     "text": {
+      "format": 1,
+      "content": "<ol>\n<li>Zephyros explica na torre (Ato 1) [Livro p.34-35]</li>\n<li>Um gigante capturado no Ato 2 deixa escapar que \"não há mais ordem\" [Novo]</li>\n<li>Harshnag no encontro do Ato 3 [Livro p.120-122]</li>\n<li>O oráculo do Eye [Livro p.131]</li>\n</ol>"
+     },
+     "sort": 100000,
+     "ownership": {
+      "default": -1
+     }
+    },
+    {
+     "_id": "GO3gH8Oo8AyUMBiH",
+     "name": "RV02. O rei Hekaton sumiu e a corte está em caos",
+     "type": "text",
+     "title": {
+      "show": true,
+      "level": 2
+     },
+     "text": {
+      "format": 1,
+      "content": "<ol>\n<li>Os gigantes das nuvens Nirva e Jaral em Secomber (atlas) [Remix]</li>\n<li>Harshnag conta o que ouviu [Remix]</li>\n<li>O oráculo [Livro p.132]</li>\n<li>Um lorde gigante interrogado zomba do \"trono vazio\" [Novo]</li>\n</ol>"
+     },
+     "sort": 200000,
+     "ownership": {
+      "default": -1
+     }
+    },
+    {
+     "_id": "oZeFZqtOPiTcLkRz",
+     "name": "RV03. Existe um oráculo no Eye of the All-Father",
+     "type": "text",
+     "title": {
+      "show": true,
+      "level": 2
+     },
+     "text": {
+      "format": 1,
+      "content": "<ol>\n<li>Harshnag oferece levar o grupo [Livro p.122]</li>\n<li>Linha de missão de Naxene: sábio em Waterdeep, depois Claugiyliamatar em Kryptgarden [Livro p.54-55] [Remix]</li>\n<li>Arco de dragão A1 (a Velha Morde-Ossos indica o caminho) [Novo]</li>\n<li>Pergaminho gigante na Torre Antiga [Novo]</li>\n</ol>"
+     },
+     "sort": 300000,
+     "ownership": {
+      "default": -1
+     }
+    },
+    {
+     "_id": "81bvYKfSqUsYbtEs",
+     "name": "RV04. Grudd Haug (lorde da colina)",
+     "type": "text",
+     "title": {
+      "show": true,
+      "level": 2
+     },
+     "text": {
+      "format": 1,
+      "content": "<ol>\n<li>Oráculo [Livro p.133]</li>\n<li>Gigantes ou ogros saqueadores capturados em Goldenfields ou Uluvin [Livro p.53] [Remix]</li>\n<li>Moog, na Torre Antiga, sabe o caminho [Livro p.119]</li>\n<li>Rastros e árvores arrancadas subindo o afluente do Dessarin [Novo]</li>\n<li>Fazendeiros de Beliard oferecem 500 po a quem achar o covil e contam para onde o gado é levado (handout <code>H-06</code>) [Livro p.78]</li>\n</ol>"
+     },
+     "sort": 400000,
+     "ownership": {
+      "default": -1
+     }
+    },
+    {
+     "_id": "216lBAnx5NBatPr0",
+     "name": "RV05. Deadstone Cleft (lorde de pedra)",
+     "type": "text",
+     "title": {
+      "show": true,
+      "level": 2
+     },
+     "text": {
+      "format": 1,
+      "content": "<ol>\n<li>Oráculo [Livro p.133]</li>\n<li>A jovem dragoa de latão Silixia no Gray Vale (atlas) [Remix]</li>\n<li>Gigantes de pedra em Grayvale Run ou Llorkh [Remix]</li>\n<li>Zorkh, em Orlbar (atlas) [Remix]</li>\n<li>Couro com a bênção da tribo Blue Bear deixado em Stone Stand [Remix]</li>\n</ol>"
+     },
+     "sort": 500000,
+     "ownership": {
+      "default": -1
+     }
+    },
+    {
+     "_id": "J7wsEEotGuRyVm0l",
+     "name": "RV06. Svardborg (lorde do gelo)",
+     "type": "text",
+     "title": {
+      "show": true,
+      "level": 2
+     },
+     "text": {
+      "format": 1,
+      "content": "<ol>\n<li>Oráculo [Livro p.133]</li>\n<li>Saqueadores capturados em Bryn Shander, Fireshear, Helm's Hold, Luskan ou Port Llast [Remix]</li>\n<li>Arco A4: os caçadores de Arveiaturace conhecem o iceberg [Novo]</li>\n<li>Capitães em Luskan que viram o dracar gigante [Livro p.158-159]</li>\n</ol>"
+     },
+     "sort": 600000,
+     "ownership": {
+      "default": -1
+     }
+    },
+    {
+     "_id": "N0OgVfgHmXTGistX",
+     "name": "RV07. Ironslag (lorde do fogo)",
+     "type": "text",
+     "title": {
+      "show": true,
+      "level": 2
+     },
+     "text": {
+      "format": 1,
+      "content": "<ol>\n<li>Oráculo [Livro p.133]</li>\n<li>Rastrear os atacantes de Triboar [Remix]</li>\n<li>Rei Harnoth em Citadel Adbar [Remix]</li>\n<li>Rei Morinn e rainha Tithmel em Citadel Felbarr [Livro p.64] [Remix]</li>\n<li>Drow de Gauntlgrym com o frasco de ferro [Livro p.170] [Remix]</li>\n</ol>"
+     },
+     "sort": 700000,
+     "ownership": {
+      "default": -1
+     }
+    },
+    {
+     "_id": "iCCCr9bJsAOTErLu",
+     "name": "RV08. Lyn Armaal (lorde da nuvem)",
+     "type": "text",
+     "title": {
+      "show": true,
+      "level": 2
+     },
+     "text": {
+      "format": 1,
+      "content": "<ol>\n<li>Oráculo [Livro p.133]</li>\n<li>O castelo é visto flutuando sobre os Evermoors [Livro p.189]</li>\n<li>Count Nimbolo em Waterdeep fala de Sansuri [Zeif]</li>\n<li>Rugidos do dragão Felgolos ouvidos a quilômetros [Livro p.189]</li>\n</ol>"
+     },
+     "sort": 800000,
+     "ownership": {
+      "default": -1
+     }
+    },
+    {
+     "_id": "eW6teDrHpmRGywzG",
+     "name": "RV09. A Pirâmide de Dorsnarg (lorde do deserto)",
+     "type": "text",
+     "title": {
+      "show": true,
+      "level": 2
+     },
+     "text": {
+      "format": 1,
+      "content": "<ol>\n<li>Lenço amarelo com a runa stig desenterrado em Morgur's Mound; um sábio em Silverymoon reconhece a lenda [Zeif/Novo]</li>\n<li>Inscrições na pele do gigante morto Rahead, estudadas por Vadul Sasson em Luskan; as notas dele indicam o sul de Ascore [Zeif/Novo]</li>\n<li>Seguir Yalaya e Rabira a partir de Ascore (Sobrevivência CD 17 para não ser notado) [Zeif/Novo]</li>\n<li>A arqueóloga Harpista do arco A3 mapeou \"areia revirada\" ao sul [Novo]</li>\n<li>Oráculo, se perguntado por Ayla: \"Sob a areia que ela acabou de abrir, ao sul de Ascore\" [Novo]</li>\n</ol>"
+     },
+     "sort": 900000,
+     "ownership": {
+      "default": -1
+     }
+    },
+    {
+     "_id": "sYMwpWMhHtfVnREz",
+     "name": "RV10. É preciso uma concha de teletransporte para chegar a Turbilhão",
+     "type": "text",
+     "title": {
+      "show": true,
+      "level": 2
+     },
+     "text": {
+      "format": 1,
+      "content": "<ol>\n<li>Oráculo [Livro p.131]</li>\n<li>Harshnag [Remix]</li>\n<li>Lorde gigante interrogado [Novo]</li>\n<li>Handout <code>H-04</code>: carta de Zalto aos outros lordes, citando \"a concha do rei\" [Novo]</li>\n</ol>"
+     },
+     "sort": 1000000,
+     "ownership": {
+      "default": -1
+     }
+    },
+    {
+     "_id": "O5Aoq0l4xcDT0jQ4",
+     "name": "RV11. A Sociedade Kraken sequestrou Hekaton [Remix]",
+     "type": "text",
+     "title": {
+      "show": true,
+      "level": 2
+     },
+     "text": {
+      "format": 1,
+      "content": "<ol>\n<li>A moeda do Ganso Dourado entregue por Serissa [Livro p.217]</li>\n<li>Célula de Waterdeep (o Skum Lord) [Remix]</li>\n<li>Célula de Neverwinter (Reefkin) [Remix]</li>\n<li>Arco A2: despachos interceptados no Mere of Dead Men [Novo]</li>\n</ol>"
+     },
+     "sort": 1100000,
+     "ownership": {
+      "default": -1
+     }
+    },
+    {
+     "_id": "HPTDj5YY3KOnwg3i",
+     "name": "RV12. Há um traidor dentro da corte [Remix]",
+     "type": "text",
+     "title": {
+      "show": true,
+      "level": 2
+     },
+     "text": {
+      "format": 1,
+      "content": "<p>Plantar <strong>antes</strong> de Turbilhão:\n1. Carta forjada em nome de Hekaton que passou pelas forjas do Skum Lord\n2. Gaiola de sereias montada por bruxos merrow de Ascarle\n3. Mercenários de Drylund disfarçados de Cavaleiros da Lua Azul</p>"
+     },
+     "sort": 1200000,
+     "ownership": {
+      "default": -1
+     }
+    },
+    {
+     "_id": "cIrTZlLNkcY6qM7h",
+     "name": "RV13. Mirran e Nym conspiram",
+     "type": "text",
+     "title": {
+      "show": true,
+      "level": 2
+     },
+     "text": {
+      "format": 1,
+      "content": "<ol>\n<li>Oráculo [Livro p.132]</li>\n<li>Papéis no cofre de Drylund [Novo]</li>\n<li>Conversa das irmãs ouvida no Grande Salão de Turbilhão [Novo]</li>\n<li>Olho de Annam ou magia de adivinhação aceita por Serissa e Uthor [Livro p.210]</li>\n</ol>"
+     },
+     "sort": 1300000,
+     "ownership": {
+      "default": -1
+     }
+    },
+    {
+     "_id": "9jvp7orl64wfr0T4",
+     "name": "RV14. Iymrith é uma dragoa azul disfarçada",
+     "type": "text",
+     "title": {
+      "show": true,
+      "level": 2
+     },
+     "text": {
+      "format": 1,
+      "content": "<ol>\n<li>Oráculo [Livro p.132]</li>\n<li>Farragut, na pirâmide [Zeif/Novo]</li>\n<li>Arco A3: um dos filhos entrega a mãe [Novo]</li>\n<li>Arco A5: Klauth vendeu a informação [Novo]</li>\n<li>Em Turbilhão: pegadas, cheiro de ozônio, estátuas \"novas\" nos aposentos dela [Novo]</li>\n</ol>"
+     },
+     "sort": 1400000,
+     "ownership": {
+      "default": -1
+     }
+    },
+    {
+     "_id": "Q1RrEuZmqoscQJEf",
+     "name": "RV15. Hekaton está no navio Morkoth",
+     "type": "text",
+     "title": {
+      "show": true,
+      "level": 2
+     },
+     "text": {
+      "format": 1,
+      "content": "<ol>\n<li>Drylund sob intimidação [Livro p.217]</li>\n<li>Diário do capitão ou fala de um agente krakenar [Remix/Novo]</li>\n<li>Falha repetida de adivinhação sobre o rei, que aponta para um local blindado [Livro p.132]</li>\n</ol>"
+     },
+     "sort": 1500000,
+     "ownership": {
+      "default": -1
+     }
+    },
+    {
+     "_id": "bkeyEseSiWJqYrHT",
+     "name": "RV16. Como localizar o Morkoth [Remix]",
+     "type": "text",
+     "title": {
+      "show": true,
+      "level": 2
+     },
+     "text": {
+      "format": 1,
+      "content": "<ol>\n<li>Método guardado nas Purple Rocks (principal)</li>\n<li>Carta náutica na célula de Yartar</li>\n<li>Farol de sinalização ligado à célula de Neverwinter</li>\n<li>Círculo de teletransporte na célula de Waterdeep</li>\n</ol>"
+     },
+     "sort": 1600000,
+     "ownership": {
+      "default": -1
+     }
+    },
+    {
+     "_id": "unp33ZQA6cLdMoMh",
+     "name": "RV17. O Culto do Dragão está cortejando os anciões [Novo]",
+     "type": "text",
+     "title": {
+      "show": true,
+      "level": 2
+     },
+     "text": {
+      "format": 1,
+      "content": "<ol>\n<li>Tripulação do dirigível (Delsephine) [Livro p.134]</li>\n<li>Cerco ao santuário no arco A1</li>\n<li>Cartas seladas em púrpura de Ysolde Varkas (handout <code>H-09</code>)</li>\n</ol>"
+     },
+     "sort": 1700000,
+     "ownership": {
+      "default": -1
+     }
+    },
+    {
+     "_id": "Usgt3R4SUAS9tVbW",
+     "name": "RV18. Os gigantes do deserto coletam crânios [Zeif]",
+     "type": "text",
+     "title": {
+      "show": true,
+      "level": 2
+     },
+     "text": {
+      "format": 1,
+      "content": "<ol>\n<li>Corpos sem cabeça nas viagens (tabela <code>T-03</code>)</li>\n<li>Naymar e Allyaia roubam a cabeça de um gigante em fuga no Ato 2</li>\n<li>Gigante do deserto capturado confessa que a Emira mandou buscar cabeças</li>\n<li>Ulmay, o erudito descontente, explica o motivo dentro da pirâmide</li>\n</ol>"
+     },
+     "sort": 1800000,
+     "ownership": {
+      "default": -1
+     }
+    }
+   ],
+   "folder": "EF2Kq1aEjc8DRQto",
+   "ownership": {
+    "default": 0
+   },
+   "flags": {
+    "skt-remix-ptbr": {
+     "code": "J0.G3"
+    }
+   },
+   "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "dnd5e",
+    "systemVersion": "6.1.2"
+   }
+  },
+  {
+   "_id": "XMTaUIUUXU6rMmN6",
+   "name": "J0.G4 Guia do Mestre: facções e PdMs",
+   "pages": [
+    {
+     "_id": "u6xehG1Bw9KO3azL",
+     "name": "Facções",
+     "type": "text",
+     "title": {
+      "show": true,
+      "level": 2
+     },
+     "text": {
+      "format": 1,
+      "content": "<p>Journal <code>J0.G4 Facções</code>, uma página por facção, com os contatos linkados. Cada facção tem um medidor de 4 segmentos de <strong>Favor</strong> e outro de <strong>Inimizade</strong> [Remix].</p>\n<table>\n<thead>\n<tr>\n<th>Patamar de favor [Remix]</th>\n<th>Segmentos</th>\n<th>O que o grupo recebe</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>Recrutado</td>\n<td>1</td>\n<td>Contato, abrigo e informação</td>\n</tr>\n<tr>\n<td>Recurso</td>\n<td>2</td>\n<td>Um serviço pontual: passagem, guia, cura, documento</td>\n</tr>\n<tr>\n<td>Recurso maior</td>\n<td>3</td>\n<td>Tropa, navio, magia de alto nível ou acesso político</td>\n</tr>\n<tr>\n<td>Liderança</td>\n<td>4</td>\n<td>Um personagem passa a decidir rumos da facção na guerra final</td>\n</tr>\n</tbody>\n</table>\n<p>Dê no máximo 1 segmento por feito relevante e pelo menos um gancho por facção ao longo da campanha [Remix].</p>\n<table>\n<thead>\n<tr>\n<th>Facção</th>\n<th>Quer nesta crise</th>\n<th>Contatos</th>\n<th>Oferece</th>\n<th>Pede</th>\n<th>Entra em</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>Harpers</td>\n<td>Entender a quebra do Ordenamento e evitar guerra total</td>\n<td>Darathra Shendrel, Beldora, operadores em Everlund</td>\n<td>Rede de círculos de teletransporte, informação</td>\n<td>Relatórios sobre os lordes</td>\n<td>Atos 2 e 3</td>\n</tr>\n<tr>\n<td>Lords' Alliance</td>\n<td>Proteger cidades e rotas</td>\n<td>Duvessa Shane, Laeral Silverhand, Capitã Odile Marrec [Novo]</td>\n<td>Soldados, navios, acesso a Águas Profundas</td>\n<td>Deter os saques sem provocar os gigantes da tempestade</td>\n<td>Ato 2</td>\n</tr>\n<tr>\n<td>Emerald Enclave</td>\n<td>Restaurar o equilíbrio entre civilização e ermos</td>\n<td>Lifferlas, Miros Xelbrin, Quinn Nardrosz</td>\n<td>Guias, druidas, abrigo</td>\n<td>Proteger bosques e plantações</td>\n<td>Ato 2</td>\n</tr>\n<tr>\n<td>Order of the Gauntlet</td>\n<td>Julgar os culpados e vigiar os dragões</td>\n<td>Sir Baric Nylef</td>\n<td>Cavaleiros, cura</td>\n<td>Prender o anão Worvil; provar a aliança entre Culto e Klauth [Novo]</td>\n<td>Ato 2</td>\n</tr>\n<tr>\n<td>Zhentarim</td>\n<td>Lucrar com o caos</td>\n<td>Shalvus Martholio (Goldenfields), Nalaskur Thaelond (Bargewright Inn), Nelkin \"o Lesma\" Danniker (Daggerford)</td>\n<td>Dinheiro, montarias, propriedades</td>\n<td>Olhar para o outro lado</td>\n<td>Atos 2 e 3</td>\n</tr>\n<tr>\n<td>Kraken Society</td>\n<td>Dominar mar e cidades</td>\n<td>Células de Waterdeep, Neverwinter e Yartar [Remix]</td>\n<td>Nada de boa-fé</td>\n<td>Silêncio e o rei sob a água</td>\n<td>Ato 5 (pistas antes)</td>\n</tr>\n<tr>\n<td>Culto do Dragão</td>\n<td>Aproveitar a guerra gigante para a cruzada dracônica</td>\n<td>Ysolde Varkas [Novo], Delsephine</td>\n<td>Ouro, transporte, pactos</td>\n<td>Que o grupo não atrapalhe os anciões</td>\n<td>Ato 3</td>\n</tr>\n<tr>\n<td>Cidadelas anãs</td>\n<td>Recuperar Ironslag e os reféns</td>\n<td>Rei Morinn e rainha Tithmel (Felbarr), \"rei Harnoth\" (Adbar)</td>\n<td>Torre, guarnição, itens raros</td>\n<td>Provas de que a forja parou [Livro p.80-81]</td>\n<td>Atos 3 e 4</td>\n</tr>\n<tr>\n<td>Gigantes da tempestade</td>\n<td>Achar Hekaton e conter a guerra</td>\n<td>Serissa, Nimir, Uthor</td>\n<td>Exército, conchas, perdão</td>\n<td>Provas contra os traidores</td>\n<td>Ato 5</td>\n</tr>\n<tr>\n<td>Tribos Uthgardt</td>\n<td>Proteger os montes espirituais</td>\n<td>Chefes e xamãs de cada monte</td>\n<td>Guia, acesso às relíquias</td>\n<td>Respeito aos mortos</td>\n<td>Ato 3</td>\n</tr>\n<tr>\n<td>Tribo do deserto [Zeif]</td>\n<td>Dividida entre a Emira e a sobrevivência</td>\n<td>Calamed Zeif, Ulmay</td>\n<td>Senha, passagem, informação</td>\n<td>Deter Ayla sem exterminar o clã</td>\n<td>Pirâmide</td>\n</tr>\n<tr>\n<td>Golden Eye (Olho Dourado)</td>\n<td>Proteger Helm's Hold</td>\n<td>Zara Dalkor</td>\n<td>Gratidão e apoio local</td>\n<td>Descobrir de onde vêm os gigantes do gelo [Livro p.92]</td>\n<td>Ato 3</td>\n</tr>\n<tr>\n<td>Arcane Brotherhood</td>\n<td>Conhecimento e poder em Luskan</td>\n<td>Vadul Sasson <strong>(conferir)</strong> o vínculo dele com a Irmandade</td>\n<td>Pesquisa sobre inscrições gigantes</td>\n<td>Cadáveres e artefatos</td>\n<td>Ato 3</td>\n</tr>\n<tr>\n<td>Casa Xorlarrin (drow)</td>\n<td>Aprisionar o primordial do fogo para Zalto</td>\n<td>Agentes em Gauntlgrym</td>\n<td>Nada</td>\n<td>Segredo</td>\n<td>Atos 3 e 4</td>\n</tr>\n</tbody>\n</table>"
+     },
+     "sort": 100000,
+     "ownership": {
+      "default": -1
+     }
+    },
+    {
+     "_id": "22UgnSPq3YYazwLU",
+     "name": "10.1 Nível 1",
+     "type": "text",
+     "title": {
+      "show": true,
+      "level": 2
+     },
+     "text": {
+      "format": 1,
+      "content": "<table>\n<thead>\n<tr>\n<th>PdM</th>\n<th>Papel</th>\n<th>Onde</th>\n<th>Token</th>\n<th>Ficha</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>Zephyros</td>\n<td>Gigante das nuvens excêntrico que dá carona</td>\n<td>Atos 1 e 6</td>\n<td><code>zephyros</code></td>\n<td>Livro p.34, ND 13</td>\n</tr>\n<tr>\n<td>Harshnag</td>\n<td>Gigante do gelo aliado dos pequenos</td>\n<td>Atos 3 e 6</td>\n<td><code>harshnag</code></td>\n<td>Livro p.120-122, CA 21, 204 PV</td>\n</tr>\n<tr>\n<td>Princess Serissa</td>\n<td>Herdeira no trono em ruínas</td>\n<td>Atos 5 e 6</td>\n<td><code>serissa</code></td>\n<td>Livro cap. 10, 200 PV</td>\n</tr>\n<tr>\n<td>King Hekaton</td>\n<td>O rei desaparecido</td>\n<td>Ato 5</td>\n<td><code>king hekaton</code></td>\n<td>Livro p.224, 330 PV</td>\n</tr>\n<tr>\n<td>Imperator Uthor</td>\n<td>Tio severo, juiz da corte</td>\n<td>Ato 5</td>\n<td><code>X-04</code></td>\n<td>Livro cap. 10, 272 PV</td>\n</tr>\n<tr>\n<td>Mirran</td>\n<td>Filha conspiradora</td>\n<td>Ato 5</td>\n<td><code>mirran</code></td>\n<td>SRD Storm Giant + Livro</td>\n</tr>\n<tr>\n<td>Nym</td>\n<td>Filha conspiradora</td>\n<td>Ato 5</td>\n<td><code>nym</code></td>\n<td>SRD Storm Giant + Livro</td>\n</tr>\n<tr>\n<td>Iymrith</td>\n<td>A grande vilã, dragoa azul disfarçada</td>\n<td>Atos 5 e 6</td>\n<td><code>iymrith</code></td>\n<td>Livro p.243</td>\n</tr>\n<tr>\n<td>Slarkrethel</td>\n<td>O kraken por trás da Sociedade</td>\n<td>Ato 5</td>\n<td>SRD <code>kraken</code></td>\n<td>SRD Kraken</td>\n</tr>\n<tr>\n<td>Chief Guh</td>\n<td>Lorde da colina</td>\n<td>Ato 4</td>\n<td><code>chief guh</code></td>\n<td>Livro cap. 5</td>\n</tr>\n<tr>\n<td>Thane Kayalithica</td>\n<td>Lorde da pedra</td>\n<td>Ato 4</td>\n<td><code>thane kayalithica</code></td>\n<td>Livro cap. 6</td>\n</tr>\n<tr>\n<td>Jarl Storvald</td>\n<td>Lorde do gelo</td>\n<td>Ato 4</td>\n<td><code>jarl storvald</code></td>\n<td>Livro p.167, 189 PV</td>\n</tr>\n<tr>\n<td>Duke Zalto</td>\n<td>Lorde do fogo</td>\n<td>Ato 4</td>\n<td><code>duke zalto</code></td>\n<td>Livro p.186, 221 PV</td>\n</tr>\n<tr>\n<td>Countess Sansuri</td>\n<td>Lorde da nuvem</td>\n<td>Ato 4</td>\n<td><code>countess sansuri</code></td>\n<td>Livro p.194</td>\n</tr>\n<tr>\n<td>Emira Ayla Zeif</td>\n<td>Lorde do deserto</td>\n<td>Pirâmide</td>\n<td><code>Z-04</code></td>\n<td>Zeif, 217 PV</td>\n</tr>\n<tr>\n<td>Ysolde Varkas</td>\n<td>Voz do Culto entre os dragões</td>\n<td>Arcos</td>\n<td><code>Y-2</code></td>\n<td>Novo (base Mage)</td>\n</tr>\n<tr>\n<td>Klauth</td>\n<td>Vermelho ancião</td>\n<td>A5</td>\n<td><code>A5-2</code></td>\n<td>SRD + Livro p.97</td>\n</tr>\n<tr>\n<td>Claugiyliamatar</td>\n<td>Verde anciã</td>\n<td>A1</td>\n<td><code>A1-2</code></td>\n<td>SRD + Livro p.98</td>\n</tr>\n<tr>\n<td>Arveiaturace</td>\n<td>Branca anciã</td>\n<td>A4</td>\n<td><code>A4-2</code></td>\n<td>SRD Ancient White</td>\n</tr>\n<tr>\n<td>Voaraghamanthar</td>\n<td>Negro ancião (e o gêmeo)</td>\n<td>A2</td>\n<td><code>A2-2</code></td>\n<td>SRD Ancient Black</td>\n</tr>\n</tbody>\n</table>"
+     },
+     "sort": 200000,
+     "ownership": {
+      "default": -1
+     }
+    },
+    {
+     "_id": "l4cVeyRKOng89zg0",
+     "name": "10.2 Nível 2",
+     "type": "text",
+     "title": {
+      "show": true,
+      "level": 2
+     },
+     "text": {
+      "format": 1,
+      "content": "<p><strong>Atos 1 e 2</strong> [Livro p.249-258 para os especiais]</p>\n<table>\n<thead>\n<tr>\n<th>PdM</th>\n<th>Quem é</th>\n<th>Token</th>\n<th>Ficha</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>Morak Ur'gray</td>\n<td>Anão que encontra o grupo em Nightstone e oferece missão</td>\n<td><code>morak ur'gray</code></td>\n<td>Livro</td>\n</tr>\n<tr>\n<td>Kella Darkhor</td>\n<td>Espiã infiltrada em Nightstone</td>\n<td><code>kella darkhor</code></td>\n<td>Livro</td>\n</tr>\n<tr>\n<td>Xolkin Alassandar</td>\n<td>Meio-elfo líder das Seven Snakes</td>\n<td><code>xolkin alassandar</code></td>\n<td>Livro</td>\n</tr>\n<tr>\n<td>Daphne Featherstone</td>\n<td>Dama de companhia da Lady Nandar, refugiada nas cavernas</td>\n<td>genérico <code>commoner</code></td>\n<td>SRD Commoner</td>\n</tr>\n<tr>\n<td>Hark</td>\n<td>Chefe goblin das Dripping Caves</td>\n<td>genérico <code>goblin boss</code></td>\n<td>MM ou substituto (11.4)</td>\n</tr>\n<tr>\n<td>Gurrash e Norgra</td>\n<td>Chefe orc e seu tenente</td>\n<td><code>orc war chief</code>, <code>orc eye of gruumsh</code></td>\n<td>MM ou substituto (11.4)</td>\n</tr>\n<tr>\n<td>Augrek Brighthelm</td>\n<td>Delegada do xerife em Bryn Shander</td>\n<td><code>augrek brighthelm</code></td>\n<td>Livro p.249</td>\n</tr>\n<tr>\n<td>Sirac of Suzail</td>\n<td>Pescador devoto caçado pela pedra de sangue</td>\n<td><code>Sirac of Suzail</code></td>\n<td>Livro p.249</td>\n</tr>\n<tr>\n<td>Duvessa Shane</td>\n<td>Oradora de Bryn Shander</td>\n<td><code>duvessa shane</code></td>\n<td>Livro p.250</td>\n</tr>\n<tr>\n<td>Markham Southwell</td>\n<td>Xerife de Bryn Shander</td>\n<td><code>markham southwell</code></td>\n<td>Livro p.250</td>\n</tr>\n<tr>\n<td>Beldora</td>\n<td>Harpista disfarçada de pedinte</td>\n<td><code>beldora</code></td>\n<td>Livro p.251</td>\n</tr>\n<tr>\n<td>Sir Baric Nylef</td>\n<td>Cavaleiro da Manopla atrás de Worvil</td>\n<td><code>sir baric nylef</code></td>\n<td>Livro p.251</td>\n</tr>\n<tr>\n<td>Shalvus Martholio</td>\n<td>Pastor a serviço dos Zhentarim</td>\n<td><code>shalvus martholio</code></td>\n<td>Livro p.252</td>\n</tr>\n<tr>\n<td>Lifferlas</td>\n<td>Árvore desperta de Goldenfields</td>\n<td><code>lifferlas</code></td>\n<td>Livro p.252</td>\n</tr>\n<tr>\n<td>Zi Liang</td>\n<td>Devota de Chauntea que patrulha sozinha</td>\n<td><code>zi liang</code></td>\n<td>Livro p.253</td>\n</tr>\n<tr>\n<td>Miros Xelbrin</td>\n<td>Estalajadeiro ex-atração de circo</td>\n<td><code>miros xelbrin</code></td>\n<td>Livro p.253</td>\n</tr>\n<tr>\n<td>Naxene Drathkala</td>\n<td>Maga da Ordem Vigilante</td>\n<td><code>naxene drathkala</code></td>\n<td>Livro p.254</td>\n</tr>\n<tr>\n<td>Oren Yogilvy</td>\n<td>Bardo halfling encrenqueiro</td>\n<td><code>oren yogilvy</code></td>\n<td>Livro p.254</td>\n</tr>\n<tr>\n<td>Darathra Shendrel</td>\n<td>Lady Protetora de Triboar, Harpista</td>\n<td><code>darathra shendrel</code></td>\n<td>Livro p.255</td>\n</tr>\n<tr>\n<td>Darz Helgar</td>\n<td>Zelador do acampamento, ex-ladrão</td>\n<td><code>darz helgar</code></td>\n<td>Livro p.255</td>\n</tr>\n<tr>\n<td>Narth Tezrin</td>\n<td>Comerciante de Triboar</td>\n<td><code>narth tezrin</code></td>\n<td>Livro p.256</td>\n</tr>\n<tr>\n<td>Urgala Meltimer</td>\n<td>Estalajadeira e ex-aventureira</td>\n<td><code>urgala meltimer</code></td>\n<td>Livro p.256</td>\n</tr>\n<tr>\n<td>Othovir</td>\n<td>Seleiro de passado reservado</td>\n<td><code>othovir</code></td>\n<td>Livro p.257</td>\n</tr>\n<tr>\n<td>Ghelryn Foehammer</td>\n<td>Ferreiro anão que odeia gigantes</td>\n<td><code>ghelryn foehammer</code></td>\n<td>Livro p.257</td>\n</tr>\n</tbody>\n</table>\n<p><strong>Atos 3 e 4</strong></p>\n<table>\n<thead>\n<tr>\n<th>PdM</th>\n<th>Quem é</th>\n<th>Token</th>\n<th>Ficha</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>Moog</td>\n<td>Gigante da colina deprimida na Torre Antiga, abandonada por causa de Guh</td>\n<td>genérico <code>hill giant</code></td>\n<td>SRD Hill Giant</td>\n</tr>\n<tr>\n<td>Eigeron</td>\n<td>Fantasma de gigante no Eye</td>\n<td><code>eigeron's ghost</code></td>\n<td>Livro p.131</td>\n</tr>\n<tr>\n<td>Delsephine</td>\n<td>Líder da tripulação do dirigível</td>\n<td><code>A5-6</code></td>\n<td>SRD Cultist ou Cult Fanatic</td>\n</tr>\n<tr>\n<td>Nirva e Jaral</td>\n<td>Irmãos gigantes das nuvens em Secomber</td>\n<td>genérico <code>cloud giant</code></td>\n<td>SRD Cloud Giant</td>\n</tr>\n<tr>\n<td>Silixia</td>\n<td>Dragoa de latão jovem do Gray Vale</td>\n<td><code>brass dragon</code></td>\n<td>SRD Young Brass</td>\n</tr>\n<tr>\n<td>Zorkh</td>\n<td>Gigante de pedra mudo de Orlbar</td>\n<td>genérico <code>stone giant</code></td>\n<td>SRD Stone Giant</td>\n</tr>\n<tr>\n<td>Stolvor e Zaastrid</td>\n<td>Gigantes do fogo com bastões do Vonindod</td>\n<td>genérico <code>fire giant</code></td>\n<td>SRD Fire Giant</td>\n</tr>\n<tr>\n<td>Kaltivar</td>\n<td>Gigante do gelo no cerco de Xantharl's Keep</td>\n<td>genérico <code>frost giant</code></td>\n<td>SRD Frost Giant</td>\n</tr>\n<tr>\n<td>Worvil Forkbeard</td>\n<td>O anão procurado</td>\n<td>genérico <code>bandit captain</code></td>\n<td>SRD</td>\n</tr>\n<tr>\n<td>Tylandar</td>\n<td>Nobre aniversariante de Amphail</td>\n<td>genérico <code>noble</code></td>\n<td>SRD Noble</td>\n</tr>\n<tr>\n<td>Oboth</td>\n<td>Líder mercenário em Mornbryn's Shield</td>\n<td>genérico <code>veteran</code></td>\n<td>Livro p.101</td>\n</tr>\n<tr>\n<td>Orok</td>\n<td>Menino fugido da tribo Urso Azul</td>\n<td>genérico <code>commoner</code></td>\n<td>Livro p.117</td>\n</tr>\n<tr>\n<td>Hydia Moonmusk</td>\n<td>Xamã ligada a Deadstone Cleft</td>\n<td><code>hydia moonmusk</code></td>\n<td>Livro cap. 6</td>\n</tr>\n<tr>\n<td>Gryhawk</td>\n<td>Prisioneiro em Grudd Haug, espião de Kayalithica [Remix]</td>\n<td><code>X-11</code></td>\n<td>SRD Berserker</td>\n</tr>\n<tr>\n<td>Felgolos</td>\n<td>Dragão de bronze preso por Sansuri</td>\n<td><code>bronze dragon</code></td>\n<td>Livro cap. 9</td>\n</tr>\n<tr>\n<td>Mulara e Nimbolo</td>\n<td>Casal de gigantes das nuvens prudentes em Waterdeep</td>\n<td>genérico <code>cloud giant</code></td>\n<td>SRD</td>\n</tr>\n<tr>\n<td>Duchess Brimskarda e Zaltember</td>\n<td>Família de Zalto</td>\n<td><code>duchess briskarda</code>, <code>zaltember</code></td>\n<td>Livro cap. 8</td>\n</tr>\n<tr>\n<td>Maegera</td>\n<td>Primordial do fogo</td>\n<td><code>maegera the dawn titan</code></td>\n<td>Livro p.243</td>\n</tr>\n</tbody>\n</table>\n<p><strong>Dragões e aliados</strong> [Novo]</p>\n<table>\n<thead>\n<tr>\n<th>PdM</th>\n<th>Arco</th>\n<th>Token</th>\n<th>Ficha</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>Hesper Ramagris</td>\n<td>A1</td>\n<td><code>A1-6</code></td>\n<td>SRD Druid</td>\n</tr>\n<tr>\n<td>Odile Marrec</td>\n<td>A2</td>\n<td><code>A2-6</code></td>\n<td>SRD Veteran</td>\n</tr>\n<tr>\n<td>Waervaerendor</td>\n<td>A2</td>\n<td><code>A2-2</code> (espelhado)</td>\n<td>SRD Ancient Black</td>\n</tr>\n<tr>\n<td>Anaxaster, Chezzaran</td>\n<td>A3</td>\n<td><code>A3-2</code>, <code>A3-3</code></td>\n<td>SRD Adult Blue</td>\n</tr>\n<tr>\n<td>Tamsin Vell</td>\n<td>A3</td>\n<td><code>A3-7</code></td>\n<td>SRD Scout</td>\n</tr>\n<tr>\n<td>Korra Icetooth</td>\n<td>A4</td>\n<td><code>A4-6</code></td>\n<td>SRD Berserker</td>\n</tr>\n<tr>\n<td>Eco de Ashardalon</td>\n<td>A6</td>\n<td><code>A6-2</code></td>\n<td>Novo (base Adult Red)</td>\n</tr>\n<tr>\n<td>Dydd</td>\n<td>A6</td>\n<td><code>A6-6</code></td>\n<td>SRD Druid</td>\n</tr>\n</tbody>\n</table>\n<p><strong>Ato 5</strong></p>\n<table>\n<thead>\n<tr>\n<th>PdM</th>\n<th>Quem é</th>\n<th>Token</th>\n<th>Ficha</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>Vaal</td>\n<td>Conde gigante das nuvens na corte</td>\n<td><code>vaal</code></td>\n<td>SRD Cloud Giant</td>\n</tr>\n<tr>\n<td>Tartha</td>\n<td>Duquesa gigante do fogo na corte</td>\n<td>genérico <code>fire giant</code></td>\n<td>SRD</td>\n</tr>\n<tr>\n<td>Hellenhild</td>\n<td>Barão gigante do gelo na corte</td>\n<td><code>hellenhild</code></td>\n<td>SRD Frost Giant</td>\n</tr>\n<tr>\n<td>Braxow</td>\n<td>Barão gigante de pedra na corte</td>\n<td><code>braxow</code></td>\n<td>SRD Stone Giant</td>\n</tr>\n<tr>\n<td>Nimir</td>\n<td>Guarda leal que crê na aliança com os pequenos</td>\n<td><code>nimir</code></td>\n<td>Livro p.258</td>\n</tr>\n<tr>\n<td>Orlekto</td>\n<td>Apaixonado por Mirran, traidor</td>\n<td><code>orlekto</code></td>\n<td>Livro p.258</td>\n</tr>\n<tr>\n<td>Vaasha</td>\n<td>Caçadora franca da corte</td>\n<td><code>vaasha</code></td>\n<td>Livro p.258</td>\n</tr>\n<tr>\n<td>Lord Khaspere Drylund</td>\n<td>Dono do navio-cassino Grand Dame</td>\n<td><code>khaspere drylund</code></td>\n<td>SRD Noble modificado</td>\n</tr>\n<tr>\n<td>Pow Ming</td>\n<td>Maga chefe de segurança da Grand Dame</td>\n<td><code>pow ming</code></td>\n<td>Livro p.218</td>\n</tr>\n<tr>\n<td>Nelvin Storn, Klarz, Drashk, Sharlasta Stormsword</td>\n<td>Capitães das rotas de busca</td>\n<td>genérico <code>bandit captain</code></td>\n<td>Livro cap. 10 e 11</td>\n</tr>\n<tr>\n<td>Tholtz Daggerdark</td>\n<td>Contato em Luskan</td>\n<td><code>tholtz daggerdark</code></td>\n<td>Livro cap. 10</td>\n</tr>\n<tr>\n<td>Rool</td>\n<td>Meio-orc imediato do Morkoth</td>\n<td>genérico <code>assassin</code></td>\n<td>SRD Assassin</td>\n</tr>\n<tr>\n<td>Skum Lord, líder Reefkin, Ghald, Unferth</td>\n<td>Células da Sociedade Kraken [Remix]</td>\n<td><code>X-01</code>, <code>X-02</code>, <code>X-06</code>, <code>X-07</code></td>\n<td>Novo (bases SRD)</td>\n</tr>\n<tr>\n<td>Laeral Silverhand</td>\n<td>Senhora de Águas Profundas</td>\n<td><code>archmage</code></td>\n<td>SRD Archmage</td>\n</tr>\n<tr>\n<td>Rainha Neri</td>\n<td>A morta que move a trama</td>\n<td><code>X-05</code> (memória)</td>\n<td>sem ficha</td>\n</tr>\n</tbody>\n</table>\n<p><strong>Pirâmide</strong> [Zeif]</p>\n<table>\n<thead>\n<tr>\n<th>PdM</th>\n<th>Quem é</th>\n<th>Token</th>\n<th>Ficha</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>Alitook</td>\n<td>Gigante do deserto com sua roca</td>\n<td><code>Z-01</code></td>\n<td>Zeif / versão própria</td>\n</tr>\n<tr>\n<td>Naymar e Allyaia</td>\n<td>Ladrões da cabeça gigante</td>\n<td><code>Z-01</code>, <code>Z-02</code></td>\n<td>idem</td>\n</tr>\n<tr>\n<td>Yalaya e Rabira</td>\n<td>Batedoras vistas em Ascore</td>\n<td><code>Z-02</code></td>\n<td>idem</td>\n</tr>\n<tr>\n<td>Calamed Zeif</td>\n<td>Marido da Emira, 200 PV, senha \"sagrund\"</td>\n<td><code>Z-06</code></td>\n<td>Zeif</td>\n</tr>\n<tr>\n<td>Mira Burma</td>\n<td>Presente na área 14A</td>\n<td><code>Z-07</code></td>\n<td>idem</td>\n</tr>\n<tr>\n<td>Ulmay</td>\n<td>Erudito descontente</td>\n<td><code>Z-08</code></td>\n<td>idem</td>\n</tr>\n<tr>\n<td>Zali, Dalla, Barabay, Harume, Multama, Hadra, Vikal</td>\n<td>Guardas e moradores</td>\n<td><code>Z-01</code>, <code>Z-02</code></td>\n<td>idem</td>\n</tr>\n<tr>\n<td>Farragut</td>\n<td>Dragão de cobre adulto cativo, reduzido a 20 PV</td>\n<td><code>copper dragon</code></td>\n<td>SRD Adult Copper com 20 PV</td>\n</tr>\n<tr>\n<td>Vadul Sasson</td>\n<td>Estudioso em Luskan</td>\n<td>genérico <code>mage</code></td>\n<td>SRD Mage</td>\n</tr>\n<tr>\n<td>Kayga, Isa, Dariq</td>\n<td>Envolvidos contra Count Nimbolo em Waterdeep</td>\n<td>genérico <code>scout</code></td>\n<td>Zeif</td>\n</tr>\n<tr>\n<td>Erlin the Great</td>\n<td>Jotun aprisionado</td>\n<td><code>Z-10</code></td>\n<td>Tome of Beasts ou versão própria</td>\n</tr>\n</tbody>\n</table>"
+     },
+     "sort": 300000,
+     "ownership": {
+      "default": -1
+     }
+    },
+    {
+     "_id": "6Vwmv5JdRof4aPdL",
+     "name": "10.3 Nível 3",
+     "type": "text",
+     "title": {
+      "show": true,
+      "level": 2
+     },
+     "text": {
+      "format": 1,
+      "content": "<ul>\n<li>Aldeões de Nightstone por família: Agganor, Delfryndel, Hulvaarn, Nesper, Osstra, Hawksummer.</li>\n<li>Comerciantes e moradores das três cidades do Ato 2.</li>\n<li>Cultistas do dirigível: Nyzroth, Brassik, Laz, Oriskus, Perella, Trait, Zalthia (token <code>cultist</code>).</li>\n<li>Albie Grizlow e Leshonna Daar (Uluvin); Zara Dalkor (Helm's Hold); Tamalin (Calling Horns); Dasharra (Fireshear); Fylo Nelgorn e Gundahella (Nesmé); Tau (One Stone).</li>\n<li>Cog e demais tripulantes citados nos capítulos 7, 10 e 11.</li>\n<li>PdMs dos demais encontros do atlas: criar na hora da montagem do <code>J3.A</code>.</li>\n</ul>"
+     },
+     "sort": 400000,
+     "ownership": {
+      "default": -1
+     }
+    }
+   ],
+   "folder": "EF2Kq1aEjc8DRQto",
+   "ownership": {
+    "default": 0
+   },
+   "flags": {
+    "skt-remix-ptbr": {
+     "code": "J0.G4"
+    }
+   },
+   "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "dnd5e",
+    "systemVersion": "6.1.2"
+   }
+  },
+  {
+   "_id": "Nxram4P4WM7ZQ1k4",
+   "name": "Painel de Relógios",
+   "pages": [
+    {
+     "_id": "7NyePB8AxV4zLgYw",
+     "name": "Relógios",
+     "type": "text",
+     "title": {
+      "show": true,
+      "level": 2
+     },
+     "text": {
+      "format": 1,
+      "content": "<p>Use a macro Painel de Relógios para marcar.</p>\n<table>\n<thead>\n<tr>\n<th>Relógio</th>\n<th>Segmentos</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>Crânios de Ayla</td>\n<td>○○○○○○</td>\n</tr>\n<tr>\n<td>Pacto das Escamas</td>\n<td>○○○○○○</td>\n</tr>\n<tr>\n<td>Fúria: Guh</td>\n<td>○○○○</td>\n</tr>\n<tr>\n<td>Fúria: Kayalithica</td>\n<td>○○○○</td>\n</tr>\n<tr>\n<td>Fúria: Storvald</td>\n<td>○○○○</td>\n</tr>\n<tr>\n<td>Fúria: Zalto</td>\n<td>○○○○</td>\n</tr>\n<tr>\n<td>Fúria: Sansuri</td>\n<td>○○○○</td>\n</tr>\n<tr>\n<td>Trono em Ruínas</td>\n<td>○○○○○○</td>\n</tr>\n<tr>\n<td>Maré do Kraken</td>\n<td>○○○○</td>\n</tr>\n</tbody>\n</table>"
+     },
+     "sort": 100000,
+     "ownership": {
+      "default": -1
+     }
+    }
+   ],
+   "folder": "EF2Kq1aEjc8DRQto",
+   "ownership": {
+    "default": 0
+   },
+   "flags": {
+    "skt-remix-ptbr": {
+     "code": "J0.R"
+    }
+   },
+   "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "dnd5e",
+    "systemVersion": "6.1.2"
+   }
+  },
+  {
+   "_id": "p1POQE4eJ4PVwT9H",
+   "name": "H-01 Mapa do Norte",
+   "pages": [
+    {
+     "_id": "v2PFXBLBop53v5GV",
+     "name": "Mapa do Norte",
+     "type": "image",
+     "title": {
+      "show": true,
+      "level": 1
+     },
+     "src": "modules/skt-remix-ptbr/assets/maps/oficiais/s0-02-the-north-mapa-dos-jogadores.webp",
+     "image": {
+      "caption": ""
+     },
+     "sort": 0,
+     "ownership": {
+      "default": -1
+     }
+    },
+    {
+     "_id": "3AVJ0sW5AN04IXdD",
+     "name": "Sobre o mapa",
+     "type": "text",
+     "title": {
+      "show": true,
+      "level": 2
+     },
+     "text": {
+      "format": 1,
+      "content": "<p>O Norte, como os viajantes o conhecem.</p>"
+     },
+     "sort": 100000,
+     "ownership": {
+      "default": -1
+     }
+    }
+   ],
+   "folder": "EF2Kq1aEjc8DRQto",
+   "ownership": {
+    "default": 0
+   },
+   "flags": {
+    "skt-remix-ptbr": {
+     "code": "H-01"
+    }
+   },
+   "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "dnd5e",
+    "systemVersion": "6.1.2"
+   }
+  }
+ ],
+ "scenes": [
+  {
+   "_id": "jVgPcHx6J8Cac1PW",
+   "name": "S0-01 · Abertura",
+   "navigation": false,
+   "width": 3840,
+   "height": 2160,
+   "padding": 0,
+   "grid": {
+    "type": 0,
+    "size": 100,
+    "distance": 5,
+    "units": "ft"
+   },
+   "tokenVision": false,
+   "fog": {
+    "mode": 0
+   },
+   "environment": {
+    "darknessLevel": 0,
+    "globalLight": {
+     "enabled": true
+    }
+   },
+   "initialLevel": "M2NQWczSc9IhHidH",
+   "levels": [
+    {
+     "_id": "M2NQWczSc9IhHidH",
+     "name": "Térreo",
+     "elevation": {
+      "bottom": 0,
+      "top": 20
+     },
+     "background": {
+      "src": "modules/skt-remix-ptbr/assets/art/capas/capa-ato0.webp"
+     },
+     "sort": 0
+    }
+   ],
+   "walls": [],
+   "lights": [],
+   "tokens": [],
+   "notes": [],
+   "regions": [],
+   "tiles": [],
+   "drawings": [],
+   "sounds": [],
+   "thumb": "modules/skt-remix-ptbr/assets/thumbs/s0-01.webp",
+   "folder": "tLDwlyo6M6Fpb7kk",
+   "sort": 0,
+   "ownership": {
+    "default": 0
+   },
+   "flags": {
+    "skt-remix-ptbr": {
+     "code": "S0-01"
+    }
+   },
+   "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "dnd5e",
+    "systemVersion": "6.1.2"
+   }
+  },
+  {
+   "_id": "a1vBeYQjCZ53uruf",
+   "name": "S0-02 · O Norte",
+   "navigation": false,
+   "width": 4500,
+   "height": 1860,
+   "padding": 0,
+   "grid": {
+    "type": 0,
+    "size": 100,
+    "distance": 5,
+    "units": "ft"
+   },
+   "tokenVision": false,
+   "fog": {
+    "mode": 0
+   },
+   "environment": {
+    "darknessLevel": 0,
+    "globalLight": {
+     "enabled": true
+    }
+   },
+   "initialLevel": "7fxUfZTduSyHXUGU",
+   "levels": [
+    {
+     "_id": "7fxUfZTduSyHXUGU",
+     "name": "Térreo",
+     "elevation": {
+      "bottom": 0,
+      "top": 20
+     },
+     "background": {
+      "src": "modules/skt-remix-ptbr/assets/maps/oficiais/s0-02-the-north-mapa-dos-jogadores.webp"
+     },
+     "sort": 0
+    }
+   ],
+   "walls": [],
+   "lights": [],
+   "tokens": [],
+   "notes": [],
+   "regions": [],
+   "tiles": [],
+   "drawings": [],
+   "sounds": [],
+   "thumb": "modules/skt-remix-ptbr/assets/thumbs/s0-02.webp",
+   "folder": "tLDwlyo6M6Fpb7kk",
+   "sort": 0,
+   "ownership": {
+    "default": 0
+   },
+   "flags": {
+    "skt-remix-ptbr": {
+     "code": "S0-02"
+    }
+   },
+   "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "dnd5e",
+    "systemVersion": "6.1.2"
+   }
+  }
+ ],
+ "tables": [],
+ "macros": [
+  {
+   "_id": "BNgC7k0EeJBQqNuX",
+   "name": "M-01 Painel de Relógios",
+   "type": "script",
+   "scope": "global",
+   "command": "// M-01 Painel de Relógios: marca ou apaga segmentos e redesenha a página do painel.\nconst MOD = \"skt-remix-ptbr\";\nconst journal = game.journal.find(j => j.flags?.[MOD]?.code === \"J0.R\");\nif (!journal) return ui.notifications.warn(\"Importe a aventura do Ato 0: falta o Painel de Relógios.\");\nconst pagina = journal.pages.contents[0];\nconst relogios = [\n  [\"cranios\", \"Crânios de Ayla\", 6], [\"escamas\", \"Pacto das Escamas\", 6], [\"guh\", \"Fúria: Guh\", 4],\n  [\"kayalithica\", \"Fúria: Kayalithica\", 4], [\"storvald\", \"Fúria: Storvald\", 4], [\"zalto\", \"Fúria: Zalto\", 4],\n  [\"sansuri\", \"Fúria: Sansuri\", 4], [\"trono\", \"Trono em Ruínas\", 6], [\"kraken\", \"Maré do Kraken\", 4]\n];\nconst estado = foundry.utils.deepClone(pagina.flags?.[MOD]?.relogios ?? {});\nconst desenho = (n, max) => \"●\".repeat(n) + \"○\".repeat(max - n);\nconst opcoes = relogios.map(([id, nome, max]) =>\n  `<option value=\"${id}\">${nome} ${desenho(estado[id] ?? 0, max)}</option>`).join(\"\");\nconst resposta = await foundry.applications.api.DialogV2.wait({\n  window: { title: \"Painel de Relógios\" },\n  content: `<label>Relógio <select name=\"relogio\">${opcoes}</select></label>`,\n  buttons: [\n    { action: \"mais\", label: \"Avançar\", callback: (e, b) => [b.form.elements.relogio.value, 1] },\n    { action: \"menos\", label: \"Voltar\", callback: (e, b) => [b.form.elements.relogio.value, -1] },\n    { action: \"abrir\", label: \"Só abrir\", callback: () => [\"abrir\", 0] }\n  ],\n  rejectClose: false\n});\nif (!resposta) return;\nconst [id, passo] = resposta;\nif (passo) {\n  const [, nome, max] = relogios.find(r => r[0] === id);\n  estado[id] = Math.clamp((estado[id] ?? 0) + passo, 0, max);\n  const linhas = relogios.map(([k, n, m]) =>\n    `<tr><td>${n}</td><td>${desenho(estado[k] ?? 0, m)}</td></tr>`).join(\"\");\n  await pagina.update({\n    \"text.content\": `<p>Use a macro Painel de Relógios para marcar.</p><table>${linhas}</table>`,\n    [`flags.${MOD}.relogios`]: estado\n  });\n  ui.notifications.info(`${nome}: ${estado[id]}/${max}${estado[id] === max ? \" (encheu!)\" : \"\"}`);\n}\njournal.sheet.render(true);\n",
+   "img": "icons/svg/dice-target.svg",
+   "folder": "WMVJB0PAeCLdKowQ",
+   "ownership": {
+    "default": 0
+   },
+   "flags": {
+    "skt-remix-ptbr": {
+     "code": "M-01"
+    }
+   },
+   "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "dnd5e",
+    "systemVersion": "6.1.2"
+   }
+  },
+  {
+   "_id": "7B3AdAZBltSAhTPb",
+   "name": "M-03 Pista entregue",
+   "type": "script",
+   "scope": "global",
+   "command": "// M-03 Pista entregue: marca ou desmarca uma revelação no journal de pistas (J0.G3).\nconst MOD = \"skt-remix-ptbr\";\nconst journal = game.journal.find(j => j.flags?.[MOD]?.code === \"J0.G3\");\nif (!journal) return ui.notifications.warn(\"Importe a aventura do Ato 0: falta o journal de pistas.\");\nconst paginas = journal.pages.contents.sort((a, b) => a.sort - b.sort);\nconst opcoes = paginas.map(p => `<option value=\"${p.id}\">${p.name}</option>`).join(\"\");\nconst id = await foundry.applications.api.DialogV2.wait({\n  window: { title: \"Pista entregue\" },\n  content: `<label>Revelação <select name=\"pagina\">${opcoes}</select></label>`,\n  buttons: [{ action: \"marcar\", label: \"Marcar ou desmarcar\", callback: (e, b) => b.form.elements.pagina.value }],\n  rejectClose: false\n});\nif (!id) return;\nconst pagina = journal.pages.get(id);\nconst marcada = pagina.name.startsWith(\"[entregue] \");\nawait pagina.update({ name: marcada ? pagina.name.slice(11) : `[entregue] ${pagina.name}` });\nui.notifications.info(marcada ? \"Revelação desmarcada.\" : \"Revelação marcada como entregue.\");\n",
+   "img": "icons/svg/dice-target.svg",
+   "folder": "WMVJB0PAeCLdKowQ",
+   "ownership": {
+    "default": 0
+   },
+   "flags": {
+    "skt-remix-ptbr": {
+     "code": "M-03"
+    }
+   },
+   "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "dnd5e",
+    "systemVersion": "6.1.2"
+   }
+  }
+ ],
+ "playlists": [
+  {
+   "_id": "5vuD1lET9ALznnET",
+   "name": "Cidade",
+   "mode": 0,
+   "sounds": [],
+   "playing": false,
+   "folder": "xwSc0nNxZJcv0DbP",
+   "ownership": {
+    "default": 0
+   },
+   "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "dnd5e",
+    "systemVersion": "6.1.2"
+   }
+  },
+  {
+   "_id": "infNQFIEMty5aww8",
+   "name": "Estrada",
+   "mode": 0,
+   "sounds": [],
+   "playing": false,
+   "folder": "xwSc0nNxZJcv0DbP",
+   "ownership": {
+    "default": 0
+   },
+   "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "dnd5e",
+    "systemVersion": "6.1.2"
+   }
+  },
+  {
+   "_id": "9gdbOAWF3C27npT8",
+   "name": "Ermo gelado",
+   "mode": 0,
+   "sounds": [],
+   "playing": false,
+   "folder": "xwSc0nNxZJcv0DbP",
+   "ownership": {
+    "default": 0
+   },
+   "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "dnd5e",
+    "systemVersion": "6.1.2"
+   }
+  },
+  {
+   "_id": "duo75d2hc9GU7CdD",
+   "name": "Floresta",
+   "mode": 0,
+   "sounds": [],
+   "playing": false,
+   "folder": "xwSc0nNxZJcv0DbP",
+   "ownership": {
+    "default": 0
+   },
+   "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "dnd5e",
+    "systemVersion": "6.1.2"
+   }
+  },
+  {
+   "_id": "JVEtu9fygjqcAnIt",
+   "name": "Pântano",
+   "mode": 0,
+   "sounds": [],
+   "playing": false,
+   "folder": "xwSc0nNxZJcv0DbP",
+   "ownership": {
+    "default": 0
+   },
+   "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "dnd5e",
+    "systemVersion": "6.1.2"
+   }
+  },
+  {
+   "_id": "uP35KFt6q90nelLh",
+   "name": "Caverna",
+   "mode": 0,
+   "sounds": [],
+   "playing": false,
+   "folder": "xwSc0nNxZJcv0DbP",
+   "ownership": {
+    "default": 0
+   },
+   "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "dnd5e",
+    "systemVersion": "6.1.2"
+   }
+  },
+  {
+   "_id": "okOztiRBu0FMR7CT",
+   "name": "Deserto",
+   "mode": 0,
+   "sounds": [],
+   "playing": false,
+   "folder": "xwSc0nNxZJcv0DbP",
+   "ownership": {
+    "default": 0
+   },
+   "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "dnd5e",
+    "systemVersion": "6.1.2"
+   }
+  },
+  {
+   "_id": "5uinbatNRd626jmM",
+   "name": "Mar",
+   "mode": 0,
+   "sounds": [],
+   "playing": false,
+   "folder": "xwSc0nNxZJcv0DbP",
+   "ownership": {
+    "default": 0
+   },
+   "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "dnd5e",
+    "systemVersion": "6.1.2"
+   }
+  },
+  {
+   "_id": "4CEGxSi1whbtmy8a",
+   "name": "Salão de gigantes",
+   "mode": 0,
+   "sounds": [],
+   "playing": false,
+   "folder": "xwSc0nNxZJcv0DbP",
+   "ownership": {
+    "default": 0
+   },
+   "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "dnd5e",
+    "systemVersion": "6.1.2"
+   }
+  },
+  {
+   "_id": "uPKKjTVaZzQZ42yr",
+   "name": "Combate",
+   "mode": 0,
+   "sounds": [],
+   "playing": false,
+   "folder": "xwSc0nNxZJcv0DbP",
+   "ownership": {
+    "default": 0
+   },
+   "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "dnd5e",
+    "systemVersion": "6.1.2"
+   }
+  },
+  {
+   "_id": "XMWsFFt0gM80KmEl",
+   "name": "Combate de chefe",
+   "mode": 0,
+   "sounds": [],
+   "playing": false,
+   "folder": "xwSc0nNxZJcv0DbP",
+   "ownership": {
+    "default": 0
+   },
+   "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "dnd5e",
+    "systemVersion": "6.1.2"
+   }
+  },
+  {
+   "_id": "eBmNsTtBh8Ufa0eR",
+   "name": "Dragão se aproxima",
+   "mode": 0,
+   "sounds": [],
+   "playing": false,
+   "folder": "xwSc0nNxZJcv0DbP",
+   "ownership": {
+    "default": 0
+   },
+   "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "dnd5e",
+    "systemVersion": "6.1.2"
+   }
+  },
+  {
+   "_id": "qk2uSgL7YPtr8cMw",
+   "name": "Mistério",
+   "mode": 0,
+   "sounds": [],
+   "playing": false,
+   "folder": "xwSc0nNxZJcv0DbP",
+   "ownership": {
+    "default": 0
+   },
+   "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "dnd5e",
+    "systemVersion": "6.1.2"
+   }
+  },
+  {
+   "_id": "cEOxL751SxMCh1qj",
+   "name": "Descanso",
+   "mode": 0,
+   "sounds": [],
+   "playing": false,
+   "folder": "xwSc0nNxZJcv0DbP",
+   "ownership": {
+    "default": 0
+   },
+   "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "dnd5e",
+    "systemVersion": "6.1.2"
+   }
+  }
+ ],
+ "cards": [],
+ "combats": []
+}

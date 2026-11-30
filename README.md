@@ -10,7 +10,7 @@ Módulo de mesa para Foundry VTT: a aventura oficial *Storm King's Thunder* reor
 | Foundry VTT | v14 (referência 14.371) |
 | Sistema | D&D Fifth Edition (`dnd5e`) 6.1.2, com **Rules Version** em **Legacy** (regras de 2014) |
 | Mesa | 4 jogadores, níveis 1 a 12 (pode começar no 5) |
-| Estado atual | Etapa 1 concluída. Etapa 2 em andamento: mapas prontos, fichas em conferência |
+| Estado atual | Etapa 1 concluída. Etapas 1 e 2 prontas (Atos 0 e 1), aguardando teste na mesa |
 
 ## Instalação
 
@@ -32,8 +32,8 @@ Todos ficam na pasta **Storm King's Thunder** e só o Mestre os vê.
 
 | Compêndio | Conteúdo previsto | Situação |
 |---|---|---|
-| `skt-ato0` | Sessão zero e Guia do Mestre: drive da história, relógios, pistas, facções | vazio |
-| `skt-ato1` | A Grande Agitação: Nightstone, Dripping Caves, torre de Zephyros | vazio |
+| `skt-ato0` | Sessão zero e Guia do Mestre: drive da história, relógios, pistas, facções | 10 journals, 2 cenas, 2 macros, 14 playlists vazias |
+| `skt-ato1` | A Grande Agitação: Nightstone, Dripping Caves, torre de Zephyros | 3 cenas, 36 atores, 5 itens, 9 journals |
 | `skt-ato2` | Rumores: Bryn Shander, Goldenfields, Triboar | vazio |
 | `skt-ato3` | Fronteira Selvagem: atlas do Norte, Eye of the All-Father, dirigível | vazio |
 | `skt-ato4` | Lordes Gigantes: um documento por covil | vazio |
@@ -44,12 +44,12 @@ Todos ficam na pasta **Storm King's Thunder** e só o Mestre os vê.
 
 O que já vem no pacote: os 40 mapas oficiais (versão dos jogadores), 9 versões do Mestre e 196 tokens.
 
-**Como usar (quando houver conteúdo):** abra o compêndio do ato, abra a aventura e use **Import**. Reimportar substitui os documentos de mesmo ID no mundo, então faça backup antes.
+**Como usar:** importe primeiro o `skt-ato0`, depois o `skt-ato1` (abra o compêndio, abra a aventura e use **Import**). Comece pelo journal `J1.1`. Os tokens das cenas entram escondidos. Em Nightstone, o interior das construções é jogado nas plantas à direita do mapa. Reimportar substitui os documentos de mesmo ID no mundo, então faça backup antes.
 
 ## Roteiro
 
 - [x] 1. Fundação: estrutura, scripts, importação dos zips
-- [ ] 2. Atos 0 e 1
+- [x] 2. Atos 0 e 1
 - [ ] 3. Ato 2
 - [ ] 4. Ato 3, base
 - [ ] 5. Mapas do Capítulo 3, por região
@@ -78,6 +78,10 @@ skt-remix-ptbr/
     ├── srd.py                   copia monstros do SRD
     ├── teste_formato.py         aventura temporária de teste
     ├── importar_zips.py         mapas e tokens dos zips para o módulo
+    ├── atores.py                fichas e itens do ato a partir do SRD
+    ├── paredes.py               coordenadas numeradas e prévia de paredes
+    ├── montar.py                junta textos, paredes, tokens e imagens em fonte/
+    ├── importar_arte.py         arte gerada para o módulo
     ├── grade.py                 mede a grade, gera prévias e corta os mapas oficiais
     ├── validar.py               conferências antes de compilar
     ├── compilar.mjs             gera os compêndios (LevelDB)
@@ -94,6 +98,10 @@ Requisitos: Node 22 ou mais novo, Python 3.11 ou mais novo e a pasta `entrada/` 
 npm install
 pip install -r requirements.txt
 python scripts/importar_zips.py
+python scripts/importar_arte.py
+python scripts/grade.py aplicar S1-01 S1-02 S1-03
+python scripts/atores.py
+python scripts/montar.py
 python scripts/validar.py
 node scripts/compilar.mjs
 python scripts/empacotar.py

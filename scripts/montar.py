@@ -1,0 +1,290 @@
+"""Junta dados, textos e imagens em fonte/: aventuras dos Atos 0 e 1.
+
+Entradas: dados/texto/*.md, dados/paredes/*.yaml, dados/cenas.yaml, dados/mapas.yaml,
+fonte/_comum/ (scripts/atores.py) e o documento 01 (guia do Mestre).
+
+Uso:
+    python scripts/montar.py
+"""
+import json
+import re
+import sys
+from pathlib import Path
+
+import markdown
+import yaml
+from PIL import Image
+
+from documentos import ASSETS, MOD, Cena, aventura, journal, macro, pagina_texto, pasta, stats
+from ids import doc_id
+
+RAIZ = Path(__file__).resolve().parent.parent
+MODULO = RAIZ / "modulo" / MOD
+DOC01 = RAIZ / "entrada" / "docs" / "01-estrutura-modulo.md"
+FONTE = RAIZ / "fonte"
+Image.MAX_IMAGE_PIXELS = 120_000_000
+
+ATORES = {p.stem: json.loads(p.read_text(encoding="utf-8")) for p in (FONTE / "_comum" / "atores").glob("*.json")}
+ITENS = {p.stem: json.loads(p.read_text(encoding="utf-8")) for p in (FONTE / "_comum" / "itens").glob("*.json")}
+ATORES_APELIDOS = {"dwarf": "anao-escudo"}
+PLAYLISTS = ["Cidade", "Estrada", "Ermo gelado", "Floresta", "Pântano", "Caverna", "Deserto", "Mar",
+             "Salão de gigantes", "Combate", "Combate de chefe", "Dragão se aproxima", "Mistério", "Descanso"]
+
+
+def sem_travessao(s: str) -> str:
+    return s.replace(" — ", ", ").replace("—", ", ").replace("–", "-")
+
+
+def md_para_html(texto: str) -> str:
+    return markdown.markdown(sem_travessao(texto.strip()), extensions=["tables", "sane_lists"])
+
+
+# ---------------------------------------------------------------- textos
+
+def ler_textos() -> dict[str, dict]:
+    """Lê dados/texto/*.md. Cabeçalho de journal: '# CODIGO | Nome | Pasta | jogadores|mestre'."""
+    saida = {}
+    for arquivo in sorted((RAIZ / "dados" / "texto").glob("*.md")):
+        for bloco in re.split(r"^# ", arquivo.read_text(encoding="utf-8"), flags=re.M)[1:]:
+            cabecalho, _, corpo = bloco.partition("\n")
+            codigo, nome, _grupo, _publico = (c.strip() for c in cabecalho.split("|"))
+            paginas = []
+            for parte in re.split(r"^## ", corpo, flags=re.M)[1:]:
+                titulo, _, texto = parte.partition("\n")
+                m = re.match(r"(.*?)\s*\{#([\w-]+)\}\s*$", titulo)
+                paginas.append((m.group(2), m.group(1), texto))
+            saida[codigo] = {"nome": f"{codigo} {nome}", "paginas": paginas}
+    return saida
+
+
+def tabelas_do_doc01() -> dict[str, dict]:
+    """Guia do Mestre a partir das seções 2, 3, 4, 5, 9 e 10 do documento 01."""
+    texto = DOC01.read_text(encoding="utf-8")
+
+    def secao(n: int) -> str:
+        ini = texto.index(f"\n## {n}. ")
+        fim = texto.find(f"\n## {n + 1}. ", ini)
+        return texto[ini:fim]
+
+    def partes(corpo: str, prefixo: str) -> list[tuple[str, str, str]]:
+        saida = []
+        for i, parte in enumerate(re.split(r"^### ", corpo, flags=re.M)[1:], 1):
+            titulo, _, resto = parte.partition("\n")
+            saida.append((f"{prefixo}{i}", sem_travessao(titulo.strip()), resto))
+        return saida
+
+    faccoes = secao(9)
+    return {
+        "J0.G1": {"nome": "J0.G1 Guia do Mestre: o drive", "paginas": partes(secao(2), "drive") + partes(secao(4), "nivel")},
+        "J0.G2": {"nome": "J0.G2 Guia do Mestre: relógios", "paginas": partes(secao(3), "relogio")},
+        "J0.G3": {"nome": "J0.G3 Guia do Mestre: pistas",
+                  "paginas": [(f"rv{i:02d}", t, r) for i, (_, t, r) in enumerate(partes(secao(5), "rv"), 1)]},
+        "J0.G4": {"nome": "J0.G4 Guia do Mestre: facções e PdMs",
+                  "paginas": [("faccoes", "Facções", faccoes.split("\n", 3)[3])] + partes(secao(10), "pdm")},
+    }
+
+
+class Ligacoes:
+    def __init__(self, journals: dict, cenas: dict):
+        self.journals, self.cenas = journals, cenas
+
+    def resolver(self, html: str) -> str:
+        def troca(m: re.Match) -> str:
+            tipo, chave, extra = m.group(1), m.group(2), m.group(3)
+            if tipo == "ator":
+                doc = ATORES[chave]
+                return f"@UUID[Actor.{doc['_id']}]{{{extra or doc['name']}}}"
+            if tipo == "item":
+                doc = ITENS[chave]
+                return f"@UUID[Item.{doc['_id']}]{{{extra or doc['name']}}}"
+            if tipo == "jor":
+                nome = self.journals[chave]["nome"] if chave in self.journals else chave
+                return f"@UUID[JournalEntry.{doc_id('journal', chave)}]{{{extra or nome}}}"
+            if tipo == "cena":
+                return f"@UUID[Scene.{doc_id('scene', chave)}]{{{extra or self.cenas.get(chave, chave)}}}"
+            raise ValueError(f"ligação desconhecida: {m.group(0)}")
+        return re.sub(r"\[\[(\w+):([^\]|]+)(?:\|([^\]]+))?\]\]", troca, html)
+
+
+def montar_journal(codigo: str, dados: dict, ligacoes: Ligacoes, pasta_id: str, jogadores: bool = False) -> dict:
+    paginas = []
+    for ordem, (slug, titulo, texto) in enumerate(dados["paginas"], 1):
+        # ligações antes do markdown, protegendo o '|' dentro de tabelas
+        marcadas: list[str] = []
+
+        def guardar(m):
+            marcadas.append(m.group(0))
+            return f"LIGACAO{len(marcadas) - 1}FIM"
+
+        protegido = re.sub(r"\[\[[^\]]+\]\]", guardar, texto)
+        html = md_para_html(protegido)
+        html = re.sub(r"LIGACAO(\d+)FIM", lambda m: ligacoes.resolver(marcadas[int(m.group(1))]), html)
+        pagina = pagina_texto(f"{codigo}|{slug}", sem_travessao(titulo), html, ordem)
+        paginas.append(pagina)
+    doc = journal(codigo, dados["nome"], paginas, pasta_id)
+    if jogadores:
+        doc["ownership"] = {"default": 0}
+    return doc
+
+
+def pagina_imagem(chave: str, nome: str, src: str, ordem: int) -> dict:
+    return {"_id": doc_id("page", chave), "name": nome, "type": "image", "title": {"show": True, "level": 1},
+            "src": src, "image": {"caption": ""}, "sort": ordem * 100000, "ownership": {"default": -1}}
+
+
+# ---------------------------------------------------------------- cenas
+
+def miniatura(codigo: str, src: str) -> str:
+    destino = MODULO / "assets" / "thumbs" / f"{codigo.lower()}.webp"
+    destino.parent.mkdir(parents=True, exist_ok=True)
+    im = Image.open(MODULO / src[len(f"modules/{MOD}/"):]).convert("RGB")
+    im.thumbnail((400, 400))
+    im.save(destino, "WEBP", quality=80)
+    return f"{ASSETS}/thumbs/{codigo.lower()}.webp"
+
+
+def cena_de_imagem(codigo: str, nome: str, src: str, pasta_id: str) -> dict:
+    with Image.open(MODULO / src[len(f"modules/{MOD}/"):]) as im:
+        largura, altura = im.size
+    cena = Cena(codigo, nome, largura, altura, miniatura=miniatura(codigo, src))
+    cena.doc["grid"] = {"type": 0, "size": 100, "distance": 5, "units": "ft"}
+    cena.doc["tokenVision"] = False
+    cena.doc["fog"] = {"mode": 0}
+    cena.doc["folder"] = pasta_id
+    cena.nivel("terreo", "Térreo", src, 0, 20)
+    return cena.doc
+
+
+def cena_tatica(codigo: str, cfg: dict, mapas: dict, journals: dict, pasta_id: str) -> dict:
+    info = mapas[codigo]["cena"]
+    luz = cfg["luz"]
+    primeiro = f"{ASSETS}/{info['niveis'][0]['arquivo']}"
+    cena = Cena(codigo, cfg["nome"], info["largura"], info["altura"], info["quadrado"], 5,
+                luz["escuridao"], luz["global"], miniatura(codigo, primeiro))
+    cena.doc["folder"] = pasta_id
+    for n in info["niveis"]:
+        cena.nivel(n["slug"], n["nome"], f"{ASSETS}/{n['arquivo']}", *n["elevacao"])
+
+    paredes = yaml.safe_load((RAIZ / "dados" / "paredes" / f"{codigo}.yaml").read_text(encoding="utf-8"))
+    maximo_x, maximo_y = info["quadrados"]
+    prender = lambda ponto: (min(max(ponto[0], 0), maximo_x), min(max(ponto[1], 0), maximo_y))
+    for nivel, dados in paredes["niveis"].items():
+        for p in dados.get("paredes", []):
+            for a, b in zip(p["caminho"], p["caminho"][1:]):
+                if a != b:
+                    cena.parede(p["tipo"], prender(a), prender(b), nivel)
+        for l in dados.get("luzes", []) or []:
+            cena.luz(l["em"], l["claro"], l["penumbra"], nivel, l.get("cor"), l.get("animacao"))
+    for escada in paredes.get("escadas", []) or []:
+        cena.escada(escada["retangulo"], escada["liga"])
+
+    for nivel, tokens in cfg.get("tokens", {}).items():
+        for linha in tokens:
+            slug, x, y, *resto = linha
+            ator = ATORES[ATORES_APELIDOS.get(slug, slug)]
+            proto = ator["prototypeToken"]
+            tamanho = resto[0] if resto else proto.get("width", 1)
+            nome = resto[1] if len(resto) > 1 else ator["name"]
+            cena.token(nome, proto["texture"]["src"], (x, y), nivel, ator["_id"],
+                       proto.get("disposition", -1), True, tamanho)
+            cena.doc["tokens"][-1]["actorLink"] = proto.get("actorLink", False)
+    for nivel, notas in cfg.get("notas", {}).items():
+        for texto, jor, slug, x, y in notas:
+            if slug not in {s for s, _, _ in journals[jor]["paginas"]}:
+                raise ValueError(f"{codigo}: a página {jor}#{slug} não existe")
+            cena.nota(texto, (x, y), nivel, doc_id("journal", jor), doc_id("page", f"{jor}|{slug}"))
+    return cena.doc
+
+
+# ---------------------------------------------------------------- aventuras
+
+def pastas(ato: str, tipos: dict[str, list[str]]) -> tuple[list[dict], dict]:
+    """Pastas SKT / Ato N / categoria. Devolve os documentos e o id por (tipo, categoria)."""
+    docs, ids = [], {}
+    for tipo, categorias in tipos.items():
+        raiz = pasta(tipo, "SKT", f"{tipo}|SKT")
+        filho = pasta(tipo, ato, f"{tipo}|{ato}", raiz["_id"])
+        docs += [raiz, filho]
+        ids[tipo] = filho["_id"]
+        for categoria in categorias:
+            chave = f"ator|ato1|{categoria}" if tipo == "Actor" else f"item|ato1|{categoria}"
+            doc = pasta(tipo, categoria, chave, filho["_id"])
+            docs.append(doc)
+    return docs, ids
+
+
+def gravar(pacote: str, doc: dict) -> None:
+    destino = FONTE / pacote / f"{pacote}.json"
+    destino.parent.mkdir(parents=True, exist_ok=True)
+    destino.write_text(json.dumps(doc, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
+
+
+def playlist(nome: str, pasta_id: str) -> dict:
+    return {"_id": doc_id("playlist", nome), "name": nome, "mode": 0, "sounds": [], "playing": False,
+            "folder": pasta_id, "ownership": {"default": 0}, "_stats": stats()}
+
+
+def main() -> None:
+    sys.stdout.reconfigure(encoding="utf-8")
+    mapas = yaml.safe_load((RAIZ / "dados" / "mapas.yaml").read_text(encoding="utf-8"))
+    cenas_cfg = yaml.safe_load((RAIZ / "dados" / "cenas.yaml").read_text(encoding="utf-8"))
+    textos = ler_textos() | tabelas_do_doc01()
+    nomes_cenas = {c: v["nome"] for c, v in cenas_cfg.items()}
+    nomes_cenas |= {"S0-01": "S0-01 · Abertura", "S0-02": "S0-02 · O Norte"}
+    textos["H-01"] = {"nome": "H-01 Mapa do Norte", "paginas": [("texto", "Sobre o mapa", "O Norte, como os viajantes o conhecem.")]}
+    textos["H-02"] = {"nome": "H-02 Placa de Nightstone", "paginas": [("texto", "O que se lê", (
+        "Três setas de madeira gastas pelo tempo:\n\n- **Nightstone**: siga em frente.\n"
+        "- **Floresta Ardeep**: ao norte. Alguém riscou: não entre.\n- **Caminho do Comércio**: ao sul."))]}
+    relogios = [("Crânios de Ayla", 6), ("Pacto das Escamas", 6), ("Fúria: Guh", 4), ("Fúria: Kayalithica", 4),
+                ("Fúria: Storvald", 4), ("Fúria: Zalto", 4), ("Fúria: Sansuri", 4), ("Trono em Ruínas", 6),
+                ("Maré do Kraken", 4)]
+    textos["J0.R"] = {"nome": "Painel de Relógios", "paginas": [("painel", "Relógios", (
+        "Use a macro Painel de Relógios para marcar.\n\n| Relógio | Segmentos |\n|---|---|\n"
+        + "\n".join(f"| {n} | {'○' * m} |" for n, m in relogios)))]}
+    lig = Ligacoes(textos, nomes_cenas)
+
+    # ---- Ato 0
+    docs_pastas, ids = pastas("Ato 0", {"JournalEntry": [], "Scene": [], "Macro": [], "Playlist": []})
+    journals = [montar_journal(c, textos[c], lig, ids["JournalEntry"])
+                for c in ("J0.1", "J0.2", "J0.3", "J0.4", "J0.G1", "J0.G2", "J0.G3", "J0.G4", "J0.R")]
+    h01 = montar_journal("H-01", textos["H-01"], lig, ids["JournalEntry"])
+    h01["pages"].insert(0, pagina_imagem("H-01|imagem", "Mapa do Norte",
+                        f"{ASSETS}/maps/oficiais/s0-02-the-north-mapa-dos-jogadores.webp", 0))
+    cenas = [cena_de_imagem("S0-01", nomes_cenas["S0-01"], f"{ASSETS}/art/capas/capa-ato0.webp", ids["Scene"]),
+             cena_de_imagem("S0-02", nomes_cenas["S0-02"],
+                            f"{ASSETS}/maps/oficiais/s0-02-the-north-mapa-dos-jogadores.webp", ids["Scene"])]
+    macros = [macro("M-01", "M-01 Painel de Relógios", (RAIZ / "scripts" / "macros" / "M-01.js").read_text(encoding="utf-8"), ids["Macro"]),
+              macro("M-03", "M-03 Pista entregue", (RAIZ / "scripts" / "macros" / "M-03.js").read_text(encoding="utf-8"), ids["Macro"])]
+    ato0 = aventura("ato0", "SKT 0: Sessão Zero e Guia",
+                    "<p>Importe primeiro. Guia do jogador, guia do Mestre, relógios, pistas e o mapa do Norte.</p>", 0,
+                    folders=docs_pastas, journal=journals + [h01], scenes=cenas, macros=macros,
+                    playlists=[playlist(n, ids["Playlist"]) for n in PLAYLISTS])
+    ato0["img"] = f"{ASSETS}/art/capas/capa-ato0.webp"
+    ato0["caption"] = "<p>Preparação</p>"
+    gravar("skt-ato0", ato0)
+
+    # ---- Ato 1
+    categorias = ["PdMs", "Gigantes", "Dragões", "Humanoides", "Bestas e monstros", "Mortos-vivos",
+                  "Elementais e construtos"]
+    docs_pastas, ids = pastas("Ato 1", {"Actor": categorias, "Item": ["Tesouro"], "JournalEntry": [], "Scene": []})
+    journals = [montar_journal(f"J1.{i}", textos[f"J1.{i}"], lig, ids["JournalEntry"]) for i in range(1, 9)]
+    h02 = montar_journal("H-02", textos["H-02"], lig, ids["JournalEntry"])
+    h02["pages"].insert(0, pagina_imagem("H-02|imagem", "Placa", f"{ASSETS}/art/handouts/h-02-placa.webp", 0))
+    cenas = [cena_tatica(c, cenas_cfg[c], mapas, textos, ids["Scene"]) for c in ("S1-01", "S1-02", "S1-03")]
+    ato1 = aventura("ato1", "SKT 1: A Grande Agitação",
+                    "<p>Níveis 1 a 5. Comece por J1.1. Cenas: Nightstone, Dripping Caves e a torre de Zephyros. "
+                    "Os tokens entram escondidos.</p>", 100,
+                    folders=docs_pastas,
+                    actors=[f"../_comum/atores/{s}.json" for s in sorted(ATORES)],
+                    items=[f"../_comum/itens/{s}.json" for s in sorted(ITENS)],
+                    journal=journals + [h02], scenes=cenas)
+    ato1["img"] = f"{ASSETS}/art/capas/capa-ato1.webp"
+    ato1["caption"] = "<p>Níveis 1 a 5</p>"
+    gravar("skt-ato1", ato1)
+    for c in ato0["scenes"] + ato1["scenes"]:
+        print(f"{c['name']}: {len(c['walls'])} paredes, {len(c['lights'])} luzes, {len(c['tokens'])} tokens, {len(c['notes'])} notas")
+    print(f"journals: ato0 {len(ato0['journal'])}, ato1 {len(ato1['journal'])}")
+
+
+if __name__ == "__main__":
+    main()

@@ -26,10 +26,9 @@ Foundry 14.371, dnd5e 6.1.2 com regras de 2014, foundryvtt-cli 3.0.5.
 - Antes de compilar: scripts/validar.py sem erros.
 - Compilar e copiar para o Foundry somente com o Foundry fechado.
 
-## Aprovações (pare e espere)
-- Prévia de grade de cada mapa oficial.
-- Prévia de paredes de cada lote de cenas.
-- Tabela de conferência das fichas criadas a partir do livro.
+## Conferência (não parar para pedir aprovação)
+Decisão de 2026-11-30: seguir direto e validar depois de feito. Continuar gerando as prévias
+(grade, paredes, tabela de fichas) em previa/ e apontar no relatório onde conferir.
 
 ## Fim de cada etapa
 Relatório curto: o que foi criado, o que falta, itens (conferir), imagens ausentes.

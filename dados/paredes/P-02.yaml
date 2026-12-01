@@ -1,0 +1,12 @@
+# Gerado por scripts/piramide.py; coordenadas em quadrados.
+code: P-02
+niveis:
+  terreo:
+    paredes:
+      - {tipo: parede, caminho: [[0.6, 0.58], [19.4, 0.58]]}
+      - {tipo: parede, caminho: [[19.4, 0.58], [19.4, 19.4]]}
+      - {tipo: parede, caminho: [[0.6, 19.4], [19.4, 19.4]]}
+      - {tipo: parede, caminho: [[0.6, 0.58], [0.6, 19.4]]}
+      - {tipo: parede, caminho: [[0.6, 7.97], [8.31, 7.97]]}
+      - {tipo: parede, caminho: [[11.72, 7.97], [19.4, 7.97]]}
+      - {tipo: porta, caminho: [[8.31, 7.97], [11.72, 7.97]]}

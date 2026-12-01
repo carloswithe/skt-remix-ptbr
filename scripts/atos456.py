@@ -8,6 +8,7 @@ import re
 import yaml
 
 import montar as m
+import piramide
 from documentos import ASSETS, MOD, Cena, aventura, macro
 from ids import doc_id
 
@@ -21,6 +22,8 @@ AMBIENTES = {"J4.6": {"visao": ("A pirâmide", "z-15-piramide-exterior"),
 SUBMERSAS = {"R-01": ("R-01 · Ascarle: praça submersa", "r-01-ascarle-praca"),
              "R-02": ("R-02 · Skullport: porto subterrâneo", "r-02-porto-subterraneo"),
              "R-03": ("R-03 · Salão do Luar Refletido", "r-03-salao-do-luar")}
+PIRAMIDE = {"P-01": "P-01 · Pirâmide de Dorsnarg: térreo",
+            "P-02": "P-02 · Pirâmide de Dorsnarg: câmara do ritual"}
 LADO_VISTA = 1600
 
 
@@ -187,6 +190,46 @@ def cena_remix(codigo: str, journal_cod: str, slug: str, pasta_id: str) -> dict:
     return c.doc
 
 
+def cena_piramide(codigo: str, nome: str, indice: dict, pasta_id: str) -> dict:
+    """Mapa redesenhado por scripts/piramide.py: paredes, pinos e tokens saem de dados/piramide.yaml."""
+    cfg = yaml.safe_load((m.RAIZ / "dados" / "piramide.yaml").read_text(encoding="utf-8"))[codigo]
+    q, lado = cfg["px"], cfg["quadrados"] * cfg["px"]
+    src = f"{ASSETS}/maps/piramide/{piramide.ARQUIVOS[codigo]}"
+    c = Cena(codigo, nome, lado, lado, q, 5, 0, True, m.miniatura(codigo, src))
+    c.doc["folder"] = pasta_id
+    c.nivel("terreo", "Térreo", src, 0, 20)
+    arquivo = m.RAIZ / "dados" / "paredes" / f"{codigo}.yaml"
+    for p in yaml.safe_load(arquivo.read_text(encoding="utf-8"))["niveis"]["terreo"]["paredes"]:
+        c.parede(p["tipo"], *p["caminho"], "terreo")
+
+    def ponto(x, y):
+        return tuple(v / q for v in piramide.ponto(cfg, x, y))
+
+    for area, (x, y) in cfg["pinos"].items():
+        area = str(area)
+        slug = indice[re.match(r"\d+", area).group(0)]
+        c.nota(f"Área {area}", ponto(x, y), "terreo", doc_id("journal", "J4.6"), doc_id("page", f"J4.6|{slug}"))
+
+    def token(slug_ator, x, y, apelido=None, imagem=None, versao=None):
+        ator = m.ATORES[slug_ator]
+        proto = ator["prototypeToken"]
+        tamanho = proto.get("width", 1)
+        em = tuple(round(v - tamanho / 2) for v in ponto(x, y))
+        src_token = f"{ASSETS}/tokens/{imagem}.webp" if imagem else proto["texture"]["src"]
+        c.token(apelido or proto.get("name") or ator["name"], src_token, em, "terreo", ator["_id"],
+                proto.get("disposition", -1), True, tamanho)
+        c.doc["tokens"][-1]["actorLink"] = proto.get("actorLink", False)
+        if versao:
+            c.doc["tokens"][-1]["flags"] = {MOD: {"versao": versao}}
+
+    for dados in cfg["tokens"]:
+        token(*dados)
+    for versao, grupo in cfg.get("lorde", {}).items():
+        for slug_ator, x, y in grupo:
+            token(slug_ator, x, y, versao=versao)
+    return c.doc
+
+
 # ---------------------------------------------------------------- aventuras
 
 def pastas_de_atores(slugs: list[str]) -> list[dict]:
@@ -229,6 +272,7 @@ def montar(textos: dict, nomes_cenas: dict) -> list[dict]:
     indices = completar_areas(textos, cfg)
     nomes_cenas.update({c: v["nome"] for c, v in cfg["cenas"].items()})
     nomes_cenas.update({c: nome for c, (nome, _) in SUBMERSAS.items()})
+    nomes_cenas.update(PIRAMIDE)
     lig = m.Ligacoes(textos, nomes_cenas)
 
     ajuste = macro("M-04", "M-04 Versão do lorde",
@@ -258,6 +302,8 @@ def montar(textos: dict, nomes_cenas: dict) -> list[dict]:
                 continue
             journal_cod = c.get("journal") or ("J5.2" if ato == 5 else journals[0])
             cenas.append(cena(codigo, c, mapas, originais, journal_cod, indices[journal_cod], textos, ids["Scene"]))
+        if chave == "dorsnarg":
+            cenas += [cena_piramide(c, n, indices["J4.6"], ids["Scene"]) for c, n in PIRAMIDE.items()]
         if chave == "ato5":
             cenas += [cena_remix(c, "J5.8", "ascarle", ids["Scene"]) for c in SUBMERSAS]
         docs_journal = [m.montar_journal(c, textos[c], lig, ids["JournalEntry"]) for c in journals]

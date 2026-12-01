@@ -10,7 +10,7 @@ Módulo de mesa para Foundry VTT: a aventura oficial *Storm King's Thunder* reor
 | Foundry VTT | v14 (referência 14.371) |
 | Sistema | D&D Fifth Edition (`dnd5e`) 6.1.2, com **Rules Version** em **Legacy** (regras de 2014) |
 | Mesa | 4 jogadores, níveis 1 a 12 (pode começar no 5) |
-| Estado atual | Atos 0 a 3 prontos e Atos 4 a 6 com paredes e portas, aguardando teste na mesa |
+| Estado atual | Atos 0 a 3 prontos, Atos 4 a 6 com paredes e portas e pirâmide redesenhada, aguardando teste na mesa |
 
 ## Instalação
 
@@ -36,7 +36,7 @@ Todos ficam na pasta **Storm King's Thunder** e só o Mestre os vê.
 | `skt-ato1` | A Grande Agitação: Nightstone, Dripping Caves, torre de Zephyros | 3 cenas, 36 atores, 5 itens, 9 journals |
 | `skt-ato2` | Rumores: Bryn Shander, Goldenfields, Triboar | 3 mapas de cidade, 46 atores, 8 journals |
 | `skt-ato3` | Fronteira Selvagem: atlas do Norte, Eye of the All-Father, dirigível | 15 cenas, atlas com 164 pinos, 13 tabelas, 49 atores |
-| `skt-ato4` | Lordes Gigantes: um documento por covil | 6 covis: 12 cenas com pinos de área, lordes em 3 versões, macro M-04 |
+| `skt-ato4` | Lordes Gigantes: um documento por covil | 6 covis: 14 cenas com pinos de área, lordes em 3 versões, macro M-04 |
 | `skt-ato5` | O Rei Desaparecido: Maelstrom e a teia do Kraken | 8 cenas, 26 atores, 13 journals |
 | `skt-ato6` | A Nova Ordning: covil de Iymrith e desfechos | 2 cenas, 6 atores, 7 journals |
 | `skt-dragoes` | A Corte das Escamas: um documento por dragão | 6 arcos: 18 cenas, 47 atores, 8 itens |
@@ -44,7 +44,7 @@ Todos ficam na pasta **Storm King's Thunder** e só o Mestre os vê.
 
 O que já vem no pacote: os 40 mapas oficiais (versão dos jogadores), 9 versões do Mestre e 196 tokens.
 
-**Como usar:** importe primeiro o `skt-ato0`, depois o `skt-ato1` (abra o compêndio, abra a aventura e use **Import**). Comece pelo journal `J1.1`. Os tokens das cenas entram escondidos. Em Nightstone, o interior das construções é jogado nas plantas à direita do mapa. Nos covis, a macro **Versão do lorde** (M-04) revela os tokens `n8`, `n10` ou `n12`. As cenas dos Atos 4 a 6 têm paredes e portas, mas não têm fontes de luz. Reimportar substitui os documentos de mesmo ID no mundo, então faça backup antes.
+**Como usar:** importe primeiro o `skt-ato0`, depois o `skt-ato1` (abra o compêndio, abra a aventura e use **Import**). Comece pelo journal `J1.1`. Os tokens das cenas entram escondidos. Em Nightstone, o interior das construções é jogado nas plantas à direita do mapa. Nos covis, a macro **Versão do lorde** (M-04) revela os tokens `n8`, `n10` ou `n12`. Na pirâmide, `P-01` é o térreo e `P-02` a câmara do ritual: a passagem entre elas é a porta secreta ao lado do sarcófago 18, e a troca de cena é manual. As cenas dos Atos 4 a 6 têm paredes e portas, mas não têm fontes de luz. Reimportar substitui os documentos de mesmo ID no mundo, então faça backup antes.
 
 ## Roteiro
 
@@ -53,8 +53,8 @@ O que já vem no pacote: os 40 mapas oficiais (versão dos jogadores), 9 versõe
 - [x] 3. Ato 2
 - [x] 4. Ato 3, base
 - [x] 5. Mapas do Capítulo 3: cenas, paredes e links, aguardando teste
-- [ ] 6. Ato 4: base e paredes prontas; faltam andares e mapas da pirâmide
-- [ ] 7. Atos 5 e 6: base e paredes prontas; faltam andares e as cenas R-01 a R-03
+- [ ] 6. Ato 4: base, paredes e pirâmide prontas; faltam andares
+- [ ] 7. Atos 5 e 6: base e paredes prontas; faltam andares e paredes das cenas R-01 a R-03
 - [x] 8. Arcos de dragão, aguardando teste
 
 Os documentos são gerados por código (`scripts/documentos.py`), sem arquivo modelo exportado do Foundry. O formato do v14 foi testado e aprovado no The Forge (v0.1.2). Os campos estão em `dados/formatos.md`.
@@ -85,6 +85,7 @@ skt-remix-ptbr/
     ├── atores_ato456.py         lordes em 3 versões, aliados e PdMs dos Atos 4 a 6
     ├── montar.py                junta textos, paredes, tokens e imagens em fonte/
     ├── atos456.py               aventuras, cenas e pinos dos Atos 4 a 6
+    ├── piramide.py              desenha os dois mapas da pirâmide e suas paredes
     ├── mapas_c3.py              cenas dos 100 mapas do Capítulo 3
     ├── atores_dragoes.py        atores e itens dos arcos de dragão
     ├── atos_dragoes.py          as seis aventuras dos arcos
@@ -115,6 +116,7 @@ python scripts/atores_ato456.py
 python scripts/atores_dragoes.py
 python scripts/paredes_auto.py
 python scripts/paredes_c3.py gerar
+python scripts/piramide.py
 python scripts/montar.py
 python scripts/validar.py
 node scripts/compilar.mjs

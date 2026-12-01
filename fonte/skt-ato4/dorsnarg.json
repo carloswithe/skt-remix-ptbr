@@ -217,7 +217,7 @@
      },
      "text": {
       "format": 1,
-      "content": "<p>Pirâmide recém-desenterrada ao sul de Ascore, num fosso contido por tábuas. Portas de pedra de 6 m e runas stig iluminando tudo. Suplemento, capítulo 8.5.</p>\n<p><strong>Aviso:</strong> são 11 gigantes com nome, mais patrulhas. Em alerta total o grupo não sobrevive. A saída é <strong>infiltração</strong> e a oferta de @UUID[Actor.5VyM5uvV411kgP8F]{Calamed}.</p>\n<p>Os mapas desta pirâmide ainda serão desenhados pelo módulo.</p>"
+      "content": "<p>Pirâmide recém-desenterrada ao sul de Ascore, num fosso contido por tábuas. Portas de pedra de 6 m e runas stig iluminando tudo. Suplemento, capítulo 8.5.</p>\n<p><strong>Aviso:</strong> são 11 gigantes com nome, mais patrulhas. Em alerta total o grupo não sobrevive. A saída é <strong>infiltração</strong> e a oferta de @UUID[Actor.5VyM5uvV411kgP8F]{Calamed}.</p>\n<p>Mapas: @UUID[Scene.uaN13piE1OIiJmjV]{P-01 · Pirâmide de Dorsnarg: térreo} (áreas 1 a 17) e @UUID[Scene.x0HQrRO4WWg2GbYa]{P-02 · Pirâmide de Dorsnarg: câmara do ritual} (áreas 18 e 19). Cada quadrado do mapa vale 1,5 m.</p>"
      },
      "sort": 100000,
      "ownership": {
@@ -642,7 +642,7 @@
      },
      "text": {
       "format": 1,
-      "content": "<p>Cada tumba tem uma equação de runas na parede leste: 14A resulta 9, 14B resulta 63 e 14C resulta 63 menos 54, isto é, 9. Sob a areia da área 12, o piso diz que a runa <em>kong</em> (9) somada à runa <em>uven</em> (9) aponta a escada: sarcófago <strong>18</strong>.</p>\n<p><strong>Sarcófagos armadilhados:</strong> quem não é gigante e toca um deles provoca uma explosão. Role @UUID[RollTable.xqnRFOHv769S1nXj]{T-07} para o tipo e 1d6 x 3 m para o raio; Destreza CD 15, 4d10, metade em sucesso.</p>"
+      "content": "<p>Cada tumba tem uma equação de runas na parede leste: 14A resulta 9, 14B resulta 63 e 14C resulta 63 menos 54, isto é, 9. Sob a areia da área 12, o piso diz que a runa <em>kong</em> (9) somada à runa <em>uven</em> (9) aponta a escada: sarcófago <strong>18</strong>.</p>\n<p>Em cada tumba, os números ímpares ficam na fileira de cima e os pares na de baixo, contando da esquerda para a direita: o 18 é o último de baixo na 14A.</p>\n<p>Na cena, a passagem é uma porta secreta na parede leste da 14A, junto do sarcófago 18 (conferir: o suplemento não desenha a passagem). Ela leva à escada da área 15, e dali o grupo segue para @UUID[Scene.x0HQrRO4WWg2GbYa]{P-02 · Pirâmide de Dorsnarg: câmara do ritual}.</p>\n<p><strong>Sarcófagos armadilhados:</strong> quem não é gigante e toca um deles provoca uma explosão. Role @UUID[RollTable.xqnRFOHv769S1nXj]{T-07} para o tipo e 1d6 x 3 m para o raio; Destreza CD 15, 4d10, metade em sucesso.</p>"
      },
      "sort": 2500000,
      "ownership": {
@@ -717,7 +717,2770 @@
    }
   }
  ],
- "scenes": [],
+ "scenes": [
+  {
+   "_id": "uaN13piE1OIiJmjV",
+   "name": "P-01 · Pirâmide de Dorsnarg: térreo",
+   "navigation": false,
+   "width": 7700,
+   "height": 7700,
+   "padding": 0,
+   "grid": {
+    "type": 1,
+    "size": 50,
+    "distance": 5,
+    "units": "ft",
+    "alpha": 0.15
+   },
+   "tokenVision": true,
+   "fog": {
+    "mode": 1
+   },
+   "environment": {
+    "darknessLevel": 0,
+    "globalLight": {
+     "enabled": true
+    }
+   },
+   "initialLevel": "vvxQPCj6DXbMikyz",
+   "levels": [
+    {
+     "_id": "vvxQPCj6DXbMikyz",
+     "name": "Térreo",
+     "elevation": {
+      "bottom": 0,
+      "top": 20
+     },
+     "background": {
+      "src": "modules/skt-remix-ptbr/assets/maps/piramide/p-01-dorsnarg-terreo.webp"
+     },
+     "sort": 0
+    }
+   ],
+   "walls": [
+    {
+     "_id": "0Dj2KtORI9FnIe45",
+     "c": [
+      1305,
+      1305,
+      6191,
+      1305
+     ],
+     "levels": [
+      "vvxQPCj6DXbMikyz"
+     ],
+     "move": 20,
+     "sight": 20,
+     "light": 20,
+     "sound": 20
+    },
+    {
+     "_id": "DhcP1djThGzpydQk",
+     "c": [
+      6339,
+      1305,
+      6390,
+      1305
+     ],
+     "levels": [
+      "vvxQPCj6DXbMikyz"
+     ],
+     "move": 20,
+     "sight": 20,
+     "light": 20,
+     "sound": 20
+    },
+    {
+     "_id": "dmFOLdCcgEmOB3VQ",
+     "c": [
+      6390,
+      1305,
+      6390,
+      6400
+     ],
+     "levels": [
+      "vvxQPCj6DXbMikyz"
+     ],
+     "move": 20,
+     "sight": 20,
+     "light": 20,
+     "sound": 20
+    },
+    {
+     "_id": "paFUCoAfZ9vOJVH4",
+     "c": [
+      1305,
+      6400,
+      1366,
+      6400
+     ],
+     "levels": [
+      "vvxQPCj6DXbMikyz"
+     ],
+     "move": 20,
+     "sight": 20,
+     "light": 20,
+     "sound": 20
+    },
+    {
+     "_id": "oTDdyWrIhhUnrTQZ",
+     "c": [
+      1504,
+      6400,
+      6390,
+      6400
+     ],
+     "levels": [
+      "vvxQPCj6DXbMikyz"
+     ],
+     "move": 20,
+     "sight": 20,
+     "light": 20,
+     "sound": 20
+    },
+    {
+     "_id": "0mw3Yx8fh58zUtGl",
+     "c": [
+      1305,
+      1305,
+      1305,
+      6400
+     ],
+     "levels": [
+      "vvxQPCj6DXbMikyz"
+     ],
+     "move": 20,
+     "sight": 20,
+     "light": 20,
+     "sound": 20
+    },
+    {
+     "_id": "U6ED8jdyrsfZFN3O",
+     "c": [
+      1535,
+      5024,
+      3597,
+      5024
+     ],
+     "levels": [
+      "vvxQPCj6DXbMikyz"
+     ],
+     "move": 20,
+     "sight": 20,
+     "light": 20,
+     "sound": 20
+    },
+    {
+     "_id": "TeDSAJCaKZFhqSdd",
+     "c": [
+      3597,
+      5024,
+      3597,
+      5766
+     ],
+     "levels": [
+      "vvxQPCj6DXbMikyz"
+     ],
+     "move": 20,
+     "sight": 20,
+     "light": 20,
+     "sound": 20
+    },
+    {
+     "_id": "hh2QXhyAIUnXPPHS",
+     "c": [
+      3597,
+      5920,
+      3597,
+      6165
+     ],
+     "levels": [
+      "vvxQPCj6DXbMikyz"
+     ],
+     "move": 20,
+     "sight": 20,
+     "light": 20,
+     "sound": 20
+    },
+    {
+     "_id": "2yonPgC6oswfG112",
+     "c": [
+      1535,
+      6165,
+      1760,
+      6165
+     ],
+     "levels": [
+      "vvxQPCj6DXbMikyz"
+     ],
+     "move": 20,
+     "sight": 20,
+     "light": 20,
+     "sound": 20
+    },
+    {
+     "_id": "aG4o1qu2bUp7Gj2L",
+     "c": [
+      1939,
+      6165,
+      3597,
+      6165
+     ],
+     "levels": [
+      "vvxQPCj6DXbMikyz"
+     ],
+     "move": 20,
+     "sight": 20,
+     "light": 20,
+     "sound": 20
+    },
+    {
+     "_id": "LC00wIOTQeiM3AYd",
+     "c": [
+      1535,
+      5024,
+      1535,
+      5766
+     ],
+     "levels": [
+      "vvxQPCj6DXbMikyz"
+     ],
+     "move": 20,
+     "sight": 20,
+     "light": 20,
+     "sound": 20
+    },
+    {
+     "_id": "izkMXHpexRhBTLAM",
+     "c": [
+      1535,
+      5920,
+      1535,
+      6165
+     ],
+     "levels": [
+      "vvxQPCj6DXbMikyz"
+     ],
+     "move": 20,
+     "sight": 20,
+     "light": 20,
+     "sound": 20
+    },
+    {
+     "_id": "eNbKBnqTaixrvB2C",
+     "c": [
+      1535,
+      1535,
+      1555,
+      1535
+     ],
+     "levels": [
+      "vvxQPCj6DXbMikyz"
+     ],
+     "move": 20,
+     "sight": 20,
+     "light": 20,
+     "sound": 20
+    },
+    {
+     "_id": "J5QlsWvzbyvYEm8A",
+     "c": [
+      1734,
+      1535,
+      3597,
+      1535
+     ],
+     "levels": [
+      "vvxQPCj6DXbMikyz"
+     ],
+     "move": 20,
+     "sight": 20,
+     "light": 20,
+     "sound": 20
+    },
+    {
+     "_id": "jCY2WZax3oMHaslF",
+     "c": [
+      1535,
+      1535,
+      1535,
+      3413
+     ],
+     "levels": [
+      "vvxQPCj6DXbMikyz"
+     ],
+     "move": 20,
+     "sight": 20,
+     "light": 20,
+     "sound": 20
+    },
+    {
+     "_id": "FpWjhW2u3AsPu0hN",
+     "c": [
+      1535,
+      3592,
+      1535,
+      4830
+     ],
+     "levels": [
+      "vvxQPCj6DXbMikyz"
+     ],
+     "move": 20,
+     "sight": 20,
+     "light": 20,
+     "sound": 20
+    },
+    {
+     "_id": "7KUVov66OuAfmDYy",
+     "c": [
+      3597,
+      1535,
+      3597,
+      1560
+     ],
+     "levels": [
+      "vvxQPCj6DXbMikyz"
+     ],
+     "move": 20,
+     "sight": 20,
+     "light": 20,
+     "sound": 20
+    },
+    {
+     "_id": "ldVFkJQOgt0yUDFl",
+     "c": [
+      3597,
+      1734,
+      3597,
+      3203
+     ],
+     "levels": [
+      "vvxQPCj6DXbMikyz"
+     ],
+     "move": 20,
+     "sight": 20,
+     "light": 20,
+     "sound": 20
+    },
+    {
+     "_id": "bjX3Py0z7E1VDshw",
+     "c": [
+      3597,
+      3372,
+      3597,
+      4431
+     ],
+     "levels": [
+      "vvxQPCj6DXbMikyz"
+     ],
+     "move": 20,
+     "sight": 20,
+     "light": 20,
+     "sound": 20
+    },
+    {
+     "_id": "di1MQeqPQFqUQzn2",
+     "c": [
+      3597,
+      4610,
+      3597,
+      4830
+     ],
+     "levels": [
+      "vvxQPCj6DXbMikyz"
+     ],
+     "move": 20,
+     "sight": 20,
+     "light": 20,
+     "sound": 20
+    },
+    {
+     "_id": "UlyNXf6et4e5kyCg",
+     "c": [
+      1535,
+      4830,
+      1555,
+      4830
+     ],
+     "levels": [
+      "vvxQPCj6DXbMikyz"
+     ],
+     "move": 20,
+     "sight": 20,
+     "light": 20,
+     "sound": 20
+    },
+    {
+     "_id": "urggBJiTw9zgtCO4",
+     "c": [
+      1734,
+      4830,
+      2993,
+      4830
+     ],
+     "levels": [
+      "vvxQPCj6DXbMikyz"
+     ],
+     "move": 20,
+     "sight": 20,
+     "light": 20,
+     "sound": 20
+    },
+    {
+     "_id": "6DUCM9y7geakO7Jg",
+     "c": [
+      3172,
+      4830,
+      3597,
+      4830
+     ],
+     "levels": [
+      "vvxQPCj6DXbMikyz"
+     ],
+     "move": 20,
+     "sight": 20,
+     "light": 20,
+     "sound": 20
+    },
+    {
+     "_id": "Fy04bXEoJBSU6I20",
+     "c": [
+      1535,
+      4006,
+      1555,
+      4006
+     ],
+     "levels": [
+      "vvxQPCj6DXbMikyz"
+     ],
+     "move": 20,
+     "sight": 20,
+     "light": 20,
+     "sound": 20
+    },
+    {
+     "_id": "cdXKuTH6dxSKgDqZ",
+     "c": [
+      1734,
+      4006,
+      3597,
+      4006
+     ],
+     "levels": [
+      "vvxQPCj6DXbMikyz"
+     ],
+     "move": 20,
+     "sight": 20,
+     "light": 20,
+     "sound": 20
+    },
+    {
+     "_id": "dHdUI7nGMKCZ4m7L",
+     "c": [
+      1535,
+      3290,
+      2481,
+      3290
+     ],
+     "levels": [
+      "vvxQPCj6DXbMikyz"
+     ],
+     "move": 20,
+     "sight": 20,
+     "light": 20,
+     "sound": 20
+    },
+    {
+     "_id": "kHYNZrIWW58M6MZC",
+     "c": [
+      2660,
+      3290,
+      2666,
+      3290
+     ],
+     "levels": [
+      "vvxQPCj6DXbMikyz"
+     ],
+     "move": 20,
+     "sight": 20,
+     "light": 20,
+     "sound": 20
+    },
+    {
+     "_id": "aO08w5qEp2TiSFVv",
+     "c": [
+      2666,
+      2671,
+      2666,
+      3494
+     ],
+     "levels": [
+      "vvxQPCj6DXbMikyz"
+     ],
+     "move": 20,
+     "sight": 20,
+     "light": 20,
+     "sound": 20
+    },
+    {
+     "_id": "Z4027K7bfDUbWvhd",
+     "c": [
+      2666,
+      3494,
+      3413,
+      3494
+     ],
+     "levels": [
+      "vvxQPCj6DXbMikyz"
+     ],
+     "move": 20,
+     "sight": 20,
+     "light": 20,
+     "sound": 20
+    },
+    {
+     "_id": "PzFdAhOcf50ap6f3",
+     "c": [
+      3592,
+      3494,
+      3597,
+      3494
+     ],
+     "levels": [
+      "vvxQPCj6DXbMikyz"
+     ],
+     "move": 20,
+     "sight": 20,
+     "light": 20,
+     "sound": 20
+    },
+    {
+     "_id": "TOHBD8TEv2ty57LO",
+     "c": [
+      1535,
+      2671,
+      1658,
+      2671
+     ],
+     "levels": [
+      "vvxQPCj6DXbMikyz"
+     ],
+     "move": 20,
+     "sight": 20,
+     "light": 20,
+     "sound": 20
+    },
+    {
+     "_id": "Bc6pKWFNPDmDmiCV",
+     "c": [
+      1837,
+      2671,
+      2891,
+      2671
+     ],
+     "levels": [
+      "vvxQPCj6DXbMikyz"
+     ],
+     "move": 20,
+     "sight": 20,
+     "light": 20,
+     "sound": 20
+    },
+    {
+     "_id": "wlGy7edoG0U8Adi9",
+     "c": [
+      3070,
+      2671,
+      3597,
+      2671
+     ],
+     "levels": [
+      "vvxQPCj6DXbMikyz"
+     ],
+     "move": 20,
+     "sight": 20,
+     "light": 20,
+     "sound": 20
+    },
+    {
+     "_id": "t6Tt2OyI1i4O9QZp",
+     "c": [
+      1535,
+      2159,
+      2379,
+      2159
+     ],
+     "levels": [
+      "vvxQPCj6DXbMikyz"
+     ],
+     "move": 20,
+     "sight": 20,
+     "light": 20,
+     "sound": 20
+    },
+    {
+     "_id": "vR3wjtBzNkA3Uza5",
+     "c": [
+      2558,
+      2159,
+      2788,
+      2159
+     ],
+     "levels": [
+      "vvxQPCj6DXbMikyz"
+     ],
+     "move": 20,
+     "sight": 20,
+     "light": 20,
+     "sound": 20
+    },
+    {
+     "_id": "m73Oo3tqpDzpSWqg",
+     "c": [
+      2967,
+      2159,
+      3597,
+      2159
+     ],
+     "levels": [
+      "vvxQPCj6DXbMikyz"
+     ],
+     "move": 20,
+     "sight": 20,
+     "light": 20,
+     "sound": 20
+    },
+    {
+     "_id": "97bZ3kApFGsASiht",
+     "c": [
+      2563,
+      1535,
+      2563,
+      2159
+     ],
+     "levels": [
+      "vvxQPCj6DXbMikyz"
+     ],
+     "move": 20,
+     "sight": 20,
+     "light": 20,
+     "sound": 20
+    },
+    {
+     "_id": "BsCnxYA67597AARC",
+     "c": [
+      3796,
+      1535,
+      5648,
+      1535
+     ],
+     "levels": [
+      "vvxQPCj6DXbMikyz"
+     ],
+     "move": 20,
+     "sight": 20,
+     "light": 20,
+     "sound": 20
+    },
+    {
+     "_id": "bIf3JLmmSWmK7Y3q",
+     "c": [
+      3796,
+      1535,
+      3796,
+      1873
+     ],
+     "levels": [
+      "vvxQPCj6DXbMikyz"
+     ],
+     "move": 20,
+     "sight": 20,
+     "light": 20,
+     "sound": 20
+    },
+    {
+     "_id": "6vPrOOVegnhldKWM",
+     "c": [
+      3796,
+      2047,
+      3796,
+      2696
+     ],
+     "levels": [
+      "vvxQPCj6DXbMikyz"
+     ],
+     "move": 20,
+     "sight": 20,
+     "light": 20,
+     "sound": 20
+    },
+    {
+     "_id": "H60ZJeMzkWxxKqcc",
+     "c": [
+      3796,
+      2865,
+      3796,
+      3515
+     ],
+     "levels": [
+      "vvxQPCj6DXbMikyz"
+     ],
+     "move": 20,
+     "sight": 20,
+     "light": 20,
+     "sound": 20
+    },
+    {
+     "_id": "gB1ESadT40nRJsBo",
+     "c": [
+      3796,
+      3689,
+      3796,
+      4006
+     ],
+     "levels": [
+      "vvxQPCj6DXbMikyz"
+     ],
+     "move": 20,
+     "sight": 20,
+     "light": 20,
+     "sound": 20
+    },
+    {
+     "_id": "tWlj5a6PNWkLINjp",
+     "c": [
+      3796,
+      2369,
+      5648,
+      2369
+     ],
+     "levels": [
+      "vvxQPCj6DXbMikyz"
+     ],
+     "move": 20,
+     "sight": 20,
+     "light": 20,
+     "sound": 20
+    },
+    {
+     "_id": "nH8Sn4a4RJ8yDpUm",
+     "c": [
+      3796,
+      3182,
+      5648,
+      3182
+     ],
+     "levels": [
+      "vvxQPCj6DXbMikyz"
+     ],
+     "move": 20,
+     "sight": 20,
+     "light": 20,
+     "sound": 20
+    },
+    {
+     "_id": "l8SntWULVfOgE0gy",
+     "c": [
+      3796,
+      4006,
+      5659,
+      4006
+     ],
+     "levels": [
+      "vvxQPCj6DXbMikyz"
+     ],
+     "move": 20,
+     "sight": 20,
+     "light": 20,
+     "sound": 20
+    },
+    {
+     "_id": "aAKgzjt9UE4QnHsu",
+     "c": [
+      5838,
+      4006,
+      6175,
+      4006
+     ],
+     "levels": [
+      "vvxQPCj6DXbMikyz"
+     ],
+     "move": 20,
+     "sight": 20,
+     "light": 20,
+     "sound": 20
+    },
+    {
+     "_id": "E1y1oVpFB4HbbOmj",
+     "c": [
+      6339,
+      4006,
+      6390,
+      4006
+     ],
+     "levels": [
+      "vvxQPCj6DXbMikyz"
+     ],
+     "move": 20,
+     "sight": 20,
+     "light": 20,
+     "sound": 20
+    },
+    {
+     "_id": "VA5oEKce4LCbhzDl",
+     "c": [
+      5648,
+      1305,
+      5648,
+      2180
+     ],
+     "levels": [
+      "vvxQPCj6DXbMikyz"
+     ],
+     "move": 20,
+     "sight": 20,
+     "light": 20,
+     "sound": 20
+    },
+    {
+     "_id": "uTavXpHacRLySBUd",
+     "c": [
+      5648,
+      2343,
+      5648,
+      4006
+     ],
+     "levels": [
+      "vvxQPCj6DXbMikyz"
+     ],
+     "move": 20,
+     "sight": 20,
+     "light": 20,
+     "sound": 20
+    },
+    {
+     "_id": "qAjHNo5ggyy4PDLb",
+     "c": [
+      5648,
+      1847,
+      6175,
+      1847
+     ],
+     "levels": [
+      "vvxQPCj6DXbMikyz"
+     ],
+     "move": 20,
+     "sight": 20,
+     "light": 20,
+     "sound": 20
+    },
+    {
+     "_id": "OAPTkTr5A67o9TQs",
+     "c": [
+      6339,
+      1847,
+      6390,
+      1847
+     ],
+     "levels": [
+      "vvxQPCj6DXbMikyz"
+     ],
+     "move": 20,
+     "sight": 20,
+     "light": 20,
+     "sound": 20
+    },
+    {
+     "_id": "ghqgSuNx6qU6G6dL",
+     "c": [
+      6160,
+      1847,
+      6160,
+      2875
+     ],
+     "levels": [
+      "vvxQPCj6DXbMikyz"
+     ],
+     "move": 20,
+     "sight": 20,
+     "light": 20,
+     "sound": 20
+    },
+    {
+     "_id": "JJcHoOimlOxyKOlU",
+     "c": [
+      5648,
+      2875,
+      6390,
+      2875
+     ],
+     "levels": [
+      "vvxQPCj6DXbMikyz"
+     ],
+     "move": 20,
+     "sight": 20,
+     "light": 20,
+     "sound": 20
+    },
+    {
+     "_id": "nPdX9Gk6YgHOnMTG",
+     "c": [
+      3796,
+      4006,
+      3796,
+      4615
+     ],
+     "levels": [
+      "vvxQPCj6DXbMikyz"
+     ],
+     "move": 20,
+     "sight": 20,
+     "light": 20,
+     "sound": 20
+    },
+    {
+     "_id": "W93M1JH8jEobsorm",
+     "c": [
+      3796,
+      4794,
+      3796,
+      4830
+     ],
+     "levels": [
+      "vvxQPCj6DXbMikyz"
+     ],
+     "move": 20,
+     "sight": 20,
+     "light": 20,
+     "sound": 20
+    },
+    {
+     "_id": "xc61nHkD1YSSa4jh",
+     "c": [
+      3796,
+      4830,
+      6175,
+      4830
+     ],
+     "levels": [
+      "vvxQPCj6DXbMikyz"
+     ],
+     "move": 20,
+     "sight": 20,
+     "light": 20,
+     "sound": 20
+    },
+    {
+     "_id": "ycPj0wGMiBorLp2W",
+     "c": [
+      6339,
+      4830,
+      6390,
+      4830
+     ],
+     "levels": [
+      "vvxQPCj6DXbMikyz"
+     ],
+     "move": 20,
+     "sight": 20,
+     "light": 20,
+     "sound": 20
+    },
+    {
+     "_id": "CLF4JpcvManZgmRM",
+     "c": [
+      3796,
+      5024,
+      6160,
+      5024
+     ],
+     "levels": [
+      "vvxQPCj6DXbMikyz"
+     ],
+     "move": 20,
+     "sight": 20,
+     "light": 20,
+     "sound": 20
+    },
+    {
+     "_id": "ef1Y9RLiyPzQto5T",
+     "c": [
+      3796,
+      5024,
+      3796,
+      5347
+     ],
+     "levels": [
+      "vvxQPCj6DXbMikyz"
+     ],
+     "move": 20,
+     "sight": 20,
+     "light": 20,
+     "sound": 20
+    },
+    {
+     "_id": "zxvj51XZdi0ta8od",
+     "c": [
+      3796,
+      5347,
+      4840,
+      5347
+     ],
+     "levels": [
+      "vvxQPCj6DXbMikyz"
+     ],
+     "move": 20,
+     "sight": 20,
+     "light": 20,
+     "sound": 20
+    },
+    {
+     "_id": "eGzBte3Hp5UMMYaw",
+     "c": [
+      5014,
+      5347,
+      6160,
+      5347
+     ],
+     "levels": [
+      "vvxQPCj6DXbMikyz"
+     ],
+     "move": 20,
+     "sight": 20,
+     "light": 20,
+     "sound": 20
+    },
+    {
+     "_id": "iAs7RwORBHN62SPJ",
+     "c": [
+      6160,
+      5024,
+      6160,
+      5347
+     ],
+     "levels": [
+      "vvxQPCj6DXbMikyz"
+     ],
+     "move": 20,
+     "sight": 20,
+     "light": 20,
+     "sound": 20
+    },
+    {
+     "_id": "9rE8rbMP2Yfk6c3C",
+     "c": [
+      3796,
+      5541,
+      6160,
+      5541
+     ],
+     "levels": [
+      "vvxQPCj6DXbMikyz"
+     ],
+     "move": 20,
+     "sight": 20,
+     "light": 20,
+     "sound": 20
+    },
+    {
+     "_id": "rh4hjOlGxa3dWwT2",
+     "c": [
+      3796,
+      5541,
+      3796,
+      5771
+     ],
+     "levels": [
+      "vvxQPCj6DXbMikyz"
+     ],
+     "move": 20,
+     "sight": 20,
+     "light": 20,
+     "sound": 20
+    },
+    {
+     "_id": "3feTOaNCn4G2PJ50",
+     "c": [
+      3796,
+      5945,
+      3796,
+      6165
+     ],
+     "levels": [
+      "vvxQPCj6DXbMikyz"
+     ],
+     "move": 20,
+     "sight": 20,
+     "light": 20,
+     "sound": 20
+    },
+    {
+     "_id": "o8frRR2sQDgZ9eTi",
+     "c": [
+      3796,
+      6165,
+      4021,
+      6165
+     ],
+     "levels": [
+      "vvxQPCj6DXbMikyz"
+     ],
+     "move": 20,
+     "sight": 20,
+     "light": 20,
+     "sound": 20
+    },
+    {
+     "_id": "UAN1iKcbf3RSrn7h",
+     "c": [
+      4200,
+      6165,
+      6160,
+      6165
+     ],
+     "levels": [
+      "vvxQPCj6DXbMikyz"
+     ],
+     "move": 20,
+     "sight": 20,
+     "light": 20,
+     "sound": 20
+    },
+    {
+     "_id": "wy9umwVVF6gdBWAF",
+     "c": [
+      6160,
+      5541,
+      6160,
+      5771
+     ],
+     "levels": [
+      "vvxQPCj6DXbMikyz"
+     ],
+     "move": 20,
+     "sight": 20,
+     "light": 20,
+     "sound": 20
+    },
+    {
+     "_id": "msZsPD8Lp3wvJEFv",
+     "c": [
+      6160,
+      5945,
+      6160,
+      6165
+     ],
+     "levels": [
+      "vvxQPCj6DXbMikyz"
+     ],
+     "move": 20,
+     "sight": 20,
+     "light": 20,
+     "sound": 20
+    },
+    {
+     "_id": "IArGWAYZSqYkjVtD",
+     "c": [
+      1366,
+      6400,
+      1504,
+      6400
+     ],
+     "levels": [
+      "vvxQPCj6DXbMikyz"
+     ],
+     "move": 20,
+     "sight": 20,
+     "light": 20,
+     "sound": 20,
+     "door": 1,
+     "ds": 0
+    },
+    {
+     "_id": "vGgdMxTf9tSEoU1c",
+     "c": [
+      6191,
+      1305,
+      6339,
+      1305
+     ],
+     "levels": [
+      "vvxQPCj6DXbMikyz"
+     ],
+     "move": 20,
+     "sight": 20,
+     "light": 20,
+     "sound": 20,
+     "door": 1,
+     "ds": 0
+    },
+    {
+     "_id": "F82JUkqPDlJZmBmL",
+     "c": [
+      1760,
+      6165,
+      1939,
+      6165
+     ],
+     "levels": [
+      "vvxQPCj6DXbMikyz"
+     ],
+     "move": 20,
+     "sight": 20,
+     "light": 20,
+     "sound": 20,
+     "door": 1,
+     "ds": 0
+    },
+    {
+     "_id": "eCdXnVe20bGGvGG1",
+     "c": [
+      1535,
+      5766,
+      1535,
+      5920
+     ],
+     "levels": [
+      "vvxQPCj6DXbMikyz"
+     ],
+     "move": 20,
+     "sight": 20,
+     "light": 20,
+     "sound": 20,
+     "door": 1,
+     "ds": 0
+    },
+    {
+     "_id": "qwMdt0j4lDQybDNl",
+     "c": [
+      3597,
+      5766,
+      3597,
+      5920
+     ],
+     "levels": [
+      "vvxQPCj6DXbMikyz"
+     ],
+     "move": 20,
+     "sight": 20,
+     "light": 20,
+     "sound": 20,
+     "door": 1,
+     "ds": 0
+    },
+    {
+     "_id": "ERDtRgvGillA2vwJ",
+     "c": [
+      1555,
+      4006,
+      1734,
+      4006
+     ],
+     "levels": [
+      "vvxQPCj6DXbMikyz"
+     ],
+     "move": 20,
+     "sight": 20,
+     "light": 20,
+     "sound": 20,
+     "door": 1,
+     "ds": 0
+    },
+    {
+     "_id": "iL3V7WXHE060JqYW",
+     "c": [
+      1555,
+      4830,
+      1734,
+      4830
+     ],
+     "levels": [
+      "vvxQPCj6DXbMikyz"
+     ],
+     "move": 20,
+     "sight": 20,
+     "light": 20,
+     "sound": 20,
+     "door": 1,
+     "ds": 0
+    },
+    {
+     "_id": "PZzX78n0JhkyWn0t",
+     "c": [
+      2993,
+      4830,
+      3172,
+      4830
+     ],
+     "levels": [
+      "vvxQPCj6DXbMikyz"
+     ],
+     "move": 20,
+     "sight": 20,
+     "light": 20,
+     "sound": 20,
+     "door": 1,
+     "ds": 0
+    },
+    {
+     "_id": "ZOXisqIpFIuCxTTm",
+     "c": [
+      2481,
+      3290,
+      2660,
+      3290
+     ],
+     "levels": [
+      "vvxQPCj6DXbMikyz"
+     ],
+     "move": 20,
+     "sight": 20,
+     "light": 20,
+     "sound": 20,
+     "door": 1,
+     "ds": 0
+    },
+    {
+     "_id": "7RmEF8JImWiCkpYx",
+     "c": [
+      3413,
+      3494,
+      3592,
+      3494
+     ],
+     "levels": [
+      "vvxQPCj6DXbMikyz"
+     ],
+     "move": 20,
+     "sight": 20,
+     "light": 20,
+     "sound": 20,
+     "door": 1,
+     "ds": 0
+    },
+    {
+     "_id": "FyV9XsI8w21sy99j",
+     "c": [
+      1535,
+      3413,
+      1535,
+      3592
+     ],
+     "levels": [
+      "vvxQPCj6DXbMikyz"
+     ],
+     "move": 20,
+     "sight": 20,
+     "light": 20,
+     "sound": 20,
+     "door": 1,
+     "ds": 0
+    },
+    {
+     "_id": "4cIxlqw34YkgJ3e0",
+     "c": [
+      3597,
+      1560,
+      3597,
+      1734
+     ],
+     "levels": [
+      "vvxQPCj6DXbMikyz"
+     ],
+     "move": 20,
+     "sight": 20,
+     "light": 20,
+     "sound": 20,
+     "door": 1,
+     "ds": 0
+    },
+    {
+     "_id": "UaeEOdh3AFIQqdUf",
+     "c": [
+      3597,
+      3203,
+      3597,
+      3372
+     ],
+     "levels": [
+      "vvxQPCj6DXbMikyz"
+     ],
+     "move": 20,
+     "sight": 20,
+     "light": 20,
+     "sound": 20,
+     "door": 1,
+     "ds": 0
+    },
+    {
+     "_id": "aBppxJqR9dSg6xuD",
+     "c": [
+      3597,
+      4431,
+      3597,
+      4610
+     ],
+     "levels": [
+      "vvxQPCj6DXbMikyz"
+     ],
+     "move": 20,
+     "sight": 20,
+     "light": 20,
+     "sound": 20,
+     "door": 1,
+     "ds": 0
+    },
+    {
+     "_id": "5terjInENWWxZrAF",
+     "c": [
+      1658,
+      2671,
+      1837,
+      2671
+     ],
+     "levels": [
+      "vvxQPCj6DXbMikyz"
+     ],
+     "move": 20,
+     "sight": 20,
+     "light": 20,
+     "sound": 20,
+     "door": 1,
+     "ds": 0
+    },
+    {
+     "_id": "bpBFZy9ravhwZmLd",
+     "c": [
+      2891,
+      2671,
+      3070,
+      2671
+     ],
+     "levels": [
+      "vvxQPCj6DXbMikyz"
+     ],
+     "move": 20,
+     "sight": 20,
+     "light": 20,
+     "sound": 20,
+     "door": 1,
+     "ds": 0
+    },
+    {
+     "_id": "57wR1fBg42Oh8FXl",
+     "c": [
+      2379,
+      2159,
+      2558,
+      2159
+     ],
+     "levels": [
+      "vvxQPCj6DXbMikyz"
+     ],
+     "move": 20,
+     "sight": 20,
+     "light": 20,
+     "sound": 20,
+     "door": 1,
+     "ds": 0
+    },
+    {
+     "_id": "KZq3Qmghka1zmlLS",
+     "c": [
+      2788,
+      2159,
+      2967,
+      2159
+     ],
+     "levels": [
+      "vvxQPCj6DXbMikyz"
+     ],
+     "move": 20,
+     "sight": 20,
+     "light": 20,
+     "sound": 20,
+     "door": 1,
+     "ds": 0
+    },
+    {
+     "_id": "uAkmHuXCnVJH98hU",
+     "c": [
+      1555,
+      1535,
+      1734,
+      1535
+     ],
+     "levels": [
+      "vvxQPCj6DXbMikyz"
+     ],
+     "move": 20,
+     "sight": 20,
+     "light": 20,
+     "sound": 20,
+     "door": 1,
+     "ds": 0
+    },
+    {
+     "_id": "ZCHaeDyNxF4fvX8T",
+     "c": [
+      3796,
+      1873,
+      3796,
+      2047
+     ],
+     "levels": [
+      "vvxQPCj6DXbMikyz"
+     ],
+     "move": 20,
+     "sight": 20,
+     "light": 20,
+     "sound": 20,
+     "door": 1,
+     "ds": 0
+    },
+    {
+     "_id": "RcUhjh0n79BRoVXU",
+     "c": [
+      3796,
+      2696,
+      3796,
+      2865
+     ],
+     "levels": [
+      "vvxQPCj6DXbMikyz"
+     ],
+     "move": 20,
+     "sight": 20,
+     "light": 20,
+     "sound": 20,
+     "door": 1,
+     "ds": 0
+    },
+    {
+     "_id": "Z6cl3zNv1e6wQbaD",
+     "c": [
+      3796,
+      3515,
+      3796,
+      3689
+     ],
+     "levels": [
+      "vvxQPCj6DXbMikyz"
+     ],
+     "move": 20,
+     "sight": 20,
+     "light": 20,
+     "sound": 20,
+     "door": 1,
+     "ds": 0
+    },
+    {
+     "_id": "BvcXE0hEVePiw1Jb",
+     "c": [
+      6175,
+      1847,
+      6339,
+      1847
+     ],
+     "levels": [
+      "vvxQPCj6DXbMikyz"
+     ],
+     "move": 20,
+     "sight": 20,
+     "light": 20,
+     "sound": 20,
+     "door": 1,
+     "ds": 0
+    },
+    {
+     "_id": "cHrlsELfnhv01xva",
+     "c": [
+      5659,
+      4006,
+      5838,
+      4006
+     ],
+     "levels": [
+      "vvxQPCj6DXbMikyz"
+     ],
+     "move": 20,
+     "sight": 20,
+     "light": 20,
+     "sound": 20,
+     "door": 1,
+     "ds": 0
+    },
+    {
+     "_id": "rGcdkS32e1iuDS8o",
+     "c": [
+      6175,
+      4006,
+      6339,
+      4006
+     ],
+     "levels": [
+      "vvxQPCj6DXbMikyz"
+     ],
+     "move": 20,
+     "sight": 20,
+     "light": 20,
+     "sound": 20,
+     "door": 1,
+     "ds": 0
+    },
+    {
+     "_id": "V89VduN9poYS1VWi",
+     "c": [
+      3796,
+      4615,
+      3796,
+      4794
+     ],
+     "levels": [
+      "vvxQPCj6DXbMikyz"
+     ],
+     "move": 20,
+     "sight": 20,
+     "light": 20,
+     "sound": 20,
+     "door": 1,
+     "ds": 0
+    },
+    {
+     "_id": "PAOTjmDWjGYLxqHp",
+     "c": [
+      6175,
+      4830,
+      6339,
+      4830
+     ],
+     "levels": [
+      "vvxQPCj6DXbMikyz"
+     ],
+     "move": 20,
+     "sight": 20,
+     "light": 20,
+     "sound": 20,
+     "door": 1,
+     "ds": 0
+    },
+    {
+     "_id": "P5pPY7Ahxaj4rfFT",
+     "c": [
+      4840,
+      5347,
+      5014,
+      5347
+     ],
+     "levels": [
+      "vvxQPCj6DXbMikyz"
+     ],
+     "move": 20,
+     "sight": 20,
+     "light": 20,
+     "sound": 20,
+     "door": 1,
+     "ds": 0
+    },
+    {
+     "_id": "8P3d0G8sFD3mSwNu",
+     "c": [
+      4021,
+      6165,
+      4200,
+      6165
+     ],
+     "levels": [
+      "vvxQPCj6DXbMikyz"
+     ],
+     "move": 20,
+     "sight": 20,
+     "light": 20,
+     "sound": 20,
+     "door": 1,
+     "ds": 0
+    },
+    {
+     "_id": "i12aHCGIkhuZatKD",
+     "c": [
+      3796,
+      5771,
+      3796,
+      5945
+     ],
+     "levels": [
+      "vvxQPCj6DXbMikyz"
+     ],
+     "move": 20,
+     "sight": 20,
+     "light": 20,
+     "sound": 20,
+     "door": 1,
+     "ds": 0
+    },
+    {
+     "_id": "UDIgGqenmDZCE8BY",
+     "c": [
+      6160,
+      5771,
+      6160,
+      5945
+     ],
+     "levels": [
+      "vvxQPCj6DXbMikyz"
+     ],
+     "move": 20,
+     "sight": 20,
+     "light": 20,
+     "sound": 20,
+     "door": 1,
+     "ds": 0
+    },
+    {
+     "_id": "26VE3FHHuZItSVpP",
+     "c": [
+      5648,
+      2180,
+      5648,
+      2343
+     ],
+     "levels": [
+      "vvxQPCj6DXbMikyz"
+     ],
+     "move": 20,
+     "sight": 20,
+     "light": 20,
+     "sound": 20,
+     "door": 2,
+     "ds": 0
+    }
+   ],
+   "lights": [],
+   "tokens": [
+    {
+     "_id": "AImfs94sJ3Ku0lwD",
+     "name": "Zali",
+     "actorId": "egc22muMQRGqSuSJ",
+     "actorLink": false,
+     "x": 1350,
+     "y": 6600,
+     "level": "vvxQPCj6DXbMikyz",
+     "elevation": 0,
+     "width": 3,
+     "height": 3,
+     "texture": {
+      "src": "modules/skt-remix-ptbr/assets/tokens/z-02-gigante-deserto-guerreira-token.webp"
+     },
+     "disposition": -1,
+     "hidden": true,
+     "displayName": 20,
+     "flags": {}
+    },
+    {
+     "_id": "Mt2bhMoxIq1gajSt",
+     "name": "Barabay",
+     "actorId": "egc22muMQRGqSuSJ",
+     "actorLink": false,
+     "x": 2100,
+     "y": 5550,
+     "level": "vvxQPCj6DXbMikyz",
+     "elevation": 0,
+     "width": 3,
+     "height": 3,
+     "texture": {
+      "src": "modules/skt-remix-ptbr/assets/tokens/z-01-gigante-deserto-guerreiro-token.webp"
+     },
+     "disposition": -1,
+     "hidden": true,
+     "displayName": 20,
+     "flags": {}
+    },
+    {
+     "_id": "rnW8iKVS3K4v5NDn",
+     "name": "Giant Scorpion",
+     "actorId": "AQGjICQ85FeBCf48",
+     "actorLink": false,
+     "x": 2050,
+     "y": 4550,
+     "level": "vvxQPCj6DXbMikyz",
+     "elevation": 0,
+     "width": 2,
+     "height": 2,
+     "texture": {
+      "src": "modules/skt-remix-ptbr/assets/tokens/death-dog.webp"
+     },
+     "disposition": -1,
+     "hidden": true,
+     "displayName": 20,
+     "flags": {}
+    },
+    {
+     "_id": "BssXPlcJAfjZhu1t",
+     "name": "Giant Scorpion",
+     "actorId": "AQGjICQ85FeBCf48",
+     "actorLink": false,
+     "x": 3050,
+     "y": 4450,
+     "level": "vvxQPCj6DXbMikyz",
+     "elevation": 0,
+     "width": 2,
+     "height": 2,
+     "texture": {
+      "src": "modules/skt-remix-ptbr/assets/tokens/death-dog.webp"
+     },
+     "disposition": -1,
+     "hidden": true,
+     "displayName": 20,
+     "flags": {}
+    },
+    {
+     "_id": "yQ8XXjhoMGPLksl0",
+     "name": "Multama",
+     "actorId": "egc22muMQRGqSuSJ",
+     "actorLink": false,
+     "x": 1850,
+     "y": 2950,
+     "level": "vvxQPCj6DXbMikyz",
+     "elevation": 0,
+     "width": 3,
+     "height": 3,
+     "texture": {
+      "src": "modules/skt-remix-ptbr/assets/tokens/z-01-gigante-deserto-guerreiro-token.webp"
+     },
+     "disposition": -1,
+     "hidden": true,
+     "displayName": 20,
+     "flags": {}
+    },
+    {
+     "_id": "YPBVY9nmapMdc2Aw",
+     "name": "Ulmay",
+     "actorId": "nDEdaE6hrrAG58dr",
+     "actorLink": true,
+     "x": 2000,
+     "y": 2500,
+     "level": "vvxQPCj6DXbMikyz",
+     "elevation": 0,
+     "width": 3,
+     "height": 3,
+     "texture": {
+      "src": "modules/skt-remix-ptbr/assets/tokens/z-08-ulmay-token.webp"
+     },
+     "disposition": 0,
+     "hidden": true,
+     "displayName": 20,
+     "flags": {}
+    },
+    {
+     "_id": "qIrbvj6p4a9LL9PN",
+     "name": "Monte de Cadáveres",
+     "actorId": "0HAB8DQ5KsWbMdYV",
+     "actorLink": false,
+     "x": 3050,
+     "y": 1800,
+     "level": "vvxQPCj6DXbMikyz",
+     "elevation": 0,
+     "width": 2,
+     "height": 2,
+     "texture": {
+      "src": "modules/skt-remix-ptbr/assets/tokens/z-11-monte-de-cadaveres-token.webp"
+     },
+     "disposition": -1,
+     "hidden": true,
+     "displayName": 20,
+     "flags": {}
+    },
+    {
+     "_id": "VG58XWs28CZY9qnG",
+     "name": "Calamed",
+     "actorId": "5VyM5uvV411kgP8F",
+     "actorLink": true,
+     "x": 1800,
+     "y": 1700,
+     "level": "vvxQPCj6DXbMikyz",
+     "elevation": 0,
+     "width": 3,
+     "height": 3,
+     "texture": {
+      "src": "modules/skt-remix-ptbr/assets/tokens/z-06-calamed-token.webp"
+     },
+     "disposition": 0,
+     "hidden": true,
+     "displayName": 20,
+     "flags": {}
+    },
+    {
+     "_id": "lINXfIZlWIwAHVQO",
+     "name": "Sedento de Pó",
+     "actorId": "6xYJu2Fy1zoFF8Or",
+     "actorLink": false,
+     "x": 4300,
+     "y": 5900,
+     "level": "vvxQPCj6DXbMikyz",
+     "elevation": 0,
+     "width": 1,
+     "height": 1,
+     "texture": {
+      "src": "modules/skt-remix-ptbr/assets/tokens/z-12-sedento-do-po-token.webp"
+     },
+     "disposition": -1,
+     "hidden": true,
+     "displayName": 20,
+     "flags": {}
+    },
+    {
+     "_id": "Vt7T9Bj2qBI6QRRF",
+     "name": "Sedento de Pó",
+     "actorId": "6xYJu2Fy1zoFF8Or",
+     "actorLink": false,
+     "x": 4950,
+     "y": 5900,
+     "level": "vvxQPCj6DXbMikyz",
+     "elevation": 0,
+     "width": 1,
+     "height": 1,
+     "texture": {
+      "src": "modules/skt-remix-ptbr/assets/tokens/z-12-sedento-do-po-token.webp"
+     },
+     "disposition": -1,
+     "hidden": true,
+     "displayName": 20,
+     "flags": {}
+    },
+    {
+     "_id": "Act3n73Runp2K940",
+     "name": "Sedento de Pó",
+     "actorId": "6xYJu2Fy1zoFF8Or",
+     "actorLink": false,
+     "x": 5550,
+     "y": 5900,
+     "level": "vvxQPCj6DXbMikyz",
+     "elevation": 0,
+     "width": 1,
+     "height": 1,
+     "texture": {
+      "src": "modules/skt-remix-ptbr/assets/tokens/z-12-sedento-do-po-token.webp"
+     },
+     "disposition": -1,
+     "hidden": true,
+     "displayName": 20,
+     "flags": {}
+    },
+    {
+     "_id": "Ymx6UIGnxSFXJ96C",
+     "name": "Oozasis",
+     "actorId": "8Dqw9K8AfKtwM65r",
+     "actorLink": true,
+     "x": 4200,
+     "y": 5100,
+     "level": "vvxQPCj6DXbMikyz",
+     "elevation": 0,
+     "width": 2,
+     "height": 2,
+     "texture": {
+      "src": "modules/skt-remix-ptbr/assets/tokens/z-13-oozasis-token.webp"
+     },
+     "disposition": -1,
+     "hidden": true,
+     "displayName": 20,
+     "flags": {}
+    },
+    {
+     "_id": "TEptJJk6aQKY1Sre",
+     "name": "Hadra",
+     "actorId": "egc22muMQRGqSuSJ",
+     "actorLink": false,
+     "x": 5300,
+     "y": 4350,
+     "level": "vvxQPCj6DXbMikyz",
+     "elevation": 0,
+     "width": 3,
+     "height": 3,
+     "texture": {
+      "src": "modules/skt-remix-ptbr/assets/tokens/z-01-gigante-deserto-guerreiro-token.webp"
+     },
+     "disposition": -1,
+     "hidden": true,
+     "displayName": 20,
+     "flags": {}
+    },
+    {
+     "_id": "zxzy0hCfwGOecps4",
+     "name": "Farragut",
+     "actorId": "SWrrwK4VKsTPmeFq",
+     "actorLink": true,
+     "x": 5900,
+     "y": 3650,
+     "level": "vvxQPCj6DXbMikyz",
+     "elevation": 0,
+     "width": 3,
+     "height": 3,
+     "texture": {
+      "src": "modules/skt-remix-ptbr/assets/tokens/copper-dragon.webp"
+     },
+     "disposition": 1,
+     "hidden": true,
+     "displayName": 20,
+     "flags": {}
+    },
+    {
+     "_id": "ujW0UL1ghyDEdlVl",
+     "name": "Mira Burma",
+     "actorId": "egc22muMQRGqSuSJ",
+     "actorLink": false,
+     "x": 4350,
+     "y": 1900,
+     "level": "vvxQPCj6DXbMikyz",
+     "elevation": 0,
+     "width": 3,
+     "height": 3,
+     "texture": {
+      "src": "modules/skt-remix-ptbr/assets/tokens/z-07-mira-burma-token.webp"
+     },
+     "disposition": -1,
+     "hidden": true,
+     "displayName": 20,
+     "flags": {}
+    },
+    {
+     "_id": "zWaYEUQmErSG87k7",
+     "name": "Múmia de Gigante do Deserto",
+     "actorId": "ZdTYLlJIvM5M7dDL",
+     "actorLink": true,
+     "x": 5800,
+     "y": 1500,
+     "level": "vvxQPCj6DXbMikyz",
+     "elevation": 0,
+     "width": 3,
+     "height": 3,
+     "texture": {
+      "src": "modules/skt-remix-ptbr/assets/tokens/z-14-mumia-gigante-token.webp"
+     },
+     "disposition": -1,
+     "hidden": true,
+     "displayName": 20,
+     "flags": {}
+    }
+   ],
+   "notes": [
+    {
+     "_id": "gM8alicA9sVzI1qx",
+     "entryId": "JWayTHEe4dyeOIiU",
+     "pageId": "C0ptc1KIvVP1Vq19",
+     "text": "Área 1",
+     "x": 1407,
+     "y": 6544,
+     "levels": [
+      "vvxQPCj6DXbMikyz"
+     ],
+     "texture": {
+      "src": "icons/svg/book.svg"
+     },
+     "iconSize": 40,
+     "fontSize": 28,
+     "global": false
+    },
+    {
+     "_id": "RcaHhPWhGnQ6e2PU",
+     "entryId": "JWayTHEe4dyeOIiU",
+     "pageId": "t5YELJLQCI8PJtUW",
+     "text": "Área 2",
+     "x": 2573,
+     "y": 5239,
+     "levels": [
+      "vvxQPCj6DXbMikyz"
+     ],
+     "texture": {
+      "src": "icons/svg/book.svg"
+     },
+     "iconSize": 40,
+     "fontSize": 28,
+     "global": false
+    },
+    {
+     "_id": "4fioTdfeZIweagKH",
+     "entryId": "JWayTHEe4dyeOIiU",
+     "pageId": "6to6tspLxMMtv0fY",
+     "text": "Área 3",
+     "x": 2573,
+     "y": 4528,
+     "levels": [
+      "vvxQPCj6DXbMikyz"
+     ],
+     "texture": {
+      "src": "icons/svg/book.svg"
+     },
+     "iconSize": 40,
+     "fontSize": 28,
+     "global": false
+    },
+    {
+     "_id": "ba8S1byLMMKcffER",
+     "entryId": "JWayTHEe4dyeOIiU",
+     "pageId": "P4DUcVjmzOx4sg53",
+     "text": "Área 4",
+     "x": 2573,
+     "y": 3740,
+     "levels": [
+      "vvxQPCj6DXbMikyz"
+     ],
+     "texture": {
+      "src": "icons/svg/book.svg"
+     },
+     "iconSize": 40,
+     "fontSize": 28,
+     "global": false
+    },
+    {
+     "_id": "rxDSJ8pmVzXVQQzr",
+     "entryId": "JWayTHEe4dyeOIiU",
+     "pageId": "ZjYN1nkQVzJDmOBg",
+     "text": "Área 5",
+     "x": 2947,
+     "y": 3162,
+     "levels": [
+      "vvxQPCj6DXbMikyz"
+     ],
+     "texture": {
+      "src": "icons/svg/book.svg"
+     },
+     "iconSize": 40,
+     "fontSize": 28,
+     "global": false
+    },
+    {
+     "_id": "1SDCkXWjappYTsiM",
+     "entryId": "JWayTHEe4dyeOIiU",
+     "pageId": "DY6DLcVoCq9Hf3i9",
+     "text": "Área 6",
+     "x": 2169,
+     "y": 3044,
+     "levels": [
+      "vvxQPCj6DXbMikyz"
+     ],
+     "texture": {
+      "src": "icons/svg/book.svg"
+     },
+     "iconSize": 40,
+     "fontSize": 28,
+     "global": false
+    },
+    {
+     "_id": "lmFC6mc2IeNuYUBs",
+     "entryId": "JWayTHEe4dyeOIiU",
+     "pageId": "oIeWAZ37mqLUHtxm",
+     "text": "Área 7",
+     "x": 3372,
+     "y": 2389,
+     "levels": [
+      "vvxQPCj6DXbMikyz"
+     ],
+     "texture": {
+      "src": "icons/svg/book.svg"
+     },
+     "iconSize": 40,
+     "fontSize": 28,
+     "global": false
+    },
+    {
+     "_id": "dJ4zkpmfbfdqNNXG",
+     "entryId": "JWayTHEe4dyeOIiU",
+     "pageId": "YYWdD7myK9lHvxA8",
+     "text": "Área 8",
+     "x": 2758,
+     "y": 1893,
+     "levels": [
+      "vvxQPCj6DXbMikyz"
+     ],
+     "texture": {
+      "src": "icons/svg/book.svg"
+     },
+     "iconSize": 40,
+     "fontSize": 28,
+     "global": false
+    },
+    {
+     "_id": "rqxFdlUViVk2YHur",
+     "entryId": "JWayTHEe4dyeOIiU",
+     "pageId": "FV2lDGZ2OkyUgUro",
+     "text": "Área 9",
+     "x": 2103,
+     "y": 1893,
+     "levels": [
+      "vvxQPCj6DXbMikyz"
+     ],
+     "texture": {
+      "src": "icons/svg/book.svg"
+     },
+     "iconSize": 40,
+     "fontSize": 28,
+     "global": false
+    },
+    {
+     "_id": "JryHxPhqhsEiyk5n",
+     "entryId": "JWayTHEe4dyeOIiU",
+     "pageId": "aih1aCvi1LSn0Ki3",
+     "text": "Área 10",
+     "x": 5188,
+     "y": 5669,
+     "levels": [
+      "vvxQPCj6DXbMikyz"
+     ],
+     "texture": {
+      "src": "icons/svg/book.svg"
+     },
+     "iconSize": 40,
+     "fontSize": 28,
+     "global": false
+    },
+    {
+     "_id": "clPglalL9AiGR5fJ",
+     "entryId": "JWayTHEe4dyeOIiU",
+     "pageId": "FpUDgfAP3LrJrFMW",
+     "text": "Área 11",
+     "x": 4917,
+     "y": 5183,
+     "levels": [
+      "vvxQPCj6DXbMikyz"
+     ],
+     "texture": {
+      "src": "icons/svg/book.svg"
+     },
+     "iconSize": 40,
+     "fontSize": 28,
+     "global": false
+    },
+    {
+     "_id": "R5c4fNDS1GxFZu4U",
+     "entryId": "JWayTHEe4dyeOIiU",
+     "pageId": "RK0XVtQKXtaWgOH5",
+     "text": "Área 12",
+     "x": 5009,
+     "y": 4369,
+     "levels": [
+      "vvxQPCj6DXbMikyz"
+     ],
+     "texture": {
+      "src": "icons/svg/book.svg"
+     },
+     "iconSize": 40,
+     "fontSize": 28,
+     "global": false
+    },
+    {
+     "_id": "NdEK5J50aAg9kf9A",
+     "entryId": "JWayTHEe4dyeOIiU",
+     "pageId": "Q6M1QT1ThdFK7w0O",
+     "text": "Área 13",
+     "x": 5971,
+     "y": 3402,
+     "levels": [
+      "vvxQPCj6DXbMikyz"
+     ],
+     "texture": {
+      "src": "icons/svg/book.svg"
+     },
+     "iconSize": 40,
+     "fontSize": 28,
+     "global": false
+    },
+    {
+     "_id": "le4DCZZdtgjbk7mn",
+     "entryId": "JWayTHEe4dyeOIiU",
+     "pageId": "22UDDWr90BAxKORq",
+     "text": "Área 14A",
+     "x": 4702,
+     "y": 1944,
+     "levels": [
+      "vvxQPCj6DXbMikyz"
+     ],
+     "texture": {
+      "src": "icons/svg/book.svg"
+     },
+     "iconSize": 40,
+     "fontSize": 28,
+     "global": false
+    },
+    {
+     "_id": "ioYdEPP9hChsjqDy",
+     "entryId": "JWayTHEe4dyeOIiU",
+     "pageId": "22UDDWr90BAxKORq",
+     "text": "Área 14B",
+     "x": 4763,
+     "y": 2763,
+     "levels": [
+      "vvxQPCj6DXbMikyz"
+     ],
+     "texture": {
+      "src": "icons/svg/book.svg"
+     },
+     "iconSize": 40,
+     "fontSize": 28,
+     "global": false
+    },
+    {
+     "_id": "RNhPWDweh75pXZo3",
+     "entryId": "JWayTHEe4dyeOIiU",
+     "pageId": "22UDDWr90BAxKORq",
+     "text": "Área 14C",
+     "x": 4763,
+     "y": 3581,
+     "levels": [
+      "vvxQPCj6DXbMikyz"
+     ],
+     "texture": {
+      "src": "icons/svg/book.svg"
+     },
+     "iconSize": 40,
+     "fontSize": 28,
+     "global": false
+    },
+    {
+     "_id": "R4HHE1oy7qJ2dfjS",
+     "entryId": "JWayTHEe4dyeOIiU",
+     "pageId": "3u88MLgceaMRG6aA",
+     "text": "Área 15",
+     "x": 5899,
+     "y": 2394,
+     "levels": [
+      "vvxQPCj6DXbMikyz"
+     ],
+     "texture": {
+      "src": "icons/svg/book.svg"
+     },
+     "iconSize": 40,
+     "fontSize": 28,
+     "global": false
+    },
+    {
+     "_id": "k7aBlifIdPiL5pLW",
+     "entryId": "JWayTHEe4dyeOIiU",
+     "pageId": "sFgxXQeLRHKLq0bw",
+     "text": "Área 16",
+     "x": 6073,
+     "y": 1601,
+     "levels": [
+      "vvxQPCj6DXbMikyz"
+     ],
+     "texture": {
+      "src": "icons/svg/book.svg"
+     },
+     "iconSize": 40,
+     "fontSize": 28,
+     "global": false
+    },
+    {
+     "_id": "LEJepi1p9CjDbwkP",
+     "entryId": "JWayTHEe4dyeOIiU",
+     "pageId": "cSUw68ANitz1sIQL",
+     "text": "Área 17",
+     "x": 6257,
+     "y": 2220,
+     "levels": [
+      "vvxQPCj6DXbMikyz"
+     ],
+     "texture": {
+      "src": "icons/svg/book.svg"
+     },
+     "iconSize": 40,
+     "fontSize": 28,
+     "global": false
+    }
+   ],
+   "regions": [],
+   "tiles": [],
+   "drawings": [],
+   "sounds": [],
+   "thumb": "modules/skt-remix-ptbr/assets/thumbs/p-01.webp",
+   "folder": "OnLRopj2ttMS2HpD",
+   "sort": 0,
+   "ownership": {
+    "default": 0
+   },
+   "flags": {
+    "skt-remix-ptbr": {
+     "code": "P-01"
+    }
+   },
+   "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "dnd5e",
+    "systemVersion": "6.1.2"
+   }
+  },
+  {
+   "_id": "x0HQrRO4WWg2GbYa",
+   "name": "P-02 · Pirâmide de Dorsnarg: câmara do ritual",
+   "navigation": false,
+   "width": 2000,
+   "height": 2000,
+   "padding": 0,
+   "grid": {
+    "type": 1,
+    "size": 100,
+    "distance": 5,
+    "units": "ft",
+    "alpha": 0.15
+   },
+   "tokenVision": true,
+   "fog": {
+    "mode": 1
+   },
+   "environment": {
+    "darknessLevel": 0,
+    "globalLight": {
+     "enabled": true
+    }
+   },
+   "initialLevel": "eobrnvVs1sHa799T",
+   "levels": [
+    {
+     "_id": "eobrnvVs1sHa799T",
+     "name": "Térreo",
+     "elevation": {
+      "bottom": 0,
+      "top": 20
+     },
+     "background": {
+      "src": "modules/skt-remix-ptbr/assets/maps/piramide/p-02-dorsnarg-ritual.webp"
+     },
+     "sort": 0
+    }
+   ],
+   "walls": [
+    {
+     "_id": "vIzNXWpGZJ3ZLENH",
+     "c": [
+      60,
+      58,
+      1940,
+      58
+     ],
+     "levels": [
+      "eobrnvVs1sHa799T"
+     ],
+     "move": 20,
+     "sight": 20,
+     "light": 20,
+     "sound": 20
+    },
+    {
+     "_id": "ME4i1r3lo3vYU2xS",
+     "c": [
+      1940,
+      58,
+      1940,
+      1940
+     ],
+     "levels": [
+      "eobrnvVs1sHa799T"
+     ],
+     "move": 20,
+     "sight": 20,
+     "light": 20,
+     "sound": 20
+    },
+    {
+     "_id": "7jKV96cxiCcLa3uQ",
+     "c": [
+      60,
+      1940,
+      1940,
+      1940
+     ],
+     "levels": [
+      "eobrnvVs1sHa799T"
+     ],
+     "move": 20,
+     "sight": 20,
+     "light": 20,
+     "sound": 20
+    },
+    {
+     "_id": "qBtdFL4vGzMSl3vz",
+     "c": [
+      60,
+      58,
+      60,
+      1940
+     ],
+     "levels": [
+      "eobrnvVs1sHa799T"
+     ],
+     "move": 20,
+     "sight": 20,
+     "light": 20,
+     "sound": 20
+    },
+    {
+     "_id": "6FgnyFK26xc1dAZP",
+     "c": [
+      60,
+      797,
+      831,
+      797
+     ],
+     "levels": [
+      "eobrnvVs1sHa799T"
+     ],
+     "move": 20,
+     "sight": 20,
+     "light": 20,
+     "sound": 20
+    },
+    {
+     "_id": "rzxxe2bPhaR3nRzh",
+     "c": [
+      1172,
+      797,
+      1940,
+      797
+     ],
+     "levels": [
+      "eobrnvVs1sHa799T"
+     ],
+     "move": 20,
+     "sight": 20,
+     "light": 20,
+     "sound": 20
+    },
+    {
+     "_id": "MGZtLq8gZIZfYWAS",
+     "c": [
+      831,
+      797,
+      1172,
+      797
+     ],
+     "levels": [
+      "eobrnvVs1sHa799T"
+     ],
+     "move": 20,
+     "sight": 20,
+     "light": 20,
+     "sound": 20,
+     "door": 1,
+     "ds": 0
+    }
+   ],
+   "lights": [],
+   "tokens": [
+    {
+     "_id": "uYOZJrwZlV3JReGx",
+     "name": "Erlin the Great (Jotun)",
+     "actorId": "OatxxOnVqjsY5HJo",
+     "actorLink": true,
+     "x": 800,
+     "y": 200,
+     "level": "eobrnvVs1sHa799T",
+     "elevation": 0,
+     "width": 4,
+     "height": 4,
+     "texture": {
+      "src": "modules/skt-remix-ptbr/assets/tokens/z-10-erlin-token.webp"
+     },
+     "disposition": 0,
+     "hidden": true,
+     "displayName": 20,
+     "flags": {}
+    },
+    {
+     "_id": "MKtBiewWj7KkC0Sp",
+     "name": "Emira Ayla Zeif",
+     "actorId": "74RBe4UC0m1NvF4q",
+     "actorLink": true,
+     "x": 800,
+     "y": 1200,
+     "level": "eobrnvVs1sHa799T",
+     "elevation": 0,
+     "width": 3,
+     "height": 3,
+     "texture": {
+      "src": "modules/skt-remix-ptbr/assets/tokens/z-04-ayla-zeif-token.webp"
+     },
+     "disposition": -1,
+     "hidden": true,
+     "displayName": 20,
+     "flags": {
+      "skt-remix-ptbr": {
+       "versao": "n8"
+      }
+     }
+    },
+    {
+     "_id": "IgSVTeA5eYyDW18K",
+     "name": "Fire Elemental",
+     "actorId": "TntycoIECQ6RfxQ7",
+     "actorLink": false,
+     "x": 400,
+     "y": 900,
+     "level": "eobrnvVs1sHa799T",
+     "elevation": 0,
+     "width": 2,
+     "height": 2,
+     "texture": {
+      "src": "modules/skt-remix-ptbr/assets/tokens/magmin.webp"
+     },
+     "disposition": -1,
+     "hidden": true,
+     "displayName": 20,
+     "flags": {
+      "skt-remix-ptbr": {
+       "versao": "n8"
+      }
+     }
+    },
+    {
+     "_id": "T2Bn5SZM6bgj74RE",
+     "name": "Emira Ayla Zeif",
+     "actorId": "oMNKf8rO0mrydhWv",
+     "actorLink": true,
+     "x": 800,
+     "y": 1200,
+     "level": "eobrnvVs1sHa799T",
+     "elevation": 0,
+     "width": 3,
+     "height": 3,
+     "texture": {
+      "src": "modules/skt-remix-ptbr/assets/tokens/z-04-ayla-zeif-token.webp"
+     },
+     "disposition": -1,
+     "hidden": true,
+     "displayName": 20,
+     "flags": {
+      "skt-remix-ptbr": {
+       "versao": "n10"
+      }
+     }
+    },
+    {
+     "_id": "fKhlvwMZCppfhRfK",
+     "name": "Fire Elemental",
+     "actorId": "TntycoIECQ6RfxQ7",
+     "actorLink": false,
+     "x": 400,
+     "y": 900,
+     "level": "eobrnvVs1sHa799T",
+     "elevation": 0,
+     "width": 2,
+     "height": 2,
+     "texture": {
+      "src": "modules/skt-remix-ptbr/assets/tokens/magmin.webp"
+     },
+     "disposition": -1,
+     "hidden": true,
+     "displayName": 20,
+     "flags": {
+      "skt-remix-ptbr": {
+       "versao": "n10"
+      }
+     }
+    },
+    {
+     "_id": "O41ICDA2ZqXeaFXD",
+     "name": "Emira Ayla Zeif",
+     "actorId": "a7TInui6lZFaisdA",
+     "actorLink": true,
+     "x": 800,
+     "y": 1200,
+     "level": "eobrnvVs1sHa799T",
+     "elevation": 0,
+     "width": 3,
+     "height": 3,
+     "texture": {
+      "src": "modules/skt-remix-ptbr/assets/tokens/z-04-ayla-zeif-token.webp"
+     },
+     "disposition": -1,
+     "hidden": true,
+     "displayName": 20,
+     "flags": {
+      "skt-remix-ptbr": {
+       "versao": "n12"
+      }
+     }
+    },
+    {
+     "_id": "9PDp3ZVmMgUtTAje",
+     "name": "Fire Elemental",
+     "actorId": "TntycoIECQ6RfxQ7",
+     "actorLink": false,
+     "x": 400,
+     "y": 900,
+     "level": "eobrnvVs1sHa799T",
+     "elevation": 0,
+     "width": 2,
+     "height": 2,
+     "texture": {
+      "src": "modules/skt-remix-ptbr/assets/tokens/magmin.webp"
+     },
+     "disposition": -1,
+     "hidden": true,
+     "displayName": 20,
+     "flags": {
+      "skt-remix-ptbr": {
+       "versao": "n12"
+      }
+     }
+    }
+   ],
+   "notes": [
+    {
+     "_id": "WRJcVZlxC48Isg3F",
+     "entryId": "JWayTHEe4dyeOIiU",
+     "pageId": "BazWDEgUGRwRzzop",
+     "text": "Área 18",
+     "x": 894,
+     "y": 1106,
+     "levels": [
+      "eobrnvVs1sHa799T"
+     ],
+     "texture": {
+      "src": "icons/svg/book.svg"
+     },
+     "iconSize": 40,
+     "fontSize": 28,
+     "global": false
+    },
+    {
+     "_id": "pzWLmAIgTLcHlSuQ",
+     "entryId": "JWayTHEe4dyeOIiU",
+     "pageId": "MCZMZhVVsfBqFuCp",
+     "text": "Área 19",
+     "x": 1314,
+     "y": 567,
+     "levels": [
+      "eobrnvVs1sHa799T"
+     ],
+     "texture": {
+      "src": "icons/svg/book.svg"
+     },
+     "iconSize": 40,
+     "fontSize": 28,
+     "global": false
+    }
+   ],
+   "regions": [],
+   "tiles": [],
+   "drawings": [],
+   "sounds": [],
+   "thumb": "modules/skt-remix-ptbr/assets/thumbs/p-02.webp",
+   "folder": "OnLRopj2ttMS2HpD",
+   "sort": 0,
+   "ownership": {
+    "default": 0
+   },
+   "flags": {
+    "skt-remix-ptbr": {
+     "code": "P-02"
+    }
+   },
+   "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "dnd5e",
+    "systemVersion": "6.1.2"
+   }
+  }
+ ],
  "tables": [
   {
    "_id": "xqnRFOHv769S1nXj",

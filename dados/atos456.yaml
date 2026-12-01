@@ -138,7 +138,7 @@ areas:
   J4.3: {1: [ice-mephit, frost-giant, winter-wolf, young-white-dragon], 2: [frost-giant], 4: [frost-giant, isendraug, harpy], 5: [yeti], 7: [frost-giant, tribal-warrior, yeti], 9: [frost-giant], krigvind: [storvald-n8, frost-giant, cryovain]}
   J4.4: {3: [iaque-guerreiro, boar], 8: [kartha-kaya, iaque-sacerdote], 9: [salamandra], 12: [fire-giant], 15: [ogre, fire-giant, salamandra], 19: [fire-giant, hell-hound], 24: [goblin, ogre, iron-golem, zalto-n8], 29: [smoke-mephit], 33: [brimskarda, fire-giant]}
   J4.5: {1: [simulacro], 5: [cloud-giant, grifo-armaal], 8: [felgolos], 9: [air-elemental], 12: [ogre, cloud-giant], 16: [cloud-giant], 20: [thullen], 25: [water-elemental, simulacro], 30: [invisible-stalker, sansuri-n8]}
-  J4.6: {1: [desert-giant], 2: [desert-giant], 3: [giant-scorpion], 7: [ulmay], 8: [corpse-mound], 9: [calamed], 10: [dust-thirster], 11: [oozasis], 12: [desert-giant], 13: [farragut], 14: [desert-giant], 16: [desert-mummy], 18: [ayla-n8, fire-elemental], 19: [erlin]}
+  J4.6: {1: [zali, dalla], 2: [barabay, harume], 3: [giant-scorpion], 7: [ulmay], 8: [corpse-mound], 9: [calamed], 10: [dust-thirster], 11: [oozasis], 6: [multama], 12: [hadra], 13: [farragut], 14: [mira-burma, vikal, dalla], 16: [desert-mummy], 18: [ayla-n8, fire-elemental], 19: [erlin]}
   J5.2: {1: [], 5: [giant-crab, roper, killer-whale], 9: [storm-giant, killer-whale], 14: [storm-giant], 18: [hunter-shark], 24: [uthor], 30: [mirran, nym, serissa]}
   J5.7: {1: [marinheiro], 6: [marinheiro], 9: [pow-ming], 11: [nelvin], 13: [drylund]}
   J5.10: {3: [hekaton], 4: [kraken-cultist], 5: [tholtz], 6: [rool]}

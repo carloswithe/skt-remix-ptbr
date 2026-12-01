@@ -220,6 +220,7 @@
   "../_comum/atores/ogre.json",
   "../_comum/atores/salamandra.json",
   "../_comum/atores/smoke-mephit.json",
+  "../_comum/atores/zaltember.json",
   "../_comum/atores/zalto-n10.json",
   "../_comum/atores/zalto-n12.json",
   "../_comum/atores/zalto-n8.json"
@@ -554,6 +555,23 @@
       "content": "<p>O Vonindod para. As cidadelas anãs se aliam ao grupo no Ato 6.</p>"
      },
      "sort": 1900000,
+     "ownership": {
+      "default": -1
+     }
+    },
+    {
+     "_id": "bDnWmJWyXjg89fPk",
+     "name": "A família do duque",
+     "type": "text",
+     "title": {
+      "show": true,
+      "level": 2
+     },
+     "text": {
+      "format": 1,
+      "content": "<ul>\n<li>@UUID[Actor.iafefqanrpHSA5EG]{Duchess Brimskarda}: a duquesa, que manda na fundição.</li>\n<li>@UUID[Actor.32N3qLZHRgT7BsNK]{Grishild}: filha do casal.</li>\n<li>@UUID[Actor.zlxkLXqEJFstcZoy]{Brazalt}: filho do casal.</li>\n<li>@UUID[Actor.eeb3xNqfMTjIcEjz]{Zaltember}: o outro filho da casa.</li>\n</ul>"
+     },
+     "sort": 2000000,
      "ownership": {
       "default": -1
      }

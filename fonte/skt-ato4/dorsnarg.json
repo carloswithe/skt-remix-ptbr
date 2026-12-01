@@ -96,6 +96,42 @@
    "color": null
   },
   {
+   "_id": "CqPbyme146jl3OVY",
+   "name": "Ato 1",
+   "type": "Actor",
+   "folder": "aiQBSy8KtEIHzdt1",
+   "sorting": "a",
+   "sort": 0,
+   "color": null
+  },
+  {
+   "_id": "LfKl8lhnfjUsrNbn",
+   "name": "PdMs",
+   "type": "Actor",
+   "folder": "CqPbyme146jl3OVY",
+   "sorting": "a",
+   "sort": 0,
+   "color": null
+  },
+  {
+   "_id": "uhjm8GSN0wwUke2K",
+   "name": "Ato 2",
+   "type": "Actor",
+   "folder": "aiQBSy8KtEIHzdt1",
+   "sorting": "a",
+   "sort": 0,
+   "color": null
+  },
+  {
+   "_id": "h9ahNQQwgShXkWkl",
+   "name": "PdMs",
+   "type": "Actor",
+   "folder": "uhjm8GSN0wwUke2K",
+   "sorting": "a",
+   "sort": 0,
+   "color": null
+  },
+  {
    "_id": "qdLWmGC9f97dtHH6",
    "name": "Ato 3",
    "type": "Actor",
@@ -141,15 +177,6 @@
    "color": null
   },
   {
-   "_id": "aQaYbqz9hEOihZds",
-   "name": "Gigantes",
-   "type": "Actor",
-   "folder": "YXKtEH9Fr1CQw7Yc",
-   "sorting": "a",
-   "sort": 0,
-   "color": null
-  },
-  {
    "_id": "fIMiJI7OUs3vsqWd",
    "name": "Mortos-vivos",
    "type": "Actor",
@@ -187,20 +214,35 @@
   }
  ],
  "actors": [
+  "../_comum/atores/alitook.json",
+  "../_comum/atores/allyaia.json",
   "../_comum/atores/ayla-n10.json",
   "../_comum/atores/ayla-n12.json",
   "../_comum/atores/ayla-n8.json",
+  "../_comum/atores/barabay.json",
   "../_comum/atores/calamed.json",
   "../_comum/atores/corpse-mound.json",
-  "../_comum/atores/desert-giant.json",
+  "../_comum/atores/dalla.json",
+  "../_comum/atores/dariq.json",
   "../_comum/atores/desert-mummy.json",
   "../_comum/atores/dust-thirster.json",
   "../_comum/atores/erlin.json",
   "../_comum/atores/farragut.json",
   "../_comum/atores/fire-elemental.json",
   "../_comum/atores/giant-scorpion.json",
+  "../_comum/atores/hadra.json",
+  "../_comum/atores/harume.json",
+  "../_comum/atores/isa.json",
+  "../_comum/atores/kayga.json",
+  "../_comum/atores/mira-burma.json",
+  "../_comum/atores/multama.json",
+  "../_comum/atores/naymar.json",
   "../_comum/atores/oozasis.json",
-  "../_comum/atores/ulmay.json"
+  "../_comum/atores/rabira.json",
+  "../_comum/atores/ulmay.json",
+  "../_comum/atores/vikal.json",
+  "../_comum/atores/yalaya.json",
+  "../_comum/atores/zali.json"
  ],
  "items": [
   "../_comum/itens-atos/calice-de-ouro.json",
@@ -291,7 +333,7 @@
      },
      "text": {
       "format": 1,
-      "content": "<p><strong>No suplemento:</strong> Zali enterrada, em ronda a cada 15 min; Dalla a rende</p>\n<p><strong>Para 4 personagens:</strong> Zali sozinha; Dalla chega em 1d4 rodadas se houver barulho</p>\n<p><strong>Fichas:</strong> @UUID[Actor.egc22muMQRGqSuSJ]{Gigante do Deserto}.</p>"
+      "content": "<p><strong>No suplemento:</strong> Zali enterrada, em ronda a cada 15 min; Dalla a rende</p>\n<p><strong>Para 4 personagens:</strong> Zali sozinha; Dalla chega em 1d4 rodadas se houver barulho</p>\n<p><strong>Fichas:</strong> @UUID[Actor.TNevUIgzkVPaWNQM]{Zali}, @UUID[Actor.b0lWlGyjD5NxAPl4]{Dalla}.</p>"
      },
      "sort": 400000,
      "ownership": {
@@ -308,7 +350,7 @@
      },
      "text": {
       "format": 1,
-      "content": "<p><strong>No suplemento:</strong> Barabay e Harume; cabeças; xadrez gigante</p>\n<p><strong>Para 4 personagens:</strong> Só Barabay; Harume saiu para caçar</p>\n<p><strong>Fichas:</strong> @UUID[Actor.egc22muMQRGqSuSJ]{Gigante do Deserto}.</p>"
+      "content": "<p><strong>No suplemento:</strong> Barabay e Harume; cabeças; xadrez gigante</p>\n<p><strong>Para 4 personagens:</strong> Só Barabay; Harume saiu para caçar</p>\n<p><strong>Fichas:</strong> @UUID[Actor.R3gWyktQoS345xMI]{Barabay}, @UUID[Actor.VdQegJzoP4IZkEG9]{Harume}.</p>"
      },
      "sort": 500000,
      "ownership": {
@@ -376,7 +418,7 @@
      },
      "text": {
       "format": 1,
-      "content": "<p><strong>No suplemento:</strong> Multama em prece</p>\n<p><strong>Para 4 personagens:</strong> Igual (abordável)</p>"
+      "content": "<p><strong>No suplemento:</strong> Multama em prece</p>\n<p><strong>Para 4 personagens:</strong> Igual (abordável)</p>\n<p><strong>Fichas:</strong> @UUID[Actor.VWvVMf517bjMrKN5]{Multama}.</p>"
      },
      "sort": 900000,
      "ownership": {
@@ -478,7 +520,7 @@
      },
      "text": {
       "format": 1,
-      "content": "<p><strong>No suplemento:</strong> Hadra dormindo; equação final sob a areia</p>\n<p><strong>Para 4 personagens:</strong> Igual</p>\n<p><strong>Fichas:</strong> @UUID[Actor.egc22muMQRGqSuSJ]{Gigante do Deserto}.</p>"
+      "content": "<p><strong>No suplemento:</strong> Hadra dormindo; equação final sob a areia</p>\n<p><strong>Para 4 personagens:</strong> Igual</p>\n<p><strong>Fichas:</strong> @UUID[Actor.uALnnWrkGx9ZeOr7]{Hadra}.</p>"
      },
      "sort": 1500000,
      "ownership": {
@@ -512,7 +554,7 @@
      },
      "text": {
       "format": 1,
-      "content": "<p><strong>No suplemento:</strong> Mira Burma (A), Vikal (B), Dalla (C); sarcófagos armadilhados; enigma</p>\n<p><strong>Para 4 personagens:</strong> Um gigante em patrulha entre as três</p>\n<p><strong>Fichas:</strong> @UUID[Actor.egc22muMQRGqSuSJ]{Gigante do Deserto}.</p>"
+      "content": "<p><strong>No suplemento:</strong> Mira Burma (A), Vikal (B), Dalla (C); sarcófagos armadilhados; enigma</p>\n<p><strong>Para 4 personagens:</strong> Um gigante em patrulha entre as três</p>\n<p><strong>Fichas:</strong> @UUID[Actor.VzeVIlpw4DPZ663G]{Mira Burma}, @UUID[Actor.UmrmSBs0UnxrePyo]{Vikal}, @UUID[Actor.b0lWlGyjD5NxAPl4]{Dalla}.</p>"
      },
      "sort": 1700000,
      "ownership": {
@@ -719,6 +761,23 @@
       "content": "<p>Ritual interrompido, Erlin preso ou livre. A concha de Ayla leva ao Turbilhão.</p>"
      },
      "sort": 2800000,
+     "ownership": {
+      "default": -1
+     }
+    },
+    {
+     "_id": "FdElLM2OTUOj88w0",
+     "name": "Quem mora na pirâmide",
+     "type": "text",
+     "title": {
+      "show": true,
+      "level": 2
+     },
+     "text": {
+      "format": 1,
+      "content": "<p>Fora da pirâmide: @UUID[Actor.t6scmSXfw8h4u8mP]{Alitook}, @UUID[Actor.4dKrCvCsctrGUx5I]{Naymar}, @UUID[Actor.Z16egOn90ALFT3xe]{Allyaia}, @UUID[Actor.OH9lABIoAwTDxbcY]{Yalaya}, @UUID[Actor.1tHIgvlvqtiqKKT7]{Rabira}, @UUID[Actor.B06x9C1FZOeH5eX3]{Kayga}, @UUID[Actor.6ZavrvsI0UC0TWp5]{Isa} e @UUID[Actor.fxH5XodfUfw1lQKU]{Dariq}.</p>\n<ul>\n<li>@UUID[Actor.TNevUIgzkVPaWNQM]{Zali}: vigia da entrada.</li>\n<li>@UUID[Actor.b0lWlGyjD5NxAPl4]{Dalla}: rende Zali e patrulha a 14C.</li>\n<li>@UUID[Actor.R3gWyktQoS345xMI]{Barabay}: limpa crânios, com @UUID[Actor.VdQegJzoP4IZkEG9]{Harume}.</li>\n<li>@UUID[Actor.VWvVMf517bjMrKN5]{Multama}: reza no templo de Grumbar.</li>\n<li>@UUID[Actor.uALnnWrkGx9ZeOr7]{Hadra}: dorme na sala de areia.</li>\n<li>@UUID[Actor.UmrmSBs0UnxrePyo]{Vikal}: patrulha a 14B.</li>\n<li>@UUID[Actor.VzeVIlpw4DPZ663G]{Mira Burma}: ama Calamed e quer a tribo de volta aos velhos modos.</li>\n<li>@UUID[Actor.nDEdaE6hrrAG58dr]{Ulmay}: o erudito do salão de banquete.</li>\n<li>@UUID[Actor.5VyM5uvV411kgP8F]{Calamed}: marido da Emira.</li>\n<li>@UUID[Actor.SWrrwK4VKsTPmeFq]{Farragut}: dragão de cobre acorrentado.</li>\n<li>@UUID[Actor.OatxxOnVqjsY5HJo]{Erlin the Great (Jotun)}: o prisioneiro.</li>\n</ul>"
+     },
+     "sort": 2900000,
      "ownership": {
       "default": -1
      }
@@ -2483,8 +2542,8 @@
     {
      "_id": "AImfs94sJ3Ku0lwD",
      "name": "Zali",
-     "actorId": "egc22muMQRGqSuSJ",
-     "actorLink": false,
+     "actorId": "TNevUIgzkVPaWNQM",
+     "actorLink": true,
      "x": 1350,
      "y": 6600,
      "level": "vvxQPCj6DXbMikyz",
@@ -2502,8 +2561,8 @@
     {
      "_id": "Mt2bhMoxIq1gajSt",
      "name": "Barabay",
-     "actorId": "egc22muMQRGqSuSJ",
-     "actorLink": false,
+     "actorId": "R3gWyktQoS345xMI",
+     "actorLink": true,
      "x": 2100,
      "y": 5550,
      "level": "vvxQPCj6DXbMikyz",
@@ -2559,8 +2618,8 @@
     {
      "_id": "yQ8XXjhoMGPLksl0",
      "name": "Multama",
-     "actorId": "egc22muMQRGqSuSJ",
-     "actorLink": false,
+     "actorId": "VWvVMf517bjMrKN5",
+     "actorLink": true,
      "x": 1850,
      "y": 2950,
      "level": "vvxQPCj6DXbMikyz",
@@ -2568,9 +2627,9 @@
      "width": 3,
      "height": 3,
      "texture": {
-      "src": "modules/skt-remix-ptbr/assets/tokens/z-01-gigante-deserto-guerreiro-token.webp"
+      "src": "modules/skt-remix-ptbr/assets/tokens/z-02-gigante-deserto-guerreira-token.webp"
      },
-     "disposition": -1,
+     "disposition": 0,
      "hidden": true,
      "displayName": 20,
      "flags": {}
@@ -2711,8 +2770,8 @@
     {
      "_id": "TEptJJk6aQKY1Sre",
      "name": "Hadra",
-     "actorId": "egc22muMQRGqSuSJ",
-     "actorLink": false,
+     "actorId": "uALnnWrkGx9ZeOr7",
+     "actorLink": true,
      "x": 5300,
      "y": 4350,
      "level": "vvxQPCj6DXbMikyz",
@@ -2720,7 +2779,7 @@
      "width": 3,
      "height": 3,
      "texture": {
-      "src": "modules/skt-remix-ptbr/assets/tokens/z-01-gigante-deserto-guerreiro-token.webp"
+      "src": "modules/skt-remix-ptbr/assets/tokens/z-02-gigante-deserto-guerreira-token.webp"
      },
      "disposition": -1,
      "hidden": true,
@@ -2749,8 +2808,8 @@
     {
      "_id": "ujW0UL1ghyDEdlVl",
      "name": "Mira Burma",
-     "actorId": "egc22muMQRGqSuSJ",
-     "actorLink": false,
+     "actorId": "VzeVIlpw4DPZ663G",
+     "actorLink": true,
      "x": 4350,
      "y": 1900,
      "level": "vvxQPCj6DXbMikyz",
@@ -2760,7 +2819,7 @@
      "texture": {
       "src": "modules/skt-remix-ptbr/assets/tokens/z-07-mira-burma-token.webp"
      },
-     "disposition": -1,
+     "disposition": 0,
      "hidden": true,
      "displayName": 20,
      "flags": {}

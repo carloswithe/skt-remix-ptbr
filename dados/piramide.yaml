@@ -156,11 +156,11 @@ P-01:
           14A: [970, 478], 14B: [982, 638], 14C: [982, 798], 15: [1204, 566], 16: [1238, 411], 17: [1274, 532]}
   # [ator, centro x, centro y, nome no mapa, imagem de token opcional]; todos escondidos
   tokens:
-    - [desert-giant, 330, 1400, Zali, z-02-gigante-deserto-guerreira-token]
-    - [desert-giant, 480, 1200, Barabay]
+    - [zali, 330, 1400, null]
+    - [barabay, 480, 1200, null]
     - [giant-scorpion, 460, 1000, null]
     - [giant-scorpion, 660, 980, null]
-    - [desert-giant, 430, 690, Multama]
+    - [multama, 430, 690, null]
     - [ulmay, 455, 602, null]
     - [corpse-mound, 655, 455, null]
     - [calamed, 420, 440, null]
@@ -168,9 +168,9 @@ P-01:
     - [dust-thirster, 1020, 1260, null]
     - [dust-thirster, 1140, 1260, null]
     - [oozasis, 880, 1100, null]
-    - [desert-giant, 1100, 960, Hadra]
+    - [hadra, 1100, 960, null]
     - [farragut, 1220, 830, null]
-    - [desert-giant, 920, 480, Mira Burma, z-07-mira-burma-token]
+    - [mira-burma, 920, 480, null]
     - [desert-mummy, 1200, 410, null]
 
 P-02:

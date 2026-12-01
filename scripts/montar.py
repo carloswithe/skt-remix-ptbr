@@ -411,7 +411,7 @@ def main() -> None:
     # ---- Ato 0
     docs_pastas, ids = pastas("Ato 0", {"JournalEntry": [], "Scene": [], "Macro": [], "Playlist": [], "RollTable": []})
     journals = [montar_journal(c, textos[c], lig, ids["JournalEntry"])
-                for c in ("J0.1", "J0.2", "J0.3", "J0.4", "J0.G1", "J0.G2", "J0.G3", "J0.G4", "J0.R")]
+                for c in ("J0.1", "J0.2", "J0.3", "J0.4", "J0.G1", "J0.G2", "J0.G3", "J0.G4", "J0.G5", "J0.R")]
     h01 = montar_journal("H-01", textos["H-01"], lig, ids["JournalEntry"])
     h01["pages"].insert(0, pagina_imagem("H-01|imagem", "Mapa do Norte",
                         f"{ASSETS}/maps/oficiais/s0-02-the-north-mapa-dos-jogadores.webp", 0))

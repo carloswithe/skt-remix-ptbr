@@ -209,25 +209,39 @@
   "../_comum/atores/harshnag.json",
   "../_comum/atores/harthos.json",
   "../_comum/atores/hippogriff.json",
+  "../_comum/atores/hruk.json",
   "../_comum/atores/iymrith.json",
+  "../_comum/atores/jaral.json",
+  "../_comum/atores/kaltivar.json",
   "../_comum/atores/krowen.json",
   "../_comum/atores/mammoth.json",
   "../_comum/atores/manticore.json",
   "../_comum/atores/moog.json",
+  "../_comum/atores/mulara.json",
+  "../_comum/atores/nimbolo.json",
+  "../_comum/atores/nirva.json",
   "../_comum/atores/noori.json",
+  "../_comum/atores/oboth.json",
+  "../_comum/atores/orok.json",
   "../_comum/atores/polar-bear.json",
   "../_comum/atores/rainha-aranha.json",
   "../_comum/atores/remorhaz.json",
   "../_comum/atores/sabre.json",
+  "../_comum/atores/silixia.json",
   "../_comum/atores/skeleton.json",
+  "../_comum/atores/stolvor.json",
   "../_comum/atores/stone-giant.json",
   "../_comum/atores/storm-giant.json",
+  "../_comum/atores/thunderbeast.json",
   "../_comum/atores/tribal-warrior.json",
   "../_comum/atores/tripulante.json",
   "../_comum/atores/troll.json",
+  "../_comum/atores/tylandar.json",
+  "../_comum/atores/vadul.json",
   "../_comum/atores/werewolf.json",
   "../_comum/atores/wolf.json",
   "../_comum/atores/wormblod.json",
+  "../_comum/atores/worvil.json",
   "../_comum/atores/wyvern.json",
   "../_comum/atores/xama-uthgardt.json",
   "../_comum/atores/yeti.json",
@@ -235,7 +249,9 @@
   "../_comum/atores/young-green-dragon.json",
   "../_comum/atores/young-remorhaz.json",
   "../_comum/atores/young-silver-dragon.json",
-  "../_comum/atores/young-white-dragon.json"
+  "../_comum/atores/young-white-dragon.json",
+  "../_comum/atores/zaastrid.json",
+  "../_comum/atores/zorkh.json"
  ],
  "items": [
   "../_comum/itens-atos/fragmento-ise.json",
@@ -328,6 +344,40 @@
       "content": "<p>Sem o Ordenamento, cada linhagem tenta impressionar os deuses (@UUID[RollTable.IrBMX2ENgkpvpoJQ]{T-09}).</p>"
      },
      "sort": 500000,
+     "ownership": {
+      "default": -1
+     }
+    },
+    {
+     "_id": "IGxjxzwwaCp3wBs9",
+     "name": "Rostos da Fronteira",
+     "type": "text",
+     "title": {
+      "show": true,
+      "level": 2
+     },
+     "text": {
+      "format": 1,
+      "content": "<ul>\n<li>@UUID[Actor.vHHolny63oTwZdDP]{Moog}: gigante da colina deprimida na Torre Antiga, abandonada por causa de Guh.</li>\n<li>@UUID[Actor.z9BxBSPyf0prVKLc]{Hruk}: marido de Moog, hoje a serviço de Guh.</li>\n<li>@UUID[Actor.J1Rr20Crzt4tv0J2]{Fantasma de Eigeron}: fantasma de gigante que guarda o Olho do Pai de Todos.</li>\n<li>@UUID[Actor.gVGySM8XuJGkwl2r]{Delsephine}: lidera a tripulação do dirigível.</li>\n<li>@UUID[Actor.OR8o7LBfgbbxlRuy]{Nirva}: e @UUID[Actor.DeHGrAyxGYU8UEHA]{Jaral}: irmãos gigantes das nuvens em Secomber.</li>\n<li>@UUID[Actor.mtf2i81AGgjG6cNX]{Silixia}: dragoa de latão jovem do Gray Vale, faladora.</li>\n<li>@UUID[Actor.xw8up3sXh2QkH3oF]{Zorkh}: gigante de pedra mudo de Orlbar.</li>\n<li>@UUID[Actor.tJkd1LP3g7LiL9p7]{Stolvor}: e @UUID[Actor.vnfcuKfCCJnd1Qxc]{Zaastrid}: gigantes do fogo com bastões do Vonindod.</li>\n<li>@UUID[Actor.fmvtORlw8ksrjRZZ]{Kaltivar}: gigante do gelo no cerco de Xantharl's Keep.</li>\n<li>@UUID[Actor.jjHasmL0xEPcGZyd]{Worvil Forkbeard}: o anão do cartaz de procurado.</li>\n<li>@UUID[Actor.QeYsTPpQdsfG6B4k]{Tylandar}: nobre aniversariante de Amphail.</li>\n<li>@UUID[Actor.qXisG8uxK7uDxnsZ]{Oboth}: líder mercenário em Mornbryn's Shield.</li>\n<li>@UUID[Actor.NfJieNQI5CRrKfOb]{Orok}: menino fugido da tribo Urso Azul.</li>\n<li>@UUID[Actor.VlTvAhyBouhLH7FC]{Hydia Moonmusk}: xamã ligada a Deadstone Cleft.</li>\n<li>@UUID[Actor.ejx8hktsb40UfrCG]{Gryhawk (Blue Bear)}: prisioneiro em Grudd Haug que espiona para Kayalithica.</li>\n<li>@UUID[Actor.Pgc0ULRdYaVAwSRZ]{Felgolos}: dragão de bronze preso por Sansuri.</li>\n<li>@UUID[Actor.uTdXzHQeQHA7K7AM]{Mulara}: e @UUID[Actor.9dKRoLaeOtrOU5cs]{Count Nimbolo}: gigantes das nuvens prudentes em Waterdeep.</li>\n<li>@UUID[Actor.P88E1NJV8yEqr2T2]{Vadul Sasson}: estudioso de Luskan que guarda o corpo de um gigante do deserto.</li>\n</ul>"
+     },
+     "sort": 600000,
+     "ownership": {
+      "default": -1
+     }
+    },
+    {
+     "_id": "LMXG9sGsnSrs94KN",
+     "name": "Figurantes",
+     "type": "text",
+     "title": {
+      "show": true,
+      "level": 2
+     },
+     "text": {
+      "format": 1,
+      "content": "<p>Use fichas genéricas: @UUID[Actor.R4waXo8yinabRmL5]{Aldeão}, @UUID[Actor.B5sKh0keia4NXReh]{Veterano} ou @UUID[Actor.ZmmN4eGECF9d0gtL]{Nobre}.</p>\n<table>\n<thead>\n<tr>\n<th>Quem</th>\n<th>Onde</th>\n<th>Para que serve</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>Albie Grizlow e Leshonna Daar</td>\n<td>Uluvin</td>\n<td>Notícias da estrada</td>\n</tr>\n<tr>\n<td>Zara Dalkor</td>\n<td>Helm's Hold</td>\n<td>Contato do Golden Eye</td>\n</tr>\n<tr>\n<td>Tamalin</td>\n<td>Calling Horns</td>\n<td>Abrigo e boatos</td>\n</tr>\n<tr>\n<td>Dasharra</td>\n<td>Fireshear</td>\n<td>Relatos do litoral gelado</td>\n</tr>\n<tr>\n<td>Fylo Nelgorn e Gundahella</td>\n<td>Nesmé</td>\n<td>Defesa da cidade</td>\n</tr>\n<tr>\n<td>Tau</td>\n<td>One Stone</td>\n<td>Guia no monte</td>\n</tr>\n</tbody>\n</table>"
+     },
+     "sort": 700000,
      "ownership": {
       "default": -1
      }
@@ -3809,6 +3859,23 @@
       "content": "<p>O dirigível é visto de longe: o grupo não surpreende criaturas a bordo, salvo em nevoeiro ou nevasca.</p>"
      },
      "sort": 400000,
+     "ownership": {
+      "default": -1
+     }
+    },
+    {
+     "_id": "gCAd7O4ayYfh0ADO",
+     "name": "Tripulação",
+     "type": "text",
+     "title": {
+      "show": true,
+      "level": 2
+     },
+     "text": {
+      "format": 1,
+      "content": "<p>Todos usam @UUID[Actor.f5qFYzbJQiRn7iCD]{Cultista do Ódio Uivante}. As funções de cada um são sugestão do módulo.</p>\n<table>\n<thead>\n<tr>\n<th>Quem</th>\n<th>Onde</th>\n<th>Para que serve</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>Nyzroth</td>\n<td>Convés</td>\n<td>Segundo de Delsephine</td>\n</tr>\n<tr>\n<td>Brassik</td>\n<td>Fornalha</td>\n<td>Cuida do elemental do fogo</td>\n</tr>\n<tr>\n<td>Laz</td>\n<td>Hélice</td>\n<td>Cuida do elemental do ar</td>\n</tr>\n<tr>\n<td>Oriskus</td>\n<td>Convés</td>\n<td>Vigia</td>\n</tr>\n<tr>\n<td>Perella</td>\n<td>Porão</td>\n<td>Mantimentos</td>\n</tr>\n<tr>\n<td>Trait</td>\n<td>Convés</td>\n<td>Cordas e âncora</td>\n</tr>\n<tr>\n<td>Zalthia</td>\n<td>Cabine</td>\n<td>Lê as cartas do Culto</td>\n</tr>\n</tbody>\n</table>"
+     },
+     "sort": 500000,
      "ownership": {
       "default": -1
      }

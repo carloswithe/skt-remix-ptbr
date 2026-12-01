@@ -1034,6 +1034,366 @@
    }
   },
   {
+   "_id": "jeq0LC7WuPglsGFH",
+   "name": "J0.G5 Guia do Mestre: protagonistas",
+   "pages": [
+    {
+     "_id": "K2uBg1luvcvzwwLV",
+     "name": "Zephyros",
+     "type": "text",
+     "title": {
+      "show": true,
+      "level": 2
+     },
+     "text": {
+      "format": 1,
+      "content": "<p>Ficha: @UUID[Actor.ls0oDNGQxussEA80]{Zephyros}. Atos 1 e 6.</p>\n<ul>\n<li><strong>Aparência:</strong> gigante das nuvens idoso, vestes largas, distraído, sempre com um livro.</li>\n<li><strong>Voz:</strong> cortês e perdida; interrompe a si mesmo para anotar ideias.</li>\n<li><strong>Quer:</strong> entender o fim do Ordenamento e ajudar os pequenos a sobreviver a ele.</li>\n<li><strong>Teme:</strong> que os próprios gigantes destruam o que resta de sua cultura.</li>\n<li><strong>Segredo:</strong> as visões que o guiam são fragmentadas e às vezes erradas.</li>\n<li><strong>Sabe:</strong> que o Ordenamento caiu e que cada lorde age por conta própria.</li>\n<li><strong>Se ignorado:</strong> volta aos estudos; o grupo perde a carona e um conselheiro.</li>\n</ul>"
+     },
+     "sort": 100000,
+     "ownership": {
+      "default": -1
+     }
+    },
+    {
+     "_id": "JKDLMDYiHEaf7qfA",
+     "name": "Harshnag",
+     "type": "text",
+     "title": {
+      "show": true,
+      "level": 2
+     },
+     "text": {
+      "format": 1,
+      "content": "<p>Ficha: @UUID[Actor.5nYsl17Gr3NpX5Xm]{Harshnag}. Atos 3 e 6.</p>\n<ul>\n<li><strong>Aparência:</strong> gigante do gelo grisalho, armadura marcada e o machado de Gurt.</li>\n<li><strong>Voz:</strong> direta, grave, com humor seco.</li>\n<li><strong>Quer:</strong> restaurar a ordem entre os gigantes sem guerra contra os pequenos.</li>\n<li><strong>Teme:</strong> que o Norte passe a ver todo gigante como inimigo.</li>\n<li><strong>Segredo:</strong> sabe que pode não sair vivo do Olho do Pai de Todos.</li>\n<li><strong>Sabe:</strong> onde fica o Olho e como falar com o oráculo.</li>\n<li><strong>Se ignorado:</strong> segue caçando gigantes saqueadores sozinho e chega tarde demais.</li>\n</ul>"
+     },
+     "sort": 200000,
+     "ownership": {
+      "default": -1
+     }
+    },
+    {
+     "_id": "nBVQZZtztQybCEow",
+     "name": "Princess Serissa",
+     "type": "text",
+     "title": {
+      "show": true,
+      "level": 2
+     },
+     "text": {
+      "format": 1,
+      "content": "<p>Ficha: @UUID[Actor.zAQ74cXtSz618VMv]{Princess Serissa}. Atos 5 e 6.</p>\n<ul>\n<li><strong>Aparência:</strong> jovem gigante da tempestade, postura rígida de quem aprendeu a mandar cedo demais.</li>\n<li><strong>Voz:</strong> medida; só se exalta quando falam da mãe.</li>\n<li><strong>Quer:</strong> o pai de volta e a corte de pé.</li>\n<li><strong>Teme:</strong> ter que escolher entre as irmãs e a lei.</li>\n<li><strong>Segredo:</strong> duvida de que seja capaz de ocupar o trono.</li>\n<li><strong>Sabe:</strong> o que aconteceu com a mãe e quem estava na corte quando o rei sumiu.</li>\n<li><strong>Se ignorada:</strong> a corte se esfarela e Iymrith passa a decidir por ela.</li>\n</ul>"
+     },
+     "sort": 300000,
+     "ownership": {
+      "default": -1
+     }
+    },
+    {
+     "_id": "9wL7wz1VcFLjUTWE",
+     "name": "King Hekaton",
+     "type": "text",
+     "title": {
+      "show": true,
+      "level": 2
+     },
+     "text": {
+      "format": 1,
+      "content": "<p>Ficha: @UUID[Actor.DMo6znm6d3kGisXi]{King Hekaton}. Ato 5.</p>\n<ul>\n<li><strong>Aparência:</strong> gigante da tempestade imenso, enfraquecido pelo cativeiro.</li>\n<li><strong>Voz:</strong> de trovão contido; fala pouco depois de acordar.</li>\n<li><strong>Quer:</strong> vingar Neri e punir quem o traiu.</li>\n<li><strong>Teme:</strong> que o povo dele já tenha escolhido a guerra.</li>\n<li><strong>Segredo:</strong> saiu sozinho atrás dos assassinos da esposa, contra o conselho.</li>\n<li><strong>Sabe:</strong> quem o capturou, mas não toda a trama que há por trás.</li>\n<li><strong>Se ignorado:</strong> continua preso no Morkoth até a Sociedade Kraken se livrar dele.</li>\n</ul>"
+     },
+     "sort": 400000,
+     "ownership": {
+      "default": -1
+     }
+    },
+    {
+     "_id": "m9Wloj2dQcFp6hE7",
+     "name": "Imperator Uthor",
+     "type": "text",
+     "title": {
+      "show": true,
+      "level": 2
+     },
+     "text": {
+      "format": 1,
+      "content": "<p>Ficha: @UUID[Actor.J9tfFPnr8DEROkm7]{Imperator Uthor}. Ato 5.</p>\n<ul>\n<li><strong>Aparência:</strong> velho gigante da tempestade, severo, barba cuidada.</li>\n<li><strong>Voz:</strong> de juiz: pergunta, espera, sentencia.</li>\n<li><strong>Quer:</strong> manter a lei dos gigantes enquanto o irmão não volta.</li>\n<li><strong>Teme:</strong> que a família real caia por fraqueza.</li>\n<li><strong>Segredo:</strong> desconfia da conselheira, mas não tem como provar.</li>\n<li><strong>Sabe:</strong> os costumes e as brechas da lei que o grupo pode usar.</li>\n<li><strong>Se ignorado:</strong> trata os pequenos como invasores e fecha a corte.</li>\n</ul>"
+     },
+     "sort": 500000,
+     "ownership": {
+      "default": -1
+     }
+    },
+    {
+     "_id": "RhS1LKz9P7MtllHK",
+     "name": "Princess Mirran",
+     "type": "text",
+     "title": {
+      "show": true,
+      "level": 2
+     },
+     "text": {
+      "format": 1,
+      "content": "<p>Ficha: @UUID[Actor.WZ3gHGLUibqBs09m]{Princess Mirran}. Ato 5.</p>\n<ul>\n<li><strong>Aparência:</strong> gigante da tempestade alta, enfeitada, olhar calculista.</li>\n<li><strong>Voz:</strong> doce em público, cortante em particular.</li>\n<li><strong>Quer:</strong> o trono para si.</li>\n<li><strong>Teme:</strong> ser descoberta antes de ter aliados suficientes.</li>\n<li><strong>Segredo:</strong> conspira com a irmã e escuta quem não devia.</li>\n<li><strong>Sabe:</strong> mais sobre o sumiço do pai do que admite. (conferir no livro o quanto)</li>\n<li><strong>Se ignorada:</strong> isola Serissa e prepara um golpe.</li>\n</ul>"
+     },
+     "sort": 600000,
+     "ownership": {
+      "default": -1
+     }
+    },
+    {
+     "_id": "9NsVpdiNPuuheKLG",
+     "name": "Princess Nym",
+     "type": "text",
+     "title": {
+      "show": true,
+      "level": 2
+     },
+     "text": {
+      "format": 1,
+      "content": "<p>Ficha: @UUID[Actor.9UmK8rITebmYUaFs]{Princess Nym}. Ato 5.</p>\n<ul>\n<li><strong>Aparência:</strong> gigante da tempestade, gestos impacientes, joias demais.</li>\n<li><strong>Voz:</strong> debochada, rápida.</li>\n<li><strong>Quer:</strong> o que a irmã quer, e uma fatia maior.</li>\n<li><strong>Teme:</strong> ficar para trás na disputa.</li>\n<li><strong>Segredo:</strong> trairia a própria irmã se valesse a pena.</li>\n<li><strong>Sabe:</strong> os planos de Mirran.</li>\n<li><strong>Se ignorada:</strong> age por impulso e cria o incidente que acende a guerra.</li>\n</ul>"
+     },
+     "sort": 700000,
+     "ownership": {
+      "default": -1
+     }
+    },
+    {
+     "_id": "bxCgLE3QMTG16IbG",
+     "name": "Iymrith",
+     "type": "text",
+     "title": {
+      "show": true,
+      "level": 2
+     },
+     "text": {
+      "format": 1,
+      "content": "<p>Ficha: @UUID[Actor.mTgUHFT59IAYEyzR]{Iymrith}, forma de gigante: @UUID[Actor.iUpSwC4B3LHYqc58]{Iymrith (forma de gigante)}. Atos 3, 5 e 6.</p>\n<ul>\n<li><strong>Aparência:</strong> na corte, uma gigante da tempestade serena; de verdade, uma dragoa azul anciã.</li>\n<li><strong>Voz:</strong> paciente, sempre com a solução que a favorece.</li>\n<li><strong>Quer:</strong> os gigantes destruindo uns aos outros e os pequenos.</li>\n<li><strong>Teme:</strong> ser desmascarada diante da corte.</li>\n<li><strong>Segredo:</strong> é a mão por trás do sumiço do rei e da queda da família.</li>\n<li><strong>Sabe:</strong> quase tudo o que se passa no Turbilhão.</li>\n<li><strong>Se ignorada:</strong> vence sem lutar.</li>\n</ul>"
+     },
+     "sort": 800000,
+     "ownership": {
+      "default": -1
+     }
+    },
+    {
+     "_id": "WJ2Ca0qvhRlVhC3W",
+     "name": "Slarkrethel",
+     "type": "text",
+     "title": {
+      "show": true,
+      "level": 2
+     },
+     "text": {
+      "format": 1,
+      "content": "<p>Ficha: @UUID[Actor.EZLlc9eFIRuYcIGB]{Slarkrethel}. Ato 5.</p>\n<ul>\n<li><strong>Aparência:</strong> um kraken antigo; quase nunca visto por inteiro.</li>\n<li><strong>Voz:</strong> telepática, fria, usa os nomes das pessoas como anzol.</li>\n<li><strong>Quer:</strong> o rei fora do jogo e os mares livres dos gigantes.</li>\n<li><strong>Teme:</strong> perder a rede de servos em terra.</li>\n<li><strong>Segredo:</strong> a Sociedade Kraken inteira serve a ele.</li>\n<li><strong>Sabe:</strong> onde está o Morkoth.</li>\n<li><strong>Se ignorado:</strong> aparece para cobrar o prisioneiro e apagar testemunhas.</li>\n</ul>"
+     },
+     "sort": 900000,
+     "ownership": {
+      "default": -1
+     }
+    },
+    {
+     "_id": "cNf1driIqJkanBj7",
+     "name": "Chief Guh",
+     "type": "text",
+     "title": {
+      "show": true,
+      "level": 2
+     },
+     "text": {
+      "format": 1,
+      "content": "<p>Fichas: @UUID[Actor.YcfzdznJKcczVcot]{Chief Guh (n8)}, @UUID[Actor.bOIHtx2GOJUJ1X1l]{Chief Guh (n10)}, @UUID[Actor.AVZhuq9DrbSVXCfi]{Chief Guh (n12)}. Ato 4.</p>\n<ul>\n<li><strong>Aparência:</strong> gigante da colina enorme, recostada numa carroça.</li>\n<li><strong>Voz:</strong> boca cheia, infantil e cruel.</li>\n<li><strong>Quer:</strong> comer até ser a maior, e assim a primeira.</li>\n<li><strong>Teme:</strong> passar fome e ser abandonada.</li>\n<li><strong>Segredo:</strong> sem a comida trazida pelos outros, não consegue se mover.</li>\n<li><strong>Sabe:</strong> que os outros lordes também disputam o topo.</li>\n<li><strong>Se ignorada:</strong> os saques crescem e Goldenfields cai.</li>\n</ul>"
+     },
+     "sort": 1000000,
+     "ownership": {
+      "default": -1
+     }
+    },
+    {
+     "_id": "vvXY4LLmb4PP7sHw",
+     "name": "Thane Kayalithica",
+     "type": "text",
+     "title": {
+      "show": true,
+      "level": 2
+     },
+     "text": {
+      "format": 1,
+      "content": "<p>Fichas: @UUID[Actor.ZN9IBItlUdSXjkoB]{Thane Kayalithica (n8)}, @UUID[Actor.tkp4fdCunMSuhkXW]{Thane Kayalithica (n10)}, @UUID[Actor.aSrlJQ4m8KhyKUe7]{Thane Kayalithica (n12)}. Ato 4.</p>\n<ul>\n<li><strong>Aparência:</strong> gigante de pedra magra, pele riscada de entalhes.</li>\n<li><strong>Voz:</strong> lenta, como quem fala dormindo.</li>\n<li><strong>Quer:</strong> apagar as obras dos pequenos para voltar a ouvir os deuses.</li>\n<li><strong>Teme:</strong> que o silêncio nunca volte.</li>\n<li><strong>Segredo:</strong> as respostas que ela ouve vêm de um primordial preso sob as montanhas.</li>\n<li><strong>Sabe:</strong> os sonhos que movem o clã.</li>\n<li><strong>Se ignorada:</strong> cidades das colinas são derrubadas pedra por pedra.</li>\n</ul>"
+     },
+     "sort": 1100000,
+     "ownership": {
+      "default": -1
+     }
+    },
+    {
+     "_id": "vOl4PBFhP0mTl68S",
+     "name": "Jarl Storvald",
+     "type": "text",
+     "title": {
+      "show": true,
+      "level": 2
+     },
+     "text": {
+      "format": 1,
+      "content": "<p>Fichas: @UUID[Actor.9MdorC065lrTplnY]{Jarl Storvald (n8)}, @UUID[Actor.02lkReTHZ6K0ZYQy]{Jarl Storvald (n10)}, @UUID[Actor.k7waK50wdyqPaxrz]{Jarl Storvald (n12)}. Ato 4.</p>\n<ul>\n<li><strong>Aparência:</strong> gigante do gelo de barba trançada, pedra de sangue no peito.</li>\n<li><strong>Voz:</strong> de capitão no convés, sem paciência.</li>\n<li><strong>Quer:</strong> o Anel do Inverno, para trazer um frio eterno.</li>\n<li><strong>Teme:</strong> voltar de mãos vazias diante dos próprios.</li>\n<li><strong>Segredo:</strong> mantém os dragões brancos pela ameaça aos ovos.</li>\n<li><strong>Sabe:</strong> rotas do Mar de Gelo e o paradeiro de caçadores do anel.</li>\n<li><strong>Se ignorado:</strong> o litoral sofre invernos e saques.</li>\n</ul>"
+     },
+     "sort": 1200000,
+     "ownership": {
+      "default": -1
+     }
+    },
+    {
+     "_id": "qrOlJOQ5PV4LtCJn",
+     "name": "Duke Zalto",
+     "type": "text",
+     "title": {
+      "show": true,
+      "level": 2
+     },
+     "text": {
+      "format": 1,
+      "content": "<p>Fichas: @UUID[Actor.4fAGBTzIPphVH2GY]{Duke Zalto (n8)}, @UUID[Actor.guPmMWpE7SO7oBjr]{Duke Zalto (n10)}, @UUID[Actor.0oOpUUtlTTIN8q9q]{Duke Zalto (n12)}. Ato 4.</p>\n<ul>\n<li><strong>Aparência:</strong> gigante do fogo largo, mãos de ferreiro, gaiola-martelo.</li>\n<li><strong>Voz:</strong> calma de artesão, ameaça sem levantar o tom.</li>\n<li><strong>Quer:</strong> reconstruir o Vonindod, o colosso que mata dragões.</li>\n<li><strong>Teme:</strong> que a forja pare.</li>\n<li><strong>Segredo:</strong> conta com os drow para acordar Maegera.</li>\n<li><strong>Sabe:</strong> onde estão os fragmentos do colosso.</li>\n<li><strong>Se ignorado:</strong> o Vonindod fica pronto.</li>\n</ul>"
+     },
+     "sort": 1300000,
+     "ownership": {
+      "default": -1
+     }
+    },
+    {
+     "_id": "aBDixTRBAUuXQkPp",
+     "name": "Countess Sansuri",
+     "type": "text",
+     "title": {
+      "show": true,
+      "level": 2
+     },
+     "text": {
+      "format": 1,
+      "content": "<p>Fichas: @UUID[Actor.WpXcEw2RJmnHxqK9]{Countess Sansuri (n8)}, @UUID[Actor.0CZRh5er81jsThku]{Countess Sansuri (n10)}, @UUID[Actor.wJx5mQnlVG1TvBH6]{Countess Sansuri (n12)}. Ato 4.</p>\n<ul>\n<li><strong>Aparência:</strong> gigante das nuvens elegante, mascarada.</li>\n<li><strong>Voz:</strong> polida, nunca diz o que quer na primeira frase.</li>\n<li><strong>Quer:</strong> o segredo da magia dracônica para virar o jogo entre os gigantes.</li>\n<li><strong>Teme:</strong> envelhecer sem herdeiros à altura.</li>\n<li><strong>Segredo:</strong> tortura um dragão de bronze para arrancar respostas.</li>\n<li><strong>Sabe:</strong> muito sobre os outros lordes.</li>\n<li><strong>Se ignorada:</strong> leva o castelo atrás de mais dragões.</li>\n</ul>"
+     },
+     "sort": 1400000,
+     "ownership": {
+      "default": -1
+     }
+    },
+    {
+     "_id": "prxrkDcvS0YMcO0N",
+     "name": "Emira Ayla Zeif",
+     "type": "text",
+     "title": {
+      "show": true,
+      "level": 2
+     },
+     "text": {
+      "format": 1,
+      "content": "<p><img alt=\"Ayla Zeif\" src=\"modules/skt-remix-ptbr/assets/art/npcs/z-03-ayla-zeif-retrato.webp\" /></p>\n<p>Fichas: @UUID[Actor.74RBe4UC0m1NvF4q]{Emira Ayla Zeif (n8)}, @UUID[Actor.oMNKf8rO0mrydhWv]{Emira Ayla Zeif (n10)}, @UUID[Actor.a7TInui6lZFaisdA]{Emira Ayla Zeif (n12)}. Pirâmide.</p>\n<ul>\n<li><strong>Aparência:</strong> gigante do deserto de turbante, falchion em chamas.</li>\n<li><strong>Voz:</strong> de sermão, segura de que está salvando o povo.</li>\n<li><strong>Quer:</strong> libertar um poder antigo, Erlin, para ganhar saber e proteção.</li>\n<li><strong>Teme:</strong> que a tribo suma no novo mundo sem Ordenamento.</li>\n<li><strong>Segredo:</strong> o marido já não está do lado dela.</li>\n<li><strong>Sabe:</strong> as palavras do ritual.</li>\n<li><strong>Se ignorada:</strong> o ritual termina e Erlin sai.</li>\n</ul>"
+     },
+     "sort": 1500000,
+     "ownership": {
+      "default": -1
+     }
+    },
+    {
+     "_id": "iG0ku1n0ODh8c2iJ",
+     "name": "Ysolde Varkas",
+     "type": "text",
+     "title": {
+      "show": true,
+      "level": 2
+     },
+     "text": {
+      "format": 1,
+      "content": "<p><img alt=\"Ysolde Varkas\" src=\"modules/skt-remix-ptbr/assets/art/npcs/y-1-ysolde-varkas-retrato.webp\" /></p>\n<p>Ficha: @UUID[Actor.AWpJBN1e4e35kufz]{Ysolde Varkas}. Arcos de dragão.</p>\n<ul>\n<li><strong>Aparência:</strong> tiefling alta, mantos púrpura, véu de escamas de prata, luvas.</li>\n<li><strong>Voz:</strong> calma e formal, chama todos pelo nome completo.</li>\n<li><strong>Quer:</strong> três dragões anciões para o Culto antes que os gigantes se reorganizem.</li>\n<li><strong>Teme:</strong> ser descartada por um dragão.</li>\n<li><strong>Segredo:</strong> oferece aos velhos a não morte como dracolich.</li>\n<li><strong>Sabe:</strong> o que cada ancião mais teme perder.</li>\n<li><strong>Se ignorada:</strong> o relógio Pacto das Escamas enche.</li>\n</ul>"
+     },
+     "sort": 1600000,
+     "ownership": {
+      "default": -1
+     }
+    },
+    {
+     "_id": "gCOrOWwT5plJCV3a",
+     "name": "Klauth",
+     "type": "text",
+     "title": {
+      "show": true,
+      "level": 2
+     },
+     "text": {
+      "format": 1,
+      "content": "<p><img alt=\"Klauth\" src=\"modules/skt-remix-ptbr/assets/art/npcs/a5-1-klauth-retrato.webp\" /></p>\n<p>Ficha: @UUID[Actor.ATvRo0m2Op77Rzth]{Klauth}. Arco A5.</p>\n<ul>\n<li><strong>Aparência:</strong> dragão vermelho antiquíssimo, enorme mesmo entre os seus.</li>\n<li><strong>Voz:</strong> baixa e cortês; a gentileza dele é uma dívida.</li>\n<li><strong>Quer:</strong> gigantes mortos, de preferência por outras mãos.</li>\n<li><strong>Teme:</strong> um inimigo que ele não consiga comprar nem queimar.</li>\n<li><strong>Segredo:</strong> o dirigível presenteado serve para atrair e observar.</li>\n<li><strong>Sabe:</strong> os movimentos do Culto e de outros dragões.</li>\n<li><strong>Se ignorado:</strong> cobra o presente na pior hora.</li>\n</ul>"
+     },
+     "sort": 1700000,
+     "ownership": {
+      "default": -1
+     }
+    },
+    {
+     "_id": "2mVw25ofel6H2Tsw",
+     "name": "Claugiyliamatar",
+     "type": "text",
+     "title": {
+      "show": true,
+      "level": 2
+     },
+     "text": {
+      "format": 1,
+      "content": "<p><img alt=\"Claugiyliamatar\" src=\"modules/skt-remix-ptbr/assets/art/npcs/a1-1-claugiyliamatar-retrato.webp\" /></p>\n<p>Ficha: @UUID[Actor.LvOU1yaACZTiCTyV]{Claugiyliamatar}. Arco A1.</p>\n<ul>\n<li><strong>Aparência:</strong> dragoa verde anciã de Kryptgarden, a Velha Morde-Ossos.</li>\n<li><strong>Voz:</strong> de avó venenosa.</li>\n<li><strong>Quer:</strong> a floresta quieta e informação sobre quem a ameaça.</li>\n<li><strong>Teme:</strong> a velhice.</li>\n<li><strong>Segredo:</strong> a oferta de Ysolde a tenta mais do que admite.</li>\n<li><strong>Sabe:</strong> o caminho para o Olho, por vidência.</li>\n<li><strong>Se ignorada:</strong> ouve Ysolde.</li>\n</ul>"
+     },
+     "sort": 1800000,
+     "ownership": {
+      "default": -1
+     }
+    },
+    {
+     "_id": "YxUEjUJb1vvJPcJL",
+     "name": "Arveiaturace",
+     "type": "text",
+     "title": {
+      "show": true,
+      "level": 2
+     },
+     "text": {
+      "format": 1,
+      "content": "<p><img alt=\"Arveiaturace\" src=\"modules/skt-remix-ptbr/assets/art/npcs/a4-1-arveiaturace-retrato.webp\" /></p>\n<p>Ficha: @UUID[Actor.ylrvne6FB8A7ccE8]{Arveiaturace}. Arco A4.</p>\n<ul>\n<li><strong>Aparência:</strong> dragoa branca anciã com o corpo do antigo cavaleiro preso à sela.</li>\n<li><strong>Voz:</strong> curta, feroz, de repente melancólica.</li>\n<li><strong>Quer:</strong> que não toquem no que restou do companheiro.</li>\n<li><strong>Teme:</strong> esquecê-lo.</li>\n<li><strong>Segredo:</strong> ainda fala com o morto.</li>\n<li><strong>Sabe:</strong> as rotas do Mar de Gelo e os navios de Storvald.</li>\n<li><strong>Se ignorada:</strong> caça quem passar pela banquisa.</li>\n</ul>"
+     },
+     "sort": 1900000,
+     "ownership": {
+      "default": -1
+     }
+    },
+    {
+     "_id": "Q2byaasEFnb6fRK0",
+     "name": "Voaraghamanthar",
+     "type": "text",
+     "title": {
+      "show": true,
+      "level": 2
+     },
+     "text": {
+      "format": 1,
+      "content": "<p><img alt=\"Os gêmeos do pântano\" src=\"modules/skt-remix-ptbr/assets/art/npcs/a2-1-gemeos-do-pantano-retrato.webp\" /></p>\n<p>Fichas: @UUID[Actor.wRcCFKoS2Fv9EULJ]{Voaraghamanthar} e @UUID[Actor.Viql5DcBUHH9xKjd]{Waervaerendor}. Arco A2.</p>\n<ul>\n<li><strong>Aparência:</strong> dragão negro ancião do Mere of Dead Men, que parece estar em dois lugares.</li>\n<li><strong>Voz:</strong> a mesma frase terminada por duas bocas.</li>\n<li><strong>Quer:</strong> que o segredo dos dois continue guardado.</li>\n<li><strong>Teme:</strong> perder o irmão.</li>\n<li><strong>Segredo:</strong> são gêmeos ligados pela mente (material externo ao livro, adaptado).</li>\n<li><strong>Sabe:</strong> o rastro da Sociedade Kraken pela costa.</li>\n<li><strong>Se ignorado:</strong> negocia com quem pagar mais.</li>\n</ul>"
+     },
+     "sort": 2000000,
+     "ownership": {
+      "default": -1
+     }
+    }
+   ],
+   "folder": "EF2Kq1aEjc8DRQto",
+   "ownership": {
+    "default": 0
+   },
+   "flags": {
+    "skt-remix-ptbr": {
+     "code": "J0.G5"
+    }
+   },
+   "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "dnd5e",
+    "systemVersion": "6.1.2"
+   }
+  },
+  {
    "_id": "Nxram4P4WM7ZQ1k4",
    "name": "Painel de Relógios",
    "pages": [

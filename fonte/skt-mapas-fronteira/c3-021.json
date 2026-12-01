@@ -1,0 +1,146 @@
+{
+ "_key": "!scenes!RqMq9oRSKCwPkQOj",
+ "_id": "RqMq9oRSKCwPkQOj",
+ "name": "C3-021 · Esgotos e câmara secreta",
+ "navigation": false,
+ "width": 3000,
+ "height": 4000,
+ "padding": 0,
+ "grid": {
+  "type": 1,
+  "size": 100,
+  "distance": 5,
+  "units": "ft",
+  "alpha": 0.15
+ },
+ "tokenVision": true,
+ "fog": {
+  "mode": 1
+ },
+ "environment": {
+  "darknessLevel": 1,
+  "globalLight": {
+   "enabled": false
+  }
+ },
+ "initialLevel": "sBCq9EhRroWDHOz5",
+ "levels": [
+  {
+   "_key": "!scenes.levels!RqMq9oRSKCwPkQOj.sBCq9EhRroWDHOz5",
+   "_id": "sBCq9EhRroWDHOz5",
+   "name": "Térreo",
+   "elevation": {
+    "bottom": 0,
+    "top": 20
+   },
+   "background": {
+    "src": "modules/skt-remix-ptbr/assets/maps/c3/c3-021-esgotos-cultistas.webp"
+   },
+   "sort": 0
+  }
+ ],
+ "walls": [],
+ "lights": [
+  {
+   "_key": "!scenes.lights!RqMq9oRSKCwPkQOj.auxPW9rQe2W0Q7Ez",
+   "_id": "auxPW9rQe2W0Q7Ez",
+   "x": 2737,
+   "y": 1813,
+   "levels": [
+    "sBCq9EhRroWDHOz5"
+   ],
+   "walls": true,
+   "vision": false,
+   "config": {
+    "bright": 15,
+    "dim": 30,
+    "color": "#ff9a3c",
+    "animation": {
+     "type": "torch",
+     "speed": 3,
+     "intensity": 3
+    }
+   }
+  },
+  {
+   "_key": "!scenes.lights!RqMq9oRSKCwPkQOj.j6kqYfIzgtbS1Tn6",
+   "_id": "j6kqYfIzgtbS1Tn6",
+   "x": 248,
+   "y": 3422,
+   "levels": [
+    "sBCq9EhRroWDHOz5"
+   ],
+   "walls": true,
+   "vision": false,
+   "config": {
+    "bright": 15,
+    "dim": 30,
+    "color": "#ff9a3c",
+    "animation": {
+     "type": "torch",
+     "speed": 3,
+     "intensity": 3
+    }
+   }
+  },
+  {
+   "_key": "!scenes.lights!RqMq9oRSKCwPkQOj.0pKscCRgIF4oHiEU",
+   "_id": "0pKscCRgIF4oHiEU",
+   "x": 250,
+   "y": 920,
+   "levels": [
+    "sBCq9EhRroWDHOz5"
+   ],
+   "walls": true,
+   "vision": false,
+   "config": {
+    "bright": 15,
+    "dim": 30,
+    "color": "#ff9a3c",
+    "animation": {
+     "type": "torch",
+     "speed": 3,
+     "intensity": 3
+    }
+   }
+  },
+  {
+   "_key": "!scenes.lights!RqMq9oRSKCwPkQOj.rv09A5kCmnyUpkrH",
+   "_id": "rv09A5kCmnyUpkrH",
+   "x": 2712,
+   "y": 242,
+   "levels": [
+    "sBCq9EhRroWDHOz5"
+   ],
+   "walls": true,
+   "vision": false,
+   "config": {
+    "bright": 15,
+    "dim": 30,
+    "color": "#4fe0c0"
+   }
+  }
+ ],
+ "tokens": [],
+ "notes": [],
+ "regions": [],
+ "tiles": [],
+ "drawings": [],
+ "sounds": [],
+ "thumb": "modules/skt-remix-ptbr/assets/thumbs/c3-021.webp",
+ "folder": "dY2GmdO7g9EhlqBN",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {
+  "skt-remix-ptbr": {
+   "code": "C3-021"
+  }
+ },
+ "_stats": {
+  "coreVersion": "14.371",
+  "systemId": "dnd5e",
+  "systemVersion": "6.1.2"
+ }
+}

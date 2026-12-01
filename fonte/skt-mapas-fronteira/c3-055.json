@@ -1,0 +1,66 @@
+{
+ "_key": "!scenes!4T8lQRTa15CAGjRq",
+ "_id": "4T8lQRTa15CAGjRq",
+ "name": "C3-055 · Vila sob falsos protetores",
+ "navigation": false,
+ "width": 4000,
+ "height": 3000,
+ "padding": 0,
+ "grid": {
+  "type": 1,
+  "size": 100,
+  "distance": 5,
+  "units": "ft",
+  "alpha": 0.15
+ },
+ "tokenVision": true,
+ "fog": {
+  "mode": 1
+ },
+ "environment": {
+  "darknessLevel": 0,
+  "globalLight": {
+   "enabled": true
+  }
+ },
+ "initialLevel": "oe1UU6UABKapcLUR",
+ "levels": [
+  {
+   "_key": "!scenes.levels!4T8lQRTa15CAGjRq.oe1UU6UABKapcLUR",
+   "_id": "oe1UU6UABKapcLUR",
+   "name": "Térreo",
+   "elevation": {
+    "bottom": 0,
+    "top": 20
+   },
+   "background": {
+    "src": "modules/skt-remix-ptbr/assets/maps/c3/c3-055-vila-escudo-ocupada.webp"
+   },
+   "sort": 0
+  }
+ ],
+ "walls": [],
+ "lights": [],
+ "tokens": [],
+ "notes": [],
+ "regions": [],
+ "tiles": [],
+ "drawings": [],
+ "sounds": [],
+ "thumb": "modules/skt-remix-ptbr/assets/thumbs/c3-055.webp",
+ "folder": "yeYvvBoDjwuNru0l",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {
+  "skt-remix-ptbr": {
+   "code": "C3-055"
+  }
+ },
+ "_stats": {
+  "coreVersion": "14.371",
+  "systemId": "dnd5e",
+  "systemVersion": "6.1.2"
+ }
+}

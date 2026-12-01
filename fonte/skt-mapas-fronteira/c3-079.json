@@ -1,0 +1,66 @@
+{
+ "_key": "!scenes!Wk8ZXfl35B37Ir7e",
+ "_id": "Wk8ZXfl35B37Ir7e",
+ "name": "C3-079 · Quedas e poço cristalino",
+ "navigation": false,
+ "width": 3000,
+ "height": 4000,
+ "padding": 0,
+ "grid": {
+  "type": 1,
+  "size": 100,
+  "distance": 5,
+  "units": "ft",
+  "alpha": 0.15
+ },
+ "tokenVision": true,
+ "fog": {
+  "mode": 1
+ },
+ "environment": {
+  "darknessLevel": 0,
+  "globalLight": {
+   "enabled": true
+  }
+ },
+ "initialLevel": "1JK9c2ihXGSFa10Z",
+ "levels": [
+  {
+   "_key": "!scenes.levels!Wk8ZXfl35B37Ir7e.1JK9c2ihXGSFa10Z",
+   "_id": "1JK9c2ihXGSFa10Z",
+   "name": "Térreo",
+   "elevation": {
+    "bottom": 0,
+    "top": 20
+   },
+   "background": {
+    "src": "modules/skt-remix-ptbr/assets/maps/c3/c3-079-rio-cachoeiras.webp"
+   },
+   "sort": 0
+  }
+ ],
+ "walls": [],
+ "lights": [],
+ "tokens": [],
+ "notes": [],
+ "regions": [],
+ "tiles": [],
+ "drawings": [],
+ "sounds": [],
+ "thumb": "modules/skt-remix-ptbr/assets/thumbs/c3-079.webp",
+ "folder": "yOkZXh2qPelIc9Ej",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {
+  "skt-remix-ptbr": {
+   "code": "C3-079"
+  }
+ },
+ "_stats": {
+  "coreVersion": "14.371",
+  "systemId": "dnd5e",
+  "systemVersion": "6.1.2"
+ }
+}

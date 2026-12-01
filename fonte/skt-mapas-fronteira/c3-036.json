@@ -1,0 +1,66 @@
+{
+ "_key": "!scenes!Jr4xp0ncEYTdzkyN",
+ "_id": "Jr4xp0ncEYTdzkyN",
+ "name": "C3-036 · Campos de trigo e moinho",
+ "navigation": false,
+ "width": 4000,
+ "height": 3000,
+ "padding": 0,
+ "grid": {
+  "type": 1,
+  "size": 100,
+  "distance": 5,
+  "units": "ft",
+  "alpha": 0.15
+ },
+ "tokenVision": true,
+ "fog": {
+  "mode": 1
+ },
+ "environment": {
+  "darknessLevel": 0,
+  "globalLight": {
+   "enabled": true
+  }
+ },
+ "initialLevel": "UkryPz7dOaQ5T1Kv",
+ "levels": [
+  {
+   "_key": "!scenes.levels!Jr4xp0ncEYTdzkyN.UkryPz7dOaQ5T1Kv",
+   "_id": "UkryPz7dOaQ5T1Kv",
+   "name": "Térreo",
+   "elevation": {
+    "bottom": 0,
+    "top": 20
+   },
+   "background": {
+    "src": "modules/skt-remix-ptbr/assets/maps/c3/c3-036-campos-trigo-moinho.webp"
+   },
+   "sort": 0
+  }
+ ],
+ "walls": [],
+ "lights": [],
+ "tokens": [],
+ "notes": [],
+ "regions": [],
+ "tiles": [],
+ "drawings": [],
+ "sounds": [],
+ "thumb": "modules/skt-remix-ptbr/assets/thumbs/c3-036.webp",
+ "folder": "sCwNnq6oVQCvlSrE",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {
+  "skt-remix-ptbr": {
+   "code": "C3-036"
+  }
+ },
+ "_stats": {
+  "coreVersion": "14.371",
+  "systemId": "dnd5e",
+  "systemVersion": "6.1.2"
+ }
+}

@@ -1,0 +1,130 @@
+{
+ "_key": "!scenes!Tzwz0gWf6qglw5AH",
+ "_id": "Tzwz0gWf6qglw5AH",
+ "name": "C3-045 · Cripta sob a colina",
+ "navigation": false,
+ "width": 3000,
+ "height": 4000,
+ "padding": 0,
+ "grid": {
+  "type": 1,
+  "size": 100,
+  "distance": 5,
+  "units": "ft",
+  "alpha": 0.15
+ },
+ "tokenVision": true,
+ "fog": {
+  "mode": 1
+ },
+ "environment": {
+  "darknessLevel": 1,
+  "globalLight": {
+   "enabled": false
+  }
+ },
+ "initialLevel": "NG7lKy4RTYgz2zEe",
+ "levels": [
+  {
+   "_key": "!scenes.levels!Tzwz0gWf6qglw5AH.NG7lKy4RTYgz2zEe",
+   "_id": "NG7lKy4RTYgz2zEe",
+   "name": "Térreo",
+   "elevation": {
+    "bottom": 0,
+    "top": 20
+   },
+   "background": {
+    "src": "modules/skt-remix-ptbr/assets/maps/c3/c3-045-cripta-colina.webp"
+   },
+   "sort": 0
+  }
+ ],
+ "walls": [],
+ "lights": [
+  {
+   "_key": "!scenes.lights!Tzwz0gWf6qglw5AH.6CkSpbucDrfUHd3l",
+   "_id": "6CkSpbucDrfUHd3l",
+   "x": 1232,
+   "y": 1056,
+   "levels": [
+    "NG7lKy4RTYgz2zEe"
+   ],
+   "walls": true,
+   "vision": false,
+   "config": {
+    "bright": 15,
+    "dim": 30,
+    "color": "#ff9a3c",
+    "animation": {
+     "type": "torch",
+     "speed": 3,
+     "intensity": 3
+    }
+   }
+  },
+  {
+   "_key": "!scenes.lights!Tzwz0gWf6qglw5AH.X7zAbtkcXbva7YjD",
+   "_id": "X7zAbtkcXbva7YjD",
+   "x": 465,
+   "y": 1490,
+   "levels": [
+    "NG7lKy4RTYgz2zEe"
+   ],
+   "walls": true,
+   "vision": false,
+   "config": {
+    "bright": 15,
+    "dim": 30,
+    "color": "#ff9a3c",
+    "animation": {
+     "type": "torch",
+     "speed": 3,
+     "intensity": 3
+    }
+   }
+  },
+  {
+   "_key": "!scenes.lights!Tzwz0gWf6qglw5AH.F1DsX9iG5Sg9WzDd",
+   "_id": "F1DsX9iG5Sg9WzDd",
+   "x": 1760,
+   "y": 1050,
+   "levels": [
+    "NG7lKy4RTYgz2zEe"
+   ],
+   "walls": true,
+   "vision": false,
+   "config": {
+    "bright": 15,
+    "dim": 30,
+    "color": "#ff9a3c",
+    "animation": {
+     "type": "torch",
+     "speed": 3,
+     "intensity": 3
+    }
+   }
+  }
+ ],
+ "tokens": [],
+ "notes": [],
+ "regions": [],
+ "tiles": [],
+ "drawings": [],
+ "sounds": [],
+ "thumb": "modules/skt-remix-ptbr/assets/thumbs/c3-045.webp",
+ "folder": "sCwNnq6oVQCvlSrE",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {
+  "skt-remix-ptbr": {
+   "code": "C3-045"
+  }
+ },
+ "_stats": {
+  "coreVersion": "14.371",
+  "systemId": "dnd5e",
+  "systemVersion": "6.1.2"
+ }
+}

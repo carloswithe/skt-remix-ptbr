@@ -1,0 +1,66 @@
+{
+ "_key": "!scenes!imnY6jjrU7YdLoZh",
+ "_id": "imnY6jjrU7YdLoZh",
+ "name": "C3-002 · Passo de montanha com risco de avalanche",
+ "navigation": false,
+ "width": 2400,
+ "height": 3600,
+ "padding": 0,
+ "grid": {
+  "type": 1,
+  "size": 100,
+  "distance": 5,
+  "units": "ft",
+  "alpha": 0.15
+ },
+ "tokenVision": true,
+ "fog": {
+  "mode": 1
+ },
+ "environment": {
+  "darknessLevel": 0,
+  "globalLight": {
+   "enabled": true
+  }
+ },
+ "initialLevel": "QHYexzdX5HyhRdQ8",
+ "levels": [
+  {
+   "_key": "!scenes.levels!imnY6jjrU7YdLoZh.QHYexzdX5HyhRdQ8",
+   "_id": "QHYexzdX5HyhRdQ8",
+   "name": "Térreo",
+   "elevation": {
+    "bottom": 0,
+    "top": 20
+   },
+   "background": {
+    "src": "modules/skt-remix-ptbr/assets/maps/c3/c3-002-passo-montanha-avalanche.webp"
+   },
+   "sort": 0
+  }
+ ],
+ "walls": [],
+ "lights": [],
+ "tokens": [],
+ "notes": [],
+ "regions": [],
+ "tiles": [],
+ "drawings": [],
+ "sounds": [],
+ "thumb": "modules/skt-remix-ptbr/assets/thumbs/c3-002.webp",
+ "folder": "LHnDr7EgaS3KgSRp",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {
+  "skt-remix-ptbr": {
+   "code": "C3-002"
+  }
+ },
+ "_stats": {
+  "coreVersion": "14.371",
+  "systemId": "dnd5e",
+  "systemVersion": "6.1.2"
+ }
+}

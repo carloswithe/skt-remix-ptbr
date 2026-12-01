@@ -1,0 +1,151 @@
+{
+ "_key": "!scenes!0UbH7iRb4xdEtbk8",
+ "_id": "0UbH7iRb4xdEtbk8",
+ "name": "C3-025 · Caverna marinha de contrabandistas",
+ "navigation": false,
+ "width": 4000,
+ "height": 3000,
+ "padding": 0,
+ "grid": {
+  "type": 1,
+  "size": 100,
+  "distance": 5,
+  "units": "ft",
+  "alpha": 0.15
+ },
+ "tokenVision": true,
+ "fog": {
+  "mode": 1
+ },
+ "environment": {
+  "darknessLevel": 1,
+  "globalLight": {
+   "enabled": false
+  }
+ },
+ "initialLevel": "nSJ9QiyekFuA8oOe",
+ "levels": [
+  {
+   "_key": "!scenes.levels!0UbH7iRb4xdEtbk8.nSJ9QiyekFuA8oOe",
+   "_id": "nSJ9QiyekFuA8oOe",
+   "name": "Térreo",
+   "elevation": {
+    "bottom": 0,
+    "top": 20
+   },
+   "background": {
+    "src": "modules/skt-remix-ptbr/assets/maps/c3/c3-025-caverna-mare.webp"
+   },
+   "sort": 0
+  }
+ ],
+ "walls": [],
+ "lights": [
+  {
+   "_key": "!scenes.lights!0UbH7iRb4xdEtbk8.3tRayhNSIVdbIbrZ",
+   "_id": "3tRayhNSIVdbIbrZ",
+   "x": 2824,
+   "y": 1348,
+   "levels": [
+    "nSJ9QiyekFuA8oOe"
+   ],
+   "walls": true,
+   "vision": false,
+   "config": {
+    "bright": 15,
+    "dim": 30,
+    "color": "#ff9a3c",
+    "animation": {
+     "type": "torch",
+     "speed": 3,
+     "intensity": 3
+    }
+   }
+  },
+  {
+   "_key": "!scenes.lights!0UbH7iRb4xdEtbk8.S8YSuZKYWBcGUmUR",
+   "_id": "S8YSuZKYWBcGUmUR",
+   "x": 508,
+   "y": 2069,
+   "levels": [
+    "nSJ9QiyekFuA8oOe"
+   ],
+   "walls": true,
+   "vision": false,
+   "config": {
+    "bright": 15,
+    "dim": 30,
+    "color": "#ff9a3c",
+    "animation": {
+     "type": "torch",
+     "speed": 3,
+     "intensity": 3
+    }
+   }
+  },
+  {
+   "_key": "!scenes.lights!0UbH7iRb4xdEtbk8.uVDbuPWY9NpWzrm7",
+   "_id": "uVDbuPWY9NpWzrm7",
+   "x": 3695,
+   "y": 300,
+   "levels": [
+    "nSJ9QiyekFuA8oOe"
+   ],
+   "walls": true,
+   "vision": false,
+   "config": {
+    "bright": 15,
+    "dim": 30,
+    "color": "#ff9a3c",
+    "animation": {
+     "type": "torch",
+     "speed": 3,
+     "intensity": 3
+    }
+   }
+  },
+  {
+   "_key": "!scenes.lights!0UbH7iRb4xdEtbk8.bpbP6v7uZgsXNVME",
+   "_id": "bpbP6v7uZgsXNVME",
+   "x": 492,
+   "y": 1072,
+   "levels": [
+    "nSJ9QiyekFuA8oOe"
+   ],
+   "walls": true,
+   "vision": false,
+   "config": {
+    "bright": 15,
+    "dim": 30,
+    "color": "#ff9a3c",
+    "animation": {
+     "type": "torch",
+     "speed": 3,
+     "intensity": 3
+    }
+   }
+  }
+ ],
+ "tokens": [],
+ "notes": [],
+ "regions": [],
+ "tiles": [],
+ "drawings": [],
+ "sounds": [],
+ "thumb": "modules/skt-remix-ptbr/assets/thumbs/c3-025.webp",
+ "folder": "dY2GmdO7g9EhlqBN",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {
+  "skt-remix-ptbr": {
+   "code": "C3-025"
+  }
+ },
+ "_stats": {
+  "coreVersion": "14.371",
+  "systemId": "dnd5e",
+  "systemVersion": "6.1.2"
+ }
+}

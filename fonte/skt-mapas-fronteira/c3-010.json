@@ -1,0 +1,125 @@
+{
+ "_key": "!scenes!HtyUJNZIr3g2tdNP",
+ "_id": "HtyUJNZIr3g2tdNP",
+ "name": "C3-010 · Galerias de mina abandonada",
+ "navigation": false,
+ "width": 3000,
+ "height": 4000,
+ "padding": 0,
+ "grid": {
+  "type": 1,
+  "size": 100,
+  "distance": 5,
+  "units": "ft",
+  "alpha": 0.15
+ },
+ "tokenVision": true,
+ "fog": {
+  "mode": 1
+ },
+ "environment": {
+  "darknessLevel": 1,
+  "globalLight": {
+   "enabled": false
+  }
+ },
+ "initialLevel": "sykWEJQK9rs2Dj24",
+ "levels": [
+  {
+   "_key": "!scenes.levels!HtyUJNZIr3g2tdNP.sykWEJQK9rs2Dj24",
+   "_id": "sykWEJQK9rs2Dj24",
+   "name": "Térreo",
+   "elevation": {
+    "bottom": 0,
+    "top": 20
+   },
+   "background": {
+    "src": "modules/skt-remix-ptbr/assets/maps/c3/c3-010-tunel-mina-inundada.webp"
+   },
+   "sort": 0
+  }
+ ],
+ "walls": [],
+ "lights": [
+  {
+   "_key": "!scenes.lights!HtyUJNZIr3g2tdNP.7bwENIyyRtDIjwhi",
+   "_id": "7bwENIyyRtDIjwhi",
+   "x": 180,
+   "y": 1308,
+   "levels": [
+    "sykWEJQK9rs2Dj24"
+   ],
+   "walls": true,
+   "vision": false,
+   "config": {
+    "bright": 15,
+    "dim": 30,
+    "color": "#4fe0c0"
+   }
+  },
+  {
+   "_key": "!scenes.lights!HtyUJNZIr3g2tdNP.PMfKBGuP6WUg8TtK",
+   "_id": "PMfKBGuP6WUg8TtK",
+   "x": 1432,
+   "y": 1726,
+   "levels": [
+    "sykWEJQK9rs2Dj24"
+   ],
+   "walls": true,
+   "vision": false,
+   "config": {
+    "bright": 15,
+    "dim": 30,
+    "color": "#ff9a3c",
+    "animation": {
+     "type": "torch",
+     "speed": 3,
+     "intensity": 3
+    }
+   }
+  },
+  {
+   "_key": "!scenes.lights!HtyUJNZIr3g2tdNP.BHz1T4zIRe8S94Dx",
+   "_id": "BHz1T4zIRe8S94Dx",
+   "x": 1640,
+   "y": 3255,
+   "levels": [
+    "sykWEJQK9rs2Dj24"
+   ],
+   "walls": true,
+   "vision": false,
+   "config": {
+    "bright": 15,
+    "dim": 30,
+    "color": "#ff9a3c",
+    "animation": {
+     "type": "torch",
+     "speed": 3,
+     "intensity": 3
+    }
+   }
+  }
+ ],
+ "tokens": [],
+ "notes": [],
+ "regions": [],
+ "tiles": [],
+ "drawings": [],
+ "sounds": [],
+ "thumb": "modules/skt-remix-ptbr/assets/thumbs/c3-010.webp",
+ "folder": "LHnDr7EgaS3KgSRp",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {
+  "skt-remix-ptbr": {
+   "code": "C3-010"
+  }
+ },
+ "_stats": {
+  "coreVersion": "14.371",
+  "systemId": "dnd5e",
+  "systemVersion": "6.1.2"
+ }
+}

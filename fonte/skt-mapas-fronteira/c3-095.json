@@ -1,0 +1,66 @@
+{
+ "_key": "!scenes!nK689s5Qif74D9bo",
+ "_id": "nK689s5Qif74D9bo",
+ "name": "C3-095 · Posto comercial sob tempestade de areia",
+ "navigation": false,
+ "width": 3600,
+ "height": 2400,
+ "padding": 0,
+ "grid": {
+  "type": 1,
+  "size": 100,
+  "distance": 5,
+  "units": "ft",
+  "alpha": 0.15
+ },
+ "tokenVision": true,
+ "fog": {
+  "mode": 1
+ },
+ "environment": {
+  "darknessLevel": 0,
+  "globalLight": {
+   "enabled": true
+  }
+ },
+ "initialLevel": "9U9ujP1YxlWtPGeE",
+ "levels": [
+  {
+   "_key": "!scenes.levels!nK689s5Qif74D9bo.9U9ujP1YxlWtPGeE",
+   "_id": "9U9ujP1YxlWtPGeE",
+   "name": "Térreo",
+   "elevation": {
+    "bottom": 0,
+    "top": 20
+   },
+   "background": {
+    "src": "modules/skt-remix-ptbr/assets/maps/c3/c3-095-tempestade-areia-posto.webp"
+   },
+   "sort": 0
+  }
+ ],
+ "walls": [],
+ "lights": [],
+ "tokens": [],
+ "notes": [],
+ "regions": [],
+ "tiles": [],
+ "drawings": [],
+ "sounds": [],
+ "thumb": "modules/skt-remix-ptbr/assets/thumbs/c3-095.webp",
+ "folder": "JSEWtzss858OUXHD",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {
+  "skt-remix-ptbr": {
+   "code": "C3-095"
+  }
+ },
+ "_stats": {
+  "coreVersion": "14.371",
+  "systemId": "dnd5e",
+  "systemVersion": "6.1.2"
+ }
+}

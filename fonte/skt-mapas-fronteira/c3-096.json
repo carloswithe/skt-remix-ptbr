@@ -1,0 +1,66 @@
+{
+ "_key": "!scenes!Km54GwtJAF2XShSJ",
+ "_id": "Km54GwtJAF2XShSJ",
+ "name": "C3-096 · Floresta de pedras empilhadas",
+ "navigation": false,
+ "width": 4000,
+ "height": 3000,
+ "padding": 0,
+ "grid": {
+  "type": 1,
+  "size": 100,
+  "distance": 5,
+  "units": "ft",
+  "alpha": 0.15
+ },
+ "tokenVision": true,
+ "fog": {
+  "mode": 1
+ },
+ "environment": {
+  "darknessLevel": 0,
+  "globalLight": {
+   "enabled": true
+  }
+ },
+ "initialLevel": "xOTbYM54WMp2OBjc",
+ "levels": [
+  {
+   "_key": "!scenes.levels!Km54GwtJAF2XShSJ.xOTbYM54WMp2OBjc",
+   "_id": "xOTbYM54WMp2OBjc",
+   "name": "Térreo",
+   "elevation": {
+    "bottom": 0,
+    "top": 20
+   },
+   "background": {
+    "src": "modules/skt-remix-ptbr/assets/maps/c3/c3-096-vila-pedras-empilhadas.webp"
+   },
+   "sort": 0
+  }
+ ],
+ "walls": [],
+ "lights": [],
+ "tokens": [],
+ "notes": [],
+ "regions": [],
+ "tiles": [],
+ "drawings": [],
+ "sounds": [],
+ "thumb": "modules/skt-remix-ptbr/assets/thumbs/c3-096.webp",
+ "folder": "JSEWtzss858OUXHD",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {
+  "skt-remix-ptbr": {
+   "code": "C3-096"
+  }
+ },
+ "_stats": {
+  "coreVersion": "14.371",
+  "systemId": "dnd5e",
+  "systemVersion": "6.1.2"
+ }
+}

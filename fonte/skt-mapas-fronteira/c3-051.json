@@ -1,0 +1,151 @@
+{
+ "_key": "!scenes!P0npCeMzS6wssT0L",
+ "_id": "P0npCeMzS6wssT0L",
+ "name": "C3-051 · Estalagem sob debandada de trolls",
+ "navigation": false,
+ "width": 4000,
+ "height": 3000,
+ "padding": 0,
+ "grid": {
+  "type": 1,
+  "size": 100,
+  "distance": 5,
+  "units": "ft",
+  "alpha": 0.15
+ },
+ "tokenVision": true,
+ "fog": {
+  "mode": 1
+ },
+ "environment": {
+  "darknessLevel": 0.6,
+  "globalLight": {
+   "enabled": true
+  }
+ },
+ "initialLevel": "4j1ckL7wDgbscolq",
+ "levels": [
+  {
+   "_key": "!scenes.levels!P0npCeMzS6wssT0L.4j1ckL7wDgbscolq",
+   "_id": "4j1ckL7wDgbscolq",
+   "name": "Térreo",
+   "elevation": {
+    "bottom": 0,
+    "top": 20
+   },
+   "background": {
+    "src": "modules/skt-remix-ptbr/assets/maps/c3/c3-051-estalagem-trolls.webp"
+   },
+   "sort": 0
+  }
+ ],
+ "walls": [],
+ "lights": [
+  {
+   "_key": "!scenes.lights!P0npCeMzS6wssT0L.WAg5EL3WQeukN8Ld",
+   "_id": "WAg5EL3WQeukN8Ld",
+   "x": 2568,
+   "y": 905,
+   "levels": [
+    "4j1ckL7wDgbscolq"
+   ],
+   "walls": true,
+   "vision": false,
+   "config": {
+    "bright": 15,
+    "dim": 30,
+    "color": "#ff9a3c",
+    "animation": {
+     "type": "torch",
+     "speed": 3,
+     "intensity": 3
+    }
+   }
+  },
+  {
+   "_key": "!scenes.lights!P0npCeMzS6wssT0L.q8s7RhzbMVsGyhHH",
+   "_id": "q8s7RhzbMVsGyhHH",
+   "x": 2303,
+   "y": 1717,
+   "levels": [
+    "4j1ckL7wDgbscolq"
+   ],
+   "walls": true,
+   "vision": false,
+   "config": {
+    "bright": 15,
+    "dim": 30,
+    "color": "#ff9a3c",
+    "animation": {
+     "type": "torch",
+     "speed": 3,
+     "intensity": 3
+    }
+   }
+  },
+  {
+   "_key": "!scenes.lights!P0npCeMzS6wssT0L.ZzwvRW3QjTloupw7",
+   "_id": "ZzwvRW3QjTloupw7",
+   "x": 1999,
+   "y": 889,
+   "levels": [
+    "4j1ckL7wDgbscolq"
+   ],
+   "walls": true,
+   "vision": false,
+   "config": {
+    "bright": 15,
+    "dim": 30,
+    "color": "#ff9a3c",
+    "animation": {
+     "type": "torch",
+     "speed": 3,
+     "intensity": 3
+    }
+   }
+  },
+  {
+   "_key": "!scenes.lights!P0npCeMzS6wssT0L.Plxoxkk5GCeSInKP",
+   "_id": "Plxoxkk5GCeSInKP",
+   "x": 2957,
+   "y": 1863,
+   "levels": [
+    "4j1ckL7wDgbscolq"
+   ],
+   "walls": true,
+   "vision": false,
+   "config": {
+    "bright": 15,
+    "dim": 30,
+    "color": "#ff9a3c",
+    "animation": {
+     "type": "torch",
+     "speed": 3,
+     "intensity": 3
+    }
+   }
+  }
+ ],
+ "tokens": [],
+ "notes": [],
+ "regions": [],
+ "tiles": [],
+ "drawings": [],
+ "sounds": [],
+ "thumb": "modules/skt-remix-ptbr/assets/thumbs/c3-051.webp",
+ "folder": "yeYvvBoDjwuNru0l",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {
+  "skt-remix-ptbr": {
+   "code": "C3-051"
+  }
+ },
+ "_stats": {
+  "coreVersion": "14.371",
+  "systemId": "dnd5e",
+  "systemVersion": "6.1.2"
+ }
+}

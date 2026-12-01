@@ -1,0 +1,172 @@
+{
+ "_key": "!scenes!Qs173eNXxhCG6XE1",
+ "_id": "Qs173eNXxhCG6XE1",
+ "name": "C3-071 · Estrada subterrânea anã",
+ "navigation": false,
+ "width": 2400,
+ "height": 3600,
+ "padding": 0,
+ "grid": {
+  "type": 1,
+  "size": 100,
+  "distance": 5,
+  "units": "ft",
+  "alpha": 0.15
+ },
+ "tokenVision": true,
+ "fog": {
+  "mode": 1
+ },
+ "environment": {
+  "darknessLevel": 1,
+  "globalLight": {
+   "enabled": false
+  }
+ },
+ "initialLevel": "SK9Ahbp9Iiv7Tzcl",
+ "levels": [
+  {
+   "_key": "!scenes.levels!Qs173eNXxhCG6XE1.SK9Ahbp9Iiv7Tzcl",
+   "_id": "SK9Ahbp9Iiv7Tzcl",
+   "name": "Térreo",
+   "elevation": {
+    "bottom": 0,
+    "top": 20
+   },
+   "background": {
+    "src": "modules/skt-remix-ptbr/assets/maps/c3/c3-071-tunel-estrada-ana.webp"
+   },
+   "sort": 0
+  }
+ ],
+ "walls": [],
+ "lights": [
+  {
+   "_key": "!scenes.lights!Qs173eNXxhCG6XE1.EyPdOZZPmJpoWbPo",
+   "_id": "EyPdOZZPmJpoWbPo",
+   "x": 1492,
+   "y": 32,
+   "levels": [
+    "SK9Ahbp9Iiv7Tzcl"
+   ],
+   "walls": true,
+   "vision": false,
+   "config": {
+    "bright": 15,
+    "dim": 30,
+    "color": "#ff9a3c",
+    "animation": {
+     "type": "torch",
+     "speed": 3,
+     "intensity": 3
+    }
+   }
+  },
+  {
+   "_key": "!scenes.lights!Qs173eNXxhCG6XE1.wZBN609sslycasaQ",
+   "_id": "wZBN609sslycasaQ",
+   "x": 900,
+   "y": 32,
+   "levels": [
+    "SK9Ahbp9Iiv7Tzcl"
+   ],
+   "walls": true,
+   "vision": false,
+   "config": {
+    "bright": 15,
+    "dim": 30,
+    "color": "#ff9a3c",
+    "animation": {
+     "type": "torch",
+     "speed": 3,
+     "intensity": 3
+    }
+   }
+  },
+  {
+   "_key": "!scenes.lights!Qs173eNXxhCG6XE1.H0ZnHAkLXIAJSID1",
+   "_id": "H0ZnHAkLXIAJSID1",
+   "x": 660,
+   "y": 1562,
+   "levels": [
+    "SK9Ahbp9Iiv7Tzcl"
+   ],
+   "walls": true,
+   "vision": false,
+   "config": {
+    "bright": 15,
+    "dim": 30,
+    "color": "#ff9a3c",
+    "animation": {
+     "type": "torch",
+     "speed": 3,
+     "intensity": 3
+    }
+   }
+  },
+  {
+   "_key": "!scenes.lights!Qs173eNXxhCG6XE1.Muei3RYZolsdbVlH",
+   "_id": "Muei3RYZolsdbVlH",
+   "x": 904,
+   "y": 3182,
+   "levels": [
+    "SK9Ahbp9Iiv7Tzcl"
+   ],
+   "walls": true,
+   "vision": false,
+   "config": {
+    "bright": 15,
+    "dim": 30,
+    "color": "#ff9a3c",
+    "animation": {
+     "type": "torch",
+     "speed": 3,
+     "intensity": 3
+    }
+   }
+  },
+  {
+   "_key": "!scenes.lights!Qs173eNXxhCG6XE1.DVuoGveKHyRtHnrO",
+   "_id": "DVuoGveKHyRtHnrO",
+   "x": 888,
+   "y": 1220,
+   "levels": [
+    "SK9Ahbp9Iiv7Tzcl"
+   ],
+   "walls": true,
+   "vision": false,
+   "config": {
+    "bright": 15,
+    "dim": 30,
+    "color": "#ff9a3c",
+    "animation": {
+     "type": "torch",
+     "speed": 3,
+     "intensity": 3
+    }
+   }
+  }
+ ],
+ "tokens": [],
+ "notes": [],
+ "regions": [],
+ "tiles": [],
+ "drawings": [],
+ "sounds": [],
+ "thumb": "modules/skt-remix-ptbr/assets/thumbs/c3-071.webp",
+ "folder": "MsR9fs0DtIdmexhF",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {
+  "skt-remix-ptbr": {
+   "code": "C3-071"
+  }
+ },
+ "_stats": {
+  "coreVersion": "14.371",
+  "systemId": "dnd5e",
+  "systemVersion": "6.1.2"
+ }
+}

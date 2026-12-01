@@ -1,0 +1,66 @@
+{
+ "_key": "!scenes!r9G4YtA4VDK5MpMA",
+ "_id": "r9G4YtA4VDK5MpMA",
+ "name": "C3-087 · Observatório em ruínas",
+ "navigation": false,
+ "width": 3000,
+ "height": 3000,
+ "padding": 0,
+ "grid": {
+  "type": 1,
+  "size": 100,
+  "distance": 5,
+  "units": "ft",
+  "alpha": 0.15
+ },
+ "tokenVision": true,
+ "fog": {
+  "mode": 1
+ },
+ "environment": {
+  "darknessLevel": 0.6,
+  "globalLight": {
+   "enabled": true
+  }
+ },
+ "initialLevel": "uDypMicKlT0VeXJQ",
+ "levels": [
+  {
+   "_key": "!scenes.levels!r9G4YtA4VDK5MpMA.uDypMicKlT0VeXJQ",
+   "_id": "uDypMicKlT0VeXJQ",
+   "name": "Térreo",
+   "elevation": {
+    "bottom": 0,
+    "top": 20
+   },
+   "background": {
+    "src": "modules/skt-remix-ptbr/assets/maps/c3/c3-087-montes-estelares-observatorio.webp"
+   },
+   "sort": 0
+  }
+ ],
+ "walls": [],
+ "lights": [],
+ "tokens": [],
+ "notes": [],
+ "regions": [],
+ "tiles": [],
+ "drawings": [],
+ "sounds": [],
+ "thumb": "modules/skt-remix-ptbr/assets/thumbs/c3-087.webp",
+ "folder": "yOkZXh2qPelIc9Ej",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {
+  "skt-remix-ptbr": {
+   "code": "C3-087"
+  }
+ },
+ "_stats": {
+  "coreVersion": "14.371",
+  "systemId": "dnd5e",
+  "systemVersion": "6.1.2"
+ }
+}

@@ -1,0 +1,66 @@
+{
+ "_key": "!scenes!qor4xhx14kFyJAmW",
+ "_id": "qor4xhx14kFyJAmW",
+ "name": "C3-098 · Fazendas demolidas no Vale Cinzento",
+ "navigation": false,
+ "width": 4000,
+ "height": 3000,
+ "padding": 0,
+ "grid": {
+  "type": 1,
+  "size": 100,
+  "distance": 5,
+  "units": "ft",
+  "alpha": 0.15
+ },
+ "tokenVision": true,
+ "fog": {
+  "mode": 1
+ },
+ "environment": {
+  "darknessLevel": 0,
+  "globalLight": {
+   "enabled": true
+  }
+ },
+ "initialLevel": "a7RXTYYWMh9VvxF7",
+ "levels": [
+  {
+   "_key": "!scenes.levels!qor4xhx14kFyJAmW.a7RXTYYWMh9VvxF7",
+   "_id": "a7RXTYYWMh9VvxF7",
+   "name": "Térreo",
+   "elevation": {
+    "bottom": 0,
+    "top": 20
+   },
+   "background": {
+    "src": "modules/skt-remix-ptbr/assets/maps/c3/c3-098-trilha-vale-cinzento.webp"
+   },
+   "sort": 0
+  }
+ ],
+ "walls": [],
+ "lights": [],
+ "tokens": [],
+ "notes": [],
+ "regions": [],
+ "tiles": [],
+ "drawings": [],
+ "sounds": [],
+ "thumb": "modules/skt-remix-ptbr/assets/thumbs/c3-098.webp",
+ "folder": "JSEWtzss858OUXHD",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {
+  "skt-remix-ptbr": {
+   "code": "C3-098"
+  }
+ },
+ "_stats": {
+  "coreVersion": "14.371",
+  "systemId": "dnd5e",
+  "systemVersion": "6.1.2"
+ }
+}

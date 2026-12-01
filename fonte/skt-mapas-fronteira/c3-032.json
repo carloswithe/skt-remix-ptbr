@@ -1,0 +1,214 @@
+{
+ "_key": "!scenes!0FO5PDkfWlhP7shn",
+ "_id": "0FO5PDkfWlhP7shn",
+ "name": "C3-032 · Estalagem murada de beira de estrada",
+ "navigation": false,
+ "width": 4000,
+ "height": 3000,
+ "padding": 0,
+ "grid": {
+  "type": 1,
+  "size": 100,
+  "distance": 5,
+  "units": "ft",
+  "alpha": 0.15
+ },
+ "tokenVision": true,
+ "fog": {
+  "mode": 1
+ },
+ "environment": {
+  "darknessLevel": 0.6,
+  "globalLight": {
+   "enabled": true
+  }
+ },
+ "initialLevel": "bh7o0XvR8wYbs4Bn",
+ "levels": [
+  {
+   "_key": "!scenes.levels!0FO5PDkfWlhP7shn.bh7o0XvR8wYbs4Bn",
+   "_id": "bh7o0XvR8wYbs4Bn",
+   "name": "Térreo",
+   "elevation": {
+    "bottom": 0,
+    "top": 20
+   },
+   "background": {
+    "src": "modules/skt-remix-ptbr/assets/maps/c3/c3-032-estalagem-estrada.webp"
+   },
+   "sort": 0
+  }
+ ],
+ "walls": [],
+ "lights": [
+  {
+   "_key": "!scenes.lights!0FO5PDkfWlhP7shn.sRGI3ykwoq3nvBiC",
+   "_id": "sRGI3ykwoq3nvBiC",
+   "x": 1036,
+   "y": 1420,
+   "levels": [
+    "bh7o0XvR8wYbs4Bn"
+   ],
+   "walls": true,
+   "vision": false,
+   "config": {
+    "bright": 15,
+    "dim": 30,
+    "color": "#ff9a3c",
+    "animation": {
+     "type": "torch",
+     "speed": 3,
+     "intensity": 3
+    }
+   }
+  },
+  {
+   "_key": "!scenes.lights!0FO5PDkfWlhP7shn.pWto9viCnQnoQUJo",
+   "_id": "pWto9viCnQnoQUJo",
+   "x": 3264,
+   "y": 554,
+   "levels": [
+    "bh7o0XvR8wYbs4Bn"
+   ],
+   "walls": true,
+   "vision": false,
+   "config": {
+    "bright": 15,
+    "dim": 30,
+    "color": "#ff9a3c",
+    "animation": {
+     "type": "torch",
+     "speed": 3,
+     "intensity": 3
+    }
+   }
+  },
+  {
+   "_key": "!scenes.lights!0FO5PDkfWlhP7shn.1o0SMxwbjNZ1nHmB",
+   "_id": "1o0SMxwbjNZ1nHmB",
+   "x": 571,
+   "y": 821,
+   "levels": [
+    "bh7o0XvR8wYbs4Bn"
+   ],
+   "walls": true,
+   "vision": false,
+   "config": {
+    "bright": 15,
+    "dim": 30,
+    "color": "#ff9a3c",
+    "animation": {
+     "type": "torch",
+     "speed": 3,
+     "intensity": 3
+    }
+   }
+  },
+  {
+   "_key": "!scenes.lights!0FO5PDkfWlhP7shn.KuvzZoIsEW3xjV8q",
+   "_id": "KuvzZoIsEW3xjV8q",
+   "x": 860,
+   "y": 630,
+   "levels": [
+    "bh7o0XvR8wYbs4Bn"
+   ],
+   "walls": true,
+   "vision": false,
+   "config": {
+    "bright": 15,
+    "dim": 30,
+    "color": "#ff9a3c",
+    "animation": {
+     "type": "torch",
+     "speed": 3,
+     "intensity": 3
+    }
+   }
+  },
+  {
+   "_key": "!scenes.lights!0FO5PDkfWlhP7shn.pwiXPrTUABgAY4Mo",
+   "_id": "pwiXPrTUABgAY4Mo",
+   "x": 2357,
+   "y": 1153,
+   "levels": [
+    "bh7o0XvR8wYbs4Bn"
+   ],
+   "walls": true,
+   "vision": false,
+   "config": {
+    "bright": 15,
+    "dim": 30,
+    "color": "#ff9a3c",
+    "animation": {
+     "type": "torch",
+     "speed": 3,
+     "intensity": 3
+    }
+   }
+  },
+  {
+   "_key": "!scenes.lights!0FO5PDkfWlhP7shn.Eq7JM0bWoCVJBo5D",
+   "_id": "Eq7JM0bWoCVJBo5D",
+   "x": 1835,
+   "y": 1045,
+   "levels": [
+    "bh7o0XvR8wYbs4Bn"
+   ],
+   "walls": true,
+   "vision": false,
+   "config": {
+    "bright": 15,
+    "dim": 30,
+    "color": "#ff9a3c",
+    "animation": {
+     "type": "torch",
+     "speed": 3,
+     "intensity": 3
+    }
+   }
+  },
+  {
+   "_key": "!scenes.lights!0FO5PDkfWlhP7shn.U4EJkx75SNcK3ojb",
+   "_id": "U4EJkx75SNcK3ojb",
+   "x": 2217,
+   "y": 253,
+   "levels": [
+    "bh7o0XvR8wYbs4Bn"
+   ],
+   "walls": true,
+   "vision": false,
+   "config": {
+    "bright": 15,
+    "dim": 30,
+    "color": "#ff9a3c",
+    "animation": {
+     "type": "torch",
+     "speed": 3,
+     "intensity": 3
+    }
+   }
+  }
+ ],
+ "tokens": [],
+ "notes": [],
+ "regions": [],
+ "tiles": [],
+ "drawings": [],
+ "sounds": [],
+ "thumb": "modules/skt-remix-ptbr/assets/thumbs/c3-032.webp",
+ "folder": "dY2GmdO7g9EhlqBN",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {
+  "skt-remix-ptbr": {
+   "code": "C3-032"
+  }
+ },
+ "_stats": {
+  "coreVersion": "14.371",
+  "systemId": "dnd5e",
+  "systemVersion": "6.1.2"
+ }
+}

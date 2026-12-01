@@ -1,0 +1,66 @@
+{
+ "_key": "!scenes!AzrZaK1Oohk3w9RT",
+ "_id": "AzrZaK1Oohk3w9RT",
+ "name": "C3-011 · Praia ártica com dracar gigante encalhado",
+ "navigation": false,
+ "width": 4000,
+ "height": 3000,
+ "padding": 0,
+ "grid": {
+  "type": 1,
+  "size": 100,
+  "distance": 5,
+  "units": "ft",
+  "alpha": 0.15
+ },
+ "tokenVision": true,
+ "fog": {
+  "mode": 1
+ },
+ "environment": {
+  "darknessLevel": 0,
+  "globalLight": {
+   "enabled": true
+  }
+ },
+ "initialLevel": "ndy3PCBkXZshRGNj",
+ "levels": [
+  {
+   "_key": "!scenes.levels!AzrZaK1Oohk3w9RT.ndy3PCBkXZshRGNj",
+   "_id": "ndy3PCBkXZshRGNj",
+   "name": "Térreo",
+   "elevation": {
+    "bottom": 0,
+    "top": 20
+   },
+   "background": {
+    "src": "modules/skt-remix-ptbr/assets/maps/c3/c3-011-praia-dracar-encalhado.webp"
+   },
+   "sort": 0
+  }
+ ],
+ "walls": [],
+ "lights": [],
+ "tokens": [],
+ "notes": [],
+ "regions": [],
+ "tiles": [],
+ "drawings": [],
+ "sounds": [],
+ "thumb": "modules/skt-remix-ptbr/assets/thumbs/c3-011.webp",
+ "folder": "LHnDr7EgaS3KgSRp",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {
+  "skt-remix-ptbr": {
+   "code": "C3-011"
+  }
+ },
+ "_stats": {
+  "coreVersion": "14.371",
+  "systemId": "dnd5e",
+  "systemVersion": "6.1.2"
+ }
+}

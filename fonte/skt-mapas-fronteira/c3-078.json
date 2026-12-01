@@ -1,0 +1,66 @@
+{
+ "_key": "!scenes!JG4YvDsZxYDFRCF2",
+ "_id": "JG4YvDsZxYDFRCF2",
+ "name": "C3-078 · Ruínas de estalagem incendiada",
+ "navigation": false,
+ "width": 3000,
+ "height": 3000,
+ "padding": 0,
+ "grid": {
+  "type": 1,
+  "size": 100,
+  "distance": 5,
+  "units": "ft",
+  "alpha": 0.15
+ },
+ "tokenVision": true,
+ "fog": {
+  "mode": 1
+ },
+ "environment": {
+  "darknessLevel": 0,
+  "globalLight": {
+   "enabled": true
+  }
+ },
+ "initialLevel": "8fJeSmplbtY6n7kY",
+ "levels": [
+  {
+   "_key": "!scenes.levels!JG4YvDsZxYDFRCF2.8fJeSmplbtY6n7kY",
+   "_id": "8fJeSmplbtY6n7kY",
+   "name": "Térreo",
+   "elevation": {
+    "bottom": 0,
+    "top": 20
+   },
+   "background": {
+    "src": "modules/skt-remix-ptbr/assets/maps/c3/c3-078-pousada-queimada.webp"
+   },
+   "sort": 0
+  }
+ ],
+ "walls": [],
+ "lights": [],
+ "tokens": [],
+ "notes": [],
+ "regions": [],
+ "tiles": [],
+ "drawings": [],
+ "sounds": [],
+ "thumb": "modules/skt-remix-ptbr/assets/thumbs/c3-078.webp",
+ "folder": "yOkZXh2qPelIc9Ej",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {
+  "skt-remix-ptbr": {
+   "code": "C3-078"
+  }
+ },
+ "_stats": {
+  "coreVersion": "14.371",
+  "systemId": "dnd5e",
+  "systemVersion": "6.1.2"
+ }
+}

@@ -1,0 +1,88 @@
+{
+ "_key": "!scenes!6fqWYm5PZ0f5xwlH",
+ "_id": "6fqWYm5PZ0f5xwlH",
+ "name": "C3-053 · Covil de trolls nos charcos",
+ "navigation": false,
+ "width": 3000,
+ "height": 3000,
+ "padding": 0,
+ "grid": {
+  "type": 1,
+  "size": 100,
+  "distance": 5,
+  "units": "ft",
+  "alpha": 0.15
+ },
+ "tokenVision": true,
+ "fog": {
+  "mode": 1
+ },
+ "environment": {
+  "darknessLevel": 1,
+  "globalLight": {
+   "enabled": false
+  }
+ },
+ "initialLevel": "S3F7bNbMII8qp01I",
+ "levels": [
+  {
+   "_key": "!scenes.levels!6fqWYm5PZ0f5xwlH.S3F7bNbMII8qp01I",
+   "_id": "S3F7bNbMII8qp01I",
+   "name": "Térreo",
+   "elevation": {
+    "bottom": 0,
+    "top": 20
+   },
+   "background": {
+    "src": "modules/skt-remix-ptbr/assets/maps/c3/c3-053-covil-trolls.webp"
+   },
+   "sort": 0
+  }
+ ],
+ "walls": [],
+ "lights": [
+  {
+   "_key": "!scenes.lights!6fqWYm5PZ0f5xwlH.wKaxIQl5OXLfDVLw",
+   "_id": "wKaxIQl5OXLfDVLw",
+   "x": 1833,
+   "y": 1753,
+   "levels": [
+    "S3F7bNbMII8qp01I"
+   ],
+   "walls": true,
+   "vision": false,
+   "config": {
+    "bright": 15,
+    "dim": 30,
+    "color": "#ff9a3c",
+    "animation": {
+     "type": "torch",
+     "speed": 3,
+     "intensity": 3
+    }
+   }
+  }
+ ],
+ "tokens": [],
+ "notes": [],
+ "regions": [],
+ "tiles": [],
+ "drawings": [],
+ "sounds": [],
+ "thumb": "modules/skt-remix-ptbr/assets/thumbs/c3-053.webp",
+ "folder": "yeYvvBoDjwuNru0l",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {
+  "skt-remix-ptbr": {
+   "code": "C3-053"
+  }
+ },
+ "_stats": {
+  "coreVersion": "14.371",
+  "systemId": "dnd5e",
+  "systemVersion": "6.1.2"
+ }
+}

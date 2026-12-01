@@ -1,0 +1,66 @@
+{
+ "_key": "!scenes!69iHoM6s3SksRaCx",
+ "_id": "69iHoM6s3SksRaCx",
+ "name": "C3-074 · Colina sagrada com ninho de grifos",
+ "navigation": false,
+ "width": 3000,
+ "height": 3000,
+ "padding": 0,
+ "grid": {
+  "type": 1,
+  "size": 100,
+  "distance": 5,
+  "units": "ft",
+  "alpha": 0.15
+ },
+ "tokenVision": true,
+ "fog": {
+  "mode": 1
+ },
+ "environment": {
+  "darknessLevel": 0,
+  "globalLight": {
+   "enabled": true
+  }
+ },
+ "initialLevel": "iOhtjCuVBOGY1fCp",
+ "levels": [
+  {
+   "_key": "!scenes.levels!69iHoM6s3SksRaCx.iOhtjCuVBOGY1fCp",
+   "_id": "iOhtjCuVBOGY1fCp",
+   "name": "Térreo",
+   "elevation": {
+    "bottom": 0,
+    "top": 20
+   },
+   "background": {
+    "src": "modules/skt-remix-ptbr/assets/maps/c3/c3-074-pico-grifos.webp"
+   },
+   "sort": 0
+  }
+ ],
+ "walls": [],
+ "lights": [],
+ "tokens": [],
+ "notes": [],
+ "regions": [],
+ "tiles": [],
+ "drawings": [],
+ "sounds": [],
+ "thumb": "modules/skt-remix-ptbr/assets/thumbs/c3-074.webp",
+ "folder": "MsR9fs0DtIdmexhF",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {
+  "skt-remix-ptbr": {
+   "code": "C3-074"
+  }
+ },
+ "_stats": {
+  "coreVersion": "14.371",
+  "systemId": "dnd5e",
+  "systemVersion": "6.1.2"
+ }
+}

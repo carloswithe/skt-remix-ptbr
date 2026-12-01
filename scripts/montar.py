@@ -290,7 +290,8 @@ def atlas() -> tuple[dict, list]:
         if encontro:
             corpo.append(f"**Encontro.** {encontro}")
         if mapas:
-            corpo.append(f"**Mapas.** {mapas}")
+            import mapas_c3
+            corpo.append(f"**Mapas.** {mapas_c3.ligar_atlas(mapas)}")
         if pistas:
             corpo.append("**Pistas ligadas.**\n\n" + "\n".join(f"- {x}" for x in pistas))
         paginas.append((f"a{n}", nome, "\n\n".join(corpo)))
@@ -502,6 +503,10 @@ def main() -> None:
     gravar("skt-ato3", ato3)
     print(f"ato3: {len(tabelas)} tabelas, {len(textos['J3.A']['paginas'])} locais no atlas, "
           f"{len(cenas[0]['notes'])} pinos")
+
+    # ---- 100 mapas do Capítulo 3
+    import mapas_c3
+    mapas_c3.montar(MODULO, RAIZ, DOC01.read_text(encoding="utf-8"))
 
     # ---- Atos 4 a 6
     import atos456

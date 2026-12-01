@@ -40,7 +40,7 @@ Todos ficam na pasta **Storm King's Thunder** e só o Mestre os vê.
 | `skt-ato5` | O Rei Desaparecido: Maelstrom e a teia do Kraken | 8 cenas, 26 atores, 13 journals |
 | `skt-ato6` | A Nova Ordning: covil de Iymrith e desfechos | 2 cenas, 6 atores, 7 journals |
 | `skt-dragoes` | A Corte das Escamas: um documento por dragão | vazio |
-| `skt-mapas-fronteira` | 100 mapas do Capítulo 3, em pastas por região | vazio |
+| `skt-mapas-fronteira` | 100 mapas do Capítulo 3, em pastas por região | 100 cenas em 7 regiões; paredes em andamento |
 
 O que já vem no pacote: os 40 mapas oficiais (versão dos jogadores), 9 versões do Mestre e 196 tokens.
 
@@ -52,7 +52,7 @@ O que já vem no pacote: os 40 mapas oficiais (versão dos jogadores), 9 versõe
 - [x] 2. Atos 0 e 1
 - [x] 3. Ato 2
 - [x] 4. Ato 3, base
-- [ ] 5. Mapas do Capítulo 3, por região
+- [ ] 5. Mapas do Capítulo 3: cenas e links prontos; paredes em andamento
 - [ ] 6. Ato 4: base e paredes prontas; faltam andares e mapas da pirâmide
 - [ ] 7. Atos 5 e 6: base e paredes prontas; faltam andares e as cenas R-01 a R-03
 - [ ] 8. Arcos de dragão
@@ -61,7 +61,7 @@ Os documentos são gerados por código (`scripts/documentos.py`), sem arquivo mo
 
 ## Imagens
 
-As 217 imagens do documento 02 foram geradas no Magnific e importadas: capas, cartas, retratos, tokens e mapas. Os 100 mapas do Capítulo 3 e os 18 mapas dos dragões já vêm no pacote, mas ainda não têm cenas.
+As 217 imagens do documento 02 foram geradas no Magnific e importadas: capas, cartas, retratos, tokens e mapas. Os 100 mapas do Capítulo 3 têm cenas no compêndio `skt-mapas-fronteira`; os 18 mapas dos dragões ainda não.
 
 ## Estrutura do repositório
 
@@ -85,6 +85,7 @@ skt-remix-ptbr/
     ├── atores_ato456.py         lordes em 3 versões, aliados e PdMs dos Atos 4 a 6
     ├── montar.py                junta textos, paredes, tokens e imagens em fonte/
     ├── atos456.py               aventuras, cenas e pinos dos Atos 4 a 6
+    ├── mapas_c3.py              cenas dos 100 mapas do Capítulo 3
     ├── importar_arte.py         arte gerada para o módulo
     ├── grade.py                 mede a grade, gera prévias e corta os mapas oficiais
     ├── validar.py               conferências antes de compilar

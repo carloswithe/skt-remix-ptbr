@@ -1,0 +1,88 @@
+{
+ "_key": "!scenes!EIxSVL3X9pundp5t",
+ "_id": "EIxSVL3X9pundp5t",
+ "name": "C3-027 · Farol da kraken no penhasco",
+ "navigation": false,
+ "width": 3000,
+ "height": 4000,
+ "padding": 0,
+ "grid": {
+  "type": 1,
+  "size": 100,
+  "distance": 5,
+  "units": "ft",
+  "alpha": 0.15
+ },
+ "tokenVision": true,
+ "fog": {
+  "mode": 1
+ },
+ "environment": {
+  "darknessLevel": 0.6,
+  "globalLight": {
+   "enabled": true
+  }
+ },
+ "initialLevel": "lvC6vLxaSazrpFTD",
+ "levels": [
+  {
+   "_key": "!scenes.levels!EIxSVL3X9pundp5t.lvC6vLxaSazrpFTD",
+   "_id": "lvC6vLxaSazrpFTD",
+   "name": "Térreo",
+   "elevation": {
+    "bottom": 0,
+    "top": 20
+   },
+   "background": {
+    "src": "modules/skt-remix-ptbr/assets/maps/c3/c3-027-farol-penhasco.webp"
+   },
+   "sort": 0
+  }
+ ],
+ "walls": [],
+ "lights": [
+  {
+   "_key": "!scenes.lights!EIxSVL3X9pundp5t.gmv35yaGPbSGO4jf",
+   "_id": "gmv35yaGPbSGO4jf",
+   "x": 2107,
+   "y": 795,
+   "levels": [
+    "lvC6vLxaSazrpFTD"
+   ],
+   "walls": true,
+   "vision": false,
+   "config": {
+    "bright": 15,
+    "dim": 30,
+    "color": "#ff9a3c",
+    "animation": {
+     "type": "torch",
+     "speed": 3,
+     "intensity": 3
+    }
+   }
+  }
+ ],
+ "tokens": [],
+ "notes": [],
+ "regions": [],
+ "tiles": [],
+ "drawings": [],
+ "sounds": [],
+ "thumb": "modules/skt-remix-ptbr/assets/thumbs/c3-027.webp",
+ "folder": "dY2GmdO7g9EhlqBN",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {
+  "skt-remix-ptbr": {
+   "code": "C3-027"
+  }
+ },
+ "_stats": {
+  "coreVersion": "14.371",
+  "systemId": "dnd5e",
+  "systemVersion": "6.1.2"
+ }
+}

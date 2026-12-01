@@ -1,0 +1,83 @@
+{
+ "_key": "!scenes!otMnXyjG8NORLjR4",
+ "_id": "otMnXyjG8NORLjR4",
+ "name": "C3-006 · Caverna de gelo de predadores",
+ "navigation": false,
+ "width": 3000,
+ "height": 3000,
+ "padding": 0,
+ "grid": {
+  "type": 1,
+  "size": 100,
+  "distance": 5,
+  "units": "ft",
+  "alpha": 0.15
+ },
+ "tokenVision": true,
+ "fog": {
+  "mode": 1
+ },
+ "environment": {
+  "darknessLevel": 1,
+  "globalLight": {
+   "enabled": false
+  }
+ },
+ "initialLevel": "IBQxf3SC0kvI0OEm",
+ "levels": [
+  {
+   "_key": "!scenes.levels!otMnXyjG8NORLjR4.IBQxf3SC0kvI0OEm",
+   "_id": "IBQxf3SC0kvI0OEm",
+   "name": "Térreo",
+   "elevation": {
+    "bottom": 0,
+    "top": 20
+   },
+   "background": {
+    "src": "modules/skt-remix-ptbr/assets/maps/c3/c3-006-caverna-gelo-yeti.webp"
+   },
+   "sort": 0
+  }
+ ],
+ "walls": [],
+ "lights": [
+  {
+   "_key": "!scenes.lights!otMnXyjG8NORLjR4.xQ9NekQmSr5Jzsg0",
+   "_id": "xQ9NekQmSr5Jzsg0",
+   "x": 1350,
+   "y": 945,
+   "levels": [
+    "IBQxf3SC0kvI0OEm"
+   ],
+   "walls": true,
+   "vision": false,
+   "config": {
+    "bright": 15,
+    "dim": 30,
+    "color": "#4fe0c0"
+   }
+  }
+ ],
+ "tokens": [],
+ "notes": [],
+ "regions": [],
+ "tiles": [],
+ "drawings": [],
+ "sounds": [],
+ "thumb": "modules/skt-remix-ptbr/assets/thumbs/c3-006.webp",
+ "folder": "LHnDr7EgaS3KgSRp",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {
+  "skt-remix-ptbr": {
+   "code": "C3-006"
+  }
+ },
+ "_stats": {
+  "coreVersion": "14.371",
+  "systemId": "dnd5e",
+  "systemVersion": "6.1.2"
+ }
+}

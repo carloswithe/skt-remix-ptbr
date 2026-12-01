@@ -1,0 +1,66 @@
+{
+ "_key": "!scenes!kwbZ59bq5qfrrJnW",
+ "_id": "kwbZ59bq5qfrrJnW",
+ "name": "C3-012 · Navio mercante preso no gelo",
+ "navigation": false,
+ "width": 3600,
+ "height": 2400,
+ "padding": 0,
+ "grid": {
+  "type": 1,
+  "size": 100,
+  "distance": 5,
+  "units": "ft",
+  "alpha": 0.15
+ },
+ "tokenVision": true,
+ "fog": {
+  "mode": 1
+ },
+ "environment": {
+  "darknessLevel": 0,
+  "globalLight": {
+   "enabled": true
+  }
+ },
+ "initialLevel": "4dLwc5190wtQ8gXB",
+ "levels": [
+  {
+   "_key": "!scenes.levels!kwbZ59bq5qfrrJnW.4dLwc5190wtQ8gXB",
+   "_id": "4dLwc5190wtQ8gXB",
+   "name": "Térreo",
+   "elevation": {
+    "bottom": 0,
+    "top": 20
+   },
+   "background": {
+    "src": "modules/skt-remix-ptbr/assets/maps/c3/c3-012-conves-navio-gelo.webp"
+   },
+   "sort": 0
+  }
+ ],
+ "walls": [],
+ "lights": [],
+ "tokens": [],
+ "notes": [],
+ "regions": [],
+ "tiles": [],
+ "drawings": [],
+ "sounds": [],
+ "thumb": "modules/skt-remix-ptbr/assets/thumbs/c3-012.webp",
+ "folder": "LHnDr7EgaS3KgSRp",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {
+  "skt-remix-ptbr": {
+   "code": "C3-012"
+  }
+ },
+ "_stats": {
+  "coreVersion": "14.371",
+  "systemId": "dnd5e",
+  "systemVersion": "6.1.2"
+ }
+}

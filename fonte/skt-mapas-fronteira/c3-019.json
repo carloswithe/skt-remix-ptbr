@@ -1,0 +1,130 @@
+{
+ "_key": "!scenes!5jyCNT6WkLYNxpWN",
+ "_id": "5jyCNT6WkLYNxpWN",
+ "name": "C3-019 · Perseguição pelos telhados",
+ "navigation": false,
+ "width": 4000,
+ "height": 3000,
+ "padding": 0,
+ "grid": {
+  "type": 1,
+  "size": 100,
+  "distance": 5,
+  "units": "ft",
+  "alpha": 0.15
+ },
+ "tokenVision": true,
+ "fog": {
+  "mode": 1
+ },
+ "environment": {
+  "darknessLevel": 0.6,
+  "globalLight": {
+   "enabled": true
+  }
+ },
+ "initialLevel": "tPecUZQdKA9ED4z5",
+ "levels": [
+  {
+   "_key": "!scenes.levels!5jyCNT6WkLYNxpWN.tPecUZQdKA9ED4z5",
+   "_id": "tPecUZQdKA9ED4z5",
+   "name": "Térreo",
+   "elevation": {
+    "bottom": 0,
+    "top": 20
+   },
+   "background": {
+    "src": "modules/skt-remix-ptbr/assets/maps/c3/c3-019-telhados-cidade.webp"
+   },
+   "sort": 0
+  }
+ ],
+ "walls": [],
+ "lights": [
+  {
+   "_key": "!scenes.lights!5jyCNT6WkLYNxpWN.kEi0eQ4JqqNXI5IL",
+   "_id": "kEi0eQ4JqqNXI5IL",
+   "x": 2479,
+   "y": 2459,
+   "levels": [
+    "tPecUZQdKA9ED4z5"
+   ],
+   "walls": true,
+   "vision": false,
+   "config": {
+    "bright": 15,
+    "dim": 30,
+    "color": "#ff9a3c",
+    "animation": {
+     "type": "torch",
+     "speed": 3,
+     "intensity": 3
+    }
+   }
+  },
+  {
+   "_key": "!scenes.lights!5jyCNT6WkLYNxpWN.mj1rsz8nR5wHtOVX",
+   "_id": "mj1rsz8nR5wHtOVX",
+   "x": 3111,
+   "y": 868,
+   "levels": [
+    "tPecUZQdKA9ED4z5"
+   ],
+   "walls": true,
+   "vision": false,
+   "config": {
+    "bright": 15,
+    "dim": 30,
+    "color": "#ff9a3c",
+    "animation": {
+     "type": "torch",
+     "speed": 3,
+     "intensity": 3
+    }
+   }
+  },
+  {
+   "_key": "!scenes.lights!5jyCNT6WkLYNxpWN.2FR6ISGoXXycVfeg",
+   "_id": "2FR6ISGoXXycVfeg",
+   "x": 1694,
+   "y": 80,
+   "levels": [
+    "tPecUZQdKA9ED4z5"
+   ],
+   "walls": true,
+   "vision": false,
+   "config": {
+    "bright": 15,
+    "dim": 30,
+    "color": "#ff9a3c",
+    "animation": {
+     "type": "torch",
+     "speed": 3,
+     "intensity": 3
+    }
+   }
+  }
+ ],
+ "tokens": [],
+ "notes": [],
+ "regions": [],
+ "tiles": [],
+ "drawings": [],
+ "sounds": [],
+ "thumb": "modules/skt-remix-ptbr/assets/thumbs/c3-019.webp",
+ "folder": "dY2GmdO7g9EhlqBN",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {
+  "skt-remix-ptbr": {
+   "code": "C3-019"
+  }
+ },
+ "_stats": {
+  "coreVersion": "14.371",
+  "systemId": "dnd5e",
+  "systemVersion": "6.1.2"
+ }
+}

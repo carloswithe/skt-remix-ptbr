@@ -1,0 +1,130 @@
+{
+ "_key": "!scenes!qFaZ2QksEHkzdPen",
+ "_id": "qFaZ2QksEHkzdPen",
+ "name": "C3-008 · Paliçada nevada sob cerco",
+ "navigation": false,
+ "width": 4000,
+ "height": 3000,
+ "padding": 0,
+ "grid": {
+  "type": 1,
+  "size": 100,
+  "distance": 5,
+  "units": "ft",
+  "alpha": 0.15
+ },
+ "tokenVision": true,
+ "fog": {
+  "mode": 1
+ },
+ "environment": {
+  "darknessLevel": 0.6,
+  "globalLight": {
+   "enabled": true
+  }
+ },
+ "initialLevel": "mO33jVSPRjiOMoQn",
+ "levels": [
+  {
+   "_key": "!scenes.levels!qFaZ2QksEHkzdPen.mO33jVSPRjiOMoQn",
+   "_id": "mO33jVSPRjiOMoQn",
+   "name": "Térreo",
+   "elevation": {
+    "bottom": 0,
+    "top": 20
+   },
+   "background": {
+    "src": "modules/skt-remix-ptbr/assets/maps/c3/c3-008-forte-neve-muralha.webp"
+   },
+   "sort": 0
+  }
+ ],
+ "walls": [],
+ "lights": [
+  {
+   "_key": "!scenes.lights!qFaZ2QksEHkzdPen.DqNrGFF1DXEbdFRs",
+   "_id": "DqNrGFF1DXEbdFRs",
+   "x": 3311,
+   "y": 1901,
+   "levels": [
+    "mO33jVSPRjiOMoQn"
+   ],
+   "walls": true,
+   "vision": false,
+   "config": {
+    "bright": 15,
+    "dim": 30,
+    "color": "#ff9a3c",
+    "animation": {
+     "type": "torch",
+     "speed": 3,
+     "intensity": 3
+    }
+   }
+  },
+  {
+   "_key": "!scenes.lights!qFaZ2QksEHkzdPen.naT4CYhhQ7suAvZl",
+   "_id": "naT4CYhhQ7suAvZl",
+   "x": 2858,
+   "y": 818,
+   "levels": [
+    "mO33jVSPRjiOMoQn"
+   ],
+   "walls": true,
+   "vision": false,
+   "config": {
+    "bright": 15,
+    "dim": 30,
+    "color": "#ff9a3c",
+    "animation": {
+     "type": "torch",
+     "speed": 3,
+     "intensity": 3
+    }
+   }
+  },
+  {
+   "_key": "!scenes.lights!qFaZ2QksEHkzdPen.KTRtWh8k5hIq3j4n",
+   "_id": "KTRtWh8k5hIq3j4n",
+   "x": 706,
+   "y": 1382,
+   "levels": [
+    "mO33jVSPRjiOMoQn"
+   ],
+   "walls": true,
+   "vision": false,
+   "config": {
+    "bright": 15,
+    "dim": 30,
+    "color": "#ff9a3c",
+    "animation": {
+     "type": "torch",
+     "speed": 3,
+     "intensity": 3
+    }
+   }
+  }
+ ],
+ "tokens": [],
+ "notes": [],
+ "regions": [],
+ "tiles": [],
+ "drawings": [],
+ "sounds": [],
+ "thumb": "modules/skt-remix-ptbr/assets/thumbs/c3-008.webp",
+ "folder": "LHnDr7EgaS3KgSRp",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {
+  "skt-remix-ptbr": {
+   "code": "C3-008"
+  }
+ },
+ "_stats": {
+  "coreVersion": "14.371",
+  "systemId": "dnd5e",
+  "systemVersion": "6.1.2"
+ }
+}

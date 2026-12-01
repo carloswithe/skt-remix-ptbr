@@ -1,0 +1,163 @@
+{
+ "_key": "!scenes!DmibrfHG9gdR4TXc",
+ "_id": "DmibrfHG9gdR4TXc",
+ "name": "C3-062 · Túneis de infiltração drow",
+ "navigation": false,
+ "width": 3000,
+ "height": 4000,
+ "padding": 0,
+ "grid": {
+  "type": 1,
+  "size": 100,
+  "distance": 5,
+  "units": "ft",
+  "alpha": 0.15
+ },
+ "tokenVision": true,
+ "fog": {
+  "mode": 1
+ },
+ "environment": {
+  "darknessLevel": 1,
+  "globalLight": {
+   "enabled": false
+  }
+ },
+ "initialLevel": "fyqezShJJ2wPzX8M",
+ "levels": [
+  {
+   "_key": "!scenes.levels!DmibrfHG9gdR4TXc.fyqezShJJ2wPzX8M",
+   "_id": "fyqezShJJ2wPzX8M",
+   "name": "Térreo",
+   "elevation": {
+    "bottom": 0,
+    "top": 20
+   },
+   "background": {
+    "src": "modules/skt-remix-ptbr/assets/maps/c3/c3-062-subterraneo-drow.webp"
+   },
+   "sort": 0
+  }
+ ],
+ "walls": [],
+ "lights": [
+  {
+   "_key": "!scenes.lights!DmibrfHG9gdR4TXc.wf5jTLSEyLu2swrA",
+   "_id": "wf5jTLSEyLu2swrA",
+   "x": 789,
+   "y": 359,
+   "levels": [
+    "fyqezShJJ2wPzX8M"
+   ],
+   "walls": true,
+   "vision": false,
+   "config": {
+    "bright": 15,
+    "dim": 30,
+    "color": "#4fe0c0"
+   }
+  },
+  {
+   "_key": "!scenes.lights!DmibrfHG9gdR4TXc.X9YIVn2nvgdECJsg",
+   "_id": "X9YIVn2nvgdECJsg",
+   "x": 157,
+   "y": 2223,
+   "levels": [
+    "fyqezShJJ2wPzX8M"
+   ],
+   "walls": true,
+   "vision": false,
+   "config": {
+    "bright": 15,
+    "dim": 30,
+    "color": "#4fe0c0"
+   }
+  },
+  {
+   "_key": "!scenes.lights!DmibrfHG9gdR4TXc.VFpq9308WIH90Wo7",
+   "_id": "VFpq9308WIH90Wo7",
+   "x": 2117,
+   "y": 3559,
+   "levels": [
+    "fyqezShJJ2wPzX8M"
+   ],
+   "walls": true,
+   "vision": false,
+   "config": {
+    "bright": 15,
+    "dim": 30,
+    "color": "#4fe0c0"
+   }
+  },
+  {
+   "_key": "!scenes.lights!DmibrfHG9gdR4TXc.FTFPnmbvHlIrVoQZ",
+   "_id": "FTFPnmbvHlIrVoQZ",
+   "x": 1397,
+   "y": 1137,
+   "levels": [
+    "fyqezShJJ2wPzX8M"
+   ],
+   "walls": true,
+   "vision": false,
+   "config": {
+    "bright": 15,
+    "dim": 30,
+    "color": "#4fe0c0"
+   }
+  },
+  {
+   "_key": "!scenes.lights!DmibrfHG9gdR4TXc.7xfxjwYRFfJKdrKu",
+   "_id": "7xfxjwYRFfJKdrKu",
+   "x": 1720,
+   "y": 2245,
+   "levels": [
+    "fyqezShJJ2wPzX8M"
+   ],
+   "walls": true,
+   "vision": false,
+   "config": {
+    "bright": 15,
+    "dim": 30,
+    "color": "#4fe0c0"
+   }
+  },
+  {
+   "_key": "!scenes.lights!DmibrfHG9gdR4TXc.B4Y0IzJBpVwlIvI0",
+   "_id": "B4Y0IzJBpVwlIvI0",
+   "x": 233,
+   "y": 3662,
+   "levels": [
+    "fyqezShJJ2wPzX8M"
+   ],
+   "walls": true,
+   "vision": false,
+   "config": {
+    "bright": 15,
+    "dim": 30,
+    "color": "#4fe0c0"
+   }
+  }
+ ],
+ "tokens": [],
+ "notes": [],
+ "regions": [],
+ "tiles": [],
+ "drawings": [],
+ "sounds": [],
+ "thumb": "modules/skt-remix-ptbr/assets/thumbs/c3-062.webp",
+ "folder": "yeYvvBoDjwuNru0l",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {
+  "skt-remix-ptbr": {
+   "code": "C3-062"
+  }
+ },
+ "_stats": {
+  "coreVersion": "14.371",
+  "systemId": "dnd5e",
+  "systemVersion": "6.1.2"
+ }
+}

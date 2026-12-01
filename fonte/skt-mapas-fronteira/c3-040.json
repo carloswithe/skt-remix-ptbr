@@ -1,0 +1,66 @@
+{
+ "_key": "!scenes!bEjGFc26VOI6uy3O",
+ "_id": "bEjGFc26VOI6uy3O",
+ "name": "C3-040 · Barcaça em pleno rio",
+ "navigation": false,
+ "width": 3200,
+ "height": 1800,
+ "padding": 0,
+ "grid": {
+  "type": 1,
+  "size": 100,
+  "distance": 5,
+  "units": "ft",
+  "alpha": 0.15
+ },
+ "tokenVision": true,
+ "fog": {
+  "mode": 1
+ },
+ "environment": {
+  "darknessLevel": 0,
+  "globalLight": {
+   "enabled": true
+  }
+ },
+ "initialLevel": "fWoPzBN69vahwFFI",
+ "levels": [
+  {
+   "_key": "!scenes.levels!bEjGFc26VOI6uy3O.fWoPzBN69vahwFFI",
+   "_id": "fWoPzBN69vahwFFI",
+   "name": "Térreo",
+   "elevation": {
+    "bottom": 0,
+    "top": 20
+   },
+   "background": {
+    "src": "modules/skt-remix-ptbr/assets/maps/c3/c3-040-balsa-fluvial.webp"
+   },
+   "sort": 0
+  }
+ ],
+ "walls": [],
+ "lights": [],
+ "tokens": [],
+ "notes": [],
+ "regions": [],
+ "tiles": [],
+ "drawings": [],
+ "sounds": [],
+ "thumb": "modules/skt-remix-ptbr/assets/thumbs/c3-040.webp",
+ "folder": "sCwNnq6oVQCvlSrE",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {
+  "skt-remix-ptbr": {
+   "code": "C3-040"
+  }
+ },
+ "_stats": {
+  "coreVersion": "14.371",
+  "systemId": "dnd5e",
+  "systemVersion": "6.1.2"
+ }
+}

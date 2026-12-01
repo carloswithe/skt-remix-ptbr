@@ -1,0 +1,193 @@
+{
+ "_key": "!scenes!S0FHk5qtD9AEX99z",
+ "_id": "S0FHk5qtD9AEX99z",
+ "name": "C3-024 · Ilhota rochosa com templo inundado",
+ "navigation": false,
+ "width": 4000,
+ "height": 3000,
+ "padding": 0,
+ "grid": {
+  "type": 1,
+  "size": 100,
+  "distance": 5,
+  "units": "ft",
+  "alpha": 0.15
+ },
+ "tokenVision": true,
+ "fog": {
+  "mode": 1
+ },
+ "environment": {
+  "darknessLevel": 0.6,
+  "globalLight": {
+   "enabled": true
+  }
+ },
+ "initialLevel": "BshRjw2vkiFmnWfJ",
+ "levels": [
+  {
+   "_key": "!scenes.levels!S0FHk5qtD9AEX99z.BshRjw2vkiFmnWfJ",
+   "_id": "BshRjw2vkiFmnWfJ",
+   "name": "Térreo",
+   "elevation": {
+    "bottom": 0,
+    "top": 20
+   },
+   "background": {
+    "src": "modules/skt-remix-ptbr/assets/maps/c3/c3-024-recife-salao-luar.webp"
+   },
+   "sort": 0
+  }
+ ],
+ "walls": [],
+ "lights": [
+  {
+   "_key": "!scenes.lights!S0FHk5qtD9AEX99z.R68enjsRXP1scfq6",
+   "_id": "R68enjsRXP1scfq6",
+   "x": 505,
+   "y": 2535,
+   "levels": [
+    "BshRjw2vkiFmnWfJ"
+   ],
+   "walls": true,
+   "vision": false,
+   "config": {
+    "bright": 15,
+    "dim": 30,
+    "color": "#ff9a3c",
+    "animation": {
+     "type": "torch",
+     "speed": 3,
+     "intensity": 3
+    }
+   }
+  },
+  {
+   "_key": "!scenes.lights!S0FHk5qtD9AEX99z.ckrddKvWRa2coCHd",
+   "_id": "ckrddKvWRa2coCHd",
+   "x": 2539,
+   "y": 1471,
+   "levels": [
+    "BshRjw2vkiFmnWfJ"
+   ],
+   "walls": true,
+   "vision": false,
+   "config": {
+    "bright": 15,
+    "dim": 30,
+    "color": "#ff9a3c",
+    "animation": {
+     "type": "torch",
+     "speed": 3,
+     "intensity": 3
+    }
+   }
+  },
+  {
+   "_key": "!scenes.lights!S0FHk5qtD9AEX99z.I2ubT3bL8MMAg1Yg",
+   "_id": "I2ubT3bL8MMAg1Yg",
+   "x": 2320,
+   "y": 1237,
+   "levels": [
+    "BshRjw2vkiFmnWfJ"
+   ],
+   "walls": true,
+   "vision": false,
+   "config": {
+    "bright": 15,
+    "dim": 30,
+    "color": "#ff9a3c",
+    "animation": {
+     "type": "torch",
+     "speed": 3,
+     "intensity": 3
+    }
+   }
+  },
+  {
+   "_key": "!scenes.lights!S0FHk5qtD9AEX99z.9SPBXrABIgUdZHfh",
+   "_id": "9SPBXrABIgUdZHfh",
+   "x": 1710,
+   "y": 2156,
+   "levels": [
+    "BshRjw2vkiFmnWfJ"
+   ],
+   "walls": true,
+   "vision": false,
+   "config": {
+    "bright": 15,
+    "dim": 30,
+    "color": "#ff9a3c",
+    "animation": {
+     "type": "torch",
+     "speed": 3,
+     "intensity": 3
+    }
+   }
+  },
+  {
+   "_key": "!scenes.lights!S0FHk5qtD9AEX99z.qmq9MKm4AlIngIPP",
+   "_id": "qmq9MKm4AlIngIPP",
+   "x": 1973,
+   "y": 853,
+   "levels": [
+    "BshRjw2vkiFmnWfJ"
+   ],
+   "walls": true,
+   "vision": false,
+   "config": {
+    "bright": 15,
+    "dim": 30,
+    "color": "#ff9a3c",
+    "animation": {
+     "type": "torch",
+     "speed": 3,
+     "intensity": 3
+    }
+   }
+  },
+  {
+   "_key": "!scenes.lights!S0FHk5qtD9AEX99z.3udsv4mBKB3b5MX1",
+   "_id": "3udsv4mBKB3b5MX1",
+   "x": 473,
+   "y": 1817,
+   "levels": [
+    "BshRjw2vkiFmnWfJ"
+   ],
+   "walls": true,
+   "vision": false,
+   "config": {
+    "bright": 15,
+    "dim": 30,
+    "color": "#ff9a3c",
+    "animation": {
+     "type": "torch",
+     "speed": 3,
+     "intensity": 3
+    }
+   }
+  }
+ ],
+ "tokens": [],
+ "notes": [],
+ "regions": [],
+ "tiles": [],
+ "drawings": [],
+ "sounds": [],
+ "thumb": "modules/skt-remix-ptbr/assets/thumbs/c3-024.webp",
+ "folder": "dY2GmdO7g9EhlqBN",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {
+  "skt-remix-ptbr": {
+   "code": "C3-024"
+  }
+ },
+ "_stats": {
+  "coreVersion": "14.371",
+  "systemId": "dnd5e",
+  "systemVersion": "6.1.2"
+ }
+}

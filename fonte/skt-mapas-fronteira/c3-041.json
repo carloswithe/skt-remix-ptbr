@@ -1,0 +1,66 @@
+{
+ "_key": "!scenes!3ZHKCl2fONsOH8Tb",
+ "_id": "3ZHKCl2fONsOH8Tb",
+ "name": "C3-041 · Distrito de mercado ribeirinho",
+ "navigation": false,
+ "width": 4000,
+ "height": 3000,
+ "padding": 0,
+ "grid": {
+  "type": 1,
+  "size": 100,
+  "distance": 5,
+  "units": "ft",
+  "alpha": 0.15
+ },
+ "tokenVision": true,
+ "fog": {
+  "mode": 1
+ },
+ "environment": {
+  "darknessLevel": 0,
+  "globalLight": {
+   "enabled": true
+  }
+ },
+ "initialLevel": "1aXZLxhlxpf1tdpm",
+ "levels": [
+  {
+   "_key": "!scenes.levels!3ZHKCl2fONsOH8Tb.1aXZLxhlxpf1tdpm",
+   "_id": "1aXZLxhlxpf1tdpm",
+   "name": "Térreo",
+   "elevation": {
+    "bottom": 0,
+    "top": 20
+   },
+   "background": {
+    "src": "modules/skt-remix-ptbr/assets/maps/c3/c3-041-distrito-mercado.webp"
+   },
+   "sort": 0
+  }
+ ],
+ "walls": [],
+ "lights": [],
+ "tokens": [],
+ "notes": [],
+ "regions": [],
+ "tiles": [],
+ "drawings": [],
+ "sounds": [],
+ "thumb": "modules/skt-remix-ptbr/assets/thumbs/c3-041.webp",
+ "folder": "sCwNnq6oVQCvlSrE",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {
+  "skt-remix-ptbr": {
+   "code": "C3-041"
+  }
+ },
+ "_stats": {
+  "coreVersion": "14.371",
+  "systemId": "dnd5e",
+  "systemVersion": "6.1.2"
+ }
+}

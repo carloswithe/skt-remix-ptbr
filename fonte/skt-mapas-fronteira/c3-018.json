@@ -1,0 +1,214 @@
+{
+ "_key": "!scenes!8CNQonKULs8oluZd",
+ "_id": "8CNQonKULs8oluZd",
+ "name": "C3-018 · Taverna de porto com porão de contrabando",
+ "navigation": false,
+ "width": 3200,
+ "height": 1800,
+ "padding": 0,
+ "grid": {
+  "type": 1,
+  "size": 100,
+  "distance": 5,
+  "units": "ft",
+  "alpha": 0.15
+ },
+ "tokenVision": true,
+ "fog": {
+  "mode": 1
+ },
+ "environment": {
+  "darknessLevel": 0.2,
+  "globalLight": {
+   "enabled": true
+  }
+ },
+ "initialLevel": "w503gR2ou3a6McIp",
+ "levels": [
+  {
+   "_key": "!scenes.levels!8CNQonKULs8oluZd.w503gR2ou3a6McIp",
+   "_id": "w503gR2ou3a6McIp",
+   "name": "Térreo",
+   "elevation": {
+    "bottom": 0,
+    "top": 20
+   },
+   "background": {
+    "src": "modules/skt-remix-ptbr/assets/maps/c3/c3-018-taverna-portuaria.webp"
+   },
+   "sort": 0
+  }
+ ],
+ "walls": [],
+ "lights": [
+  {
+   "_key": "!scenes.lights!8CNQonKULs8oluZd.c4rRqE1Ez4me3bVy",
+   "_id": "c4rRqE1Ez4me3bVy",
+   "x": 2573,
+   "y": 145,
+   "levels": [
+    "w503gR2ou3a6McIp"
+   ],
+   "walls": true,
+   "vision": false,
+   "config": {
+    "bright": 15,
+    "dim": 30,
+    "color": "#ff9a3c",
+    "animation": {
+     "type": "torch",
+     "speed": 3,
+     "intensity": 3
+    }
+   }
+  },
+  {
+   "_key": "!scenes.lights!8CNQonKULs8oluZd.8IKff6QcheHlhVlP",
+   "_id": "8IKff6QcheHlhVlP",
+   "x": 2110,
+   "y": 149,
+   "levels": [
+    "w503gR2ou3a6McIp"
+   ],
+   "walls": true,
+   "vision": false,
+   "config": {
+    "bright": 15,
+    "dim": 30,
+    "color": "#ff9a3c",
+    "animation": {
+     "type": "torch",
+     "speed": 3,
+     "intensity": 3
+    }
+   }
+  },
+  {
+   "_key": "!scenes.lights!8CNQonKULs8oluZd.KSTYN8mlL4XkKOaV",
+   "_id": "KSTYN8mlL4XkKOaV",
+   "x": 1532,
+   "y": 622,
+   "levels": [
+    "w503gR2ou3a6McIp"
+   ],
+   "walls": true,
+   "vision": false,
+   "config": {
+    "bright": 15,
+    "dim": 30,
+    "color": "#ff9a3c",
+    "animation": {
+     "type": "torch",
+     "speed": 3,
+     "intensity": 3
+    }
+   }
+  },
+  {
+   "_key": "!scenes.lights!8CNQonKULs8oluZd.uAD5CF6wzgSvxVfu",
+   "_id": "uAD5CF6wzgSvxVfu",
+   "x": 3061,
+   "y": 789,
+   "levels": [
+    "w503gR2ou3a6McIp"
+   ],
+   "walls": true,
+   "vision": false,
+   "config": {
+    "bright": 15,
+    "dim": 30,
+    "color": "#ff9a3c",
+    "animation": {
+     "type": "torch",
+     "speed": 3,
+     "intensity": 3
+    }
+   }
+  },
+  {
+   "_key": "!scenes.lights!8CNQonKULs8oluZd.o2FpyQ8UtsaUUZx2",
+   "_id": "o2FpyQ8UtsaUUZx2",
+   "x": 2900,
+   "y": 1505,
+   "levels": [
+    "w503gR2ou3a6McIp"
+   ],
+   "walls": true,
+   "vision": false,
+   "config": {
+    "bright": 15,
+    "dim": 30,
+    "color": "#ff9a3c",
+    "animation": {
+     "type": "torch",
+     "speed": 3,
+     "intensity": 3
+    }
+   }
+  },
+  {
+   "_key": "!scenes.lights!8CNQonKULs8oluZd.BuiGuFw9CRZrE2T1",
+   "_id": "BuiGuFw9CRZrE2T1",
+   "x": 1235,
+   "y": 200,
+   "levels": [
+    "w503gR2ou3a6McIp"
+   ],
+   "walls": true,
+   "vision": false,
+   "config": {
+    "bright": 15,
+    "dim": 30,
+    "color": "#ff9a3c",
+    "animation": {
+     "type": "torch",
+     "speed": 3,
+     "intensity": 3
+    }
+   }
+  },
+  {
+   "_key": "!scenes.lights!8CNQonKULs8oluZd.SqkTiRfPcFnbj9RH",
+   "_id": "SqkTiRfPcFnbj9RH",
+   "x": 1320,
+   "y": 1480,
+   "levels": [
+    "w503gR2ou3a6McIp"
+   ],
+   "walls": true,
+   "vision": false,
+   "config": {
+    "bright": 15,
+    "dim": 30,
+    "color": "#ff9a3c",
+    "animation": {
+     "type": "torch",
+     "speed": 3,
+     "intensity": 3
+    }
+   }
+  }
+ ],
+ "tokens": [],
+ "notes": [],
+ "regions": [],
+ "tiles": [],
+ "drawings": [],
+ "sounds": [],
+ "thumb": "modules/skt-remix-ptbr/assets/thumbs/c3-018.webp",
+ "folder": "dY2GmdO7g9EhlqBN",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {
+  "skt-remix-ptbr": {
+   "code": "C3-018"
+  }
+ },
+ "_stats": {
+  "coreVersion": "14.371",
+  "systemId": "dnd5e",
+  "systemVersion": "6.1.2"
+ }
+}

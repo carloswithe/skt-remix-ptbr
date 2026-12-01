@@ -1,0 +1,88 @@
+{
+ "_key": "!scenes!WtlW2Bes7ESqqx95",
+ "_id": "WtlW2Bes7ESqqx95",
+ "name": "C3-044 · Estrada dos moledos e túmulos",
+ "navigation": false,
+ "width": 3600,
+ "height": 2400,
+ "padding": 0,
+ "grid": {
+  "type": 1,
+  "size": 100,
+  "distance": 5,
+  "units": "ft",
+  "alpha": 0.15
+ },
+ "tokenVision": true,
+ "fog": {
+  "mode": 1
+ },
+ "environment": {
+  "darknessLevel": 0.6,
+  "globalLight": {
+   "enabled": true
+  }
+ },
+ "initialLevel": "Y8UKP2KjF8mmKDbr",
+ "levels": [
+  {
+   "_key": "!scenes.levels!WtlW2Bes7ESqqx95.Y8UKP2KjF8mmKDbr",
+   "_id": "Y8UKP2KjF8mmKDbr",
+   "name": "Térreo",
+   "elevation": {
+    "bottom": 0,
+    "top": 20
+   },
+   "background": {
+    "src": "modules/skt-remix-ptbr/assets/maps/c3/c3-044-tumulos-estrada.webp"
+   },
+   "sort": 0
+  }
+ ],
+ "walls": [],
+ "lights": [
+  {
+   "_key": "!scenes.lights!WtlW2Bes7ESqqx95.7pPrpCZJfKQ14gBW",
+   "_id": "7pPrpCZJfKQ14gBW",
+   "x": 2520,
+   "y": 1191,
+   "levels": [
+    "Y8UKP2KjF8mmKDbr"
+   ],
+   "walls": true,
+   "vision": false,
+   "config": {
+    "bright": 15,
+    "dim": 30,
+    "color": "#ff9a3c",
+    "animation": {
+     "type": "torch",
+     "speed": 3,
+     "intensity": 3
+    }
+   }
+  }
+ ],
+ "tokens": [],
+ "notes": [],
+ "regions": [],
+ "tiles": [],
+ "drawings": [],
+ "sounds": [],
+ "thumb": "modules/skt-remix-ptbr/assets/thumbs/c3-044.webp",
+ "folder": "sCwNnq6oVQCvlSrE",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {
+  "skt-remix-ptbr": {
+   "code": "C3-044"
+  }
+ },
+ "_stats": {
+  "coreVersion": "14.371",
+  "systemId": "dnd5e",
+  "systemVersion": "6.1.2"
+ }
+}

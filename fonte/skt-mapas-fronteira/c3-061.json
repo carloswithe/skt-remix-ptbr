@@ -1,0 +1,235 @@
+{
+ "_key": "!scenes!qK5C7N081jW1CnTH",
+ "_id": "qK5C7N081jW1CnTH",
+ "name": "C3-061 · Grande forja anã sombria",
+ "navigation": false,
+ "width": 4000,
+ "height": 3000,
+ "padding": 0,
+ "grid": {
+  "type": 1,
+  "size": 100,
+  "distance": 5,
+  "units": "ft",
+  "alpha": 0.15
+ },
+ "tokenVision": true,
+ "fog": {
+  "mode": 1
+ },
+ "environment": {
+  "darknessLevel": 1,
+  "globalLight": {
+   "enabled": false
+  }
+ },
+ "initialLevel": "GRygvf3z4SvL8hyo",
+ "levels": [
+  {
+   "_key": "!scenes.levels!qK5C7N081jW1CnTH.GRygvf3z4SvL8hyo",
+   "_id": "GRygvf3z4SvL8hyo",
+   "name": "Térreo",
+   "elevation": {
+    "bottom": 0,
+    "top": 20
+   },
+   "background": {
+    "src": "modules/skt-remix-ptbr/assets/maps/c3/c3-061-forja-ana-sombria.webp"
+   },
+   "sort": 0
+  }
+ ],
+ "walls": [],
+ "lights": [
+  {
+   "_key": "!scenes.lights!qK5C7N081jW1CnTH.QORxGDBR4jVct1vG",
+   "_id": "QORxGDBR4jVct1vG",
+   "x": 1038,
+   "y": 1739,
+   "levels": [
+    "GRygvf3z4SvL8hyo"
+   ],
+   "walls": true,
+   "vision": false,
+   "config": {
+    "bright": 15,
+    "dim": 30,
+    "color": "#ff9a3c",
+    "animation": {
+     "type": "torch",
+     "speed": 3,
+     "intensity": 3
+    }
+   }
+  },
+  {
+   "_key": "!scenes.lights!qK5C7N081jW1CnTH.GUUERuYQRGy0qNiP",
+   "_id": "GUUERuYQRGy0qNiP",
+   "x": 1036,
+   "y": 1295,
+   "levels": [
+    "GRygvf3z4SvL8hyo"
+   ],
+   "walls": true,
+   "vision": false,
+   "config": {
+    "bright": 15,
+    "dim": 30,
+    "color": "#ff9a3c",
+    "animation": {
+     "type": "torch",
+     "speed": 3,
+     "intensity": 3
+    }
+   }
+  },
+  {
+   "_key": "!scenes.lights!qK5C7N081jW1CnTH.S7SS0CrqLtBNNPJm",
+   "_id": "S7SS0CrqLtBNNPJm",
+   "x": 2752,
+   "y": 788,
+   "levels": [
+    "GRygvf3z4SvL8hyo"
+   ],
+   "walls": true,
+   "vision": false,
+   "config": {
+    "bright": 15,
+    "dim": 30,
+    "color": "#ff9a3c",
+    "animation": {
+     "type": "torch",
+     "speed": 3,
+     "intensity": 3
+    }
+   }
+  },
+  {
+   "_key": "!scenes.lights!qK5C7N081jW1CnTH.vMEKhlRY9b5gQJgN",
+   "_id": "vMEKhlRY9b5gQJgN",
+   "x": 2343,
+   "y": 691,
+   "levels": [
+    "GRygvf3z4SvL8hyo"
+   ],
+   "walls": true,
+   "vision": false,
+   "config": {
+    "bright": 15,
+    "dim": 30,
+    "color": "#ff9a3c",
+    "animation": {
+     "type": "torch",
+     "speed": 3,
+     "intensity": 3
+    }
+   }
+  },
+  {
+   "_key": "!scenes.lights!qK5C7N081jW1CnTH.A9vC3lfItV4c9ToB",
+   "_id": "A9vC3lfItV4c9ToB",
+   "x": 1649,
+   "y": 694,
+   "levels": [
+    "GRygvf3z4SvL8hyo"
+   ],
+   "walls": true,
+   "vision": false,
+   "config": {
+    "bright": 15,
+    "dim": 30,
+    "color": "#ff9a3c",
+    "animation": {
+     "type": "torch",
+     "speed": 3,
+     "intensity": 3
+    }
+   }
+  },
+  {
+   "_key": "!scenes.lights!qK5C7N081jW1CnTH.378lFkXzpdoCYtiN",
+   "_id": "378lFkXzpdoCYtiN",
+   "x": 1043,
+   "y": 753,
+   "levels": [
+    "GRygvf3z4SvL8hyo"
+   ],
+   "walls": true,
+   "vision": false,
+   "config": {
+    "bright": 15,
+    "dim": 30,
+    "color": "#ff9a3c",
+    "animation": {
+     "type": "torch",
+     "speed": 3,
+     "intensity": 3
+    }
+   }
+  },
+  {
+   "_key": "!scenes.lights!qK5C7N081jW1CnTH.eUj0SlPB1neYx2JB",
+   "_id": "eUj0SlPB1neYx2JB",
+   "x": 2967,
+   "y": 1275,
+   "levels": [
+    "GRygvf3z4SvL8hyo"
+   ],
+   "walls": true,
+   "vision": false,
+   "config": {
+    "bright": 15,
+    "dim": 30,
+    "color": "#ff9a3c",
+    "animation": {
+     "type": "torch",
+     "speed": 3,
+     "intensity": 3
+    }
+   }
+  },
+  {
+   "_key": "!scenes.lights!qK5C7N081jW1CnTH.IXG5O2xaHYke7NeK",
+   "_id": "IXG5O2xaHYke7NeK",
+   "x": 2963,
+   "y": 1782,
+   "levels": [
+    "GRygvf3z4SvL8hyo"
+   ],
+   "walls": true,
+   "vision": false,
+   "config": {
+    "bright": 15,
+    "dim": 30,
+    "color": "#ff9a3c",
+    "animation": {
+     "type": "torch",
+     "speed": 3,
+     "intensity": 3
+    }
+   }
+  }
+ ],
+ "tokens": [],
+ "notes": [],
+ "regions": [],
+ "tiles": [],
+ "drawings": [],
+ "sounds": [],
+ "thumb": "modules/skt-remix-ptbr/assets/thumbs/c3-061.webp",
+ "folder": "yeYvvBoDjwuNru0l",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {
+  "skt-remix-ptbr": {
+   "code": "C3-061"
+  }
+ },
+ "_stats": {
+  "coreVersion": "14.371",
+  "systemId": "dnd5e",
+  "systemVersion": "6.1.2"
+ }
+}

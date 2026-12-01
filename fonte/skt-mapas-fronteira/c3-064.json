@@ -1,0 +1,88 @@
+{
+ "_key": "!scenes!FRJfjmm5NM66TXZN",
+ "_id": "FRJfjmm5NM66TXZN",
+ "name": "C3-064 · Mata de caça sob a neve",
+ "navigation": false,
+ "width": 4000,
+ "height": 3000,
+ "padding": 0,
+ "grid": {
+  "type": 1,
+  "size": 100,
+  "distance": 5,
+  "units": "ft",
+  "alpha": 0.15
+ },
+ "tokenVision": true,
+ "fog": {
+  "mode": 1
+ },
+ "environment": {
+  "darknessLevel": 0.6,
+  "globalLight": {
+   "enabled": true
+  }
+ },
+ "initialLevel": "XFiq6tQ6fgaFmEyK",
+ "levels": [
+  {
+   "_key": "!scenes.levels!FRJfjmm5NM66TXZN.XFiq6tQ6fgaFmEyK",
+   "_id": "XFiq6tQ6fgaFmEyK",
+   "name": "Térreo",
+   "elevation": {
+    "bottom": 0,
+    "top": 20
+   },
+   "background": {
+    "src": "modules/skt-remix-ptbr/assets/maps/c3/c3-064-floresta-lobos.webp"
+   },
+   "sort": 0
+  }
+ ],
+ "walls": [],
+ "lights": [
+  {
+   "_key": "!scenes.lights!FRJfjmm5NM66TXZN.Zkm1FwbbDYIHsZmz",
+   "_id": "Zkm1FwbbDYIHsZmz",
+   "x": 900,
+   "y": 1464,
+   "levels": [
+    "XFiq6tQ6fgaFmEyK"
+   ],
+   "walls": true,
+   "vision": false,
+   "config": {
+    "bright": 15,
+    "dim": 30,
+    "color": "#ff9a3c",
+    "animation": {
+     "type": "torch",
+     "speed": 3,
+     "intensity": 3
+    }
+   }
+  }
+ ],
+ "tokens": [],
+ "notes": [],
+ "regions": [],
+ "tiles": [],
+ "drawings": [],
+ "sounds": [],
+ "thumb": "modules/skt-remix-ptbr/assets/thumbs/c3-064.webp",
+ "folder": "yeYvvBoDjwuNru0l",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {
+  "skt-remix-ptbr": {
+   "code": "C3-064"
+  }
+ },
+ "_stats": {
+  "coreVersion": "14.371",
+  "systemId": "dnd5e",
+  "systemVersion": "6.1.2"
+ }
+}

@@ -1,0 +1,256 @@
+{
+ "_key": "!scenes!1YNc5yNVXKZewqVa",
+ "_id": "1YNc5yNVXKZewqVa",
+ "name": "C3-089 · Pavilhão de caça na borda da mata",
+ "navigation": false,
+ "width": 3600,
+ "height": 2400,
+ "padding": 0,
+ "grid": {
+  "type": 1,
+  "size": 100,
+  "distance": 5,
+  "units": "ft",
+  "alpha": 0.15
+ },
+ "tokenVision": true,
+ "fog": {
+  "mode": 1
+ },
+ "environment": {
+  "darknessLevel": 0.2,
+  "globalLight": {
+   "enabled": true
+  }
+ },
+ "initialLevel": "O4qn4LZfZfDnm6hi",
+ "levels": [
+  {
+   "_key": "!scenes.levels!1YNc5yNVXKZewqVa.O4qn4LZfZfDnm6hi",
+   "_id": "O4qn4LZfZfDnm6hi",
+   "name": "Térreo",
+   "elevation": {
+    "bottom": 0,
+    "top": 20
+   },
+   "background": {
+    "src": "modules/skt-remix-ptbr/assets/maps/c3/c3-089-cacada-pavilhao.webp"
+   },
+   "sort": 0
+  }
+ ],
+ "walls": [],
+ "lights": [
+  {
+   "_key": "!scenes.lights!1YNc5yNVXKZewqVa.Ww6Wc2whruHgUolu",
+   "_id": "Ww6Wc2whruHgUolu",
+   "x": 2514,
+   "y": 1234,
+   "levels": [
+    "O4qn4LZfZfDnm6hi"
+   ],
+   "walls": true,
+   "vision": false,
+   "config": {
+    "bright": 15,
+    "dim": 30,
+    "color": "#ff9a3c",
+    "animation": {
+     "type": "torch",
+     "speed": 3,
+     "intensity": 3
+    }
+   }
+  },
+  {
+   "_key": "!scenes.lights!1YNc5yNVXKZewqVa.A5fteNrBVNnQ2b5i",
+   "_id": "A5fteNrBVNnQ2b5i",
+   "x": 1119,
+   "y": 919,
+   "levels": [
+    "O4qn4LZfZfDnm6hi"
+   ],
+   "walls": true,
+   "vision": false,
+   "config": {
+    "bright": 15,
+    "dim": 30,
+    "color": "#ff9a3c",
+    "animation": {
+     "type": "torch",
+     "speed": 3,
+     "intensity": 3
+    }
+   }
+  },
+  {
+   "_key": "!scenes.lights!1YNc5yNVXKZewqVa.tSn6fRKSJnvn7GAj",
+   "_id": "tSn6fRKSJnvn7GAj",
+   "x": 1495,
+   "y": 1186,
+   "levels": [
+    "O4qn4LZfZfDnm6hi"
+   ],
+   "walls": true,
+   "vision": false,
+   "config": {
+    "bright": 15,
+    "dim": 30,
+    "color": "#ff9a3c",
+    "animation": {
+     "type": "torch",
+     "speed": 3,
+     "intensity": 3
+    }
+   }
+  },
+  {
+   "_key": "!scenes.lights!1YNc5yNVXKZewqVa.D5UbD1gbYSUdeU39",
+   "_id": "D5UbD1gbYSUdeU39",
+   "x": 913,
+   "y": 1205,
+   "levels": [
+    "O4qn4LZfZfDnm6hi"
+   ],
+   "walls": true,
+   "vision": false,
+   "config": {
+    "bright": 15,
+    "dim": 30,
+    "color": "#ff9a3c",
+    "animation": {
+     "type": "torch",
+     "speed": 3,
+     "intensity": 3
+    }
+   }
+  },
+  {
+   "_key": "!scenes.lights!1YNc5yNVXKZewqVa.8qkBy5vMaAAZ1oPp",
+   "_id": "8qkBy5vMaAAZ1oPp",
+   "x": 2042,
+   "y": 943,
+   "levels": [
+    "O4qn4LZfZfDnm6hi"
+   ],
+   "walls": true,
+   "vision": false,
+   "config": {
+    "bright": 15,
+    "dim": 30,
+    "color": "#ff9a3c",
+    "animation": {
+     "type": "torch",
+     "speed": 3,
+     "intensity": 3
+    }
+   }
+  },
+  {
+   "_key": "!scenes.lights!1YNc5yNVXKZewqVa.3LCKNEx9wBUc3Has",
+   "_id": "3LCKNEx9wBUc3Has",
+   "x": 3294,
+   "y": 1318,
+   "levels": [
+    "O4qn4LZfZfDnm6hi"
+   ],
+   "walls": true,
+   "vision": false,
+   "config": {
+    "bright": 15,
+    "dim": 30,
+    "color": "#ff9a3c",
+    "animation": {
+     "type": "torch",
+     "speed": 3,
+     "intensity": 3
+    }
+   }
+  },
+  {
+   "_key": "!scenes.lights!1YNc5yNVXKZewqVa.232586VVNj1K2Djb",
+   "_id": "232586VVNj1K2Djb",
+   "x": 2865,
+   "y": 1771,
+   "levels": [
+    "O4qn4LZfZfDnm6hi"
+   ],
+   "walls": true,
+   "vision": false,
+   "config": {
+    "bright": 15,
+    "dim": 30,
+    "color": "#ff9a3c",
+    "animation": {
+     "type": "torch",
+     "speed": 3,
+     "intensity": 3
+    }
+   }
+  },
+  {
+   "_key": "!scenes.lights!1YNc5yNVXKZewqVa.ur4Cn3mDM15wDx35",
+   "_id": "ur4Cn3mDM15wDx35",
+   "x": 2830,
+   "y": 1309,
+   "levels": [
+    "O4qn4LZfZfDnm6hi"
+   ],
+   "walls": true,
+   "vision": false,
+   "config": {
+    "bright": 15,
+    "dim": 30,
+    "color": "#ff9a3c",
+    "animation": {
+     "type": "torch",
+     "speed": 3,
+     "intensity": 3
+    }
+   }
+  },
+  {
+   "_key": "!scenes.lights!1YNc5yNVXKZewqVa.5ugUpbf5xvODCKZg",
+   "_id": "5ugUpbf5xvODCKZg",
+   "x": 2870,
+   "y": 880,
+   "levels": [
+    "O4qn4LZfZfDnm6hi"
+   ],
+   "walls": true,
+   "vision": false,
+   "config": {
+    "bright": 15,
+    "dim": 30,
+    "color": "#ff9a3c",
+    "animation": {
+     "type": "torch",
+     "speed": 3,
+     "intensity": 3
+    }
+   }
+  }
+ ],
+ "tokens": [],
+ "notes": [],
+ "regions": [],
+ "tiles": [],
+ "drawings": [],
+ "sounds": [],
+ "thumb": "modules/skt-remix-ptbr/assets/thumbs/c3-089.webp",
+ "folder": "yOkZXh2qPelIc9Ej",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {
+  "skt-remix-ptbr": {
+   "code": "C3-089"
+  }
+ },
+ "_stats": {
+  "coreVersion": "14.371",
+  "systemId": "dnd5e",
+  "systemVersion": "6.1.2"
+ }
+}

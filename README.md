@@ -10,7 +10,7 @@ Módulo de mesa para Foundry VTT: a aventura oficial *Storm King's Thunder* reor
 | Foundry VTT | v14 (referência 14.371) |
 | Sistema | D&D Fifth Edition (`dnd5e`) 6.1.2, com **Rules Version** em **Legacy** (regras de 2014) |
 | Mesa | 4 jogadores, níveis 1 a 12 (pode começar no 5) |
-| Estado atual | Atos 0 a 3 prontos, Atos 4 a 6 com paredes e portas e pirâmide redesenhada, aguardando teste na mesa |
+| Estado atual | Completo conforme os documentos de projeto, aguardando teste na mesa |
 
 ## Instalação
 
@@ -30,32 +30,47 @@ Depois, no mundo, ative o módulo em **Manage Modules**.
 
 Todos ficam na pasta **Storm King's Thunder** e só o Mestre os vê.
 
-| Compêndio | Conteúdo previsto | Situação |
-|---|---|---|
-| `skt-ato0` | Sessão zero e Guia do Mestre: drive da história, relógios, pistas, facções | 10 journals, 2 cenas, 2 macros, 14 playlists vazias |
-| `skt-ato1` | A Grande Agitação: Nightstone, Dripping Caves, torre de Zephyros | 3 cenas, 36 atores, 5 itens, 9 journals |
-| `skt-ato2` | Rumores: Bryn Shander, Goldenfields, Triboar | 3 mapas de cidade, 46 atores, 8 journals |
-| `skt-ato3` | Fronteira Selvagem: atlas do Norte, Eye of the All-Father, dirigível | 15 cenas, atlas com 164 pinos, 13 tabelas, 49 atores |
-| `skt-ato4` | Lordes Gigantes: um documento por covil | 6 covis: 14 cenas com pinos de área, lordes em 3 versões, macro M-04 |
-| `skt-ato5` | O Rei Desaparecido: Maelstrom e a teia do Kraken | 8 cenas, 26 atores, 13 journals |
-| `skt-ato6` | A Nova Ordning: covil de Iymrith e desfechos | 2 cenas, 6 atores, 7 journals |
-| `skt-dragoes` | A Corte das Escamas: um documento por dragão | 6 arcos: 18 cenas, 47 atores, 8 itens |
-| `skt-mapas-fronteira` | 100 mapas do Capítulo 3, em pastas por região | 100 cenas em 7 regiões, 87 com paredes e portas |
+| Compêndio | Conteúdo |
+|---|---|
+| `skt-ato0` | Sessão zero e Guia do Mestre (drive, relógios, pistas, facções, protagonistas): 11 journals, 2 cenas, 2 macros, 14 playlists vazias, tabela T-04 |
+| `skt-ato1` | A Grande Agitação: 3 cenas, 41 atores, 5 itens, 9 journals |
+| `skt-ato2` | Rumores: 3 mapas de cidade, 46 atores, 2 itens, 8 journals |
+| `skt-ato3` | Fronteira Selvagem: 15 cenas, atlas com 164 pinos, 70 atores, 14 tabelas, 16 journals |
+| `skt-ato4` | Lordes Gigantes, um documento por covil: 14 cenas, lordes em 3 versões, 18 itens, tabelas T-06 e T-07 |
+| `skt-ato5` | O Rei Desaparecido: 8 cenas, 51 atores, 13 journals |
+| `skt-ato6` | A Nova Ordning: 2 cenas, 6 atores, 7 journals |
+| `skt-dragoes` | A Corte das Escamas, um documento por dragão: 18 cenas, 47 atores, 8 itens, macro M-05 |
+| `skt-mapas-fronteira` | 100 mapas do Capítulo 3 em 7 regiões, com paredes e luzes |
 
-O que já vem no pacote: os 40 mapas oficiais (versão dos jogadores), 9 versões do Mestre e 196 tokens.
+O pacote traz ainda os 40 mapas oficiais (versão dos jogadores), 9 versões do Mestre e 196 tokens.
 
-**Como usar:** importe primeiro o `skt-ato0`, depois o `skt-ato1` (abra o compêndio, abra a aventura e use **Import**). Comece pelo journal `J1.1`. Os tokens das cenas entram escondidos. Em Nightstone, o interior das construções é jogado nas plantas à direita do mapa. Nos covis, a macro **Versão do lorde** (M-04) revela os tokens `n8`, `n10` ou `n12`. Na pirâmide, `P-01` é o térreo e `P-02` a câmara do ritual: a passagem entre elas é a porta secreta ao lado do sarcófago 18, e a troca de cena é manual. As cenas dos Atos 4 a 6 têm paredes, portas e luzes. As cenas de noite, interior e escuridão (perfis N, I e E do documento 01, inclusive nos mapas do Capítulo 3 e dos dragões) não têm luz global: fora do alcance das fontes, quem não tem visão no escuro precisa de luz própria. Para clarear uma cena, ligue a luz global na configuração dela. Reimportar substitui os documentos de mesmo ID no mundo, então faça backup antes.
+## Como usar
 
-## Roteiro
+1. Importe primeiro o `skt-ato0`, depois o `skt-ato1` (abra o compêndio, abra a aventura e use **Import**). Comece pelo journal `J1.1`.
+2. Reimportar substitui os documentos de mesmo ID no mundo, então faça backup antes.
+3. Os tokens das cenas entram escondidos.
 
-- [x] 1. Fundação: estrutura, scripts, importação dos zips
-- [x] 2. Atos 0 e 1
-- [x] 3. Ato 2
-- [x] 4. Ato 3, base
-- [x] 5. Mapas do Capítulo 3: cenas, paredes e links, aguardando teste
-- [ ] 6. Ato 4: base, paredes e pirâmide prontas; faltam andares
-- [ ] 7. Atos 5 e 6: base e paredes prontas, incluindo R-01 a R-03; faltam andares
-- [x] 8. Arcos de dragão, aguardando teste
+**Andares.** `S1-01`, `S1-03`, `S3-13`, `S4-05`, `S4-12`, `S5-04` e `S5-05` têm níveis, com regiões de escada. Em Nightstone, os térreos ficam nas plantas à direita do mapa e os andares de cima no segundo nível.
+
+**Luz.** As cenas de noite, interior e escuridão não têm luz global: fora do alcance das fontes, quem não tem visão no escuro precisa de luz própria. Para clarear uma cena, ligue a luz global na configuração dela.
+
+**Macros.**
+
+| Macro | Uso |
+|---|---|
+| M-01 | Painel de relógios |
+| M-02 | Trecho de viagem (T-01 e T-03) |
+| M-03 | Marca uma pista como entregue |
+| M-04 | Revela os tokens do lorde na versão `n8`, `n10` ou `n12` |
+| M-05 | Com o token do dragão selecionado, avisa a hora da retirada (um quarto dos PV ou terceira rodada) |
+
+**Pirâmide.** `P-01` é o térreo e `P-02` a câmara do ritual: a passagem é a porta secreta ao lado do sarcófago 18, e a troca de cena é manual.
+
+**Ajustes seus em paredes e luzes.** Corrija a cena no Foundry, use **Export Data**, salve em `entrada/modelo/ajustes/<codigo>.json` e rode `python scripts/paredes.py reimportar <codigo>`. As próximas montagens mantêm o seu ajuste.
+
+## Estado
+
+Tudo o que os documentos 01 e 03 pedem foi gerado e passa na validação estrutural. **Nada foi jogado nem testado no Foundry desde a v0.2.0**: trate a primeira abertura de cada ato como teste. O que foi escolha do módulo ou ficou em dúvida está marcado com `(conferir)`.
 
 Os documentos são gerados por código (`scripts/documentos.py`), sem arquivo modelo exportado do Foundry. O formato do v14 foi testado e aprovado no The Forge (v0.1.2). Os campos estão em `dados/formatos.md`.
 
@@ -81,7 +96,13 @@ skt-remix-ptbr/
     ├── atores.py                fichas e itens do ato a partir do SRD
     ├── atores_ato2.py           os 18 PdMs especiais e os monstros do Ato 2
     ├── atores_ato3.py           PdMs e monstros do Ato 3
-    ├── paredes.py               coordenadas numeradas e prévia de paredes
+    ├── paredes.py               coordenadas, prévia e reimportação dos seus ajustes
+    ├── ajustes.py               aplica os ajustes reimportados
+    ├── andares.py               níveis e escadas dos mapas compostos
+    ├── povoar.py                tokens em volta dos pinos de área
+    ├── paredes_montes.py        paredes dos montes espirituais
+    ├── atores_pdms.py           PdMs nomeados e criaturas de apoio
+    ├── itens.py                 itens do apêndice B e do suplemento
     ├── atores_ato456.py         lordes em 3 versões, aliados e PdMs dos Atos 4 a 6
     ├── montar.py                junta textos, paredes, tokens e imagens em fonte/
     ├── atos456.py               aventuras, cenas e pinos dos Atos 4 a 6
@@ -114,9 +135,12 @@ python scripts/atores_ato2.py
 python scripts/atores_ato3.py
 python scripts/atores_ato456.py
 python scripts/atores_dragoes.py
+python scripts/atores_pdms.py
+python scripts/itens.py
 python scripts/paredes_auto.py
 python scripts/paredes_c3.py gerar
 python scripts/piramide.py
+python scripts/paredes_montes.py
 python scripts/montar.py
 python scripts/validar.py
 node scripts/compilar.mjs

@@ -2,7 +2,7 @@
   "_id": "8Dqw9K8AfKtwM65r",
   "name": "Oozasis",
   "type": "npc",
-  "img": "modules/skt-remix-ptbr/assets/tokens/black-pudding.webp",
+  "img": "modules/skt-remix-ptbr/assets/tokens/z-13-oozasis-token.webp",
   "system": {
     "identifier": "black-pudding",
     "abilities": {
@@ -575,7 +575,7 @@
       "priority": 0
     },
     "texture": {
-      "src": "modules/skt-remix-ptbr/assets/tokens/black-pudding.webp",
+      "src": "modules/skt-remix-ptbr/assets/tokens/z-13-oozasis-token.webp",
       "tint": "#ffffff",
       "scaleX": 1,
       "scaleY": 1,

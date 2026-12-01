@@ -2,7 +2,7 @@
   "_id": "6xYJu2Fy1zoFF8Or",
   "name": "Sedento de Pó",
   "type": "npc",
-  "img": "modules/skt-remix-ptbr/assets/tokens/skeleton.webp",
+  "img": "modules/skt-remix-ptbr/assets/tokens/z-12-sedento-do-po-token.webp",
   "system": {
     "identifier": "ghoul",
     "abilities": {
@@ -573,7 +573,7 @@
       "priority": 0
     },
     "texture": {
-      "src": "modules/skt-remix-ptbr/assets/tokens/skeleton.webp",
+      "src": "modules/skt-remix-ptbr/assets/tokens/z-12-sedento-do-po-token.webp",
       "tint": "#ffffff",
       "scaleX": 1,
       "scaleY": 1,

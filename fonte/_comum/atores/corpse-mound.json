@@ -2,7 +2,7 @@
   "_id": "0HAB8DQ5KsWbMdYV",
   "name": "Monte de Cadáveres",
   "type": "npc",
-  "img": "modules/skt-remix-ptbr/assets/tokens/mummy.webp",
+  "img": "modules/skt-remix-ptbr/assets/tokens/z-11-monte-de-cadaveres-token.webp",
   "system": {
     "identifier": "shambling-mound",
     "abilities": {
@@ -575,7 +575,7 @@
       "priority": 0
     },
     "texture": {
-      "src": "modules/skt-remix-ptbr/assets/tokens/mummy.webp",
+      "src": "modules/skt-remix-ptbr/assets/tokens/z-11-monte-de-cadaveres-token.webp",
       "tint": "#ffffff",
       "scaleX": 1,
       "scaleY": 1,

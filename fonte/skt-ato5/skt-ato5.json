@@ -2,7 +2,7 @@
  "_key": "!adventures!aa6Ib5pu0SNAlK9q",
  "_id": "aa6Ib5pu0SNAlK9q",
  "name": "SKT 5: O Rei Desaparecido",
- "img": "icons/svg/book.svg",
+ "img": "modules/skt-remix-ptbr/assets/art/capas/capa-ato5.webp",
  "caption": "<p>Níveis 9 a 10</p>",
  "description": "<p>Níveis 9 a 10. Turbilhão, a Grande Dama e o Morkoth.</p>",
  "folder": null,
@@ -1056,7 +1056,7 @@
      },
      "text": {
       "format": 1,
-      "content": "<p>A cidade submersa é o coração da teia [Remix]. As cenas de Ascarle, Skullport e do Salão do Luar Refletido entram quando as imagens estiverem prontas.</p>"
+      "content": "<p>A cidade submersa é o coração da teia [Remix]. Cenas: @UUID[Scene.yBJwEWC5DJpveLRN]{R-01 · Ascarle: praça submersa}, @UUID[Scene.Kqtnhz3qpAbfkenr]{R-02 · Skullport: porto subterrâneo} e @UUID[Scene.3OOYzz0Nq2al868R]{R-03 · Salão do Luar Refletido}, ainda sem paredes.</p>"
      },
      "sort": 300000,
      "ownership": {
@@ -1418,6 +1418,23 @@
    "_id": "vqWeS7KDff4O32Y4",
    "name": "H-03 Moeda do Ganso Dourado",
    "pages": [
+    {
+     "_id": "oYFBtwIxkOPUWvXz",
+     "name": "H-03 Moeda do Ganso Dourado",
+     "type": "image",
+     "title": {
+      "show": true,
+      "level": 1
+     },
+     "src": "modules/skt-remix-ptbr/assets/art/handouts/h-03-moeda.webp",
+     "image": {
+      "caption": ""
+     },
+     "sort": 0,
+     "ownership": {
+      "default": -1
+     }
+    },
     {
      "_id": "S9gOlhCKsnJjgNhe",
      "name": "A moeda",
@@ -35549,7 +35566,7 @@
      "width": 3.0,
      "height": 3.0,
      "texture": {
-      "src": "modules/skt-remix-ptbr/assets/tokens/storm-giant.webp"
+      "src": "modules/skt-remix-ptbr/assets/tokens/x-04-uthor-token.webp"
      },
      "disposition": 0,
      "hidden": true,
@@ -41498,6 +41515,252 @@
    "flags": {
     "skt-remix-ptbr": {
      "code": "S5-05"
+    }
+   },
+   "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "dnd5e",
+    "systemVersion": "6.1.2"
+   }
+  },
+  {
+   "_id": "yBJwEWC5DJpveLRN",
+   "name": "R-01 · Ascarle: praça submersa",
+   "navigation": false,
+   "width": 4000,
+   "height": 3000,
+   "padding": 0,
+   "grid": {
+    "type": 1,
+    "size": 100,
+    "distance": 5,
+    "units": "ft",
+    "alpha": 0.15
+   },
+   "tokenVision": true,
+   "fog": {
+    "mode": 1
+   },
+   "environment": {
+    "darknessLevel": 0,
+    "globalLight": {
+     "enabled": true
+    }
+   },
+   "initialLevel": "tslslUqA4WYkzxFy",
+   "levels": [
+    {
+     "_id": "tslslUqA4WYkzxFy",
+     "name": "Térreo",
+     "elevation": {
+      "bottom": 0,
+      "top": 20
+     },
+     "background": {
+      "src": "modules/skt-remix-ptbr/assets/maps/remix/r-01-ascarle-praca.webp"
+     },
+     "sort": 0
+    }
+   ],
+   "walls": [],
+   "lights": [],
+   "tokens": [],
+   "notes": [
+    {
+     "_id": "f2WzMFE9IY2s8Zpk",
+     "entryId": "QLHa3WMHbwzvIW0t",
+     "pageId": "nL6824tOvOLKK4Hz",
+     "text": "Ascarle: praça submersa",
+     "x": 200,
+     "y": 200,
+     "levels": [
+      "tslslUqA4WYkzxFy"
+     ],
+     "texture": {
+      "src": "icons/svg/book.svg"
+     },
+     "iconSize": 40,
+     "fontSize": 28,
+     "global": false
+    }
+   ],
+   "regions": [],
+   "tiles": [],
+   "drawings": [],
+   "sounds": [],
+   "thumb": "modules/skt-remix-ptbr/assets/thumbs/r-01.webp",
+   "folder": "jDAnNgnGLGtldmp2",
+   "sort": 0,
+   "ownership": {
+    "default": 0
+   },
+   "flags": {
+    "skt-remix-ptbr": {
+     "code": "R-01"
+    }
+   },
+   "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "dnd5e",
+    "systemVersion": "6.1.2"
+   }
+  },
+  {
+   "_id": "Kqtnhz3qpAbfkenr",
+   "name": "R-02 · Skullport: porto subterrâneo",
+   "navigation": false,
+   "width": 4000,
+   "height": 3000,
+   "padding": 0,
+   "grid": {
+    "type": 1,
+    "size": 100,
+    "distance": 5,
+    "units": "ft",
+    "alpha": 0.15
+   },
+   "tokenVision": true,
+   "fog": {
+    "mode": 1
+   },
+   "environment": {
+    "darknessLevel": 0,
+    "globalLight": {
+     "enabled": true
+    }
+   },
+   "initialLevel": "Q2UHVPInEFfIh7ra",
+   "levels": [
+    {
+     "_id": "Q2UHVPInEFfIh7ra",
+     "name": "Térreo",
+     "elevation": {
+      "bottom": 0,
+      "top": 20
+     },
+     "background": {
+      "src": "modules/skt-remix-ptbr/assets/maps/remix/r-02-porto-subterraneo.webp"
+     },
+     "sort": 0
+    }
+   ],
+   "walls": [],
+   "lights": [],
+   "tokens": [],
+   "notes": [
+    {
+     "_id": "F2OjJN8EDBhHMjln",
+     "entryId": "QLHa3WMHbwzvIW0t",
+     "pageId": "nL6824tOvOLKK4Hz",
+     "text": "Skullport: porto subterrâneo",
+     "x": 200,
+     "y": 200,
+     "levels": [
+      "Q2UHVPInEFfIh7ra"
+     ],
+     "texture": {
+      "src": "icons/svg/book.svg"
+     },
+     "iconSize": 40,
+     "fontSize": 28,
+     "global": false
+    }
+   ],
+   "regions": [],
+   "tiles": [],
+   "drawings": [],
+   "sounds": [],
+   "thumb": "modules/skt-remix-ptbr/assets/thumbs/r-02.webp",
+   "folder": "jDAnNgnGLGtldmp2",
+   "sort": 0,
+   "ownership": {
+    "default": 0
+   },
+   "flags": {
+    "skt-remix-ptbr": {
+     "code": "R-02"
+    }
+   },
+   "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "dnd5e",
+    "systemVersion": "6.1.2"
+   }
+  },
+  {
+   "_id": "3OOYzz0Nq2al868R",
+   "name": "R-03 · Salão do Luar Refletido",
+   "navigation": false,
+   "width": 3000,
+   "height": 3000,
+   "padding": 0,
+   "grid": {
+    "type": 1,
+    "size": 100,
+    "distance": 5,
+    "units": "ft",
+    "alpha": 0.15
+   },
+   "tokenVision": true,
+   "fog": {
+    "mode": 1
+   },
+   "environment": {
+    "darknessLevel": 0,
+    "globalLight": {
+     "enabled": true
+    }
+   },
+   "initialLevel": "6k9WiYGuPWe8Zn99",
+   "levels": [
+    {
+     "_id": "6k9WiYGuPWe8Zn99",
+     "name": "Térreo",
+     "elevation": {
+      "bottom": 0,
+      "top": 20
+     },
+     "background": {
+      "src": "modules/skt-remix-ptbr/assets/maps/remix/r-03-salao-do-luar.webp"
+     },
+     "sort": 0
+    }
+   ],
+   "walls": [],
+   "lights": [],
+   "tokens": [],
+   "notes": [
+    {
+     "_id": "9nj7syZeQpN7sZBL",
+     "entryId": "QLHa3WMHbwzvIW0t",
+     "pageId": "nL6824tOvOLKK4Hz",
+     "text": "Salão do Luar Refletido",
+     "x": 200,
+     "y": 200,
+     "levels": [
+      "6k9WiYGuPWe8Zn99"
+     ],
+     "texture": {
+      "src": "icons/svg/book.svg"
+     },
+     "iconSize": 40,
+     "fontSize": 28,
+     "global": false
+    }
+   ],
+   "regions": [],
+   "tiles": [],
+   "drawings": [],
+   "sounds": [],
+   "thumb": "modules/skt-remix-ptbr/assets/thumbs/r-03.webp",
+   "folder": "jDAnNgnGLGtldmp2",
+   "sort": 0,
+   "ownership": {
+    "default": 0
+   },
+   "flags": {
+    "skt-remix-ptbr": {
+     "code": "R-03"
     }
    },
    "_stats": {

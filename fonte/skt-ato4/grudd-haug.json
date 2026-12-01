@@ -2,7 +2,7 @@
  "_key": "!adventures!1cy4Bbw8USG93XN5",
  "_id": "1cy4Bbw8USG93XN5",
  "name": "SKT 4.1: Grudd Haug",
- "img": "icons/svg/book.svg",
+ "img": "modules/skt-remix-ptbr/assets/art/capas/capa-ato4.webp",
  "caption": "<p>Níveis 8 a 12</p>",
  "description": "<p>Covil de um lorde gigante. Tokens escondidos; use a macro M-04 para escolher a versão.</p>",
  "folder": null,
@@ -9180,7 +9180,7 @@
      "width": 0.5,
      "height": 0.5,
      "texture": {
-      "src": "modules/skt-remix-ptbr/assets/tokens/tribal-warrior.webp"
+      "src": "modules/skt-remix-ptbr/assets/tokens/x-11-gryhawk-token.webp"
      },
      "disposition": 0,
      "hidden": true,

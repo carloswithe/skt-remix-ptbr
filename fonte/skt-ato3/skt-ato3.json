@@ -2,7 +2,7 @@
  "_key": "!adventures!tKnzhPcb29rYnkFR",
  "_id": "tKnzhPcb29rYnkFR",
  "name": "SKT 3: Fronteira Selvagem",
- "img": "icons/svg/book.svg",
+ "img": "modules/skt-remix-ptbr/assets/art/capas/capa-ato3.webp",
  "caption": "<p>Níveis 6 a 7</p>",
  "description": "<p>Níveis 6 a 7. Atlas, tabelas, montes espirituais, Eye of the All-Father e dirigível.</p>",
  "folder": null,
@@ -3853,6 +3853,222 @@
    "flags": {
     "skt-remix-ptbr": {
      "code": "J3.12"
+    }
+   },
+   "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "dnd5e",
+    "systemVersion": "6.1.2"
+   }
+  },
+  {
+   "_id": "lAnqWk7SVDb02cEf",
+   "name": "H-06 Cartaz de Beliard",
+   "pages": [
+    {
+     "_id": "NCmZgO8sIaUAhYTY",
+     "name": "H-06 Cartaz de Beliard",
+     "type": "image",
+     "title": {
+      "show": true,
+      "level": 1
+     },
+     "src": "modules/skt-remix-ptbr/assets/art/handouts/h-06-cartaz-beliard.webp",
+     "image": {
+      "caption": ""
+     },
+     "sort": 0,
+     "ownership": {
+      "default": -1
+     }
+    },
+    {
+     "_id": "zIS08KGyGd8YkgO0",
+     "name": "Texto",
+     "type": "text",
+     "title": {
+      "show": true,
+      "level": 2
+     },
+     "text": {
+      "format": 1,
+      "content": "<blockquote>\n<p><strong>PROCURAM-SE AVENTUREIROS.</strong> O gado some à noite e voltam só as pegadas. Quinhentas peças de ouro para quem achar o covil dos gigantes. Falar com os fazendeiros de Beliard.</p>\n</blockquote>"
+     },
+     "sort": 100000,
+     "ownership": {
+      "default": -1
+     }
+    }
+   ],
+   "folder": "7NxUT7qTeAUmOU3f",
+   "ownership": {
+    "default": 0
+   },
+   "flags": {
+    "skt-remix-ptbr": {
+     "code": "H-06"
+    }
+   },
+   "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "dnd5e",
+    "systemVersion": "6.1.2"
+   }
+  },
+  {
+   "_id": "Ed0vfYVjdMPzvmLD",
+   "name": "H-08 Lenço com a runa stig",
+   "pages": [
+    {
+     "_id": "hm0Q8P6kRvBquECp",
+     "name": "H-08 Lenço com a runa stig",
+     "type": "image",
+     "title": {
+      "show": true,
+      "level": 1
+     },
+     "src": "modules/skt-remix-ptbr/assets/art/handouts/h-08-lenco-stig.webp",
+     "image": {
+      "caption": ""
+     },
+     "sort": 0,
+     "ownership": {
+      "default": -1
+     }
+    },
+    {
+     "_id": "MSo38eZDW28st8N9",
+     "name": "Texto",
+     "type": "text",
+     "title": {
+      "show": true,
+      "level": 2
+     },
+     "text": {
+      "format": 1,
+      "content": "<p>Um lenço amarelo, grande demais para um humano, com uma runa que lembra um sol.</p>"
+     },
+     "sort": 100000,
+     "ownership": {
+      "default": -1
+     }
+    }
+   ],
+   "folder": "7NxUT7qTeAUmOU3f",
+   "ownership": {
+    "default": 0
+   },
+   "flags": {
+    "skt-remix-ptbr": {
+     "code": "H-08"
+    }
+   },
+   "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "dnd5e",
+    "systemVersion": "6.1.2"
+   }
+  },
+  {
+   "_id": "JljOZdDaBmyF8Zlh",
+   "name": "H-10 Mensagem no dirigível",
+   "pages": [
+    {
+     "_id": "7XkgLzJO4Lpl47za",
+     "name": "H-10 Mensagem no dirigível",
+     "type": "image",
+     "title": {
+      "show": true,
+      "level": 1
+     },
+     "src": "modules/skt-remix-ptbr/assets/art/handouts/h-10-mensagem-klauth.webp",
+     "image": {
+      "caption": ""
+     },
+     "sort": 0,
+     "ownership": {
+      "default": -1
+     }
+    },
+    {
+     "_id": "d1YQeclQBU0eHdku",
+     "name": "Texto",
+     "type": "text",
+     "title": {
+      "show": true,
+      "level": 2
+     },
+     "text": {
+      "format": 1,
+      "content": "<blockquote>\n<p>Um presente para quem anda matando gigantes. Usem bem. Um dia cobrarei a gentileza. K.</p>\n</blockquote>"
+     },
+     "sort": 100000,
+     "ownership": {
+      "default": -1
+     }
+    }
+   ],
+   "folder": "7NxUT7qTeAUmOU3f",
+   "ownership": {
+    "default": 0
+   },
+   "flags": {
+    "skt-remix-ptbr": {
+     "code": "H-10"
+    }
+   },
+   "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "dnd5e",
+    "systemVersion": "6.1.2"
+   }
+  },
+  {
+   "_id": "GGXLqOt1Ih5o2Af5",
+   "name": "H-12 Mapa de Harshnag",
+   "pages": [
+    {
+     "_id": "2kTKhZfYMmDsYVvJ",
+     "name": "H-12 Mapa de Harshnag",
+     "type": "image",
+     "title": {
+      "show": true,
+      "level": 1
+     },
+     "src": "modules/skt-remix-ptbr/assets/art/handouts/h-12-mapa-harshnag.webp",
+     "image": {
+      "caption": ""
+     },
+     "sort": 0,
+     "ownership": {
+      "default": -1
+     }
+    },
+    {
+     "_id": "XXJupJiUZKv8I9fr",
+     "name": "Texto",
+     "type": "text",
+     "title": {
+      "show": true,
+      "level": 2
+     },
+     "text": {
+      "format": 1,
+      "content": "<p>Um couro riscado por Harshnag, com montanhas e os montes que ele quer que o grupo visite.</p>"
+     },
+     "sort": 100000,
+     "ownership": {
+      "default": -1
+     }
+    }
+   ],
+   "folder": "7NxUT7qTeAUmOU3f",
+   "ownership": {
+    "default": 0
+   },
+   "flags": {
+    "skt-remix-ptbr": {
+     "code": "H-12"
     }
    },
    "_stats": {

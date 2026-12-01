@@ -2,7 +2,7 @@
   "_id": "oMNKf8rO0mrydhWv",
   "name": "Emira Ayla Zeif (n10)",
   "type": "npc",
-  "img": "modules/skt-remix-ptbr/assets/tokens/z-01-gigante-deserto-guerreiro-token.webp",
+  "img": "modules/skt-remix-ptbr/assets/art/npcs/z-03-ayla-zeif-retrato.webp",
   "system": {
     "identifier": "stone-giant",
     "abilities": {
@@ -569,7 +569,7 @@
       "priority": 0
     },
     "texture": {
-      "src": "modules/skt-remix-ptbr/assets/tokens/z-01-gigante-deserto-guerreiro-token.webp",
+      "src": "modules/skt-remix-ptbr/assets/tokens/z-04-ayla-zeif-token.webp",
       "tint": "#ffffff",
       "scaleX": 1,
       "scaleY": 1,

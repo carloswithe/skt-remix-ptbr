@@ -472,6 +472,32 @@ def covil_do_dragao():
     return saida
 
 
+# slug: (token da arte gerada, retrato ou None)
+ARTE = {
+    "ayla-n8": ("z-04-ayla-zeif-token", "z-03-ayla-zeif-retrato"),
+    "ayla-n10": ("z-04-ayla-zeif-token", "z-03-ayla-zeif-retrato"),
+    "ayla-n12": ("z-04-ayla-zeif-token", "z-03-ayla-zeif-retrato"),
+    "calamed": ("z-06-calamed-token", "z-05-calamed-retrato"),
+    "ulmay": ("z-08-ulmay-token", None),
+    "erlin": ("z-10-erlin-token", "z-09-erlin-retrato"),
+    "corpse-mound": ("z-11-monte-de-cadaveres-token", None),
+    "dust-thirster": ("z-12-sedento-do-po-token", None),
+    "oozasis": ("z-13-oozasis-token", None),
+    "desert-mummy": ("z-14-mumia-gigante-token", None),
+    "uthor": ("x-04-uthor-token", "x-03-uthor-retrato"),
+    "gryhawk": ("x-11-gryhawk-token", None),
+    "kraken-cultist": ("x-09-agente-do-kraken-token", None),
+}
+
+
+def vestir(slug: str, ator: dict) -> None:
+    if slug not in ARTE:
+        return
+    token, retrato = ARTE[slug]
+    ator["prototypeToken"]["texture"]["src"] = imagem(token)
+    ator["img"] = f"{ASSETS}/art/npcs/{retrato}.webp" if retrato else imagem(token)
+
+
 def main() -> None:
     sys.stdout.reconfigure(encoding="utf-8")
     todos = {}
@@ -483,13 +509,14 @@ def main() -> None:
         todos |= parte
     faltando = []
     for slug, ator in todos.items():
+        vestir(slug, ator)
         caminho = COMUM / "atores" / f"{slug}.json"
         if caminho.is_file():
             anterior = json.loads(caminho.read_text(encoding="utf-8"))
             if anterior["folder"] != ator["folder"]:
                 faltando.append(slug)
                 continue
-        token = ator["img"][len(f"modules/{MOD}/"):]
+        token = ator["prototypeToken"]["texture"]["src"][len(f"modules/{MOD}/"):]
         if not (COMUM.parent.parent / "modulo" / MOD / token).is_file():
             print(f"{slug}: token ausente {token}")
         caminho.write_text(json.dumps(ator, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")

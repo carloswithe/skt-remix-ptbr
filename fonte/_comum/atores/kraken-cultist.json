@@ -2,7 +2,7 @@
   "_id": "gX5W7fSO8TGtOixh",
   "name": "Cultista da Sociedade Kraken",
   "type": "npc",
-  "img": "modules/skt-remix-ptbr/assets/tokens/cultist.webp",
+  "img": "modules/skt-remix-ptbr/assets/tokens/x-09-agente-do-kraken-token.webp",
   "system": {
     "identifier": "cultist",
     "abilities": {
@@ -565,7 +565,7 @@
       "priority": 0
     },
     "texture": {
-      "src": "modules/skt-remix-ptbr/assets/tokens/cultist.webp",
+      "src": "modules/skt-remix-ptbr/assets/tokens/x-09-agente-do-kraken-token.webp",
       "tint": "#ffffff",
       "scaleX": 1,
       "scaleY": 1,

@@ -15,6 +15,12 @@ CATEGORIAS = ["PdMs", "Gigantes", "Dragões", "Humanoides", "Bestas e monstros",
               "Elementais e construtos"]
 JOURNALS_ATO5 = [f"J5.{i}" for i in range(1, 13)]
 JOURNALS_ATO6 = [f"J6.{i}" for i in range(1, 8)]
+CARTAS = {"H-03": "h-03-moeda", "H-04": "h-04-carta-zalto", "H-05": "h-05-carta-kayalithica"}
+AMBIENTES = {"J4.6": {"visao": ("A pirâmide", "z-15-piramide-exterior"),
+                      "lorde": ("A câmara do ritual", "z-16-camara-do-ritual")}}
+SUBMERSAS = {"R-01": ("R-01 · Ascarle: praça submersa", "r-01-ascarle-praca"),
+             "R-02": ("R-02 · Skullport: porto subterrâneo", "r-02-porto-subterraneo"),
+             "R-03": ("R-03 · Salão do Luar Refletido", "r-03-salao-do-luar")}
 LADO_VISTA = 1600
 
 
@@ -167,6 +173,20 @@ def cena(codigo: str, cfg: dict, mapas: dict, originais: dict, journal_cod: str,
     return c.doc
 
 
+def cena_remix(codigo: str, journal_cod: str, slug: str, pasta_id: str) -> dict:
+    """Mapa gerado, grade de 5 pés com 100 px por quadrado. Sem paredes por enquanto."""
+    nome, arquivo = SUBMERSAS[codigo]
+    src = f"{ASSETS}/maps/remix/{arquivo}.webp"
+    with m.Image.open(m.MODULO / "assets" / "maps" / "remix" / f"{arquivo}.webp") as im:
+        largura, altura = im.size
+    c = Cena(codigo, nome, largura, altura, 100, 5, 0, True, m.miniatura(codigo, src))
+    c.doc["folder"] = pasta_id
+    c.nivel("terreo", "Térreo", src, 0, 20)
+    c.nota(nome.split(" · ")[1], (2, 2), "terreo", doc_id("journal", journal_cod),
+           doc_id("page", f"{journal_cod}|{slug}"))
+    return c.doc
+
+
 # ---------------------------------------------------------------- aventuras
 
 def pastas_de_atores(slugs: list[str]) -> list[dict]:
@@ -208,6 +228,7 @@ def montar(textos: dict, nomes_cenas: dict) -> list[dict]:
     originais = {x["codigo"]: max(x["pixels_previstos"]) for x in m.ler_tabela_mapas()}
     indices = completar_areas(textos, cfg)
     nomes_cenas.update({c: v["nome"] for c, v in cfg["cenas"].items()})
+    nomes_cenas.update({c: nome for c, (nome, _) in SUBMERSAS.items()})
     lig = m.Ligacoes(textos, nomes_cenas)
 
     ajuste = macro("M-04", "M-04 Versão do lorde",
@@ -237,7 +258,22 @@ def montar(textos: dict, nomes_cenas: dict) -> list[dict]:
                 continue
             journal_cod = c.get("journal") or ("J5.2" if ato == 5 else journals[0])
             cenas.append(cena(codigo, c, mapas, originais, journal_cod, indices[journal_cod], textos, ids["Scene"]))
-        docs_journal = [m.montar_journal(c, textos[c], lig, ids["JournalEntry"]) for c in journals + handouts]
+        if chave == "ato5":
+            cenas += [cena_remix(c, "J5.8", "ascarle", ids["Scene"]) for c in SUBMERSAS]
+        docs_journal = [m.montar_journal(c, textos[c], lig, ids["JournalEntry"]) for c in journals]
+        for c in handouts:
+            doc_carta = m.montar_journal(c, textos[c], lig, ids["JournalEntry"])
+            docs_journal.append(m.com_imagem(doc_carta, c, textos[c]["nome"], f"art/handouts/{CARTAS[c]}.webp"))
+        for codigo, paginas in AMBIENTES.items():
+            if codigo in journals:
+                alvo = docs_journal[journals.index(codigo)]
+                for slug, (titulo, arte) in paginas.items():
+                    pos = next(i for i, p in enumerate(alvo["pages"]) if p["_id"] == doc_id("page", f"{codigo}|{slug}"))
+                    ordem = alvo["pages"][pos]["sort"] // 100000
+                    imagem = m.pagina_imagem(f"{codigo}|img-{slug}", titulo,
+                                             f"{ASSETS}/art/locais/{arte}.webp", ordem)
+                    imagem["sort"] -= 50000
+                    alvo["pages"].insert(pos, imagem)
         atores = atores_citados(textos, journals, cenas)
         colecoes = dict(folders=pastas + pastas_de_atores(atores),
                         actors=[f"../_comum/atores/{s}.json" for s in atores],

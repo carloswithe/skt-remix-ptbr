@@ -2,7 +2,7 @@
   "_id": "5VyM5uvV411kgP8F",
   "name": "Calamed",
   "type": "npc",
-  "img": "modules/skt-remix-ptbr/assets/tokens/z-01-gigante-deserto-guerreiro-token.webp",
+  "img": "modules/skt-remix-ptbr/assets/art/npcs/z-05-calamed-retrato.webp",
   "system": {
     "identifier": "stone-giant",
     "abilities": {
@@ -569,7 +569,7 @@
       "priority": 0
     },
     "texture": {
-      "src": "modules/skt-remix-ptbr/assets/tokens/z-01-gigante-deserto-guerreiro-token.webp",
+      "src": "modules/skt-remix-ptbr/assets/tokens/z-06-calamed-token.webp",
       "tint": "#ffffff",
       "scaleX": 1,
       "scaleY": 1,

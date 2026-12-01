@@ -2,7 +2,7 @@
  "_key": "!adventures!TQeYnPIjFS8WRWVs",
  "_id": "TQeYnPIjFS8WRWVs",
  "name": "SKT 4.2: Deadstone Cleft",
- "img": "icons/svg/book.svg",
+ "img": "modules/skt-remix-ptbr/assets/art/capas/capa-ato4.webp",
  "caption": "<p>Níveis 8 a 12</p>",
  "description": "<p>Covil de um lorde gigante. Tokens escondidos; use a macro M-04 para escolher a versão.</p>",
  "folder": null,
@@ -603,6 +603,23 @@
    "_id": "8kEm0F6fo9DyoaMQ",
    "name": "H-05 Mensagem de Kayalithica a Storvald",
    "pages": [
+    {
+     "_id": "XxoRTXtiHNBlGyx6",
+     "name": "H-05 Mensagem de Kayalithica a Storvald",
+     "type": "image",
+     "title": {
+      "show": true,
+      "level": 1
+     },
+     "src": "modules/skt-remix-ptbr/assets/art/handouts/h-05-carta-kayalithica.webp",
+     "image": {
+      "caption": ""
+     },
+     "sort": 0,
+     "ownership": {
+      "default": -1
+     }
+    },
     {
      "_id": "FaWaVQQV2Nf6Ydk9",
      "name": "A mensagem",

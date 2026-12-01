@@ -2,7 +2,7 @@
   "_id": "OatxxOnVqjsY5HJo",
   "name": "Erlin the Great (Jotun)",
   "type": "npc",
-  "img": "modules/skt-remix-ptbr/assets/tokens/z-01-gigante-deserto-guerreiro-token.webp",
+  "img": "modules/skt-remix-ptbr/assets/art/npcs/z-09-erlin-retrato.webp",
   "system": {
     "identifier": "storm-giant",
     "abilities": {
@@ -573,7 +573,7 @@
       "priority": 0
     },
     "texture": {
-      "src": "modules/skt-remix-ptbr/assets/tokens/z-01-gigante-deserto-guerreiro-token.webp",
+      "src": "modules/skt-remix-ptbr/assets/tokens/z-10-erlin-token.webp",
       "tint": "#ffffff",
       "scaleX": 1,
       "scaleY": 1,

@@ -37,7 +37,7 @@ Todos ficam na pasta **Storm King's Thunder** e só o Mestre os vê.
 | `skt-ato2` | Rumores: Bryn Shander, Goldenfields, Triboar | 3 mapas de cidade, 46 atores, 8 journals |
 | `skt-ato3` | Fronteira Selvagem: atlas do Norte, Eye of the All-Father, dirigível | 15 cenas, atlas com 164 pinos, 13 tabelas, 49 atores |
 | `skt-ato4` | Lordes Gigantes: um documento por covil | 6 covis: 12 cenas com pinos de área, lordes em 3 versões, macro M-04 |
-| `skt-ato5` | O Rei Desaparecido: Maelstrom e a teia do Kraken | 5 cenas, 27 atores, 13 journals |
+| `skt-ato5` | O Rei Desaparecido: Maelstrom e a teia do Kraken | 8 cenas, 26 atores, 13 journals |
 | `skt-ato6` | A Nova Ordning: covil de Iymrith e desfechos | 2 cenas, 6 atores, 7 journals |
 | `skt-dragoes` | A Corte das Escamas: um documento por dragão | vazio |
 | `skt-mapas-fronteira` | 100 mapas do Capítulo 3, em pastas por região | vazio |
@@ -61,7 +61,7 @@ Os documentos são gerados por código (`scripts/documentos.py`), sem arquivo mo
 
 ## Imagens
 
-217 imagens a gerar no Magnific (121 mapas e 96 artes). Os mapas são battlemaps vistos de cima; as artes seguem um estilo pintado, de caricatura marcada e clima de lenda nórdica sombria. Três já foram aprovadas como referência: o mapa `C3-001` e os retratos `A1-5` e `A5-1`.
+As 217 imagens do documento 02 foram geradas no Magnific e importadas: capas, cartas, retratos, tokens e mapas. Os 100 mapas do Capítulo 3 e os 18 mapas dos dragões já vêm no pacote, mas ainda não têm cenas.
 
 ## Estrutura do repositório
 

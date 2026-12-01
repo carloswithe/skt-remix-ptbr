@@ -2,7 +2,7 @@
   "_id": "ZdTYLlJIvM5M7dDL",
   "name": "Múmia de Gigante do Deserto",
   "type": "npc",
-  "img": "modules/skt-remix-ptbr/assets/tokens/mummy.webp",
+  "img": "modules/skt-remix-ptbr/assets/tokens/z-14-mumia-gigante-token.webp",
   "system": {
     "identifier": "mummy-lord",
     "abilities": {
@@ -577,7 +577,7 @@
       "priority": 0
     },
     "texture": {
-      "src": "modules/skt-remix-ptbr/assets/tokens/mummy.webp",
+      "src": "modules/skt-remix-ptbr/assets/tokens/z-14-mumia-gigante-token.webp",
       "tint": "#ffffff",
       "scaleX": 1,
       "scaleY": 1,

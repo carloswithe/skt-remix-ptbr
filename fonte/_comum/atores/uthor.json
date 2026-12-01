@@ -2,7 +2,7 @@
   "_id": "J9tfFPnr8DEROkm7",
   "name": "Imperator Uthor",
   "type": "npc",
-  "img": "modules/skt-remix-ptbr/assets/tokens/storm-giant.webp",
+  "img": "modules/skt-remix-ptbr/assets/art/npcs/x-03-uthor-retrato.webp",
   "system": {
     "identifier": "storm-giant",
     "abilities": {
@@ -573,7 +573,7 @@
       "priority": 0
     },
     "texture": {
-      "src": "modules/skt-remix-ptbr/assets/tokens/storm-giant.webp",
+      "src": "modules/skt-remix-ptbr/assets/tokens/x-04-uthor-token.webp",
       "tint": "#ffffff",
       "scaleX": 1,
       "scaleY": 1,

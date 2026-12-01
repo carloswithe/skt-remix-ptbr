@@ -2,11 +2,11 @@
  "_key": "!adventures!6ChRHk2d6ruNfcrK",
  "_id": "6ChRHk2d6ruNfcrK",
  "name": "SKT 4.6: Pirâmide de Dorsnarg",
- "img": "icons/svg/book.svg",
+ "img": "modules/skt-remix-ptbr/assets/art/capas/capa-ato4.webp",
  "caption": "<p>Níveis 8 a 12</p>",
  "description": "<p>Covil de um lorde gigante. Tokens escondidos; use a macro M-04 para escolher a versão.</p>",
  "folder": null,
- "sort": 450,
+ "sort": 23,
  "flags": {},
  "_stats": {
   "coreVersion": "14.371",
@@ -190,6 +190,23 @@
    "_id": "JWayTHEe4dyeOIiU",
    "name": "J4.6 Pirâmide de Dorsnarg: Emira Ayla Zeif",
    "pages": [
+    {
+     "_id": "ULqMDCGBvURkJ88F",
+     "name": "A pirâmide",
+     "type": "image",
+     "title": {
+      "show": true,
+      "level": 1
+     },
+     "src": "modules/skt-remix-ptbr/assets/art/locais/z-15-piramide-exterior.webp",
+     "image": {
+      "caption": ""
+     },
+     "sort": 50000,
+     "ownership": {
+      "default": -1
+     }
+    },
     {
      "_id": "OA0AK7eWYPLZxy69",
      "name": "Visão geral",
@@ -560,6 +577,23 @@
       "content": "<p><strong>No suplemento:</strong> Erlin the Great (Jotun)</p>\n<p><strong>Para 4 personagens:</strong> Encontro de conversa, não de combate</p>\n<p><strong>Fichas:</strong> @UUID[Actor.OatxxOnVqjsY5HJo]{Erlin the Great (Jotun)}.</p>"
      },
      "sort": 2200000,
+     "ownership": {
+      "default": -1
+     }
+    },
+    {
+     "_id": "xpJs60mJunlz6BzB",
+     "name": "A câmara do ritual",
+     "type": "image",
+     "title": {
+      "show": true,
+      "level": 1
+     },
+     "src": "modules/skt-remix-ptbr/assets/art/locais/z-16-camara-do-ritual.webp",
+     "image": {
+      "caption": ""
+     },
+     "sort": 2250000,
      "ownership": {
       "default": -1
      }

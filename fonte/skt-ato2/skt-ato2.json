@@ -2,7 +2,7 @@
  "_key": "!adventures!2Dvjg3pASPGgbY1f",
  "_id": "2Dvjg3pASPGgbY1f",
  "name": "SKT 2: Rumores",
- "img": "icons/svg/book.svg",
+ "img": "modules/skt-remix-ptbr/assets/art/capas/capa-ato2.webp",
  "caption": "<p>Níveis 5 a 6</p>",
  "description": "<p>Níveis 5 a 6. Comece por J2.0. Três cidades como mapas gerais; os tokens entram escondidos.</p>",
  "folder": null,
@@ -708,6 +708,23 @@
    "name": "H-07 Convite de Amphail",
    "pages": [
     {
+     "_id": "2zqmEEhl1OYPqOlP",
+     "name": "H-07 Convite de Amphail",
+     "type": "image",
+     "title": {
+      "show": true,
+      "level": 1
+     },
+     "src": "modules/skt-remix-ptbr/assets/art/handouts/h-07-convite-amphail.webp",
+     "image": {
+      "caption": ""
+     },
+     "sort": 0,
+     "ownership": {
+      "default": -1
+     }
+    },
+    {
      "_id": "OIcZS5MPx6gcEKDY",
      "name": "Convite",
      "type": "text",
@@ -744,6 +761,23 @@
    "_id": "AnX5PFySJXwCcryu",
    "name": "H-11 Cartaz de procurado",
    "pages": [
+    {
+     "_id": "Qh4bTPMPOg40eWR1",
+     "name": "H-11 Cartaz de procurado",
+     "type": "image",
+     "title": {
+      "show": true,
+      "level": 1
+     },
+     "src": "modules/skt-remix-ptbr/assets/art/handouts/h-11-procurado.webp",
+     "image": {
+      "caption": ""
+     },
+     "sort": 0,
+     "ownership": {
+      "default": -1
+     }
+    },
     {
      "_id": "J7qMdeshUKTQxyRE",
      "name": "Cartaz",

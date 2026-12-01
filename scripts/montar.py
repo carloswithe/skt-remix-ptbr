@@ -454,6 +454,19 @@ def main() -> None:
 
     # ---- Ato 3
     textos["J3.A"], locais = atlas()
+    cartas3 = {
+        "H-06": ("H-06 Cartaz de Beliard", "h-06-cartaz-beliard",
+                 "> **PROCURAM-SE AVENTUREIROS.** O gado some à noite e voltam só as pegadas. Quinhentas peças de ouro "
+                 "para quem achar o covil dos gigantes. Falar com os fazendeiros de Beliard."),
+        "H-08": ("H-08 Lenço com a runa stig", "h-08-lenco-stig",
+                 "Um lenço amarelo, grande demais para um humano, com uma runa que lembra um sol."),
+        "H-10": ("H-10 Mensagem no dirigível", "h-10-mensagem-klauth",
+                 "> Um presente para quem anda matando gigantes. Usem bem. Um dia cobrarei a gentileza. K."),
+        "H-12": ("H-12 Mapa de Harshnag", "h-12-mapa-harshnag",
+                 "Um couro riscado por Harshnag, com montanhas e os montes que ele quer que o grupo visite."),
+    }
+    for c, (nome, _, texto) in cartas3.items():
+        textos[c] = {"nome": nome, "paginas": [("texto", "Texto", texto)]}
     lig = Ligacoes(textos, nomes_cenas)
     cfg3 = yaml.safe_load((RAIZ / "dados" / "cenas3.yaml").read_text(encoding="utf-8"))
     nomes_cenas |= {c: v["nome"] for c, v in cfg3.items()}
@@ -469,6 +482,8 @@ def main() -> None:
     journals = [montar_journal(c, textos[c], lig, ids["JournalEntry"])
                 for c in ("J3.1", "J3.2", "J3.A", "J3.4", "J3.5", "J3.6", "J3.7", "J3.8", "J3.9", "J3.10",
                           "J3.11", "J3.12")]
+    journals += [com_imagem(montar_journal(c, textos[c], lig, ids["JournalEntry"]), c, textos[c]["nome"],
+                            f"art/handouts/{a}.webp") for c, (_, a, _) in cartas3.items()]
     cenas = [cena_atlas(locais, ids["Scene"])]
     cenas += [cena_tatica(c, v, mapas, textos, ids["Scene"]) for c, v in cfg3.items()]
     for codigo, arquivo in (("S3-14", "s3-14-everlund"), ("S3-15", "s3-15-harper-teleportation-network")):

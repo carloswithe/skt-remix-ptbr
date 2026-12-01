@@ -2,7 +2,7 @@
  "_key": "!adventures!TycoLAyFMVKMxz1l",
  "_id": "TycoLAyFMVKMxz1l",
  "name": "SKT 4.4: Ironslag",
- "img": "icons/svg/book.svg",
+ "img": "modules/skt-remix-ptbr/assets/art/capas/capa-ato4.webp",
  "caption": "<p>Níveis 8 a 12</p>",
  "description": "<p>Covil de um lorde gigante. Tokens escondidos; use a macro M-04 para escolher a versão.</p>",
  "folder": null,
@@ -520,6 +520,23 @@
    "_id": "TiDYr30okKuzvQ6h",
    "name": "H-04 Carta de Zalto aos lordes",
    "pages": [
+    {
+     "_id": "CLOyFIL0N4TDXpta",
+     "name": "H-04 Carta de Zalto aos lordes",
+     "type": "image",
+     "title": {
+      "show": true,
+      "level": 1
+     },
+     "src": "modules/skt-remix-ptbr/assets/art/handouts/h-04-carta-zalto.webp",
+     "image": {
+      "caption": ""
+     },
+     "sort": 0,
+     "ownership": {
+      "default": -1
+     }
+    },
     {
      "_id": "86r2O6bVnRl58L6R",
      "name": "A carta",

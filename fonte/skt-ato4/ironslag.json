@@ -217,6 +217,7 @@
   "../_comum/atores/boar.json",
   "../_comum/atores/brazalt.json",
   "../_comum/atores/brimskarda.json",
+  "../_comum/atores/drow-xorlarrin.json",
   "../_comum/atores/fire-giant.json",
   "../_comum/atores/goblin.json",
   "../_comum/atores/grishild.json",
@@ -291,7 +292,7 @@
      },
      "text": {
       "format": 1,
-      "content": "<p>O chefe iaque tem um gongo. Dentro da forja, o elevador e a esteira ligam os níveis, e os patrulheiros são gigantes, ogros e @UUID[Actor.3bpeQoAAQ4TCblgY]{Hell Hound}.</p>\n<p><strong>Entrega especial:</strong> drows Xorlarrin chegam com o frasco de ferro que prende Maegera. Livro p. 188.</p>"
+      "content": "<p>O chefe iaque tem um gongo. Dentro da forja, o elevador e a esteira ligam os níveis, e os patrulheiros são gigantes, ogros e @UUID[Actor.3bpeQoAAQ4TCblgY]{Hell Hound}.</p>\n<p><strong>Entrega especial:</strong> @UUID[Actor.vBN4GaImwc8TihKe]{drows Xorlarrin} chegam com o frasco de ferro que prende Maegera. Livro p. 188.</p>"
      },
      "sort": 300000,
      "ownership": {

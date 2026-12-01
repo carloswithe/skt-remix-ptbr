@@ -177,6 +177,15 @@
    "color": null
   },
   {
+   "_id": "aQaYbqz9hEOihZds",
+   "name": "Gigantes",
+   "type": "Actor",
+   "folder": "YXKtEH9Fr1CQw7Yc",
+   "sorting": "a",
+   "sort": 0,
+   "color": null
+  },
+  {
    "_id": "fIMiJI7OUs3vsqWd",
    "name": "Mortos-vivos",
    "type": "Actor",
@@ -224,6 +233,7 @@
   "../_comum/atores/corpse-mound.json",
   "../_comum/atores/dalla.json",
   "../_comum/atores/dariq.json",
+  "../_comum/atores/desert-giant.json",
   "../_comum/atores/desert-mummy.json",
   "../_comum/atores/dust-thirster.json",
   "../_comum/atores/erlin.json",
@@ -775,7 +785,7 @@
      },
      "text": {
       "format": 1,
-      "content": "<p>Fora da pirâmide: @UUID[Actor.t6scmSXfw8h4u8mP]{Alitook}, @UUID[Actor.4dKrCvCsctrGUx5I]{Naymar}, @UUID[Actor.Z16egOn90ALFT3xe]{Allyaia}, @UUID[Actor.OH9lABIoAwTDxbcY]{Yalaya}, @UUID[Actor.1tHIgvlvqtiqKKT7]{Rabira}, @UUID[Actor.B06x9C1FZOeH5eX3]{Kayga}, @UUID[Actor.6ZavrvsI0UC0TWp5]{Isa} e @UUID[Actor.fxH5XodfUfw1lQKU]{Dariq}.</p>\n<ul>\n<li>@UUID[Actor.TNevUIgzkVPaWNQM]{Zali}: vigia da entrada.</li>\n<li>@UUID[Actor.b0lWlGyjD5NxAPl4]{Dalla}: rende Zali e patrulha a 14C.</li>\n<li>@UUID[Actor.R3gWyktQoS345xMI]{Barabay}: limpa crânios, com @UUID[Actor.VdQegJzoP4IZkEG9]{Harume}.</li>\n<li>@UUID[Actor.VWvVMf517bjMrKN5]{Multama}: reza no templo de Grumbar.</li>\n<li>@UUID[Actor.uALnnWrkGx9ZeOr7]{Hadra}: dorme na sala de areia.</li>\n<li>@UUID[Actor.UmrmSBs0UnxrePyo]{Vikal}: patrulha a 14B.</li>\n<li>@UUID[Actor.VzeVIlpw4DPZ663G]{Mira Burma}: ama Calamed e quer a tribo de volta aos velhos modos.</li>\n<li>@UUID[Actor.nDEdaE6hrrAG58dr]{Ulmay}: o erudito do salão de banquete.</li>\n<li>@UUID[Actor.5VyM5uvV411kgP8F]{Calamed}: marido da Emira.</li>\n<li>@UUID[Actor.SWrrwK4VKsTPmeFq]{Farragut}: dragão de cobre acorrentado.</li>\n<li>@UUID[Actor.OatxxOnVqjsY5HJo]{Erlin the Great (Jotun)}: o prisioneiro.</li>\n</ul>"
+      "content": "<p>Gigante sem nome: @UUID[Actor.egc22muMQRGqSuSJ]{Gigante do Deserto}. Fora da pirâmide: @UUID[Actor.t6scmSXfw8h4u8mP]{Alitook}, @UUID[Actor.4dKrCvCsctrGUx5I]{Naymar}, @UUID[Actor.Z16egOn90ALFT3xe]{Allyaia}, @UUID[Actor.OH9lABIoAwTDxbcY]{Yalaya}, @UUID[Actor.1tHIgvlvqtiqKKT7]{Rabira}, @UUID[Actor.B06x9C1FZOeH5eX3]{Kayga}, @UUID[Actor.6ZavrvsI0UC0TWp5]{Isa} e @UUID[Actor.fxH5XodfUfw1lQKU]{Dariq}.</p>\n<ul>\n<li>@UUID[Actor.TNevUIgzkVPaWNQM]{Zali}: vigia da entrada.</li>\n<li>@UUID[Actor.b0lWlGyjD5NxAPl4]{Dalla}: rende Zali e patrulha a 14C.</li>\n<li>@UUID[Actor.R3gWyktQoS345xMI]{Barabay}: limpa crânios, com @UUID[Actor.VdQegJzoP4IZkEG9]{Harume}.</li>\n<li>@UUID[Actor.VWvVMf517bjMrKN5]{Multama}: reza no templo de Grumbar.</li>\n<li>@UUID[Actor.uALnnWrkGx9ZeOr7]{Hadra}: dorme na sala de areia.</li>\n<li>@UUID[Actor.UmrmSBs0UnxrePyo]{Vikal}: patrulha a 14B.</li>\n<li>@UUID[Actor.VzeVIlpw4DPZ663G]{Mira Burma}: ama Calamed e quer a tribo de volta aos velhos modos.</li>\n<li>@UUID[Actor.nDEdaE6hrrAG58dr]{Ulmay}: o erudito do salão de banquete.</li>\n<li>@UUID[Actor.5VyM5uvV411kgP8F]{Calamed}: marido da Emira.</li>\n<li>@UUID[Actor.SWrrwK4VKsTPmeFq]{Farragut}: dragão de cobre acorrentado.</li>\n<li>@UUID[Actor.OatxxOnVqjsY5HJo]{Erlin the Great (Jotun)}: o prisioneiro.</li>\n</ul>"
      },
      "sort": 2900000,
      "ownership": {

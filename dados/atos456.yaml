@@ -139,13 +139,16 @@ areas:
   J4.4: {3: [iaque-guerreiro, boar], 8: [kartha-kaya, iaque-sacerdote], 9: [salamandra], 12: [fire-giant], 15: [ogre, fire-giant, salamandra], 19: [fire-giant, hell-hound], 24: [goblin, ogre, iron-golem, zalto-n8], 29: [smoke-mephit], 33: [brimskarda, fire-giant]}
   J4.5: {1: [simulacro], 5: [cloud-giant, grifo-armaal], 8: [felgolos], 9: [air-elemental], 12: [ogre, cloud-giant], 16: [cloud-giant], 20: [thullen], 25: [water-elemental, simulacro], 30: [invisible-stalker, sansuri-n8]}
   J4.6: {1: [zali, dalla], 2: [barabay, harume], 3: [giant-scorpion], 7: [ulmay], 8: [corpse-mound], 9: [calamed], 10: [dust-thirster], 11: [oozasis], 6: [multama], 12: [hadra], 13: [farragut], 14: [mira-burma, vikal, dalla], 16: [desert-mummy], 18: [ayla-n8, fire-elemental], 19: [erlin]}
-  J5.2: {1: [], 5: [giant-crab, roper, killer-whale], 9: [storm-giant, killer-whale], 14: [storm-giant], 18: [hunter-shark], 24: [uthor], 30: [mirran, nym, serissa]}
+  J5.2: {5: [giant-crab], 6: [killer-whale], 7: [roper], 8: [killer-whale], 9: [storm-giant], 11: [killer-whale], 14: [storm-giant], 19: [hunter-shark], 26: [uthor], 30: [mirran], 31: [nym], 32: [serissa]}
   J5.7: {1: [marinheiro], 6: [marinheiro], 9: [pow-ming], 11: [nelvin], 13: [drylund]}
   J5.10: {3: [hekaton], 4: [kraken-cultist], 5: [tholtz], 6: [rool]}
   J6.2: {1: [gargula], 3: [iymrith], 4: [elemental-ar-covil, shaxan], 5: [wormling]}
 
 # Áreas sem tabela no documento 01 (nomes dos títulos do livro, p. 219 a 223).
 areas_livro:
+  J5.2:
+    pagina: "205 a 216"
+    nomes: [Vórtice e sumidouro, Câmara do portal, Aposentos dos convidados pequenos, Aposentos dos convidados gigantes, Baia dos caranguejos, Baleia de Nym, Jardim de coral, Baleia de Mirran, Câmara de luta, Guarda dormindo, Baleia de Serissa, Guardas dormindo, Estudo, Grande Salão, Sala do trono, Tesouro real, Sala do conselho, Caverna de meditação, Baias de tubarão, Arsenal, Templo de Stronmaus, Tumba real, Piscina de vidência, Estudo, Biblioteca, Aposentos de Uthor, Provisões, Cozinha, Guardas dormindo, Torre de Mirran, Torre de Nym, Torre de Serissa, Torre do rei, Posto de guarda]
   J5.7:
     pagina: "218 a 219"
     nomes: [Despensa, Cabeceira, Escadas de proa, Convés inferior, Escadas de popa, Proa do convés principal, Sala de jantar, Cozinha, Cassino Ganso Dourado, Popa do convés principal, Ponte, Cabines da tripulação, Cabine do Lorde Drylund, Salão de dança, Sacada de popa]

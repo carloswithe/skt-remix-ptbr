@@ -141,6 +141,15 @@
    "color": null
   },
   {
+   "_id": "VnZkaaIbN8SNX1Yi",
+   "name": "Elementais e construtos",
+   "type": "Actor",
+   "folder": "b5zvwOxCCpWfENTI",
+   "sorting": "a",
+   "sort": 0,
+   "color": null
+  },
+  {
    "_id": "vfWi6cWyEqYdK51a",
    "name": "Humanoides",
    "type": "Actor",
@@ -179,6 +188,7 @@
  ],
  "actors": [
   "../_comum/atores/agente-do-kraken.json",
+  "../_comum/atores/assassin.json",
   "../_comum/atores/braxow.json",
   "../_comum/atores/bruxo-merrow.json",
   "../_comum/atores/cavaleiro-lua-azul.json",
@@ -187,8 +197,11 @@
   "../_comum/atores/drylund.json",
   "../_comum/atores/ghald.json",
   "../_comum/atores/giant-crab.json",
+  "../_comum/atores/giant-octopus.json",
+  "../_comum/atores/giant-shark.json",
   "../_comum/atores/hekaton.json",
   "../_comum/atores/hellenhild.json",
+  "../_comum/atores/hulking-crab.json",
   "../_comum/atores/hunter-shark.json",
   "../_comum/atores/iymrith.json",
   "../_comum/atores/iymrith-gigante.json",
@@ -197,6 +210,7 @@
   "../_comum/atores/kraken-cultist.json",
   "../_comum/atores/laeral.json",
   "../_comum/atores/lider-reefkin.json",
+  "../_comum/atores/mage.json",
   "../_comum/atores/marinheiro.json",
   "../_comum/atores/merrow.json",
   "../_comum/atores/mirran.json",
@@ -210,8 +224,11 @@
   "../_comum/atores/sahuagin.json",
   "../_comum/atores/serissa.json",
   "../_comum/atores/sharlasta.json",
+  "../_comum/atores/shield-guardian.json",
   "../_comum/atores/skum-lord.json",
   "../_comum/atores/slarkrethel.json",
+  "../_comum/atores/spy.json",
+  "../_comum/atores/steam-mephit.json",
   "../_comum/atores/storm-giant.json",
   "../_comum/atores/tartha.json",
   "../_comum/atores/tholtz.json",
@@ -282,6 +299,23 @@
      "ownership": {
       "default": -1
      }
+    },
+    {
+     "_id": "t4ymd0cRr1ZXQozR",
+     "name": "Criaturas do ato",
+     "type": "text",
+     "title": {
+      "show": true,
+      "level": 2
+     },
+     "text": {
+      "format": 1,
+      "content": "<p>Fichas de apoio para o mar, a Sociedade Kraken e a corte:</p>\n<ul>\n<li>Mar: @UUID[Actor.4V2za1KmLFZnJUbb]{Giant Shark}, @UUID[Actor.tcAxSVEPerSmRWj6]{Giant Octopus}, @UUID[Actor.V3cTGET63Wr48Yp6]{Hulking Crab}, @UUID[Actor.kIdAoZdcxc6Xh59q]{Steam Mephit}.</li>\n<li>Sociedade Kraken: @UUID[Actor.eYWH5brMb88BbhTf]{Assassin}, @UUID[Actor.fBqOA3wZbz0zZpEN]{Spy}, @UUID[Actor.idYaGtEN2zHuasN9]{Mage}.</li>\n<li>Guardas arcanos: @UUID[Actor.86wWE27xSXw8nl5U]{Shield Guardian}.</li>\n</ul>"
+     },
+     "sort": 400000,
+     "ownership": {
+      "default": -1
+     }
     }
    ],
    "folder": "k3HXVaRYB3nZJ3C9",
@@ -313,7 +347,7 @@
      },
      "text": {
       "format": 1,
-      "content": "<p>São 34 áreas em três níveis. Os pinos das cenas abrem a página de cada grupo de áreas. Livro p. 205 a 216.</p>"
+      "content": "<p>São 34 áreas em três níveis, uma página para cada. Os pinos das cenas abrem a página da área. Livro p. 205 a 216.</p>"
      },
      "sort": 100000,
      "ownership": {
@@ -322,7 +356,7 @@
     },
     {
      "_id": "ZX9TtpAVCrYJHfC7",
-     "name": "Áreas 1-4",
+     "name": "1. Vórtice e sumidouro",
      "type": "text",
      "title": {
       "show": true,
@@ -330,7 +364,7 @@
      },
      "text": {
       "format": 1,
-      "content": "<p><strong>Locais:</strong> Vórtice, câmara do portal, hóspedes pequenos e gigantes.</p>"
+      "content": "<p><strong>Local:</strong> Vórtice e sumidouro. Livro p. 205 a 216.</p>"
      },
      "sort": 200000,
      "ownership": {
@@ -338,8 +372,8 @@
      }
     },
     {
-     "_id": "iW3awDAUn1cDVrUU",
-     "name": "Áreas 5-8",
+     "_id": "d3sGzLpQBVb45S8q",
+     "name": "2. Câmara do portal",
      "type": "text",
      "title": {
       "show": true,
@@ -347,7 +381,7 @@
      },
      "text": {
       "format": 1,
-      "content": "<p><strong>Locais:</strong> Baia dos caranguejos, baleia de Nym, jardim de coral (roper), baleia de Mirran.</p>\n<p><strong>Fichas:</strong> @UUID[Actor.ZumQt5v0fepb77I2]{Giant Crab}, @UUID[Actor.J0R19Om7BcpuiDvt]{Roper}, @UUID[Actor.CWRKRtfeT6hXwu5g]{Killer Whale}.</p>"
+      "content": "<p><strong>Local:</strong> Câmara do portal. Livro p. 205 a 216.</p>"
      },
      "sort": 300000,
      "ownership": {
@@ -355,8 +389,8 @@
      }
     },
     {
-     "_id": "j5l3kP0B1BhJpbD9",
-     "name": "Áreas 9-13",
+     "_id": "9POeu8MCuLOD81ZL",
+     "name": "3. Aposentos dos convidados pequenos",
      "type": "text",
      "title": {
       "show": true,
@@ -364,7 +398,7 @@
      },
      "text": {
       "format": 1,
-      "content": "<p><strong>Locais:</strong> Câmara de luta, guardas, baleia de Serissa, estudo.</p>\n<p><strong>Fichas:</strong> @UUID[Actor.2bpfeDjdwCMD4zBa]{Storm Giant}, @UUID[Actor.CWRKRtfeT6hXwu5g]{Killer Whale}.</p>"
+      "content": "<p><strong>Local:</strong> Aposentos dos convidados pequenos. Livro p. 205 a 216.</p>"
      },
      "sort": 400000,
      "ownership": {
@@ -372,8 +406,8 @@
      }
     },
     {
-     "_id": "HwEqxxJn4TYqS8Ca",
-     "name": "Áreas 14-17",
+     "_id": "GRLe8OWlPaOIvqa3",
+     "name": "4. Aposentos dos convidados gigantes",
      "type": "text",
      "title": {
       "show": true,
@@ -381,7 +415,7 @@
      },
      "text": {
       "format": 1,
-      "content": "<p><strong>Locais:</strong> Grande Salão, sala do trono, tesouro real, conselho.</p>\n<p><strong>Fichas:</strong> @UUID[Actor.2bpfeDjdwCMD4zBa]{Storm Giant}.</p>"
+      "content": "<p><strong>Local:</strong> Aposentos dos convidados gigantes. Livro p. 205 a 216.</p>"
      },
      "sort": 500000,
      "ownership": {
@@ -389,8 +423,8 @@
      }
     },
     {
-     "_id": "fcVzP4KRxkQ3IkUD",
-     "name": "Áreas 18-23",
+     "_id": "iW3awDAUn1cDVrUU",
+     "name": "5. Baia dos caranguejos",
      "type": "text",
      "title": {
       "show": true,
@@ -398,7 +432,7 @@
      },
      "text": {
       "format": 1,
-      "content": "<p><strong>Locais:</strong> Meditação, tubarões, arsenal, templo de Stronmaus, tumba real, piscina de vidência.</p>\n<p><strong>Fichas:</strong> @UUID[Actor.YIZzJfY5nhf8OJh8]{Hunter Shark}.</p>"
+      "content": "<p><strong>Local:</strong> Baia dos caranguejos. Livro p. 205 a 216.</p>\n<p><strong>Fichas:</strong> @UUID[Actor.ZumQt5v0fepb77I2]{Giant Crab}.</p>"
      },
      "sort": 600000,
      "ownership": {
@@ -406,8 +440,8 @@
      }
     },
     {
-     "_id": "JJ4mprTNqqZeyT5o",
-     "name": "Áreas 24-29",
+     "_id": "BIL8q00ftUBUa5UC",
+     "name": "6. Baleia de Nym",
      "type": "text",
      "title": {
       "show": true,
@@ -415,7 +449,7 @@
      },
      "text": {
       "format": 1,
-      "content": "<p><strong>Locais:</strong> Estudo, biblioteca, aposentos de Uthor, provisões, cozinha, guardas.</p>\n<p><strong>Fichas:</strong> @UUID[Actor.J9tfFPnr8DEROkm7]{Imperator Uthor}.</p>"
+      "content": "<p><strong>Local:</strong> Baleia de Nym. Livro p. 205 a 216.</p>\n<p><strong>Fichas:</strong> @UUID[Actor.CWRKRtfeT6hXwu5g]{Killer Whale}.</p>"
      },
      "sort": 700000,
      "ownership": {
@@ -423,8 +457,8 @@
      }
     },
     {
-     "_id": "32fYJaepkY4FKTti",
-     "name": "Áreas 30-34",
+     "_id": "2a4BMwzhYpTD8yi7",
+     "name": "7. Jardim de coral",
      "type": "text",
      "title": {
       "show": true,
@@ -432,9 +466,468 @@
      },
      "text": {
       "format": 1,
-      "content": "<p><strong>Locais:</strong> Torres de Mirran, Nym, Serissa e do Rei; posto de guarda.</p>\n<p><strong>Fichas:</strong> @UUID[Actor.WZ3gHGLUibqBs09m]{Princess Mirran}, @UUID[Actor.9UmK8rITebmYUaFs]{Princess Nym}, @UUID[Actor.zAQ74cXtSz618VMv]{Princess Serissa}.</p>"
+      "content": "<p><strong>Local:</strong> Jardim de coral. Livro p. 205 a 216.</p>\n<p><strong>Fichas:</strong> @UUID[Actor.J0R19Om7BcpuiDvt]{Roper}.</p>"
      },
      "sort": 800000,
+     "ownership": {
+      "default": -1
+     }
+    },
+    {
+     "_id": "8TonTn0L6IqKXuIH",
+     "name": "8. Baleia de Mirran",
+     "type": "text",
+     "title": {
+      "show": true,
+      "level": 2
+     },
+     "text": {
+      "format": 1,
+      "content": "<p><strong>Local:</strong> Baleia de Mirran. Livro p. 205 a 216.</p>\n<p><strong>Fichas:</strong> @UUID[Actor.CWRKRtfeT6hXwu5g]{Killer Whale}.</p>"
+     },
+     "sort": 900000,
+     "ownership": {
+      "default": -1
+     }
+    },
+    {
+     "_id": "j5l3kP0B1BhJpbD9",
+     "name": "9. Câmara de luta",
+     "type": "text",
+     "title": {
+      "show": true,
+      "level": 2
+     },
+     "text": {
+      "format": 1,
+      "content": "<p><strong>Local:</strong> Câmara de luta. Livro p. 205 a 216.</p>\n<p><strong>Fichas:</strong> @UUID[Actor.2bpfeDjdwCMD4zBa]{Storm Giant}.</p>"
+     },
+     "sort": 1000000,
+     "ownership": {
+      "default": -1
+     }
+    },
+    {
+     "_id": "Q38FQltxQcFBGNgz",
+     "name": "10. Guarda dormindo",
+     "type": "text",
+     "title": {
+      "show": true,
+      "level": 2
+     },
+     "text": {
+      "format": 1,
+      "content": "<p><strong>Local:</strong> Guarda dormindo. Livro p. 205 a 216.</p>"
+     },
+     "sort": 1100000,
+     "ownership": {
+      "default": -1
+     }
+    },
+    {
+     "_id": "56wVJL5NJubK1SRN",
+     "name": "11. Baleia de Serissa",
+     "type": "text",
+     "title": {
+      "show": true,
+      "level": 2
+     },
+     "text": {
+      "format": 1,
+      "content": "<p><strong>Local:</strong> Baleia de Serissa. Livro p. 205 a 216.</p>\n<p><strong>Fichas:</strong> @UUID[Actor.CWRKRtfeT6hXwu5g]{Killer Whale}.</p>"
+     },
+     "sort": 1200000,
+     "ownership": {
+      "default": -1
+     }
+    },
+    {
+     "_id": "p4HrglAdb5FbZBhO",
+     "name": "12. Guardas dormindo",
+     "type": "text",
+     "title": {
+      "show": true,
+      "level": 2
+     },
+     "text": {
+      "format": 1,
+      "content": "<p><strong>Local:</strong> Guardas dormindo. Livro p. 205 a 216.</p>"
+     },
+     "sort": 1300000,
+     "ownership": {
+      "default": -1
+     }
+    },
+    {
+     "_id": "NpQSwTCAvBrAXcu4",
+     "name": "13. Estudo",
+     "type": "text",
+     "title": {
+      "show": true,
+      "level": 2
+     },
+     "text": {
+      "format": 1,
+      "content": "<p><strong>Local:</strong> Estudo. Livro p. 205 a 216.</p>"
+     },
+     "sort": 1400000,
+     "ownership": {
+      "default": -1
+     }
+    },
+    {
+     "_id": "HwEqxxJn4TYqS8Ca",
+     "name": "14. Grande Salão",
+     "type": "text",
+     "title": {
+      "show": true,
+      "level": 2
+     },
+     "text": {
+      "format": 1,
+      "content": "<p><strong>Local:</strong> Grande Salão. Livro p. 205 a 216.</p>\n<p><strong>Fichas:</strong> @UUID[Actor.2bpfeDjdwCMD4zBa]{Storm Giant}.</p>"
+     },
+     "sort": 1500000,
+     "ownership": {
+      "default": -1
+     }
+    },
+    {
+     "_id": "tHLaIlowGHWo0XZV",
+     "name": "15. Sala do trono",
+     "type": "text",
+     "title": {
+      "show": true,
+      "level": 2
+     },
+     "text": {
+      "format": 1,
+      "content": "<p><strong>Local:</strong> Sala do trono. Livro p. 205 a 216.</p>"
+     },
+     "sort": 1600000,
+     "ownership": {
+      "default": -1
+     }
+    },
+    {
+     "_id": "QI9QMl2Nuoafn5Ay",
+     "name": "16. Tesouro real",
+     "type": "text",
+     "title": {
+      "show": true,
+      "level": 2
+     },
+     "text": {
+      "format": 1,
+      "content": "<p><strong>Local:</strong> Tesouro real. Livro p. 205 a 216.</p>"
+     },
+     "sort": 1700000,
+     "ownership": {
+      "default": -1
+     }
+    },
+    {
+     "_id": "vhiqBml2h0p66cNm",
+     "name": "17. Sala do conselho",
+     "type": "text",
+     "title": {
+      "show": true,
+      "level": 2
+     },
+     "text": {
+      "format": 1,
+      "content": "<p><strong>Local:</strong> Sala do conselho. Livro p. 205 a 216.</p>"
+     },
+     "sort": 1800000,
+     "ownership": {
+      "default": -1
+     }
+    },
+    {
+     "_id": "fcVzP4KRxkQ3IkUD",
+     "name": "18. Caverna de meditação",
+     "type": "text",
+     "title": {
+      "show": true,
+      "level": 2
+     },
+     "text": {
+      "format": 1,
+      "content": "<p><strong>Local:</strong> Caverna de meditação. Livro p. 205 a 216.</p>"
+     },
+     "sort": 1900000,
+     "ownership": {
+      "default": -1
+     }
+    },
+    {
+     "_id": "Fb55q87E8feexr3y",
+     "name": "19. Baias de tubarão",
+     "type": "text",
+     "title": {
+      "show": true,
+      "level": 2
+     },
+     "text": {
+      "format": 1,
+      "content": "<p><strong>Local:</strong> Baias de tubarão. Livro p. 205 a 216.</p>\n<p><strong>Fichas:</strong> @UUID[Actor.YIZzJfY5nhf8OJh8]{Hunter Shark}.</p>"
+     },
+     "sort": 2000000,
+     "ownership": {
+      "default": -1
+     }
+    },
+    {
+     "_id": "RzlCpzQFNpc1fj2D",
+     "name": "20. Arsenal",
+     "type": "text",
+     "title": {
+      "show": true,
+      "level": 2
+     },
+     "text": {
+      "format": 1,
+      "content": "<p><strong>Local:</strong> Arsenal. Livro p. 205 a 216.</p>"
+     },
+     "sort": 2100000,
+     "ownership": {
+      "default": -1
+     }
+    },
+    {
+     "_id": "qVQzo7WdOX4XJrll",
+     "name": "21. Templo de Stronmaus",
+     "type": "text",
+     "title": {
+      "show": true,
+      "level": 2
+     },
+     "text": {
+      "format": 1,
+      "content": "<p><strong>Local:</strong> Templo de Stronmaus. Livro p. 205 a 216.</p>"
+     },
+     "sort": 2200000,
+     "ownership": {
+      "default": -1
+     }
+    },
+    {
+     "_id": "FJeidio7WIlV4pV7",
+     "name": "22. Tumba real",
+     "type": "text",
+     "title": {
+      "show": true,
+      "level": 2
+     },
+     "text": {
+      "format": 1,
+      "content": "<p><strong>Local:</strong> Tumba real. Livro p. 205 a 216.</p>"
+     },
+     "sort": 2300000,
+     "ownership": {
+      "default": -1
+     }
+    },
+    {
+     "_id": "huEueR97bpyyijaL",
+     "name": "23. Piscina de vidência",
+     "type": "text",
+     "title": {
+      "show": true,
+      "level": 2
+     },
+     "text": {
+      "format": 1,
+      "content": "<p><strong>Local:</strong> Piscina de vidência. Livro p. 205 a 216.</p>"
+     },
+     "sort": 2400000,
+     "ownership": {
+      "default": -1
+     }
+    },
+    {
+     "_id": "JJ4mprTNqqZeyT5o",
+     "name": "24. Estudo",
+     "type": "text",
+     "title": {
+      "show": true,
+      "level": 2
+     },
+     "text": {
+      "format": 1,
+      "content": "<p><strong>Local:</strong> Estudo. Livro p. 205 a 216.</p>"
+     },
+     "sort": 2500000,
+     "ownership": {
+      "default": -1
+     }
+    },
+    {
+     "_id": "r2aZwKPfFFHOc4gd",
+     "name": "25. Biblioteca",
+     "type": "text",
+     "title": {
+      "show": true,
+      "level": 2
+     },
+     "text": {
+      "format": 1,
+      "content": "<p><strong>Local:</strong> Biblioteca. Livro p. 205 a 216.</p>"
+     },
+     "sort": 2600000,
+     "ownership": {
+      "default": -1
+     }
+    },
+    {
+     "_id": "MuolP0rkineQhJi0",
+     "name": "26. Aposentos de Uthor",
+     "type": "text",
+     "title": {
+      "show": true,
+      "level": 2
+     },
+     "text": {
+      "format": 1,
+      "content": "<p><strong>Local:</strong> Aposentos de Uthor. Livro p. 205 a 216.</p>\n<p><strong>Fichas:</strong> @UUID[Actor.J9tfFPnr8DEROkm7]{Imperator Uthor}.</p>"
+     },
+     "sort": 2700000,
+     "ownership": {
+      "default": -1
+     }
+    },
+    {
+     "_id": "DMPcREnS6VhMOlzM",
+     "name": "27. Provisões",
+     "type": "text",
+     "title": {
+      "show": true,
+      "level": 2
+     },
+     "text": {
+      "format": 1,
+      "content": "<p><strong>Local:</strong> Provisões. Livro p. 205 a 216.</p>"
+     },
+     "sort": 2800000,
+     "ownership": {
+      "default": -1
+     }
+    },
+    {
+     "_id": "jPw4wn4WJ1eAQVjH",
+     "name": "28. Cozinha",
+     "type": "text",
+     "title": {
+      "show": true,
+      "level": 2
+     },
+     "text": {
+      "format": 1,
+      "content": "<p><strong>Local:</strong> Cozinha. Livro p. 205 a 216.</p>"
+     },
+     "sort": 2900000,
+     "ownership": {
+      "default": -1
+     }
+    },
+    {
+     "_id": "kd6ZJz8AbkTM6xMv",
+     "name": "29. Guardas dormindo",
+     "type": "text",
+     "title": {
+      "show": true,
+      "level": 2
+     },
+     "text": {
+      "format": 1,
+      "content": "<p><strong>Local:</strong> Guardas dormindo. Livro p. 205 a 216.</p>"
+     },
+     "sort": 3000000,
+     "ownership": {
+      "default": -1
+     }
+    },
+    {
+     "_id": "32fYJaepkY4FKTti",
+     "name": "30. Torre de Mirran",
+     "type": "text",
+     "title": {
+      "show": true,
+      "level": 2
+     },
+     "text": {
+      "format": 1,
+      "content": "<p><strong>Local:</strong> Torre de Mirran. Livro p. 205 a 216.</p>\n<p><strong>Fichas:</strong> @UUID[Actor.WZ3gHGLUibqBs09m]{Princess Mirran}.</p>"
+     },
+     "sort": 3100000,
+     "ownership": {
+      "default": -1
+     }
+    },
+    {
+     "_id": "A7bEvFGM3IXz6LSW",
+     "name": "31. Torre de Nym",
+     "type": "text",
+     "title": {
+      "show": true,
+      "level": 2
+     },
+     "text": {
+      "format": 1,
+      "content": "<p><strong>Local:</strong> Torre de Nym. Livro p. 205 a 216.</p>\n<p><strong>Fichas:</strong> @UUID[Actor.9UmK8rITebmYUaFs]{Princess Nym}.</p>"
+     },
+     "sort": 3200000,
+     "ownership": {
+      "default": -1
+     }
+    },
+    {
+     "_id": "ZLRw7jFXv3ZRB7hj",
+     "name": "32. Torre de Serissa",
+     "type": "text",
+     "title": {
+      "show": true,
+      "level": 2
+     },
+     "text": {
+      "format": 1,
+      "content": "<p><strong>Local:</strong> Torre de Serissa. Livro p. 205 a 216.</p>\n<p><strong>Fichas:</strong> @UUID[Actor.zAQ74cXtSz618VMv]{Princess Serissa}.</p>"
+     },
+     "sort": 3300000,
+     "ownership": {
+      "default": -1
+     }
+    },
+    {
+     "_id": "y89gpWhdrSFfYW4e",
+     "name": "33. Torre do rei",
+     "type": "text",
+     "title": {
+      "show": true,
+      "level": 2
+     },
+     "text": {
+      "format": 1,
+      "content": "<p><strong>Local:</strong> Torre do rei. Livro p. 205 a 216.</p>"
+     },
+     "sort": 3400000,
+     "ownership": {
+      "default": -1
+     }
+    },
+    {
+     "_id": "tXGV6NiTcaCndpON",
+     "name": "34. Posto de guarda",
+     "type": "text",
+     "title": {
+      "show": true,
+      "level": 2
+     },
+     "text": {
+      "format": 1,
+      "content": "<p><strong>Local:</strong> Posto de guarda. Livro p. 205 a 216.</p>"
+     },
+     "sort": 3500000,
      "ownership": {
       "default": -1
      }
@@ -17419,7 +17912,7 @@
     {
      "_id": "CAnF4ZTzaHCUgrX9",
      "entryId": "6zP8ecCTdEY3HakM",
-     "pageId": "ZX9TtpAVCrYJHfC7",
+     "pageId": "d3sGzLpQBVb45S8q",
      "text": "Área 2",
      "x": 5243,
      "y": 1936,
@@ -17436,7 +17929,7 @@
     {
      "_id": "l4P5OOL8h4UMKySy",
      "entryId": "6zP8ecCTdEY3HakM",
-     "pageId": "ZX9TtpAVCrYJHfC7",
+     "pageId": "9POeu8MCuLOD81ZL",
      "text": "Área 3",
      "x": 6376,
      "y": 2335,
@@ -17453,7 +17946,7 @@
     {
      "_id": "pwXEaGd1xuPDiw9S",
      "entryId": "6zP8ecCTdEY3HakM",
-     "pageId": "ZX9TtpAVCrYJHfC7",
+     "pageId": "GRLe8OWlPaOIvqa3",
      "text": "Área 4",
      "x": 4493,
      "y": 1008,
@@ -17487,7 +17980,7 @@
     {
      "_id": "27iQzVs7a9aoZDNV",
      "entryId": "6zP8ecCTdEY3HakM",
-     "pageId": "iW3awDAUn1cDVrUU",
+     "pageId": "BIL8q00ftUBUa5UC",
      "text": "Área 6",
      "x": 1892,
      "y": 2246,
@@ -17504,7 +17997,7 @@
     {
      "_id": "7q8AqAb3q6NUt9OG",
      "entryId": "6zP8ecCTdEY3HakM",
-     "pageId": "iW3awDAUn1cDVrUU",
+     "pageId": "2a4BMwzhYpTD8yi7",
      "text": "Área 7",
      "x": 1556,
      "y": 3248,
@@ -17521,7 +18014,7 @@
     {
      "_id": "mdW5afMt8iqUzTRw",
      "entryId": "6zP8ecCTdEY3HakM",
-     "pageId": "iW3awDAUn1cDVrUU",
+     "pageId": "8TonTn0L6IqKXuIH",
      "text": "Área 8",
      "x": 2207,
      "y": 4317,
@@ -17555,7 +18048,7 @@
     {
      "_id": "yojpSyX6rpFLcISy",
      "entryId": "6zP8ecCTdEY3HakM",
-     "pageId": "j5l3kP0B1BhJpbD9",
+     "pageId": "Q38FQltxQcFBGNgz",
      "text": "Área 10",
      "x": 3287,
      "y": 4905,
@@ -17572,7 +18065,7 @@
     {
      "_id": "pTqcWUOnU1Kz5k4e",
      "entryId": "6zP8ecCTdEY3HakM",
-     "pageId": "j5l3kP0B1BhJpbD9",
+     "pageId": "56wVJL5NJubK1SRN",
      "text": "Área 11",
      "x": 5117,
      "y": 4590,
@@ -17589,7 +18082,7 @@
     {
      "_id": "hMU2C6oXKNPqJlhO",
      "entryId": "6zP8ecCTdEY3HakM",
-     "pageId": "j5l3kP0B1BhJpbD9",
+     "pageId": "p4HrglAdb5FbZBhO",
      "text": "Área 12",
      "x": 6119,
      "y": 4407,
@@ -17606,7 +18099,7 @@
     {
      "_id": "440IA1kAYh7mKkdb",
      "entryId": "6zP8ecCTdEY3HakM",
-     "pageId": "j5l3kP0B1BhJpbD9",
+     "pageId": "NpQSwTCAvBrAXcu4",
      "text": "Área 13",
      "x": 5322,
      "y": 3599,
@@ -36268,7 +36761,7 @@
     {
      "_id": "nF8DzUzNlUYbM2OF",
      "entryId": "6zP8ecCTdEY3HakM",
-     "pageId": "HwEqxxJn4TYqS8Ca",
+     "pageId": "tHLaIlowGHWo0XZV",
      "text": "Área 15",
      "x": 5736,
      "y": 3632,
@@ -36285,7 +36778,7 @@
     {
      "_id": "woFYaLdSrOG4Sb0M",
      "entryId": "6zP8ecCTdEY3HakM",
-     "pageId": "HwEqxxJn4TYqS8Ca",
+     "pageId": "QI9QMl2Nuoafn5Ay",
      "text": "Área 16",
      "x": 5652,
      "y": 5154,
@@ -36302,7 +36795,7 @@
     {
      "_id": "2QGvwoNqf5eLm4Ad",
      "entryId": "6zP8ecCTdEY3HakM",
-     "pageId": "HwEqxxJn4TYqS8Ca",
+     "pageId": "vhiqBml2h0p66cNm",
      "text": "Área 17",
      "x": 4981,
      "y": 4613,
@@ -36336,7 +36829,7 @@
     {
      "_id": "hPEJ9SYHxMVy7itq",
      "entryId": "6zP8ecCTdEY3HakM",
-     "pageId": "fcVzP4KRxkQ3IkUD",
+     "pageId": "Fb55q87E8feexr3y",
      "text": "Área 19",
      "x": 3213,
      "y": 4692,
@@ -36353,7 +36846,7 @@
     {
      "_id": "dMlsTNYnTatqNRUw",
      "entryId": "6zP8ecCTdEY3HakM",
-     "pageId": "fcVzP4KRxkQ3IkUD",
+     "pageId": "RzlCpzQFNpc1fj2D",
      "text": "Área 20",
      "x": 2074,
      "y": 4194,
@@ -36370,7 +36863,7 @@
     {
      "_id": "lDo2nxu4D4klenYy",
      "entryId": "6zP8ecCTdEY3HakM",
-     "pageId": "fcVzP4KRxkQ3IkUD",
+     "pageId": "qVQzo7WdOX4XJrll",
      "text": "Área 21",
      "x": 2200,
      "y": 3113,
@@ -36387,7 +36880,7 @@
     {
      "_id": "PXgvRA57hhFRDODR",
      "entryId": "6zP8ecCTdEY3HakM",
-     "pageId": "fcVzP4KRxkQ3IkUD",
+     "pageId": "FJeidio7WIlV4pV7",
      "text": "Área 22",
      "x": 1057,
      "y": 3113,
@@ -36404,7 +36897,7 @@
     {
      "_id": "NcXChLu04naYAM1w",
      "entryId": "6zP8ecCTdEY3HakM",
-     "pageId": "fcVzP4KRxkQ3IkUD",
+     "pageId": "huEueR97bpyyijaL",
      "text": "Área 23",
      "x": 2169,
      "y": 2037,
@@ -36438,7 +36931,7 @@
     {
      "_id": "ptmy7nX2sQq0NTbH",
      "entryId": "6zP8ecCTdEY3HakM",
-     "pageId": "JJ4mprTNqqZeyT5o",
+     "pageId": "r2aZwKPfFFHOc4gd",
      "text": "Área 25",
      "x": 1088,
      "y": 1634,
@@ -36455,7 +36948,7 @@
     {
      "_id": "MludKSJEtPpSpf3e",
      "entryId": "6zP8ecCTdEY3HakM",
-     "pageId": "JJ4mprTNqqZeyT5o",
+     "pageId": "MuolP0rkineQhJi0",
      "text": "Área 26",
      "x": 1728,
      "y": 1014,
@@ -36472,7 +36965,7 @@
     {
      "_id": "ZcOaNLWFYvFbCX6p",
      "entryId": "6zP8ecCTdEY3HakM",
-     "pageId": "JJ4mprTNqqZeyT5o",
+     "pageId": "DMPcREnS6VhMOlzM",
      "text": "Área 27",
      "x": 3386,
      "y": 983,
@@ -36489,7 +36982,7 @@
     {
      "_id": "iwsZClKIkDbQHfnN",
      "entryId": "6zP8ecCTdEY3HakM",
-     "pageId": "JJ4mprTNqqZeyT5o",
+     "pageId": "jPw4wn4WJ1eAQVjH",
      "text": "Área 28",
      "x": 4498,
      "y": 1130,
@@ -36506,7 +36999,7 @@
     {
      "_id": "EOL4G0IcAZQNzmXa",
      "entryId": "6zP8ecCTdEY3HakM",
-     "pageId": "JJ4mprTNqqZeyT5o",
+     "pageId": "kd6ZJz8AbkTM6xMv",
      "text": "Área 29",
      "x": 3187,
      "y": 1675,
@@ -39629,7 +40122,7 @@
     {
      "_id": "dHZeVAR0aLQ5ej3q",
      "entryId": "6zP8ecCTdEY3HakM",
-     "pageId": "32fYJaepkY4FKTti",
+     "pageId": "A7bEvFGM3IXz6LSW",
      "text": "Área 31",
      "x": 1795,
      "y": 2165,
@@ -39646,7 +40139,7 @@
     {
      "_id": "nMUEEHTGIkORXx3Y",
      "entryId": "6zP8ecCTdEY3HakM",
-     "pageId": "32fYJaepkY4FKTti",
+     "pageId": "ZLRw7jFXv3ZRB7hj",
      "text": "Área 32",
      "x": 4747,
      "y": 4556,
@@ -39663,7 +40156,7 @@
     {
      "_id": "T7yWft99lotSZkGt",
      "entryId": "6zP8ecCTdEY3HakM",
-     "pageId": "32fYJaepkY4FKTti",
+     "pageId": "y89gpWhdrSFfYW4e",
      "text": "Área 33",
      "x": 5649,
      "y": 1461,
@@ -39680,7 +40173,7 @@
     {
      "_id": "C7qALTFAOimujezu",
      "entryId": "6zP8ecCTdEY3HakM",
-     "pageId": "32fYJaepkY4FKTti",
+     "pageId": "tXGV6NiTcaCndpON",
      "text": "Área 34",
      "x": 5719,
      "y": 2955,

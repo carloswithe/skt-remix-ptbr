@@ -51,6 +51,24 @@
    "color": null
   },
   {
+   "_id": "LMHsMxzsXWRA2xws",
+   "name": "SKT",
+   "type": "Macro",
+   "folder": null,
+   "sorting": "a",
+   "sort": 0,
+   "color": null
+  },
+  {
+   "_id": "c6o7Re74C3GaGV7Q",
+   "name": "Corte das Escamas",
+   "type": "Macro",
+   "folder": "LMHsMxzsXWRA2xws",
+   "sorting": "a",
+   "sort": 0,
+   "color": null
+  },
+  {
    "_id": "aiQBSy8KtEIHzdt1",
    "name": "SKT",
    "type": "Actor",
@@ -5965,7 +5983,30 @@
   }
  ],
  "tables": [],
- "macros": [],
+ "macros": [
+  {
+   "_id": "2vndIWNO4nexXGHB",
+   "name": "M-05 Retirada do dragão",
+   "type": "script",
+   "scope": "global",
+   "command": "// M-05 Retirada do dragão: selecione o token do ancião e rode. Avisa o Mestre quando ele perder um quarto\n// dos pontos de vida ou quando a terceira rodada acabar. Rodar de novo com o mesmo token desliga o aviso.\nconst alvo = canvas.tokens.controlled[0];\nif (!alvo?.actor) return ui.notifications.warn(\"Selecione o token do dragão antes de rodar a macro.\");\ngame.sktRetirada ??= {};\nconst documento = alvo.document;\nconst chave = documento.uuid;\nif (game.sktRetirada[chave]) {\n  for (const [nome, id] of game.sktRetirada[chave].ganchos) Hooks.off(nome, id);\n  delete game.sktRetirada[chave];\n  return ui.notifications.info(`Aviso de retirada desligado para ${alvo.name}.`);\n}\nconst estado = { ganchos: [], avisouPv: false, avisouRodada: false };\nconst avisar = motivo => ChatMessage.create({\n  whisper: ChatMessage.getWhisperRecipients(\"GM\").map(u => u.id),\n  content: `<p><strong>Retirada:</strong> ${documento.name} ${motivo}. O ancião vai embora agora.</p>`\n});\nconst conferirPv = () => {\n  const pv = documento.actor?.system?.attributes?.hp;\n  if (!pv?.max || estado.avisouPv) return;\n  if (pv.max - pv.value >= pv.max / 4) {\n    estado.avisouPv = true;\n    avisar(`perdeu um quarto dos pontos de vida (${pv.value}/${pv.max})`);\n  }\n};\nconst conferirRodada = (combate, mudanca) => {\n  if (estado.avisouRodada || !mudanca.round || mudanca.round < 4) return;\n  if (!combate.combatants.some(c => c.tokenId === documento.id)) return;\n  estado.avisouRodada = true;\n  avisar(\"completou a terceira rodada\");\n};\nfor (const nome of [\"updateActor\", \"updateActorDelta\"]) estado.ganchos.push([nome, Hooks.on(nome, conferirPv)]);\nestado.ganchos.push([\"updateCombat\", Hooks.on(\"updateCombat\", conferirRodada)]);\ngame.sktRetirada[chave] = estado;\nconferirPv();\nui.notifications.info(`Aviso de retirada ligado para ${alvo.name}. Vale até recarregar a página.`);\n",
+   "img": "icons/svg/dice-target.svg",
+   "folder": "c6o7Re74C3GaGV7Q",
+   "ownership": {
+    "default": 0
+   },
+   "flags": {
+    "skt-remix-ptbr": {
+     "code": "M-05"
+    }
+   },
+   "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "dnd5e",
+    "systemVersion": "6.1.2"
+   }
+  }
+ ],
  "playlists": [],
  "cards": [],
  "combats": []

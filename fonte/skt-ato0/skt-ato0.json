@@ -85,6 +85,24 @@
    "sorting": "a",
    "sort": 0,
    "color": null
+  },
+  {
+   "_id": "15Ki4EcrNKGRW2TY",
+   "name": "SKT",
+   "type": "RollTable",
+   "folder": null,
+   "sorting": "a",
+   "sort": 0,
+   "color": null
+  },
+  {
+   "_id": "IzAZZ96LueXtQnT5",
+   "name": "Ato 0",
+   "type": "RollTable",
+   "folder": "15Ki4EcrNKGRW2TY",
+   "sorting": "a",
+   "sort": 0,
+   "color": null
   }
  ],
  "actors": [],
@@ -1235,7 +1253,682 @@
    }
   }
  ],
- "tables": [],
+ "tables": [
+  {
+   "_id": "ZfNOg6K0pVVJxF6L",
+   "name": "T-04 · Itens na sacola de um gigante",
+   "formula": "1d100",
+   "replacement": true,
+   "displayRoll": true,
+   "folder": "IzAZZ96LueXtQnT5",
+   "sort": 23,
+   "ownership": {
+    "default": 0
+   },
+   "results": [
+    {
+     "_id": "GW0QX5KAWHmEdOq2",
+     "type": "text",
+     "name": "",
+     "description": "Lâmina de machadinha (cutelo de mão)",
+     "img": "icons/svg/d20-black.svg",
+     "weight": 2,
+     "range": [
+      1,
+      2
+     ],
+     "drawn": false
+    },
+    {
+     "_id": "O4lfKuGQKDe6cTHf",
+     "type": "text",
+     "name": "",
+     "description": "Elmo amassado usado como tigela",
+     "img": "icons/svg/d20-black.svg",
+     "weight": 2,
+     "range": [
+      3,
+      4
+     ],
+     "drawn": false
+    },
+    {
+     "_id": "63VqNmFXmRk75jIT",
+     "type": "text",
+     "name": "",
+     "description": "Roda de queijo mofado",
+     "img": "icons/svg/d20-black.svg",
+     "weight": 2,
+     "range": [
+      5,
+      6
+     ],
+     "drawn": false
+    },
+    {
+     "_id": "3TwgxkizPqFriNU3",
+     "type": "text",
+     "name": "",
+     "description": "Manto surrado de lã ou couro (gigante)",
+     "img": "icons/svg/d20-black.svg",
+     "weight": 2,
+     "range": [
+      7,
+      8
+     ],
+     "drawn": false
+    },
+    {
+     "_id": "iG0dZf8CxeyNqsEZ",
+     "type": "text",
+     "name": "",
+     "description": "Pente de osso (gigante)",
+     "img": "icons/svg/d20-black.svg",
+     "weight": 2,
+     "range": [
+      9,
+      10
+     ],
+     "drawn": false
+    },
+    {
+     "_id": "BYFloAU0HsYad0Xx",
+     "type": "text",
+     "name": "",
+     "description": "Panela de ferro",
+     "img": "icons/svg/d20-black.svg",
+     "weight": 2,
+     "range": [
+      11,
+      12
+     ],
+     "drawn": false
+    },
+    {
+     "_id": "8BWiMwZOxSNP55F3",
+     "type": "text",
+     "name": "",
+     "description": "Caneca de chifre (gigante)",
+     "img": "icons/svg/d20-black.svg",
+     "weight": 2,
+     "range": [
+      13,
+      14
+     ],
+     "drawn": false
+    },
+    {
+     "_id": "xkVx5snV0d0zPdIB",
+     "type": "text",
+     "name": "",
+     "description": "Faca de esfolar (gigante)",
+     "img": "icons/svg/d20-black.svg",
+     "weight": 2,
+     "range": [
+      15,
+      16
+     ],
+     "drawn": false
+    },
+    {
+     "_id": "x5eOWwlGVcxvzTvZ",
+     "type": "text",
+     "name": "",
+     "description": "Pedaço de carne",
+     "img": "icons/svg/d20-black.svg",
+     "weight": 2,
+     "range": [
+      17,
+      18
+     ],
+     "drawn": false
+    },
+    {
+     "_id": "h1bTjtuKvWQSzOus",
+     "type": "text",
+     "name": "",
+     "description": "Couro sarnento",
+     "img": "icons/svg/d20-black.svg",
+     "weight": 2,
+     "range": [
+      19,
+      20
+     ],
+     "drawn": false
+    },
+    {
+     "_id": "nLmIUETHZKlMbyxK",
+     "type": "text",
+     "name": "",
+     "description": "Saquinho de sal",
+     "img": "icons/svg/d20-black.svg",
+     "weight": 2,
+     "range": [
+      21,
+      22
+     ],
+     "drawn": false
+    },
+    {
+     "_id": "fd3p4VDm8bgnws6O",
+     "type": "text",
+     "name": "",
+     "description": "Par de sandálias velhas (gigante)",
+     "img": "icons/svg/d20-black.svg",
+     "weight": 2,
+     "range": [
+      23,
+      24
+     ],
+     "drawn": false
+    },
+    {
+     "_id": "3L0KsgSjEZHABrU4",
+     "type": "text",
+     "name": "",
+     "description": "Odre cheio (gigante)",
+     "img": "icons/svg/d20-black.svg",
+     "weight": 2,
+     "range": [
+      25,
+      26
+     ],
+     "drawn": false
+    },
+    {
+     "_id": "EdmrxeP315KtLezv",
+     "type": "text",
+     "name": "",
+     "description": "Barril de cerveja pela metade",
+     "img": "icons/svg/d20-black.svg",
+     "weight": 2,
+     "range": [
+      27,
+      28
+     ],
+     "drawn": false
+    },
+    {
+     "_id": "DtaCfT0CBvs6RBZ4",
+     "type": "text",
+     "name": "",
+     "description": "Colar gigante: ossos (colina), contas (pedra), presas de dragão (gelo), lingotes (fogo), penas (nuvem) ou estrelas do mar (tempestade)",
+     "img": "icons/svg/d20-black.svg",
+     "weight": 2,
+     "range": [
+      29,
+      30
+     ],
+     "drawn": false
+    },
+    {
+     "_id": "upNwi9su7CbdaMq3",
+     "type": "text",
+     "name": "",
+     "description": "Corrente de 1,5 m",
+     "img": "icons/svg/d20-black.svg",
+     "weight": 2,
+     "range": [
+      31,
+      32
+     ],
+     "drawn": false
+    },
+    {
+     "_id": "3UtQyhxGUz2zwDYS",
+     "type": "text",
+     "name": "",
+     "description": "1d6 crânios humanoides",
+     "img": "icons/svg/d20-black.svg",
+     "weight": 2,
+     "range": [
+      33,
+      34
+     ],
+     "drawn": false
+    },
+    {
+     "_id": "8c7i6XLvjHrpnWSm",
+     "type": "text",
+     "name": "",
+     "description": "Saco de cogumelos secos",
+     "img": "icons/svg/d20-black.svg",
+     "weight": 2,
+     "range": [
+      35,
+      36
+     ],
+     "drawn": false
+    },
+    {
+     "_id": "f30qh2NxEai2E2iL",
+     "type": "text",
+     "name": "",
+     "description": "Rolo de 15 m de corda de cânhamo",
+     "img": "icons/svg/d20-black.svg",
+     "weight": 2,
+     "range": [
+      37,
+      38
+     ],
+     "drawn": false
+    },
+    {
+     "_id": "JmHQL8fdghc4Az30",
+     "type": "text",
+     "name": "",
+     "description": "Ídolo de 1 m do deus do povo gigante (Grolantor, Skoraeus, Thrym, Surtur, Memnor ou Stronmaus)",
+     "img": "icons/svg/d20-black.svg",
+     "weight": 2,
+     "range": [
+      39,
+      40
+     ],
+     "drawn": false
+    },
+    {
+     "_id": "nAthAtFu1qrVq37X",
+     "type": "text",
+     "name": "",
+     "description": "1d6 trutas mortas",
+     "img": "icons/svg/d20-black.svg",
+     "weight": 2,
+     "range": [
+      41,
+      42
+     ],
+     "drawn": false
+    },
+    {
+     "_id": "an5pB3ymOiDry5fl",
+     "type": "text",
+     "name": "",
+     "description": "Escudo de aço amassado",
+     "img": "icons/svg/d20-black.svg",
+     "weight": 2,
+     "range": [
+      43,
+      44
+     ],
+     "drawn": false
+    },
+    {
+     "_id": "QsS4Mlb6OXB9Bq6r",
+     "type": "text",
+     "name": "",
+     "description": "Remo de madeira",
+     "img": "icons/svg/d20-black.svg",
+     "weight": 2,
+     "range": [
+      45,
+      46
+     ],
+     "drawn": false
+    },
+    {
+     "_id": "0ThVWmIRN1GD44fX",
+     "type": "text",
+     "name": "",
+     "description": "Barril vazio",
+     "img": "icons/svg/d20-black.svg",
+     "weight": 2,
+     "range": [
+      47,
+      48
+     ],
+     "drawn": false
+    },
+    {
+     "_id": "mkUpNM82MyZfMg18",
+     "type": "text",
+     "name": "",
+     "description": "Corda de 9 m presa a um balde",
+     "img": "icons/svg/d20-black.svg",
+     "weight": 2,
+     "range": [
+      49,
+      50
+     ],
+     "drawn": false
+    },
+    {
+     "_id": "DJBT0wzpgZsUzR5G",
+     "type": "text",
+     "name": "",
+     "description": "Tenda enrolada",
+     "img": "icons/svg/d20-black.svg",
+     "weight": 2,
+     "range": [
+      51,
+      52
+     ],
+     "drawn": false
+    },
+    {
+     "_id": "d0caBCQdwzcutirm",
+     "type": "text",
+     "name": "",
+     "description": "Sela de montaria",
+     "img": "icons/svg/d20-black.svg",
+     "weight": 2,
+     "range": [
+      53,
+      54
+     ],
+     "drawn": false
+    },
+    {
+     "_id": "SztaCAs1laLyAXpe",
+     "type": "text",
+     "name": "",
+     "description": "Animal empalhado",
+     "img": "icons/svg/d20-black.svg",
+     "weight": 2,
+     "range": [
+      55,
+      56
+     ],
+     "drawn": false
+    },
+    {
+     "_id": "l55tqBCelJ4WS426",
+     "type": "text",
+     "name": "",
+     "description": "Animal vivo (galinha, cabra, porco ou ovelha)",
+     "img": "icons/svg/d20-black.svg",
+     "weight": 2,
+     "range": [
+      57,
+      58
+     ],
+     "drawn": false
+    },
+    {
+     "_id": "yxz5dtdRL09m1CFw",
+     "type": "text",
+     "name": "",
+     "description": "1d6 pães mofados",
+     "img": "icons/svg/d20-black.svg",
+     "weight": 2,
+     "range": [
+      59,
+      60
+     ],
+     "drawn": false
+    },
+    {
+     "_id": "j1hFlqrn39NAnKZk",
+     "type": "text",
+     "name": "",
+     "description": "Cerca de madeira de 2 m",
+     "img": "icons/svg/d20-black.svg",
+     "weight": 2,
+     "range": [
+      61,
+      62
+     ],
+     "drawn": false
+    },
+    {
+     "_id": "GtQwN43NIn8o9mGj",
+     "type": "text",
+     "name": "",
+     "description": "Porta de madeira com dobradiças tortas",
+     "img": "icons/svg/d20-black.svg",
+     "weight": 2,
+     "range": [
+      63,
+      64
+     ],
+     "drawn": false
+    },
+    {
+     "_id": "IiIe5OgnPDIgHQb6",
+     "type": "text",
+     "name": "",
+     "description": "Baú de madeira vazio, destrancado",
+     "img": "icons/svg/d20-black.svg",
+     "weight": 2,
+     "range": [
+      65,
+      66
+     ],
+     "drawn": false
+    },
+    {
+     "_id": "SLV87kFvit5GO9dk",
+     "type": "text",
+     "name": "",
+     "description": "Cadeira de balanço",
+     "img": "icons/svg/d20-black.svg",
+     "weight": 2,
+     "range": [
+      67,
+      68
+     ],
+     "drawn": false
+    },
+    {
+     "_id": "oRfxWJm9WC8o5VRA",
+     "type": "text",
+     "name": "",
+     "description": "Cavalo de balanço pintado ou tobogã",
+     "img": "icons/svg/d20-black.svg",
+     "weight": 2,
+     "range": [
+      69,
+      70
+     ],
+     "drawn": false
+    },
+    {
+     "_id": "PSZZLlYgif0Z0boH",
+     "type": "text",
+     "name": "",
+     "description": "1d6 escamas de dragão",
+     "img": "icons/svg/d20-black.svg",
+     "weight": 2,
+     "range": [
+      71,
+      72
+     ],
+     "drawn": false
+    },
+    {
+     "_id": "flf7eIYKJofzxr4X",
+     "type": "text",
+     "name": "",
+     "description": "Estátua de pedra de um anão ou humano",
+     "img": "icons/svg/d20-black.svg",
+     "weight": 2,
+     "range": [
+      73,
+      74
+     ],
+     "drawn": false
+    },
+    {
+     "_id": "N27LJxBcSxePeyry",
+     "type": "text",
+     "name": "",
+     "description": "Manequim ou boneco de treino",
+     "img": "icons/svg/d20-black.svg",
+     "weight": 2,
+     "range": [
+      75,
+      76
+     ],
+     "drawn": false
+    },
+    {
+     "_id": "Rcnk1imZtGtRQgyu",
+     "type": "text",
+     "name": "",
+     "description": "Caixão, talvez pequeno",
+     "img": "icons/svg/d20-black.svg",
+     "weight": 2,
+     "range": [
+      77,
+      78
+     ],
+     "drawn": false
+    },
+    {
+     "_id": "XSZYQLheYWNUD19y",
+     "type": "text",
+     "name": "",
+     "description": "Caldeirão ou chaleira (gigante)",
+     "img": "icons/svg/d20-black.svg",
+     "weight": 2,
+     "range": [
+      79,
+      80
+     ],
+     "drawn": false
+    },
+    {
+     "_id": "B6rtIZLdOTUMZ3sT",
+     "type": "text",
+     "name": "",
+     "description": "Cachimbo (gigante)",
+     "img": "icons/svg/d20-black.svg",
+     "weight": 2,
+     "range": [
+      81,
+      82
+     ],
+     "drawn": false
+    },
+    {
+     "_id": "iXYTGfNyXLkPmHbM",
+     "type": "text",
+     "name": "",
+     "description": "Gongo de bronze",
+     "img": "icons/svg/d20-black.svg",
+     "weight": 2,
+     "range": [
+      83,
+      84
+     ],
+     "drawn": false
+    },
+    {
+     "_id": "gDpaBJ38djWrA6yR",
+     "type": "text",
+     "name": "",
+     "description": "Sino de ferro, com ou sem badalo",
+     "img": "icons/svg/d20-black.svg",
+     "weight": 2,
+     "range": [
+      85,
+      86
+     ],
+     "drawn": false
+    },
+    {
+     "_id": "y85Na4XixzzW8tTS",
+     "type": "text",
+     "name": "",
+     "description": "Colmeia",
+     "img": "icons/svg/d20-black.svg",
+     "weight": 2,
+     "range": [
+      87,
+      88
+     ],
+     "drawn": false
+    },
+    {
+     "_id": "3fzLEBrac8l75q9p",
+     "type": "text",
+     "name": "",
+     "description": "Tambor (gigante)",
+     "img": "icons/svg/d20-black.svg",
+     "weight": 2,
+     "range": [
+      89,
+      90
+     ],
+     "drawn": false
+    },
+    {
+     "_id": "VDX1INzLa7HY4eIy",
+     "type": "text",
+     "name": "",
+     "description": "Estátua de madeira de um elfo ou halfling",
+     "img": "icons/svg/d20-black.svg",
+     "weight": 2,
+     "range": [
+      91,
+      92
+     ],
+     "drawn": false
+    },
+    {
+     "_id": "UUKkZaFgbIX1M3vo",
+     "type": "text",
+     "name": "",
+     "description": "Arbusto arrancado, talvez com frutos",
+     "img": "icons/svg/d20-black.svg",
+     "weight": 2,
+     "range": [
+      93,
+      94
+     ],
+     "drawn": false
+    },
+    {
+     "_id": "ANaQSd0OXTANpO4N",
+     "type": "text",
+     "name": "",
+     "description": "Corda de 3 m presa a uma âncora",
+     "img": "icons/svg/d20-black.svg",
+     "weight": 2,
+     "range": [
+      95,
+      96
+     ],
+     "drawn": false
+    },
+    {
+     "_id": "JM4QKO0Am2kZuCib",
+     "type": "text",
+     "name": "",
+     "description": "Roda de carroça",
+     "img": "icons/svg/d20-black.svg",
+     "weight": 2,
+     "range": [
+      97,
+      98
+     ],
+     "drawn": false
+    },
+    {
+     "_id": "t6vxh60T1Ble2JaG",
+     "type": "text",
+     "name": "",
+     "description": "Lápide",
+     "img": "icons/svg/d20-black.svg",
+     "weight": 2,
+     "range": [
+      99,
+      100
+     ],
+     "drawn": false
+    }
+   ],
+   "flags": {
+    "skt-remix-ptbr": {
+     "code": "T-04"
+    }
+   },
+   "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "dnd5e",
+    "systemVersion": "6.1.2"
+   }
+  }
+ ],
  "macros": [
   {
    "_id": "BNgC7k0EeJBQqNuX",

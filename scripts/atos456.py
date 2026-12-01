@@ -279,6 +279,21 @@ def atores_citados(textos: dict, journals: list[str], cenas: list[dict]) -> list
     return sorted(citados)
 
 
+def tabelas_do_covil(journals: list[str], codigos: list[str], pasta_id: str) -> list[dict]:
+    """T-07 (sarcófagos) onde pedida e as T-06 dos journals da aventura."""
+    covis = yaml.safe_load((m.RAIZ / "dados" / "tabelas_covis.yaml").read_text(encoding="utf-8"))
+    saida = [tabela_sarcofagos(pasta_id)] if "T-07" in codigos else []
+    for chave, d in covis.items():
+        if d["journal"] in journals:
+            saida.append(m.tabela_faixas(chave, d["nome"], d["dado"], d["resultados"], pasta_id))
+    return saida
+
+
+def atores_de_tabela(tabela: dict) -> list[str]:
+    por_id = {a["_id"]: s for s, a in m.ATORES.items()}
+    return [por_id[i] for r in tabela["results"] for i in re.findall(r"@UUID\[Actor\.(\w+)\]", r["description"])]
+
+
 def tabela_sarcofagos(pasta_id: str) -> dict:
     tipos = ["ácido", "frio", "fogo", "força", "relâmpago", "necrótico", "radiante", "trovão"]
     faixas = [[i, i, f"Explosão de {t}. Raio: 1d6 x 3 m. Destreza CD 15, 4d10, metade em sucesso.", None]
@@ -312,7 +327,8 @@ def montar(textos: dict, nomes_cenas: dict) -> list[dict]:
     prontas = []
     for chave, ato, nome, ordem, journals, handouts, tabelas, descricao, legenda, pacote, arquivo in planos:
         tipos = {"JournalEntry": [], "Scene": []}
-        if tabelas:
+        tem_tabela = bool(tabelas_do_covil(journals, tabelas, ""))
+        if tem_tabela:
             tipos["RollTable"] = []
         if ato == 4:
             tipos["Macro"] = []
@@ -341,12 +357,13 @@ def montar(textos: dict, nomes_cenas: dict) -> list[dict]:
                                              f"{ASSETS}/art/locais/{arte}.webp", ordem)
                     imagem["sort"] -= 50000
                     alvo["pages"].insert(pos, imagem)
-        atores = atores_citados(textos, journals, cenas)
+        do_covil = tabelas_do_covil(journals, tabelas, ids.get("RollTable", ""))
+        atores = sorted(set(atores_citados(textos, journals, cenas)) | {s for t in do_covil for s in atores_de_tabela(t)})
         colecoes = dict(folders=pastas + pastas_de_atores(atores),
                         actors=[f"../_comum/atores/{s}.json" for s in atores],
                         journal=docs_journal, scenes=cenas)
-        if tabelas:
-            colecoes["tables"] = [tabela_sarcofagos(ids["RollTable"])]
+        if tem_tabela:
+            colecoes["tables"] = do_covil
         if ato == 4:
             colecoes["macros"] = [ajuste | {"folder": ids["Macro"]}]
         doc = aventura(chave if ato == 4 else f"ato{ato}", nome, descricao, ordem, **colecoes)

@@ -51,6 +51,24 @@
    "color": null
   },
   {
+   "_id": "15Ki4EcrNKGRW2TY",
+   "name": "SKT",
+   "type": "RollTable",
+   "folder": null,
+   "sorting": "a",
+   "sort": 0,
+   "color": null
+  },
+  {
+   "_id": "5i9onjVFqTyXdfFa",
+   "name": "Ato 4",
+   "type": "RollTable",
+   "folder": "15Ki4EcrNKGRW2TY",
+   "sorting": "a",
+   "sort": 0,
+   "color": null
+  },
+  {
    "_id": "LMHsMxzsXWRA2xws",
    "name": "SKT",
    "type": "Macro",
@@ -150,6 +168,15 @@
    "color": null
   },
   {
+   "_id": "YbXxhX9xhh9JtYgV",
+   "name": "Dragões",
+   "type": "Actor",
+   "folder": "qdLWmGC9f97dtHH6",
+   "sorting": "a",
+   "sort": 0,
+   "color": null
+  },
+  {
    "_id": "dUp9CZYqfzcZ2at8",
    "name": "Gigantes",
    "type": "Actor",
@@ -219,9 +246,11 @@
   "../_comum/atores/moog.json",
   "../_comum/atores/ogre.json",
   "../_comum/atores/orc.json",
+  "../_comum/atores/orc-comum.json",
   "../_comum/atores/otyugh.json",
   "../_comum/atores/slub.json",
-  "../_comum/atores/wolf.json"
+  "../_comum/atores/wolf.json",
+  "../_comum/atores/wyvern.json"
  ],
  "items": [],
  "journal": [
@@ -536,6 +565,23 @@
      }
     },
     {
+     "_id": "mZFkkKastsVv8GIT",
+     "name": "Alarme: quem faz o quê",
+     "type": "text",
+     "title": {
+      "show": true,
+      "level": 2
+     },
+     "text": {
+      "format": 1,
+      "content": "<p>Quando o covil entra em alerta. Reforços: @UUID[RollTable.Od59BjUo7Wr8niR7]{T-06}.</p>\n<table>\n<thead>\n<tr>\n<th>Área</th>\n<th>Quem</th>\n<th>O que faz</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>1</td>\n<td>Gigante da colina</td>\n<td>Rola o pedregulho para fechar a entrada e fica de guarda do lado de fora.</td>\n</tr>\n<tr>\n<td>2</td>\n<td>Guh, 5 gigantes, 4 ogros, 6 goblins</td>\n<td>Guh não sai do lugar; gigantes e ogros a protegem e os goblins atiram das bordas.</td>\n</tr>\n<tr>\n<td>3</td>\n<td>4 lobos</td>\n<td>Ficam presos nos cercados.</td>\n</tr>\n<tr>\n<td>4</td>\n<td>5 orcs Escudo de Gelo</td>\n<td>Vão à área 9, passando pela 2.</td>\n</tr>\n<tr>\n<td>5</td>\n<td>6 goblins</td>\n<td>Recuam para a área 14, passando pela 6.</td>\n</tr>\n<tr>\n<td>7</td>\n<td>Hobgoblin</td>\n<td>Investiga barulho alto na área 5; senão, guarda as docas.</td>\n</tr>\n<tr>\n<td>8</td>\n<td>4 hobgoblins</td>\n<td>Ficam na torre até os invasores alcançarem o covil; depois descem à área 2 pela 5.</td>\n</tr>\n<tr>\n<td>9</td>\n<td>10 orcs</td>\n<td>Ficam guardando os animais.</td>\n</tr>\n<tr>\n<td>10</td>\n<td>2 gigantes</td>\n<td>Um fecha o armazém com uma pedra e luta; o outro reforça os orcs da área 9.</td>\n</tr>\n<tr>\n<td>12</td>\n<td>Ettin e 7 bugbears</td>\n<td>Ficam.</td>\n</tr>\n<tr>\n<td>13</td>\n<td>2 bugbears</td>\n<td>Ficam até ouvirem luta na área 12.</td>\n</tr>\n<tr>\n<td>14</td>\n<td>Gigante e otyugh</td>\n<td>Ficam.</td>\n</tr>\n<tr>\n<td>16</td>\n<td>Hobgoblin e 2 goblins</td>\n<td>O hobgoblin sobe para a área 7; os goblins se escondem.</td>\n</tr>\n</tbody>\n</table>"
+     },
+     "sort": 1900000,
+     "ownership": {
+      "default": -1
+     }
+    },
+    {
      "_id": "UyMMZ2Pq4DRQSy99",
      "name": "O lorde",
      "type": "text",
@@ -547,7 +593,7 @@
       "format": 1,
       "content": "<p>Guh fica recostada numa carroça no salão de festas, empanturrando-se. Na versão do livro tem 160 PV, não sai do lugar e fala por monossílabos. Quebrar um eixo da carroça a derruba (Inteligência CD 10 para perceber como). Um goblin preso nas dobras dela fica solto quando ela cai. Se os subordinados forem derrotados, ela troca a concha pela vida. Livro p. 142.</p>\n<p>Fichas: @UUID[Actor.YcfzdznJKcczVcot]{Chief Guh (n8)}, @UUID[Actor.bOIHtx2GOJUJ1X1l]{Chief Guh (n10)}, @UUID[Actor.AVZhuq9DrbSVXCfi]{Chief Guh (n12)}.</p>"
      },
-     "sort": 1900000,
+     "sort": 2000000,
      "ownership": {
       "default": -1
      }
@@ -564,7 +610,7 @@
       "format": 1,
       "content": "<ul>\n<li>Gigantas exiladas por Guh: @UUID[Actor.lCNxTGLxeAmmVthC]{Giganta exilada}.</li>\n<li>@UUID[Actor.vHHolny63oTwZdDP]{Moog}, se o grupo a trouxe da Torre Antiga.</li>\n<li>@UUID[Actor.ejx8hktsb40UfrCG]{Gryhawk (Blue Bear)}, preso na área 13: luta ao lado de quem o solta, mas espiona para Kayalithica [Remix].</li>\n</ul>"
      },
-     "sort": 2000000,
+     "sort": 2100000,
      "ownership": {
       "default": -1
      }
@@ -581,7 +627,7 @@
       "format": 1,
       "content": "<p>A concha de Guh e os objetos de valor ficam no \"trono\" dela. Cada estrado das cavernas tem uma sacola com moedas. Valores: livro p. 142 a 146.</p>\n<p><strong>Vitória sem combate:</strong> envenenar ou subornar com comida, soltar a represa, virar os maridos contra ela.</p>"
      },
-     "sort": 2100000,
+     "sort": 2200000,
      "ownership": {
       "default": -1
      }
@@ -598,7 +644,7 @@
       "format": 1,
       "content": "<p>Use a macro <strong>Versão do lorde</strong> para revelar o grupo de tokens certo.</p>\n<ul>\n<li><strong>Nível 8:</strong> ficha do livro, no máximo 2 gigantes por onda.</li>\n<li><strong>Nível 10:</strong> um marido tenente ao lado dela e 1 ação de covil por rodada.</li>\n<li><strong>Nível 12:</strong> Guh se levanta da carroça, +25% de PV, ogros protegem a retaguarda, resistência e ação lendárias.</li>\n</ul>"
      },
-     "sort": 2200000,
+     "sort": 2300000,
      "ownership": {
       "default": -1
      }
@@ -615,7 +661,7 @@
       "format": 1,
       "content": "<p>Goldenfields reabre. As gigantas retomam a tribo e podem virar aliadas no Ato 6.</p>"
      },
-     "sort": 2300000,
+     "sort": 2400000,
      "ownership": {
       "default": -1
      }
@@ -10028,7 +10074,110 @@
    }
   }
  ],
- "tables": [],
+ "tables": [
+  {
+   "_id": "Od59BjUo7Wr8niR7",
+   "name": "T-06 · Reforços de Grudd Haug (fim de cada hora)",
+   "formula": "1d100",
+   "replacement": true,
+   "displayRoll": true,
+   "folder": "5i9onjVFqTyXdfFa",
+   "sort": 0,
+   "ownership": {
+    "default": 0
+   },
+   "results": [
+    {
+     "_id": "qFGgUJ62vfPPIJWz",
+     "type": "text",
+     "name": "",
+     "description": "Ninguém chega.",
+     "img": "icons/svg/d20-black.svg",
+     "weight": 50,
+     "range": [
+      1,
+      50
+     ],
+     "drawn": false
+    },
+    {
+     "_id": "jS3rychKjk3roIg7",
+     "type": "text",
+     "name": "",
+     "description": "Um gigante da colina trazendo um animal vivo (porco, ovelha, bode, vaca, pônei ou mula). @UUID[Actor.gxBozqg2llEShzji]{Hill Giant}",
+     "img": "icons/svg/d20-black.svg",
+     "weight": 10,
+     "range": [
+      51,
+      60
+     ],
+     "drawn": false
+    },
+    {
+     "_id": "Pg796oaWpnu3esRy",
+     "type": "text",
+     "name": "",
+     "description": "2d4 bugbears com cestas de maçãs, cenouras ou batatas. @UUID[Actor.bYGhZ4Lx0vlB388o]{Bugbear}",
+     "img": "icons/svg/d20-black.svg",
+     "weight": 10,
+     "range": [
+      61,
+      70
+     ],
+     "drawn": false
+    },
+    {
+     "_id": "1cohKf7eDqOrcjOp",
+     "type": "text",
+     "name": "",
+     "description": "Um senhor da guerra hobgoblin montado em um wyvern, que pousa perto da área 1. @UUID[Actor.Uvp27iRnXmq9k5w1]{Wyvern}",
+     "img": "icons/svg/d20-black.svg",
+     "weight": 10,
+     "range": [
+      71,
+      80
+     ],
+     "drawn": false
+    },
+    {
+     "_id": "FU4H5FoyHQhMgOEQ",
+     "type": "text",
+     "name": "",
+     "description": "3d6 orcs Escudo de Gelo e um chefe de guerra, descendo o rio em jangadas. @UUID[Actor.zS39KBS22nJxlVhr]{Orc}",
+     "img": "icons/svg/d20-black.svg",
+     "weight": 10,
+     "range": [
+      81,
+      90
+     ],
+     "drawn": false
+    },
+    {
+     "_id": "di4SEGYjMv19gH4M",
+     "type": "text",
+     "name": "",
+     "description": "1d4+1 gigantes da colina com peixe, picles ou açúcar. @UUID[Actor.gxBozqg2llEShzji]{Hill Giant}",
+     "img": "icons/svg/d20-black.svg",
+     "weight": 10,
+     "range": [
+      91,
+      100
+     ],
+     "drawn": false
+    }
+   ],
+   "flags": {
+    "skt-remix-ptbr": {
+     "code": "T-06-grudd"
+    }
+   },
+   "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "dnd5e",
+    "systemVersion": "6.1.2"
+   }
+  }
+ ],
  "macros": [
   {
    "_id": "Lrytf0bZDeUuiJLn",

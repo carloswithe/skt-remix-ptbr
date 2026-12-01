@@ -51,6 +51,24 @@
    "color": null
   },
   {
+   "_id": "15Ki4EcrNKGRW2TY",
+   "name": "SKT",
+   "type": "RollTable",
+   "folder": null,
+   "sorting": "a",
+   "sort": 0,
+   "color": null
+  },
+  {
+   "_id": "5i9onjVFqTyXdfFa",
+   "name": "Ato 4",
+   "type": "RollTable",
+   "folder": "15Ki4EcrNKGRW2TY",
+   "sorting": "a",
+   "sort": 0,
+   "color": null
+  },
+  {
    "_id": "LMHsMxzsXWRA2xws",
    "name": "SKT",
    "type": "Macro",
@@ -499,6 +517,23 @@
      }
     },
     {
+     "_id": "S6RC9VcYHqtU6qBt",
+     "name": "Alarme: quem faz o quê",
+     "type": "text",
+     "title": {
+      "show": true,
+      "level": 2
+     },
+     "text": {
+      "format": 1,
+      "content": "<p>Quando o covil entra em alerta. Reforços: @UUID[RollTable.ydzQv2dN62q5lkIO]{T-06}.</p>\n<table>\n<thead>\n<tr>\n<th>Área</th>\n<th>Quem</th>\n<th>O que faz</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>2</td>\n<td>Roca</td>\n<td>Voa e ataca o que parecer ameaça.</td>\n</tr>\n<tr>\n<td>3</td>\n<td>Hydia e ursos</td>\n<td>Hydia reúne a tribo (15A a 15D) e caça; o urso adulto persegue, o filhote fica.</td>\n</tr>\n<tr>\n<td>4, 5, 9, 10, 13</td>\n<td>Gigantes de pedra</td>\n<td>Perseguem quem tenta fugir; fora isso, ficam onde estão.</td>\n</tr>\n<tr>\n<td>6</td>\n<td>Gigante de pedra</td>\n<td>Investiga se ouvir a roca guinchar na área 2.</td>\n</tr>\n<tr>\n<td>11 e 12</td>\n<td>Pudins negros e roper</td>\n<td>Não saem da área.</td>\n</tr>\n<tr>\n<td>14</td>\n<td>Kayalithica e golem</td>\n<td>Ela fica; manda o golem atacar quem tentar escapar.</td>\n</tr>\n<tr>\n<td>15A a 15D</td>\n<td>Tribo Urso Azul</td>\n<td>Esperam o chamado de Hydia ou barulho próximo. Os da 15D soltam os monstros da ferrugem antes de sair.</td>\n</tr>\n</tbody>\n</table>"
+     },
+     "sort": 1900000,
+     "ownership": {
+      "default": -1
+     }
+    },
+    {
      "_id": "vC4oIa2L4H2ofzIV",
      "name": "O lorde",
      "type": "text",
@@ -510,7 +545,7 @@
       "format": 1,
       "content": "<p>Kayalithica, neutra e má, trata a chegada do grupo à câmara como blasfêmia. 170 PV, clava grande de adamantina e, uma vez na aventura, anima um gigante fossilizado como @UUID[Actor.jDDMftpk7gNPn04E]{Golem de pedra (fossilizado)}. Livro p. 155.</p>\n<p><strong>Segredo:</strong> as respostas do \"deus\" vêm de um primordial maligno preso sob as montanhas. Expor isso quebra a lealdade de parte do clã.</p>\n<p>Fichas: @UUID[Actor.ZN9IBItlUdSXjkoB]{Thane Kayalithica (n8)}, @UUID[Actor.tkp4fdCunMSuhkXW]{Thane Kayalithica (n10)}, @UUID[Actor.aSrlJQ4m8KhyKUe7]{Thane Kayalithica (n12)}.</p>"
      },
-     "sort": 1900000,
+     "sort": 2000000,
      "ownership": {
       "default": -1
      }
@@ -527,7 +562,7 @@
       "format": 1,
       "content": "<p>Gigantes dissidentes escondidos nas colinas: @UUID[Actor.Ko208BMnYhH5aljV]{Gigante de pedra dissidente}.</p>"
      },
-     "sort": 2000000,
+     "sort": 2100000,
      "ownership": {
       "default": -1
      }
@@ -544,7 +579,7 @@
       "format": 1,
       "content": "<p>A concha está com Kayalithica. A clava de adamantina não tem bônus mágico, mas muda de tamanho para quem se sintoniza. A carta dela a Storvald está em @UUID[JournalEntry.8kEm0F6fo9DyoaMQ]{H-05 Mensagem de Kayalithica a Storvald}. Livro p. 155.</p>"
      },
-     "sort": 2100000,
+     "sort": 2200000,
      "ownership": {
       "default": -1
      }
@@ -561,7 +596,7 @@
       "format": 1,
       "content": "<ul>\n<li><strong>Nível 8:</strong> evite o alerta geral.</li>\n<li><strong>Nível 10:</strong> a roca entra no combate final e há 1 ação de covil.</li>\n<li><strong>Nível 12:</strong> o primordial concede a Kayalithica um tremor, além de +25% de PV e recursos lendários.</li>\n</ul>"
      },
-     "sort": 2200000,
+     "sort": 2300000,
      "ownership": {
       "default": -1
      }
@@ -578,7 +613,7 @@
       "format": 1,
       "content": "<p>Llorkh e Orlbar respiram. A tribo Blue Bear pode ser libertada da aliança.</p>"
      },
-     "sort": 2300000,
+     "sort": 2400000,
      "ownership": {
       "default": -1
      }
@@ -21460,7 +21495,149 @@
    }
   }
  ],
- "tables": [],
+ "tables": [
+  {
+   "_id": "ydzQv2dN62q5lkIO",
+   "name": "T-06 · Reforços de Deadstone Cleft (fim de cada hora)",
+   "formula": "1d100",
+   "replacement": true,
+   "displayRoll": true,
+   "folder": "5i9onjVFqTyXdfFa",
+   "sort": 0,
+   "ownership": {
+    "default": 0
+   },
+   "results": [
+    {
+     "_id": "3aRFufHo2dTDIm5a",
+     "type": "text",
+     "name": "",
+     "description": "Ninguém chega.",
+     "img": "icons/svg/d20-black.svg",
+     "weight": 50,
+     "range": [
+      1,
+      50
+     ],
+     "drawn": false
+    },
+    {
+     "_id": "pPVkaj79dIjSS3aw",
+     "type": "text",
+     "name": "",
+     "description": "Um gigante de pedra com 1d4 anões presos numa rede. @UUID[Actor.ZN0sJCH7RTMayiqe]{Stone Giant}",
+     "img": "icons/svg/d20-black.svg",
+     "weight": 10,
+     "range": [
+      51,
+      60
+     ],
+     "drawn": false
+    },
+    {
+     "_id": "rY4rZvBjEq7TlqOh",
+     "type": "text",
+     "name": "",
+     "description": "Um gigante de pedra com um companheiro animal (urso das cavernas ou cabra gigante). @UUID[Actor.ZN0sJCH7RTMayiqe]{Stone Giant}",
+     "img": "icons/svg/d20-black.svg",
+     "weight": 5,
+     "range": [
+      61,
+      65
+     ],
+     "drawn": false
+    },
+    {
+     "_id": "5sKDO8vWwyAes7lt",
+     "type": "text",
+     "name": "",
+     "description": "Um gigante de pedra pastoreando 2d6 cabras. @UUID[Actor.ZN0sJCH7RTMayiqe]{Stone Giant}",
+     "img": "icons/svg/d20-black.svg",
+     "weight": 5,
+     "range": [
+      66,
+      70
+     ],
+     "drawn": false
+    },
+    {
+     "_id": "jQRLUxIun9zuOLCU",
+     "type": "text",
+     "name": "",
+     "description": "2d6 guerreiros Urso Azul voltando de uma caçada fracassada. @UUID[Actor.h8sQ792DZ6OD1lY7]{Tribal Warrior}",
+     "img": "icons/svg/d20-black.svg",
+     "weight": 10,
+     "range": [
+      71,
+      80
+     ],
+     "drawn": false
+    },
+    {
+     "_id": "71uiUmM0mZbzaIsF",
+     "type": "text",
+     "name": "",
+     "description": "1d4 berserkers Urso Azul voltando de um ataque com 2d6 cabeças. @UUID[Actor.nDc1MH5ZXGqy8ShD]{Berserker}",
+     "img": "icons/svg/d20-black.svg",
+     "weight": 5,
+     "range": [
+      81,
+      85
+     ],
+     "drawn": false
+    },
+    {
+     "_id": "SCo6HQoFhEsskl4b",
+     "type": "text",
+     "name": "",
+     "description": "1d4 batedores e um xamã Urso Azul com notícias de outros clãs. @UUID[Actor.XVjGDivFilEi9g5P]{Uthgardt Shaman}",
+     "img": "icons/svg/d20-black.svg",
+     "weight": 5,
+     "range": [
+      86,
+      90
+     ],
+     "drawn": false
+    },
+    {
+     "_id": "4Q4HY4Kiol3meXYZ",
+     "type": "text",
+     "name": "",
+     "description": "Um gigante de pedra com um saco de armas e armaduras de um campo de batalha distante. @UUID[Actor.ZN0sJCH7RTMayiqe]{Stone Giant}",
+     "img": "icons/svg/d20-black.svg",
+     "weight": 5,
+     "range": [
+      91,
+      95
+     ],
+     "drawn": false
+    },
+    {
+     "_id": "VRFomtLxgMmYhtQb",
+     "type": "text",
+     "name": "",
+     "description": "1d4+1 gigantes de pedra, cada um com 2d6 x 10 gemas de 100 po. @UUID[Actor.ZN0sJCH7RTMayiqe]{Stone Giant}",
+     "img": "icons/svg/d20-black.svg",
+     "weight": 5,
+     "range": [
+      96,
+      100
+     ],
+     "drawn": false
+    }
+   ],
+   "flags": {
+    "skt-remix-ptbr": {
+     "code": "T-06-deadstone"
+    }
+   },
+   "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "dnd5e",
+    "systemVersion": "6.1.2"
+   }
+  }
+ ],
  "macros": [
   {
    "_id": "Lrytf0bZDeUuiJLn",

@@ -1,0 +1,38 @@
+# T-06: reforços por covil (livro, capítulos 5, 6 e 8), com palavras próprias.
+# Só três covis têm rolagem de reforços no livro; os demais têm o quadro de alarme no journal.
+
+T-06-grudd:
+  journal: J4.1
+  nome: "T-06 · Reforços de Grudd Haug (fim de cada hora)"
+  dado: 100
+  resultados:
+    - [1, 50, "Ninguém chega.", null]
+    - [51, 60, "Um gigante da colina trazendo um animal vivo (porco, ovelha, bode, vaca, pônei ou mula).", hill-giant]
+    - [61, 70, "2d4 bugbears com cestas de maçãs, cenouras ou batatas.", bugbear]
+    - [71, 80, "Um senhor da guerra hobgoblin montado em um wyvern, que pousa perto da área 1.", wyvern]
+    - [81, 90, "3d6 orcs Escudo de Gelo e um chefe de guerra, descendo o rio em jangadas.", orc-comum]
+    - [91, 100, "1d4+1 gigantes da colina com peixe, picles ou açúcar.", hill-giant]
+
+T-06-deadstone:
+  journal: J4.2
+  nome: "T-06 · Reforços de Deadstone Cleft (fim de cada hora)"
+  dado: 100
+  resultados:
+    - [1, 50, "Ninguém chega.", null]
+    - [51, 60, "Um gigante de pedra com 1d4 anões presos numa rede.", stone-giant]
+    - [61, 65, "Um gigante de pedra com um companheiro animal (urso das cavernas ou cabra gigante).", stone-giant]
+    - [66, 70, "Um gigante de pedra pastoreando 2d6 cabras.", stone-giant]
+    - [71, 80, "2d6 guerreiros Urso Azul voltando de uma caçada fracassada.", tribal-warrior]
+    - [81, 85, "1d4 berserkers Urso Azul voltando de um ataque com 2d6 cabeças.", berserker]
+    - [86, 90, "1d4 batedores e um xamã Urso Azul com notícias de outros clãs.", xama-uthgardt]
+    - [91, 95, "Um gigante de pedra com um saco de armas e armaduras de um campo de batalha distante.", stone-giant]
+    - [96, 100, "1d4+1 gigantes de pedra, cada um com 2d6 x 10 gemas de 100 po.", stone-giant]
+
+T-06-ironslag:
+  journal: J4.4
+  nome: "T-06 · Reforços de Ironslag (um por dia e um por noite)"
+  dado: 100
+  resultados:
+    - [1, 60, "Ninguém chega.", null]
+    - [61, 85, "Um gigante do fogo com um bastão do Vonindod e um fragmento pequeno do colosso. Entra pela área 28.", fire-giant]
+    - [86, 100, "Um gigante do fogo com o bastão, um capitão hobgoblin e 3d6 hobgoblins arrastando um fragmento gigante. Entram pela área 28.", fire-giant]

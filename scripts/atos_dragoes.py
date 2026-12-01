@@ -9,7 +9,7 @@ import yaml
 
 import mapas_c3
 import montar as m
-from documentos import ASSETS, MOD, Cena, aventura, pasta
+from documentos import ASSETS, MOD, Cena, aventura, macro, pasta
 from ids import doc_id
 
 PACOTE = "skt-dragoes"
@@ -67,7 +67,7 @@ def pastas_de_atores(slugs: list[str]) -> list[dict]:
 
 def pastas_comuns() -> tuple[list[dict], dict]:
     docs, ids = [], {}
-    for tipo in ("JournalEntry", "Scene"):
+    for tipo in ("JournalEntry", "Scene", "Macro"):
         raiz = pasta(tipo, "SKT", f"{tipo}|SKT")
         filho = pasta(tipo, "Corte das Escamas", f"{tipo}|Corte", raiz["_id"])
         docs += [raiz, filho]
@@ -125,7 +125,10 @@ def montar(textos: dict, nomes_cenas: dict) -> list[dict]:
                        700 + ordem * 10, folders=docs_pastas,
                        actors=[f"../_comum/atores/{s}.json" for s in atores],
                        items=[f"../_comum/itens-dragoes/{s}.json" for s in sorted(tesouro)],
-                       journal=journals, scenes=cenas)
+                       journal=journals, scenes=cenas,
+                       macros=[macro("M-05", "M-05 Retirada do dragão",
+                                     (m.RAIZ / "scripts" / "macros" / "M-05.js").read_text(encoding="utf-8"),
+                                     ids["Macro"])])
         capa = "art/capas/capa-corte-das-escamas.webp"
         if (m.MODULO / "assets" / capa).is_file():
             doc["img"] = f"{ASSETS}/{capa}"

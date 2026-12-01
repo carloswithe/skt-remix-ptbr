@@ -420,6 +420,23 @@
      }
     },
     {
+     "_id": "giOfuskLQBdizbqM",
+     "name": "Alarme: quem faz o quê",
+     "type": "text",
+     "title": {
+      "show": true,
+      "level": 2
+     },
+     "text": {
+      "format": 1,
+      "content": "<p>Quando o covil entra em alerta.</p>\n<table>\n<thead>\n<tr>\n<th>Área</th>\n<th>Quem</th>\n<th>O que faz</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>1A</td>\n<td>8 mephits de gelo</td>\n<td>Ficam.</td>\n</tr>\n<tr>\n<td>1E</td>\n<td>Nilraun</td>\n<td>Recua para a área 1G.</td>\n</tr>\n<tr>\n<td>1G</td>\n<td>2 gigantes e 2 lobos invernais</td>\n<td>Lutam até a morte pelos ovos do dragão.</td>\n</tr>\n<tr>\n<td>1H</td>\n<td>Coruja gigante</td>\n<td>Se for solta, voa até o Krigvind.</td>\n</tr>\n<tr>\n<td>2A</td>\n<td>3 gigantes</td>\n<td>Um sobe para soar a trombeta na área 2C.</td>\n</tr>\n<tr>\n<td>4D e 4E</td>\n<td>2 gigantes e Isendraug</td>\n<td>Os gigantes vigiam o dragão; Isendraug muda de lado se tiver os ovos de volta.</td>\n</tr>\n<tr>\n<td>5</td>\n<td>8 yetis</td>\n<td>Perseguem intrusos; fora isso, ficam.</td>\n</tr>\n<tr>\n<td>7</td>\n<td>Gigante, 18 guerreiros, 3 yetis</td>\n<td>Com a trombeta, usam os botes: o gigante e metade dos guerreiros vão à cabana do jarl, o resto à doca seca.</td>\n</tr>\n<tr>\n<td>9</td>\n<td>2 gigantes</td>\n<td>Com a trombeta, vão para a área 2A.</td>\n</tr>\n</tbody>\n</table>"
+     },
+     "sort": 1400000,
+     "ownership": {
+      "default": -1
+     }
+    },
+    {
      "_id": "k1qsbhXN7LAhV9l1",
      "name": "O lorde",
      "type": "text",
@@ -431,7 +448,7 @@
       "format": 1,
       "content": "<p>Storvald tem 189 PV, Sabedoria e Carisma 16, magias de patrulheiro e uma blood stone presa a uma corrente. Livro p. 167.</p>\n<p>Fichas: @UUID[Actor.9MdorC065lrTplnY]{Jarl Storvald (n8)}, @UUID[Actor.02lkReTHZ6K0ZYQy]{Jarl Storvald (n10)}, @UUID[Actor.k7waK50wdyqPaxrz]{Jarl Storvald (n12)}.</p>"
      },
-     "sort": 1400000,
+     "sort": 1500000,
      "ownership": {
       "default": -1
      }
@@ -448,7 +465,7 @@
       "format": 1,
       "content": "<ul>\n<li>@UUID[Actor.RjDb6vjrgVYKJJGK]{Isendraug} e @UUID[Actor.BzWeNgfhNNa4otWK]{Cryovain} servem porque os ovos são reféns.</li>\n<li>@UUID[Actor.cC5o6NDSR0gxxuYE]{Nilraun Dhaerlost}, mago Zhentarim, trai o jarl quando convier.</li>\n</ul>\n<p><strong>Dragão acorrentado:</strong> a palavra de comando <em>uvenfetter</em>, dita com uma ação bônus a até 18 m, solta as quatro correntes. Só Storvald e Nilraun a sabem. Cada corrente: CA 20, 20 PV, limiar 20; ou Força CD 27. Livro p. 168.</p>"
      },
-     "sort": 1500000,
+     "sort": 1600000,
      "ownership": {
       "default": -1
      }
@@ -465,7 +482,7 @@
       "format": 1,
       "content": "<p>Tesouro na cabana do jarl. A concha está com Storvald. Há sete ovos de dragão branco guardados no trono (CA 14, 20 PV). Livro p. 161 a 167.</p>"
      },
-     "sort": 1600000,
+     "sort": 1700000,
      "ownership": {
       "default": -1
      }
@@ -482,7 +499,7 @@
       "format": 1,
       "content": "<ul>\n<li><strong>Nível 8:</strong> invadir antes do retorno.</li>\n<li><strong>Nível 10:</strong> Storvald chega com Cryovain; 1 ação de covil.</li>\n<li><strong>Nível 12:</strong> Cryovain e Isendraug lutam pelo jarl. Libertar Cryovain e devolver os ovos vira o combate.</li>\n</ul>"
      },
-     "sort": 1700000,
+     "sort": 1800000,
      "ownership": {
       "default": -1
      }
@@ -499,7 +516,7 @@
       "format": 1,
       "content": "<p>O litoral volta ao normal. Os dragões brancos cobram ou fogem (gancho para o arco A4).</p>"
      },
-     "sort": 1800000,
+     "sort": 1900000,
      "ownership": {
       "default": -1
      }

@@ -403,6 +403,23 @@
      }
     },
     {
+     "_id": "s51xff9C5aKAKEF6",
+     "name": "Alarme: quem faz o quê",
+     "type": "text",
+     "title": {
+      "show": true,
+      "level": 2
+     },
+     "text": {
+      "format": 1,
+      "content": "<p>Quando o covil entra em alerta.</p>\n<table>\n<thead>\n<tr>\n<th>Área</th>\n<th>Quem</th>\n<th>O que faz</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>1 e 11</td>\n<td>Simulacros de aarakocra</td>\n<td>Ficam; os da área 11 ajudam os elementais da 10.</td>\n</tr>\n<tr>\n<td>5</td>\n<td>5 gigantes das nuvens</td>\n<td>Reúnem-se na área 6; um fica e os outros sobem para as balistas.</td>\n</tr>\n<tr>\n<td>7 e 8</td>\n<td>Grifos e Sansuri</td>\n<td>Sansuri solta os grifos, que circulam o castelo atacando, e vai à área 6.</td>\n</tr>\n<tr>\n<td>14</td>\n<td>Cressaro</td>\n<td>Vai ao encontro de Sansuri na área 6.</td>\n</tr>\n<tr>\n<td>22 e 23</td>\n<td>Gigantes e crianças</td>\n<td>As crianças ficam na 22 à noite e na 23 de dia.</td>\n</tr>\n<tr>\n<td>26</td>\n<td>Simulacros e elemental da água</td>\n<td>Os simulacros vão à 29 se ouvirem luta; o elemental fica na fonte.</td>\n</tr>\n<tr>\n<td>28</td>\n<td>Thullen e arbustos</td>\n<td>Thullen vai à 23 proteger as crianças; os arbustos guardam a estufa.</td>\n</tr>\n<tr>\n<td>29</td>\n<td>6 simulacros</td>\n<td>Vão para as áreas 30 a 33; os da 26 chegam 2 rodadas depois de uma luta aqui.</td>\n</tr>\n<tr>\n<td>32</td>\n<td>2 caçadores invisíveis</td>\n<td>Ficam.</td>\n</tr>\n</tbody>\n</table>"
+     },
+     "sort": 1300000,
+     "ownership": {
+      "default": -1
+     }
+    },
+    {
      "_id": "nTjwv82dIfEhAFSG",
      "name": "O lorde",
      "type": "text",
@@ -414,7 +431,7 @@
       "format": 1,
       "content": "<p>Sansuri, neutra e má, usa máscara e lança. Conjuradora de nível 13. Desconfia de quem diz conhecer marcos ostorianos, e testes para enganá-la têm desvantagem. Abaixo de meia vida, voa para a torre (áreas 31 a 33). Vencida, negocia a concha. Livro p. 190 e 194.</p>\n<p>Fichas: @UUID[Actor.WpXcEw2RJmnHxqK9]{Countess Sansuri (n8)}, @UUID[Actor.0CZRh5er81jsThku]{Countess Sansuri (n10)}, @UUID[Actor.wJx5mQnlVG1TvBH6]{Countess Sansuri (n12)}.</p>"
      },
-     "sort": 1300000,
+     "sort": 1400000,
      "ownership": {
       "default": -1
      }
@@ -431,7 +448,7 @@
       "format": 1,
       "content": "<ul>\n<li>@UUID[Actor.Pgc0ULRdYaVAwSRZ]{Felgolos}, preso na masmorra (área 8) com coleira e focinheira. Ela guarda a chave dos cadeados na oficina.</li>\n<li>@UUID[Actor.RcKh7iV0bGHB2z18]{Cressaro} e @UUID[Actor.TcVSueE5fMu4KJdH]{Count Thullen} podem ser negociados, assim como os servos.</li>\n</ul>"
      },
-     "sort": 1400000,
+     "sort": 1500000,
      "ownership": {
       "default": -1
      }
@@ -448,7 +465,7 @@
       "format": 1,
       "content": "<p><strong>Pegadinha:</strong> a concha está numa arca secreta de Leomund que só Sansuri invoca. A máscara vale 250 po como arte. Livro p. 189 e 194.</p>"
      },
-     "sort": 1500000,
+     "sort": 1600000,
      "ownership": {
       "default": -1
      }
@@ -465,7 +482,7 @@
       "format": 1,
       "content": "<ul>\n<li><strong>Nível 8:</strong> diplomacia ou furtividade.</li>\n<li><strong>Nível 10:</strong> castelo em alerta com balistas; 1 ação de covil.</li>\n<li><strong>Nível 12:</strong> Sansuri já usa um item de magia dracônica encontrado, além de +25% de PV e recursos lendários.</li>\n</ul>"
      },
-     "sort": 1600000,
+     "sort": 1700000,
      "ownership": {
       "default": -1
      }
@@ -482,7 +499,7 @@
       "format": 1,
       "content": "<p>O grupo pode ficar com a orbe de navegação e o castelo, uma base voadora para o Ato 6.</p>"
      },
-     "sort": 1700000,
+     "sort": 1800000,
      "ownership": {
       "default": -1
      }

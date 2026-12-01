@@ -51,6 +51,24 @@
    "color": null
   },
   {
+   "_id": "15Ki4EcrNKGRW2TY",
+   "name": "SKT",
+   "type": "RollTable",
+   "folder": null,
+   "sorting": "a",
+   "sort": 0,
+   "color": null
+  },
+  {
+   "_id": "5i9onjVFqTyXdfFa",
+   "name": "Ato 4",
+   "type": "RollTable",
+   "folder": "15Ki4EcrNKGRW2TY",
+   "sorting": "a",
+   "sort": 0,
+   "color": null
+  },
+  {
    "_id": "LMHsMxzsXWRA2xws",
    "name": "SKT",
    "type": "Macro",
@@ -416,6 +434,23 @@
      }
     },
     {
+     "_id": "UsJvoebs1aVyYD5t",
+     "name": "Alarme: quem faz o quê",
+     "type": "text",
+     "title": {
+      "show": true,
+      "level": 2
+     },
+     "text": {
+      "format": 1,
+      "content": "<p>Quando o covil entra em alerta. Reforços: @UUID[RollTable.J8E08BbSvr8N8Hge]{T-06}.</p>\n<table>\n<thead>\n<tr>\n<th>Área</th>\n<th>Quem</th>\n<th>O que faz</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>10</td>\n<td>2 salamandras</td>\n<td>Se morrerem, os escravos tentam fugir das minas.</td>\n</tr>\n<tr>\n<td>12</td>\n<td>Gigante do fogo e 8 orcs</td>\n<td>Ficam.</td>\n</tr>\n<tr>\n<td>15 e 21</td>\n<td>Gigantes</td>\n<td>Vão à área 20 se a cadeia de baldes parar.</td>\n</tr>\n<tr>\n<td>18</td>\n<td>Brazalt e 4 ogros</td>\n<td>Investigam paradas na área 17; ferido, Brazalt corre para a 31.</td>\n</tr>\n<tr>\n<td>22</td>\n<td>7 cães infernais</td>\n<td>Ficam presos até alguém soltá-los.</td>\n</tr>\n<tr>\n<td>23</td>\n<td>6 hobgoblins e 6 orcs presos</td>\n<td>Os hobgoblins vigiam; os orcs, se soltos, atacam os intrusos.</td>\n</tr>\n<tr>\n<td>25</td>\n<td>30 goblins</td>\n<td>Recuam para a área 31.</td>\n</tr>\n<tr>\n<td>28</td>\n<td>Zalto e 2 cães infernais</td>\n<td>Vão à área 20 se a cadeia parar.</td>\n</tr>\n<tr>\n<td>30</td>\n<td>Golem de ferro</td>\n<td>Fica até ser ativado.</td>\n</tr>\n<tr>\n<td>31</td>\n<td>Brimskarda e servos</td>\n<td>Ela fica supervisionando.</td>\n</tr>\n<tr>\n<td>34 e 35</td>\n<td>Gigantes da fundição</td>\n<td>Respondem a barulho na 34; vão à área 20 se a cadeia parar.</td>\n</tr>\n</tbody>\n</table>"
+     },
+     "sort": 1400000,
+     "ownership": {
+      "default": -1
+     }
+    },
+    {
      "_id": "eUXobDz5OhXpJkNb",
      "name": "O lorde",
      "type": "text",
@@ -427,7 +462,7 @@
       "format": 1,
       "content": "<p>Zalto tem 221 PV, Inteligência 14, anel de resistência a relâmpago e um martelo de ferro cuja cabeça é uma gaiola (+11, 28 de dano, dois ataques). Livro p. 186.</p>\n<p><strong>Família:</strong> @UUID[Actor.iafefqanrpHSA5EG]{Duchess Brimskarda}, @UUID[Actor.32N3qLZHRgT7BsNK]{Grishild} e @UUID[Actor.zlxkLXqEJFstcZoy]{Brazalt}.</p>\n<p>Fichas: @UUID[Actor.4fAGBTzIPphVH2GY]{Duke Zalto (n8)}, @UUID[Actor.guPmMWpE7SO7oBjr]{Duke Zalto (n10)}, @UUID[Actor.0oOpUUtlTTIN8q9q]{Duke Zalto (n12)}.</p>"
      },
-     "sort": 1400000,
+     "sort": 1500000,
      "ownership": {
       "default": -1
      }
@@ -444,7 +479,7 @@
       "format": 1,
       "content": "<p>Os escravos, entre eles anões, e patrulhas de Citadel Adbar. No povo iaque, ninguém é de confiança: @UUID[Actor.eV4D9R8hfZUIedK5]{Chefe Kartha-Kaya}.</p>"
      },
-     "sort": 1500000,
+     "sort": 1600000,
      "ownership": {
       "default": -1
      }
@@ -461,7 +496,7 @@
       "format": 1,
       "content": "<p>A concha está com Zalto. A carta dele aos outros lordes está em @UUID[JournalEntry.TiDYr30okKuzvQ6h]{H-04 Carta de Zalto aos lordes}.</p>"
      },
-     "sort": 1600000,
+     "sort": 1700000,
      "ownership": {
       "default": -1
      }
@@ -478,7 +513,7 @@
       "format": 1,
       "content": "<ul>\n<li><strong>Nível 8:</strong> sabotagem em vez de guerra aberta.</li>\n<li><strong>Nível 10:</strong> os drows chegam durante a invasão; 1 ação de covil.</li>\n<li><strong>Nível 12:</strong> @UUID[Actor.8wtLfe61ZpSbGN4Z]{Maegera, the Dawn Titan} é libertado e todos precisam lidar com o primordial.</li>\n</ul>"
      },
-     "sort": 1700000,
+     "sort": 1800000,
      "ownership": {
       "default": -1
      }
@@ -495,7 +530,7 @@
       "format": 1,
       "content": "<p>O Vonindod para. As cidadelas anãs se aliam ao grupo no Ato 6.</p>"
      },
-     "sort": 1800000,
+     "sort": 1900000,
      "ownership": {
       "default": -1
      }
@@ -11843,7 +11878,71 @@
    }
   }
  ],
- "tables": [],
+ "tables": [
+  {
+   "_id": "J8E08BbSvr8N8Hge",
+   "name": "T-06 · Reforços de Ironslag (um por dia e um por noite)",
+   "formula": "1d100",
+   "replacement": true,
+   "displayRoll": true,
+   "folder": "5i9onjVFqTyXdfFa",
+   "sort": 0,
+   "ownership": {
+    "default": 0
+   },
+   "results": [
+    {
+     "_id": "CJ71Hl5W6ANt0RW7",
+     "type": "text",
+     "name": "",
+     "description": "Ninguém chega.",
+     "img": "icons/svg/d20-black.svg",
+     "weight": 60,
+     "range": [
+      1,
+      60
+     ],
+     "drawn": false
+    },
+    {
+     "_id": "UMta1Ponw0NLlGNk",
+     "type": "text",
+     "name": "",
+     "description": "Um gigante do fogo com um bastão do Vonindod e um fragmento pequeno do colosso. Entra pela área 28. @UUID[Actor.mSEh4TnaAirvg2Ub]{Fire Giant}",
+     "img": "icons/svg/d20-black.svg",
+     "weight": 25,
+     "range": [
+      61,
+      85
+     ],
+     "drawn": false
+    },
+    {
+     "_id": "hbVMUUaJfvcgXmWM",
+     "type": "text",
+     "name": "",
+     "description": "Um gigante do fogo com o bastão, um capitão hobgoblin e 3d6 hobgoblins arrastando um fragmento gigante. Entram pela área 28. @UUID[Actor.mSEh4TnaAirvg2Ub]{Fire Giant}",
+     "img": "icons/svg/d20-black.svg",
+     "weight": 15,
+     "range": [
+      86,
+      100
+     ],
+     "drawn": false
+    }
+   ],
+   "flags": {
+    "skt-remix-ptbr": {
+     "code": "T-06-ironslag"
+    }
+   },
+   "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "dnd5e",
+    "systemVersion": "6.1.2"
+   }
+  }
+ ],
  "macros": [
   {
    "_id": "Lrytf0bZDeUuiJLn",

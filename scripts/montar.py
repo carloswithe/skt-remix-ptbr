@@ -384,7 +384,7 @@ def main() -> None:
     lig = Ligacoes(textos, nomes_cenas)
 
     # ---- Ato 0
-    docs_pastas, ids = pastas("Ato 0", {"JournalEntry": [], "Scene": [], "Macro": [], "Playlist": []})
+    docs_pastas, ids = pastas("Ato 0", {"JournalEntry": [], "Scene": [], "Macro": [], "Playlist": [], "RollTable": []})
     journals = [montar_journal(c, textos[c], lig, ids["JournalEntry"])
                 for c in ("J0.1", "J0.2", "J0.3", "J0.4", "J0.G1", "J0.G2", "J0.G3", "J0.G4", "J0.R")]
     h01 = montar_journal("H-01", textos["H-01"], lig, ids["JournalEntry"])
@@ -398,7 +398,8 @@ def main() -> None:
     ato0 = aventura("ato0", "SKT 0: Sessão Zero e Guia",
                     "<p>Importe primeiro. Guia do jogador, guia do Mestre, relógios, pistas e o mapa do Norte.</p>", 0,
                     folders=docs_pastas, journal=journals + [h01], scenes=cenas, macros=macros,
-                    playlists=[playlist(n, ids["Playlist"]) for n in PLAYLISTS])
+                    playlists=[playlist(n, ids["Playlist"]) for n in PLAYLISTS],
+                    tables=[t for t in tabelas_ato3(ids["RollTable"]) if t["flags"][MOD]["code"] == "T-04"])
     ato0["img"] = f"{ASSETS}/art/capas/capa-ato0.webp"
     ato0["caption"] = "<p>Preparação</p>"
     gravar("skt-ato0", ato0)

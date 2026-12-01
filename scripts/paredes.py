@@ -3,14 +3,18 @@
 Uso:
     python scripts/paredes.py coordenadas S1-02 [--nivel terreo] [--caixa x1 y1 x2 y2]
     python scripts/paredes.py previa S1-02
+    python scripts/paredes.py reimportar S1-02    # traz as correções de entrada/modelo/ajustes/S1-02.json
+    python scripts/paredes.py converter           # monta de novo todas as cenas (o mesmo que montar.py)
 
 Dados em dados/paredes/<codigo>.yaml. A conversão para documentos do Foundry é feita
 por scripts/montar.py, com os construtores de documentos.py.
 """
 import argparse
+import subprocess
 import sys
 from pathlib import Path
 
+import ajustes
 import yaml
 from PIL import Image, ImageDraw, ImageFont
 
@@ -105,15 +109,22 @@ def previa(codigo: str, caixa=None, largura: int = 1500, nome: str | None = None
 def main() -> None:
     sys.stdout.reconfigure(encoding="utf-8")
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
-    ap.add_argument("acao", choices=["coordenadas", "previa"])
-    ap.add_argument("codigo")
+    ap.add_argument("acao", choices=["coordenadas", "previa", "reimportar", "converter"])
+    ap.add_argument("codigo", nargs="?")
     ap.add_argument("--nivel")
     ap.add_argument("--caixa", nargs=4, type=int)
     ap.add_argument("--largura", type=int, default=1500)
     ap.add_argument("--cada", type=int, default=1)
     ap.add_argument("--nome")
     a = ap.parse_args()
-    if a.acao == "coordenadas":
+    if a.acao == "converter":
+        subprocess.run([sys.executable, str(RAIZ / "scripts" / "montar.py")], check=True)
+        return
+    if not a.codigo:
+        ap.error("informe o código da cena")
+    if a.acao == "reimportar":
+        ajustes.reimportar(a.codigo)
+    elif a.acao == "coordenadas":
         print(coordenadas(a.codigo, a.nivel, a.caixa, a.largura, a.cada, a.nome).relative_to(RAIZ))
     else:
         for s in previa(a.codigo, a.caixa, a.largura, a.nome):

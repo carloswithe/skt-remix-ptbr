@@ -11,6 +11,7 @@ import re
 import sys
 from pathlib import Path
 
+import ajustes
 import andares
 import markdown
 import povoar
@@ -585,6 +586,7 @@ def main() -> None:
     for c in ato0["scenes"] + ato1["scenes"] + ato2["scenes"] + ato3["scenes"] + demais:
         print(f"{c['name']}: {len(c['walls'])} paredes, {len(c['lights'])} luzes, {len(c['tokens'])} tokens, {len(c['notes'])} notas")
     print(f"journals: ato0 {len(ato0['journal'])}, ato1 {len(ato1['journal'])}")
+    ajustes.aplicar_tudo()
 
 
 if __name__ == "__main__":

@@ -39,7 +39,2154 @@
    "sort": 0
   }
  ],
- "walls": [],
+ "walls": [
+  {
+   "_key": "!scenes.walls!3ZHKCl2fONsOH8Tb.eBhDS0pc6F8lhqXr",
+   "_id": "eBhDS0pc6F8lhqXr",
+   "c": [
+    73,
+    2870,
+    73,
+    125
+   ],
+   "levels": [
+    "1aXZLxhlxpf1tdpm"
+   ],
+   "move": 20,
+   "sight": 20,
+   "light": 20,
+   "sound": 20
+  },
+  {
+   "_key": "!scenes.walls!3ZHKCl2fONsOH8Tb.x0Ucy8yfNkBJb4hD",
+   "_id": "x0Ucy8yfNkBJb4hD",
+   "c": [
+    73,
+    125,
+    1206,
+    125
+   ],
+   "levels": [
+    "1aXZLxhlxpf1tdpm"
+   ],
+   "move": 20,
+   "sight": 20,
+   "light": 20,
+   "sound": 20
+  },
+  {
+   "_key": "!scenes.walls!3ZHKCl2fONsOH8Tb.reCQOlpDZiPpTaLj",
+   "_id": "reCQOlpDZiPpTaLj",
+   "c": [
+    1206,
+    125,
+    1249,
+    234
+   ],
+   "levels": [
+    "1aXZLxhlxpf1tdpm"
+   ],
+   "move": 20,
+   "sight": 20,
+   "light": 20,
+   "sound": 20
+  },
+  {
+   "_key": "!scenes.walls!3ZHKCl2fONsOH8Tb.fm1WTYtv7PI0gK21",
+   "_id": "fm1WTYtv7PI0gK21",
+   "c": [
+    1249,
+    234,
+    1728,
+    670
+   ],
+   "levels": [
+    "1aXZLxhlxpf1tdpm"
+   ],
+   "move": 20,
+   "sight": 20,
+   "light": 20,
+   "sound": 20
+  },
+  {
+   "_key": "!scenes.walls!3ZHKCl2fONsOH8Tb.PqzdiF3bE8aujwYs",
+   "_id": "PqzdiF3bE8aujwYs",
+   "c": [
+    1728,
+    670,
+    2338,
+    975
+   ],
+   "levels": [
+    "1aXZLxhlxpf1tdpm"
+   ],
+   "move": 20,
+   "sight": 20,
+   "light": 20,
+   "sound": 20
+  },
+  {
+   "_key": "!scenes.walls!3ZHKCl2fONsOH8Tb.a9ihWCLgbtpcJ8PR",
+   "_id": "a9ihWCLgbtpcJ8PR",
+   "c": [
+    2338,
+    975,
+    2861,
+    1193
+   ],
+   "levels": [
+    "1aXZLxhlxpf1tdpm"
+   ],
+   "move": 20,
+   "sight": 20,
+   "light": 20,
+   "sound": 20
+  },
+  {
+   "_key": "!scenes.walls!3ZHKCl2fONsOH8Tb.8DqURxnU35SaKSIO",
+   "_id": "8DqURxnU35SaKSIO",
+   "c": [
+    2861,
+    1193,
+    3209,
+    1171
+   ],
+   "levels": [
+    "1aXZLxhlxpf1tdpm"
+   ],
+   "move": 20,
+   "sight": 20,
+   "light": 20,
+   "sound": 20
+  },
+  {
+   "_key": "!scenes.walls!3ZHKCl2fONsOH8Tb.FcZFxY9HKdLjTAQN",
+   "_id": "FcZFxY9HKdLjTAQN",
+   "c": [
+    3209,
+    1171,
+    3384,
+    1193
+   ],
+   "levels": [
+    "1aXZLxhlxpf1tdpm"
+   ],
+   "move": 20,
+   "sight": 20,
+   "light": 20,
+   "sound": 20
+  },
+  {
+   "_key": "!scenes.walls!3ZHKCl2fONsOH8Tb.dRuAWC5xYwz0jjYu",
+   "_id": "dRuAWC5xYwz0jjYu",
+   "c": [
+    3384,
+    1193,
+    3863,
+    1476
+   ],
+   "levels": [
+    "1aXZLxhlxpf1tdpm"
+   ],
+   "move": 20,
+   "sight": 20,
+   "light": 20,
+   "sound": 20
+  },
+  {
+   "_key": "!scenes.walls!3ZHKCl2fONsOH8Tb.orKQeZkqFB5j2NMT",
+   "_id": "orKQeZkqFB5j2NMT",
+   "c": [
+    3863,
+    1476,
+    3928,
+    1519
+   ],
+   "levels": [
+    "1aXZLxhlxpf1tdpm"
+   ],
+   "move": 20,
+   "sight": 20,
+   "light": 20,
+   "sound": 20
+  },
+  {
+   "_key": "!scenes.walls!3ZHKCl2fONsOH8Tb.8Ols4nI8VrRv6KPg",
+   "_id": "8Ols4nI8VrRv6KPg",
+   "c": [
+    3928,
+    1519,
+    3928,
+    2870
+   ],
+   "levels": [
+    "1aXZLxhlxpf1tdpm"
+   ],
+   "move": 20,
+   "sight": 20,
+   "light": 20,
+   "sound": 20
+  },
+  {
+   "_key": "!scenes.walls!3ZHKCl2fONsOH8Tb.Ly2OSwvmiEKObxA5",
+   "_id": "Ly2OSwvmiEKObxA5",
+   "c": [
+    3928,
+    2870,
+    3601,
+    2870
+   ],
+   "levels": [
+    "1aXZLxhlxpf1tdpm"
+   ],
+   "move": 20,
+   "sight": 20,
+   "light": 20,
+   "sound": 20
+  },
+  {
+   "_key": "!scenes.walls!3ZHKCl2fONsOH8Tb.eabRtkV4OLVE0MOF",
+   "_id": "eabRtkV4OLVE0MOF",
+   "c": [
+    1641,
+    2870,
+    73,
+    2870
+   ],
+   "levels": [
+    "1aXZLxhlxpf1tdpm"
+   ],
+   "move": 20,
+   "sight": 20,
+   "light": 20,
+   "sound": 20
+  },
+  {
+   "_key": "!scenes.walls!3ZHKCl2fONsOH8Tb.7vRgMZkG9q3Oc0qj",
+   "_id": "7vRgMZkG9q3Oc0qj",
+   "c": [
+    2164,
+    2870,
+    3601,
+    2870
+   ],
+   "levels": [
+    "1aXZLxhlxpf1tdpm"
+   ],
+   "move": 20,
+   "sight": 20,
+   "light": 20,
+   "sound": 20
+  },
+  {
+   "_key": "!scenes.walls!3ZHKCl2fONsOH8Tb.9WyMrCSnAffCcCzd",
+   "_id": "9WyMrCSnAffCcCzd",
+   "c": [
+    1837,
+    2870,
+    2120,
+    2870
+   ],
+   "levels": [
+    "1aXZLxhlxpf1tdpm"
+   ],
+   "move": 20,
+   "sight": 20,
+   "light": 20,
+   "sound": 20,
+   "door": 1,
+   "ds": 0
+  },
+  {
+   "_key": "!scenes.walls!3ZHKCl2fONsOH8Tb.AuyomwylqJmvz36b",
+   "_id": "AuyomwylqJmvz36b",
+   "c": [
+    204,
+    256,
+    661,
+    256
+   ],
+   "levels": [
+    "1aXZLxhlxpf1tdpm"
+   ],
+   "move": 20,
+   "sight": 20,
+   "light": 20,
+   "sound": 20
+  },
+  {
+   "_key": "!scenes.walls!3ZHKCl2fONsOH8Tb.q4scycHMuSHFlPoZ",
+   "_id": "q4scycHMuSHFlPoZ",
+   "c": [
+    661,
+    256,
+    661,
+    387
+   ],
+   "levels": [
+    "1aXZLxhlxpf1tdpm"
+   ],
+   "move": 20,
+   "sight": 20,
+   "light": 20,
+   "sound": 20
+  },
+  {
+   "_key": "!scenes.walls!3ZHKCl2fONsOH8Tb.wrn5q05VpLv7NB3H",
+   "_id": "wrn5q05VpLv7NB3H",
+   "c": [
+    661,
+    387,
+    421,
+    387
+   ],
+   "levels": [
+    "1aXZLxhlxpf1tdpm"
+   ],
+   "move": 20,
+   "sight": 20,
+   "light": 20,
+   "sound": 20
+  },
+  {
+   "_key": "!scenes.walls!3ZHKCl2fONsOH8Tb.mGrEm5ArLlF0MCtd",
+   "_id": "mGrEm5ArLlF0MCtd",
+   "c": [
+    421,
+    387,
+    421,
+    583
+   ],
+   "levels": [
+    "1aXZLxhlxpf1tdpm"
+   ],
+   "move": 20,
+   "sight": 20,
+   "light": 20,
+   "sound": 20
+  },
+  {
+   "_key": "!scenes.walls!3ZHKCl2fONsOH8Tb.Ytp1parSfs7M2cp5",
+   "_id": "Ytp1parSfs7M2cp5",
+   "c": [
+    421,
+    583,
+    204,
+    583
+   ],
+   "levels": [
+    "1aXZLxhlxpf1tdpm"
+   ],
+   "move": 20,
+   "sight": 20,
+   "light": 20,
+   "sound": 20
+  },
+  {
+   "_key": "!scenes.walls!3ZHKCl2fONsOH8Tb.eduf8TLza89VBpz6",
+   "_id": "eduf8TLza89VBpz6",
+   "c": [
+    204,
+    583,
+    204,
+    256
+   ],
+   "levels": [
+    "1aXZLxhlxpf1tdpm"
+   ],
+   "move": 20,
+   "sight": 20,
+   "light": 20,
+   "sound": 20
+  },
+  {
+   "_key": "!scenes.walls!3ZHKCl2fONsOH8Tb.f1lbzlXV6g1R2qV0",
+   "_id": "f1lbzlXV6g1R2qV0",
+   "c": [
+    683,
+    213,
+    1075,
+    213
+   ],
+   "levels": [
+    "1aXZLxhlxpf1tdpm"
+   ],
+   "move": 20,
+   "sight": 20,
+   "light": 20,
+   "sound": 20
+  },
+  {
+   "_key": "!scenes.walls!3ZHKCl2fONsOH8Tb.huwjjcQasELm0KX5",
+   "_id": "huwjjcQasELm0KX5",
+   "c": [
+    1075,
+    213,
+    1075,
+    487
+   ],
+   "levels": [
+    "1aXZLxhlxpf1tdpm"
+   ],
+   "move": 20,
+   "sight": 20,
+   "light": 20,
+   "sound": 20
+  },
+  {
+   "_key": "!scenes.walls!3ZHKCl2fONsOH8Tb.i955THc9ATk51KWS",
+   "_id": "i955THc9ATk51KWS",
+   "c": [
+    1075,
+    487,
+    979,
+    487
+   ],
+   "levels": [
+    "1aXZLxhlxpf1tdpm"
+   ],
+   "move": 20,
+   "sight": 20,
+   "light": 20,
+   "sound": 20
+  },
+  {
+   "_key": "!scenes.walls!3ZHKCl2fONsOH8Tb.2ufDVqCc0zgkISO0",
+   "_id": "2ufDVqCc0zgkISO0",
+   "c": [
+    979,
+    487,
+    779,
+    487
+   ],
+   "levels": [
+    "1aXZLxhlxpf1tdpm"
+   ],
+   "move": 20,
+   "sight": 20,
+   "light": 20,
+   "sound": 20,
+   "door": 1,
+   "ds": 0
+  },
+  {
+   "_key": "!scenes.walls!3ZHKCl2fONsOH8Tb.xhCzR48sI6iNI4KS",
+   "_id": "xhCzR48sI6iNI4KS",
+   "c": [
+    779,
+    487,
+    683,
+    487
+   ],
+   "levels": [
+    "1aXZLxhlxpf1tdpm"
+   ],
+   "move": 20,
+   "sight": 20,
+   "light": 20,
+   "sound": 20
+  },
+  {
+   "_key": "!scenes.walls!3ZHKCl2fONsOH8Tb.kyqORlHdxf2Ng7WA",
+   "_id": "kyqORlHdxf2Ng7WA",
+   "c": [
+    683,
+    487,
+    683,
+    213
+   ],
+   "levels": [
+    "1aXZLxhlxpf1tdpm"
+   ],
+   "move": 20,
+   "sight": 20,
+   "light": 20,
+   "sound": 20
+  },
+  {
+   "_key": "!scenes.walls!3ZHKCl2fONsOH8Tb.ufdceoIWDm87S6PE",
+   "_id": "ufdceoIWDm87S6PE",
+   "c": [
+    1097,
+    539,
+    1293,
+    365
+   ],
+   "levels": [
+    "1aXZLxhlxpf1tdpm"
+   ],
+   "move": 20,
+   "sight": 20,
+   "light": 20,
+   "sound": 20
+  },
+  {
+   "_key": "!scenes.walls!3ZHKCl2fONsOH8Tb.rblo7wZomZIlswWv",
+   "_id": "rblo7wZomZIlswWv",
+   "c": [
+    1293,
+    365,
+    1641,
+    779
+   ],
+   "levels": [
+    "1aXZLxhlxpf1tdpm"
+   ],
+   "move": 20,
+   "sight": 20,
+   "light": 20,
+   "sound": 20
+  },
+  {
+   "_key": "!scenes.walls!3ZHKCl2fONsOH8Tb.0ktecBZjuicrCbwi",
+   "_id": "0ktecBZjuicrCbwi",
+   "c": [
+    1641,
+    779,
+    1510,
+    910
+   ],
+   "levels": [
+    "1aXZLxhlxpf1tdpm"
+   ],
+   "move": 20,
+   "sight": 20,
+   "light": 20,
+   "sound": 20
+  },
+  {
+   "_key": "!scenes.walls!3ZHKCl2fONsOH8Tb.Wg1rTcwooO3RKyyw",
+   "_id": "Wg1rTcwooO3RKyyw",
+   "c": [
+    1510,
+    910,
+    1097,
+    539
+   ],
+   "levels": [
+    "1aXZLxhlxpf1tdpm"
+   ],
+   "move": 20,
+   "sight": 20,
+   "light": 20,
+   "sound": 20
+  },
+  {
+   "_key": "!scenes.walls!3ZHKCl2fONsOH8Tb.IP4JwYAgHAlKi05I",
+   "_id": "IP4JwYAgHAlKi05I",
+   "c": [
+    1576,
+    670,
+    1990,
+    888
+   ],
+   "levels": [
+    "1aXZLxhlxpf1tdpm"
+   ],
+   "move": 20,
+   "sight": 20,
+   "light": 20,
+   "sound": 20
+  },
+  {
+   "_key": "!scenes.walls!3ZHKCl2fONsOH8Tb.IKpU7MD7jL5grd0n",
+   "_id": "IKpU7MD7jL5grd0n",
+   "c": [
+    1990,
+    888,
+    1815,
+    1149
+   ],
+   "levels": [
+    "1aXZLxhlxpf1tdpm"
+   ],
+   "move": 20,
+   "sight": 20,
+   "light": 20,
+   "sound": 20
+  },
+  {
+   "_key": "!scenes.walls!3ZHKCl2fONsOH8Tb.qsvhE1xZh4I3BJF4",
+   "_id": "qsvhE1xZh4I3BJF4",
+   "c": [
+    1815,
+    1149,
+    1532,
+    953
+   ],
+   "levels": [
+    "1aXZLxhlxpf1tdpm"
+   ],
+   "move": 20,
+   "sight": 20,
+   "light": 20,
+   "sound": 20
+  },
+  {
+   "_key": "!scenes.walls!3ZHKCl2fONsOH8Tb.zx95QreOzXwA83r1",
+   "_id": "zx95QreOzXwA83r1",
+   "c": [
+    1532,
+    953,
+    1576,
+    670
+   ],
+   "levels": [
+    "1aXZLxhlxpf1tdpm"
+   ],
+   "move": 20,
+   "sight": 20,
+   "light": 20,
+   "sound": 20
+  },
+  {
+   "_key": "!scenes.walls!3ZHKCl2fONsOH8Tb.fsaS7jVCW1ko2BoD",
+   "_id": "fsaS7jVCW1ko2BoD",
+   "c": [
+    204,
+    779,
+    443,
+    779
+   ],
+   "levels": [
+    "1aXZLxhlxpf1tdpm"
+   ],
+   "move": 20,
+   "sight": 20,
+   "light": 20,
+   "sound": 20
+  },
+  {
+   "_key": "!scenes.walls!3ZHKCl2fONsOH8Tb.cDibohQIdpH4mmnu",
+   "_id": "cDibohQIdpH4mmnu",
+   "c": [
+    443,
+    779,
+    443,
+    1062
+   ],
+   "levels": [
+    "1aXZLxhlxpf1tdpm"
+   ],
+   "move": 20,
+   "sight": 20,
+   "light": 20,
+   "sound": 20
+  },
+  {
+   "_key": "!scenes.walls!3ZHKCl2fONsOH8Tb.Hv6ujfrmTFqpM8pV",
+   "_id": "Hv6ujfrmTFqpM8pV",
+   "c": [
+    443,
+    1062,
+    204,
+    1062
+   ],
+   "levels": [
+    "1aXZLxhlxpf1tdpm"
+   ],
+   "move": 20,
+   "sight": 20,
+   "light": 20,
+   "sound": 20
+  },
+  {
+   "_key": "!scenes.walls!3ZHKCl2fONsOH8Tb.TSIHcSwLWpFZd6OB",
+   "_id": "TSIHcSwLWpFZd6OB",
+   "c": [
+    204,
+    1062,
+    204,
+    779
+   ],
+   "levels": [
+    "1aXZLxhlxpf1tdpm"
+   ],
+   "move": 20,
+   "sight": 20,
+   "light": 20,
+   "sound": 20
+  },
+  {
+   "_key": "!scenes.walls!3ZHKCl2fONsOH8Tb.V8227USrR2KNi2Qq",
+   "_id": "V8227USrR2KNi2Qq",
+   "c": [
+    683,
+    822,
+    1010,
+    822
+   ],
+   "levels": [
+    "1aXZLxhlxpf1tdpm"
+   ],
+   "move": 20,
+   "sight": 20,
+   "light": 20,
+   "sound": 20
+  },
+  {
+   "_key": "!scenes.walls!3ZHKCl2fONsOH8Tb.4ZDqwiPwc5JJUBnd",
+   "_id": "4ZDqwiPwc5JJUBnd",
+   "c": [
+    1010,
+    822,
+    1010,
+    975
+   ],
+   "levels": [
+    "1aXZLxhlxpf1tdpm"
+   ],
+   "move": 20,
+   "sight": 20,
+   "light": 20,
+   "sound": 20
+  },
+  {
+   "_key": "!scenes.walls!3ZHKCl2fONsOH8Tb.duDwQce0q52WKa6o",
+   "_id": "duDwQce0q52WKa6o",
+   "c": [
+    1010,
+    975,
+    835,
+    975
+   ],
+   "levels": [
+    "1aXZLxhlxpf1tdpm"
+   ],
+   "move": 20,
+   "sight": 20,
+   "light": 20,
+   "sound": 20
+  },
+  {
+   "_key": "!scenes.walls!3ZHKCl2fONsOH8Tb.XO8U8EXrGkKcRUbh",
+   "_id": "XO8U8EXrGkKcRUbh",
+   "c": [
+    835,
+    975,
+    835,
+    1236
+   ],
+   "levels": [
+    "1aXZLxhlxpf1tdpm"
+   ],
+   "move": 20,
+   "sight": 20,
+   "light": 20,
+   "sound": 20
+  },
+  {
+   "_key": "!scenes.walls!3ZHKCl2fONsOH8Tb.8X0zuJTagATjWFRB",
+   "_id": "8X0zuJTagATjWFRB",
+   "c": [
+    835,
+    1236,
+    683,
+    1236
+   ],
+   "levels": [
+    "1aXZLxhlxpf1tdpm"
+   ],
+   "move": 20,
+   "sight": 20,
+   "light": 20,
+   "sound": 20
+  },
+  {
+   "_key": "!scenes.walls!3ZHKCl2fONsOH8Tb.SkViH8kdbOMRC5WJ",
+   "_id": "SkViH8kdbOMRC5WJ",
+   "c": [
+    683,
+    1236,
+    683,
+    822
+   ],
+   "levels": [
+    "1aXZLxhlxpf1tdpm"
+   ],
+   "move": 20,
+   "sight": 20,
+   "light": 20,
+   "sound": 20
+  },
+  {
+   "_key": "!scenes.walls!3ZHKCl2fONsOH8Tb.54aUeLICDMW2V8ny",
+   "_id": "54aUeLICDMW2V8ny",
+   "c": [
+    1924,
+    1106,
+    2099,
+    910
+   ],
+   "levels": [
+    "1aXZLxhlxpf1tdpm"
+   ],
+   "move": 20,
+   "sight": 20,
+   "light": 20,
+   "sound": 20
+  },
+  {
+   "_key": "!scenes.walls!3ZHKCl2fONsOH8Tb.QibpQtOiqXJM2WK9",
+   "_id": "QibpQtOiqXJM2WK9",
+   "c": [
+    2099,
+    910,
+    2578,
+    1127
+   ],
+   "levels": [
+    "1aXZLxhlxpf1tdpm"
+   ],
+   "move": 20,
+   "sight": 20,
+   "light": 20,
+   "sound": 20
+  },
+  {
+   "_key": "!scenes.walls!3ZHKCl2fONsOH8Tb.QtOWvsVyUIHklG6V",
+   "_id": "QtOWvsVyUIHklG6V",
+   "c": [
+    2578,
+    1127,
+    2360,
+    1694
+   ],
+   "levels": [
+    "1aXZLxhlxpf1tdpm"
+   ],
+   "move": 20,
+   "sight": 20,
+   "light": 20,
+   "sound": 20
+  },
+  {
+   "_key": "!scenes.walls!3ZHKCl2fONsOH8Tb.dooNDe6nYUHI5WUf",
+   "_id": "dooNDe6nYUHI5WUf",
+   "c": [
+    2360,
+    1694,
+    1881,
+    1410
+   ],
+   "levels": [
+    "1aXZLxhlxpf1tdpm"
+   ],
+   "move": 20,
+   "sight": 20,
+   "light": 20,
+   "sound": 20
+  },
+  {
+   "_key": "!scenes.walls!3ZHKCl2fONsOH8Tb.Jhhwx31APfTqNcSy",
+   "_id": "Jhhwx31APfTqNcSy",
+   "c": [
+    1881,
+    1410,
+    1924,
+    1106
+   ],
+   "levels": [
+    "1aXZLxhlxpf1tdpm"
+   ],
+   "move": 20,
+   "sight": 20,
+   "light": 20,
+   "sound": 20
+  },
+  {
+   "_key": "!scenes.walls!3ZHKCl2fONsOH8Tb.vBbmWwCA9pWoUvsN",
+   "_id": "vBbmWwCA9pWoUvsN",
+   "c": [
+    2830,
+    1280,
+    3405,
+    1280
+   ],
+   "levels": [
+    "1aXZLxhlxpf1tdpm"
+   ],
+   "move": 20,
+   "sight": 20,
+   "light": 20,
+   "sound": 20
+  },
+  {
+   "_key": "!scenes.walls!3ZHKCl2fONsOH8Tb.WTTAxdOhVBKtEnCd",
+   "_id": "WTTAxdOhVBKtEnCd",
+   "c": [
+    3405,
+    1280,
+    3405,
+    1585
+   ],
+   "levels": [
+    "1aXZLxhlxpf1tdpm"
+   ],
+   "move": 20,
+   "sight": 20,
+   "light": 20,
+   "sound": 20
+  },
+  {
+   "_key": "!scenes.walls!3ZHKCl2fONsOH8Tb.bnQoZcLu8d4KnCbJ",
+   "_id": "bnQoZcLu8d4KnCbJ",
+   "c": [
+    3405,
+    1585,
+    2830,
+    1585
+   ],
+   "levels": [
+    "1aXZLxhlxpf1tdpm"
+   ],
+   "move": 20,
+   "sight": 20,
+   "light": 20,
+   "sound": 20
+  },
+  {
+   "_key": "!scenes.walls!3ZHKCl2fONsOH8Tb.LirhQAeTl49UK6bT",
+   "_id": "LirhQAeTl49UK6bT",
+   "c": [
+    2830,
+    1585,
+    2830,
+    1280
+   ],
+   "levels": [
+    "1aXZLxhlxpf1tdpm"
+   ],
+   "move": 20,
+   "sight": 20,
+   "light": 20,
+   "sound": 20
+  },
+  {
+   "_key": "!scenes.walls!3ZHKCl2fONsOH8Tb.BRS30BYW1HfMoXmp",
+   "_id": "BRS30BYW1HfMoXmp",
+   "c": [
+    204,
+    1389,
+    443,
+    1389
+   ],
+   "levels": [
+    "1aXZLxhlxpf1tdpm"
+   ],
+   "move": 20,
+   "sight": 20,
+   "light": 20,
+   "sound": 20
+  },
+  {
+   "_key": "!scenes.walls!3ZHKCl2fONsOH8Tb.YwJclGh8pJvHut3k",
+   "_id": "YwJclGh8pJvHut3k",
+   "c": [
+    443,
+    1389,
+    443,
+    1715
+   ],
+   "levels": [
+    "1aXZLxhlxpf1tdpm"
+   ],
+   "move": 20,
+   "sight": 20,
+   "light": 20,
+   "sound": 20
+  },
+  {
+   "_key": "!scenes.walls!3ZHKCl2fONsOH8Tb.oBtRsYuHgU1Atpu1",
+   "_id": "oBtRsYuHgU1Atpu1",
+   "c": [
+    443,
+    1715,
+    204,
+    1715
+   ],
+   "levels": [
+    "1aXZLxhlxpf1tdpm"
+   ],
+   "move": 20,
+   "sight": 20,
+   "light": 20,
+   "sound": 20
+  },
+  {
+   "_key": "!scenes.walls!3ZHKCl2fONsOH8Tb.PG3d13CqQY5fUU3A",
+   "_id": "PG3d13CqQY5fUU3A",
+   "c": [
+    204,
+    1715,
+    204,
+    1389
+   ],
+   "levels": [
+    "1aXZLxhlxpf1tdpm"
+   ],
+   "move": 20,
+   "sight": 20,
+   "light": 20,
+   "sound": 20
+  },
+  {
+   "_key": "!scenes.walls!3ZHKCl2fONsOH8Tb.GleBBWL2KIrWHGvv",
+   "_id": "GleBBWL2KIrWHGvv",
+   "c": [
+    631,
+    1345,
+    988,
+    1345
+   ],
+   "levels": [
+    "1aXZLxhlxpf1tdpm"
+   ],
+   "move": 20,
+   "sight": 20,
+   "light": 20,
+   "sound": 20
+  },
+  {
+   "_key": "!scenes.walls!3ZHKCl2fONsOH8Tb.9zzTjleoTKWap49B",
+   "_id": "9zzTjleoTKWap49B",
+   "c": [
+    988,
+    1345,
+    988,
+    1628
+   ],
+   "levels": [
+    "1aXZLxhlxpf1tdpm"
+   ],
+   "move": 20,
+   "sight": 20,
+   "light": 20,
+   "sound": 20
+  },
+  {
+   "_key": "!scenes.walls!3ZHKCl2fONsOH8Tb.xmRLMhUaEmLyrvIr",
+   "_id": "xmRLMhUaEmLyrvIr",
+   "c": [
+    988,
+    1628,
+    631,
+    1628
+   ],
+   "levels": [
+    "1aXZLxhlxpf1tdpm"
+   ],
+   "move": 20,
+   "sight": 20,
+   "light": 20,
+   "sound": 20
+  },
+  {
+   "_key": "!scenes.walls!3ZHKCl2fONsOH8Tb.aR5xOd5awjXRGIRd",
+   "_id": "aR5xOd5awjXRGIRd",
+   "c": [
+    631,
+    1628,
+    631,
+    1345
+   ],
+   "levels": [
+    "1aXZLxhlxpf1tdpm"
+   ],
+   "move": 20,
+   "sight": 20,
+   "light": 20,
+   "sound": 20
+  },
+  {
+   "_key": "!scenes.walls!3ZHKCl2fONsOH8Tb.6KkWIjohHfGIS56s",
+   "_id": "6KkWIjohHfGIS56s",
+   "c": [
+    813,
+    1999,
+    1162,
+    1737
+   ],
+   "levels": [
+    "1aXZLxhlxpf1tdpm"
+   ],
+   "move": 20,
+   "sight": 20,
+   "light": 20,
+   "sound": 20
+  },
+  {
+   "_key": "!scenes.walls!3ZHKCl2fONsOH8Tb.xXqJOCTCA7mHn4LW",
+   "_id": "xXqJOCTCA7mHn4LW",
+   "c": [
+    1162,
+    1737,
+    1271,
+    1890
+   ],
+   "levels": [
+    "1aXZLxhlxpf1tdpm"
+   ],
+   "move": 20,
+   "sight": 20,
+   "light": 20,
+   "sound": 20
+  },
+  {
+   "_key": "!scenes.walls!3ZHKCl2fONsOH8Tb.u9H2lRTplJBs3KMi",
+   "_id": "u9H2lRTplJBs3KMi",
+   "c": [
+    1271,
+    1890,
+    922,
+    2173
+   ],
+   "levels": [
+    "1aXZLxhlxpf1tdpm"
+   ],
+   "move": 20,
+   "sight": 20,
+   "light": 20,
+   "sound": 20
+  },
+  {
+   "_key": "!scenes.walls!3ZHKCl2fONsOH8Tb.IozCXPdKoN1l5KvT",
+   "_id": "IozCXPdKoN1l5KvT",
+   "c": [
+    922,
+    2173,
+    813,
+    1999
+   ],
+   "levels": [
+    "1aXZLxhlxpf1tdpm"
+   ],
+   "move": 20,
+   "sight": 20,
+   "light": 20,
+   "sound": 20
+  },
+  {
+   "_key": "!scenes.walls!3ZHKCl2fONsOH8Tb.MzFA983eNtMLrYF8",
+   "_id": "MzFA983eNtMLrYF8",
+   "c": [
+    1010,
+    1345,
+    1380,
+    1171
+   ],
+   "levels": [
+    "1aXZLxhlxpf1tdpm"
+   ],
+   "move": 20,
+   "sight": 20,
+   "light": 20,
+   "sound": 20
+  },
+  {
+   "_key": "!scenes.walls!3ZHKCl2fONsOH8Tb.RmYfZW02RYtpmus7",
+   "_id": "RmYfZW02RYtpmus7",
+   "c": [
+    1380,
+    1171,
+    1685,
+    1585
+   ],
+   "levels": [
+    "1aXZLxhlxpf1tdpm"
+   ],
+   "move": 20,
+   "sight": 20,
+   "light": 20,
+   "sound": 20
+  },
+  {
+   "_key": "!scenes.walls!3ZHKCl2fONsOH8Tb.VerPwFLSBIkzB9uw",
+   "_id": "VerPwFLSBIkzB9uw",
+   "c": [
+    1685,
+    1585,
+    1336,
+    1759
+   ],
+   "levels": [
+    "1aXZLxhlxpf1tdpm"
+   ],
+   "move": 20,
+   "sight": 20,
+   "light": 20,
+   "sound": 20
+  },
+  {
+   "_key": "!scenes.walls!3ZHKCl2fONsOH8Tb.iL38BeUBv3R2e5dM",
+   "_id": "iL38BeUBv3R2e5dM",
+   "c": [
+    1336,
+    1759,
+    1010,
+    1345
+   ],
+   "levels": [
+    "1aXZLxhlxpf1tdpm"
+   ],
+   "move": 20,
+   "sight": 20,
+   "light": 20,
+   "sound": 20
+  },
+  {
+   "_key": "!scenes.walls!3ZHKCl2fONsOH8Tb.5wAAieMvjtXxjSeE",
+   "_id": "5wAAieMvjtXxjSeE",
+   "c": [
+    1489,
+    1911,
+    1728,
+    1737
+   ],
+   "levels": [
+    "1aXZLxhlxpf1tdpm"
+   ],
+   "move": 20,
+   "sight": 20,
+   "light": 20,
+   "sound": 20
+  },
+  {
+   "_key": "!scenes.walls!3ZHKCl2fONsOH8Tb.YgkcS4FjJAJcD1EB",
+   "_id": "YgkcS4FjJAJcD1EB",
+   "c": [
+    1728,
+    1737,
+    1903,
+    2020
+   ],
+   "levels": [
+    "1aXZLxhlxpf1tdpm"
+   ],
+   "move": 20,
+   "sight": 20,
+   "light": 20,
+   "sound": 20
+  },
+  {
+   "_key": "!scenes.walls!3ZHKCl2fONsOH8Tb.BjT4GQ1Q0ZRvTbbt",
+   "_id": "BjT4GQ1Q0ZRvTbbt",
+   "c": [
+    1903,
+    2020,
+    1598,
+    2151
+   ],
+   "levels": [
+    "1aXZLxhlxpf1tdpm"
+   ],
+   "move": 20,
+   "sight": 20,
+   "light": 20,
+   "sound": 20
+  },
+  {
+   "_key": "!scenes.walls!3ZHKCl2fONsOH8Tb.Ka34vDvmG7xpkyAt",
+   "_id": "Ka34vDvmG7xpkyAt",
+   "c": [
+    1598,
+    2151,
+    1489,
+    1911
+   ],
+   "levels": [
+    "1aXZLxhlxpf1tdpm"
+   ],
+   "move": 20,
+   "sight": 20,
+   "light": 20,
+   "sound": 20
+  },
+  {
+   "_key": "!scenes.walls!3ZHKCl2fONsOH8Tb.lMPsITyHXjk47UjY",
+   "_id": "lMPsITyHXjk47UjY",
+   "c": [
+    204,
+    1803,
+    421,
+    1803
+   ],
+   "levels": [
+    "1aXZLxhlxpf1tdpm"
+   ],
+   "move": 20,
+   "sight": 20,
+   "light": 20,
+   "sound": 20
+  },
+  {
+   "_key": "!scenes.walls!3ZHKCl2fONsOH8Tb.UxIF6fOeiRje0RgC",
+   "_id": "UxIF6fOeiRje0RgC",
+   "c": [
+    421,
+    1803,
+    421,
+    2369
+   ],
+   "levels": [
+    "1aXZLxhlxpf1tdpm"
+   ],
+   "move": 20,
+   "sight": 20,
+   "light": 20,
+   "sound": 20
+  },
+  {
+   "_key": "!scenes.walls!3ZHKCl2fONsOH8Tb.eZ6UA6kbDO4dKZ6l",
+   "_id": "eZ6UA6kbDO4dKZ6l",
+   "c": [
+    421,
+    2369,
+    204,
+    2369
+   ],
+   "levels": [
+    "1aXZLxhlxpf1tdpm"
+   ],
+   "move": 20,
+   "sight": 20,
+   "light": 20,
+   "sound": 20
+  },
+  {
+   "_key": "!scenes.walls!3ZHKCl2fONsOH8Tb.0FRNTEwnc2C4BSZK",
+   "_id": "0FRNTEwnc2C4BSZK",
+   "c": [
+    204,
+    2369,
+    204,
+    1803
+   ],
+   "levels": [
+    "1aXZLxhlxpf1tdpm"
+   ],
+   "move": 20,
+   "sight": 20,
+   "light": 20,
+   "sound": 20
+  },
+  {
+   "_key": "!scenes.walls!3ZHKCl2fONsOH8Tb.R7tWZQt1eHBqpWrB",
+   "_id": "R7tWZQt1eHBqpWrB",
+   "c": [
+    639,
+    1694,
+    857,
+    1694
+   ],
+   "levels": [
+    "1aXZLxhlxpf1tdpm"
+   ],
+   "move": 20,
+   "sight": 20,
+   "light": 20,
+   "sound": 20
+  },
+  {
+   "_key": "!scenes.walls!3ZHKCl2fONsOH8Tb.v5nHIU6YpOw7M1Ut",
+   "_id": "v5nHIU6YpOw7M1Ut",
+   "c": [
+    857,
+    1694,
+    857,
+    1933
+   ],
+   "levels": [
+    "1aXZLxhlxpf1tdpm"
+   ],
+   "move": 20,
+   "sight": 20,
+   "light": 20,
+   "sound": 20
+  },
+  {
+   "_key": "!scenes.walls!3ZHKCl2fONsOH8Tb.xXr94I41pg3yXMWo",
+   "_id": "xXr94I41pg3yXMWo",
+   "c": [
+    857,
+    1933,
+    639,
+    1933
+   ],
+   "levels": [
+    "1aXZLxhlxpf1tdpm"
+   ],
+   "move": 20,
+   "sight": 20,
+   "light": 20,
+   "sound": 20
+  },
+  {
+   "_key": "!scenes.walls!3ZHKCl2fONsOH8Tb.owL8mkQ6nZ95YEZv",
+   "_id": "owL8mkQ6nZ95YEZv",
+   "c": [
+    639,
+    1933,
+    639,
+    1694
+   ],
+   "levels": [
+    "1aXZLxhlxpf1tdpm"
+   ],
+   "move": 20,
+   "sight": 20,
+   "light": 20,
+   "sound": 20
+  },
+  {
+   "_key": "!scenes.walls!3ZHKCl2fONsOH8Tb.eCUIHrPvmu5T8d2Q",
+   "_id": "eCUIHrPvmu5T8d2Q",
+   "c": [
+    2099,
+    1868,
+    2382,
+    1868
+   ],
+   "levels": [
+    "1aXZLxhlxpf1tdpm"
+   ],
+   "move": 20,
+   "sight": 20,
+   "light": 20,
+   "sound": 20
+  },
+  {
+   "_key": "!scenes.walls!3ZHKCl2fONsOH8Tb.hboMiFo9OIavNbhy",
+   "_id": "hboMiFo9OIavNbhy",
+   "c": [
+    2382,
+    1868,
+    2382,
+    2173
+   ],
+   "levels": [
+    "1aXZLxhlxpf1tdpm"
+   ],
+   "move": 20,
+   "sight": 20,
+   "light": 20,
+   "sound": 20
+  },
+  {
+   "_key": "!scenes.walls!3ZHKCl2fONsOH8Tb.KPBv1psNXUorUrRY",
+   "_id": "KPBv1psNXUorUrRY",
+   "c": [
+    2382,
+    2173,
+    2099,
+    2173
+   ],
+   "levels": [
+    "1aXZLxhlxpf1tdpm"
+   ],
+   "move": 20,
+   "sight": 20,
+   "light": 20,
+   "sound": 20
+  },
+  {
+   "_key": "!scenes.walls!3ZHKCl2fONsOH8Tb.VFgH0zvebMqdqAGP",
+   "_id": "VFgH0zvebMqdqAGP",
+   "c": [
+    2099,
+    2173,
+    2099,
+    1868
+   ],
+   "levels": [
+    "1aXZLxhlxpf1tdpm"
+   ],
+   "move": 20,
+   "sight": 20,
+   "light": 20,
+   "sound": 20
+  },
+  {
+   "_key": "!scenes.walls!3ZHKCl2fONsOH8Tb.T1mn6tLS8NigWc95",
+   "_id": "T1mn6tLS8NigWc95",
+   "c": [
+    2099,
+    2195,
+    2360,
+    2195
+   ],
+   "levels": [
+    "1aXZLxhlxpf1tdpm"
+   ],
+   "move": 20,
+   "sight": 20,
+   "light": 20,
+   "sound": 20
+  },
+  {
+   "_key": "!scenes.walls!3ZHKCl2fONsOH8Tb.8Jqa5igRzswh9QSJ",
+   "_id": "8Jqa5igRzswh9QSJ",
+   "c": [
+    2360,
+    2195,
+    2360,
+    2804
+   ],
+   "levels": [
+    "1aXZLxhlxpf1tdpm"
+   ],
+   "move": 20,
+   "sight": 20,
+   "light": 20,
+   "sound": 20
+  },
+  {
+   "_key": "!scenes.walls!3ZHKCl2fONsOH8Tb.D4wUj2lKa11kTXvt",
+   "_id": "D4wUj2lKa11kTXvt",
+   "c": [
+    2360,
+    2804,
+    2099,
+    2804
+   ],
+   "levels": [
+    "1aXZLxhlxpf1tdpm"
+   ],
+   "move": 20,
+   "sight": 20,
+   "light": 20,
+   "sound": 20
+  },
+  {
+   "_key": "!scenes.walls!3ZHKCl2fONsOH8Tb.4JMCea53xy4rFmVP",
+   "_id": "4JMCea53xy4rFmVP",
+   "c": [
+    2099,
+    2804,
+    2099,
+    2195
+   ],
+   "levels": [
+    "1aXZLxhlxpf1tdpm"
+   ],
+   "move": 20,
+   "sight": 20,
+   "light": 20,
+   "sound": 20
+  },
+  {
+   "_key": "!scenes.walls!3ZHKCl2fONsOH8Tb.QYplSJq79AhUWaKp",
+   "_id": "QYplSJq79AhUWaKp",
+   "c": [
+    2469,
+    1855,
+    3000,
+    1855
+   ],
+   "levels": [
+    "1aXZLxhlxpf1tdpm"
+   ],
+   "move": 20,
+   "sight": 20,
+   "light": 20,
+   "sound": 20
+  },
+  {
+   "_key": "!scenes.walls!3ZHKCl2fONsOH8Tb.NDepRoce8gcL7rNe",
+   "_id": "NDepRoce8gcL7rNe",
+   "c": [
+    3000,
+    1855,
+    3000,
+    2107
+   ],
+   "levels": [
+    "1aXZLxhlxpf1tdpm"
+   ],
+   "move": 20,
+   "sight": 20,
+   "light": 20,
+   "sound": 20
+  },
+  {
+   "_key": "!scenes.walls!3ZHKCl2fONsOH8Tb.sFemt2rX6nT6nvs8",
+   "_id": "sFemt2rX6nT6nvs8",
+   "c": [
+    3000,
+    2107,
+    2739,
+    2107
+   ],
+   "levels": [
+    "1aXZLxhlxpf1tdpm"
+   ],
+   "move": 20,
+   "sight": 20,
+   "light": 20,
+   "sound": 20
+  },
+  {
+   "_key": "!scenes.walls!3ZHKCl2fONsOH8Tb.32xAKyYK99T5mvk8",
+   "_id": "32xAKyYK99T5mvk8",
+   "c": [
+    2739,
+    2107,
+    2739,
+    2543
+   ],
+   "levels": [
+    "1aXZLxhlxpf1tdpm"
+   ],
+   "move": 20,
+   "sight": 20,
+   "light": 20,
+   "sound": 20
+  },
+  {
+   "_key": "!scenes.walls!3ZHKCl2fONsOH8Tb.sHeOUvWWD7JDm3hu",
+   "_id": "sHeOUvWWD7JDm3hu",
+   "c": [
+    2739,
+    2543,
+    3000,
+    2543
+   ],
+   "levels": [
+    "1aXZLxhlxpf1tdpm"
+   ],
+   "move": 20,
+   "sight": 20,
+   "light": 20,
+   "sound": 20
+  },
+  {
+   "_key": "!scenes.walls!3ZHKCl2fONsOH8Tb.S9KM5SXX0rbcDJ5A",
+   "_id": "S9KM5SXX0rbcDJ5A",
+   "c": [
+    3000,
+    2543,
+    3000,
+    2804
+   ],
+   "levels": [
+    "1aXZLxhlxpf1tdpm"
+   ],
+   "move": 20,
+   "sight": 20,
+   "light": 20,
+   "sound": 20
+  },
+  {
+   "_key": "!scenes.walls!3ZHKCl2fONsOH8Tb.he2smjWBYUE5VF4z",
+   "_id": "he2smjWBYUE5VF4z",
+   "c": [
+    3000,
+    2804,
+    2469,
+    2804
+   ],
+   "levels": [
+    "1aXZLxhlxpf1tdpm"
+   ],
+   "move": 20,
+   "sight": 20,
+   "light": 20,
+   "sound": 20
+  },
+  {
+   "_key": "!scenes.walls!3ZHKCl2fONsOH8Tb.Tusjv7V9UN0VYEW0",
+   "_id": "Tusjv7V9UN0VYEW0",
+   "c": [
+    2469,
+    2804,
+    2469,
+    1855
+   ],
+   "levels": [
+    "1aXZLxhlxpf1tdpm"
+   ],
+   "move": 20,
+   "sight": 20,
+   "light": 20,
+   "sound": 20
+  },
+  {
+   "_key": "!scenes.walls!3ZHKCl2fONsOH8Tb.Q5oReeRlD48hrvVb",
+   "_id": "Q5oReeRlD48hrvVb",
+   "c": [
+    3000,
+    1881,
+    3201,
+    1881
+   ],
+   "levels": [
+    "1aXZLxhlxpf1tdpm"
+   ],
+   "move": 20,
+   "sight": 20,
+   "light": 20,
+   "sound": 20
+  },
+  {
+   "_key": "!scenes.walls!3ZHKCl2fONsOH8Tb.8xKjGPJYiWbdkfvx",
+   "_id": "8xKjGPJYiWbdkfvx",
+   "c": [
+    3201,
+    1881,
+    3201,
+    2282
+   ],
+   "levels": [
+    "1aXZLxhlxpf1tdpm"
+   ],
+   "move": 20,
+   "sight": 20,
+   "light": 20,
+   "sound": 20
+  },
+  {
+   "_key": "!scenes.walls!3ZHKCl2fONsOH8Tb.0NZyb2PpijVcKUYb",
+   "_id": "0NZyb2PpijVcKUYb",
+   "c": [
+    3201,
+    2282,
+    3000,
+    2282
+   ],
+   "levels": [
+    "1aXZLxhlxpf1tdpm"
+   ],
+   "move": 20,
+   "sight": 20,
+   "light": 20,
+   "sound": 20
+  },
+  {
+   "_key": "!scenes.walls!3ZHKCl2fONsOH8Tb.86U5xOp2VYMZxEvy",
+   "_id": "86U5xOp2VYMZxEvy",
+   "c": [
+    3000,
+    2282,
+    3000,
+    1881
+   ],
+   "levels": [
+    "1aXZLxhlxpf1tdpm"
+   ],
+   "move": 20,
+   "sight": 20,
+   "light": 20,
+   "sound": 20
+  },
+  {
+   "_key": "!scenes.walls!3ZHKCl2fONsOH8Tb.EyIZCTC2zHCFEBoW",
+   "_id": "EyIZCTC2zHCFEBoW",
+   "c": [
+    3514,
+    1890,
+    3798,
+    1890
+   ],
+   "levels": [
+    "1aXZLxhlxpf1tdpm"
+   ],
+   "move": 20,
+   "sight": 20,
+   "light": 20,
+   "sound": 20
+  },
+  {
+   "_key": "!scenes.walls!3ZHKCl2fONsOH8Tb.yqMbhlKosFdmMieH",
+   "_id": "yqMbhlKosFdmMieH",
+   "c": [
+    3798,
+    1890,
+    3798,
+    2304
+   ],
+   "levels": [
+    "1aXZLxhlxpf1tdpm"
+   ],
+   "move": 20,
+   "sight": 20,
+   "light": 20,
+   "sound": 20
+  },
+  {
+   "_key": "!scenes.walls!3ZHKCl2fONsOH8Tb.0TN6v8cYcLzZK5gJ",
+   "_id": "0TN6v8cYcLzZK5gJ",
+   "c": [
+    3798,
+    2304,
+    3514,
+    2304
+   ],
+   "levels": [
+    "1aXZLxhlxpf1tdpm"
+   ],
+   "move": 20,
+   "sight": 20,
+   "light": 20,
+   "sound": 20
+  },
+  {
+   "_key": "!scenes.walls!3ZHKCl2fONsOH8Tb.TnQdmG0B7I72QFPL",
+   "_id": "TnQdmG0B7I72QFPL",
+   "c": [
+    3514,
+    2304,
+    3514,
+    1890
+   ],
+   "levels": [
+    "1aXZLxhlxpf1tdpm"
+   ],
+   "move": 20,
+   "sight": 20,
+   "light": 20,
+   "sound": 20
+  },
+  {
+   "_key": "!scenes.walls!3ZHKCl2fONsOH8Tb.LBo5kHZjFdGrbQBx",
+   "_id": "LBo5kHZjFdGrbQBx",
+   "c": [
+    204,
+    2500,
+    661,
+    2500
+   ],
+   "levels": [
+    "1aXZLxhlxpf1tdpm"
+   ],
+   "move": 20,
+   "sight": 20,
+   "light": 20,
+   "sound": 20
+  },
+  {
+   "_key": "!scenes.walls!3ZHKCl2fONsOH8Tb.Oaz5j2zYKe9X5XO4",
+   "_id": "Oaz5j2zYKe9X5XO4",
+   "c": [
+    661,
+    2500,
+    661,
+    2804
+   ],
+   "levels": [
+    "1aXZLxhlxpf1tdpm"
+   ],
+   "move": 20,
+   "sight": 20,
+   "light": 20,
+   "sound": 20
+  },
+  {
+   "_key": "!scenes.walls!3ZHKCl2fONsOH8Tb.NBUI6ERWeJVaO1jN",
+   "_id": "NBUI6ERWeJVaO1jN",
+   "c": [
+    661,
+    2804,
+    204,
+    2804
+   ],
+   "levels": [
+    "1aXZLxhlxpf1tdpm"
+   ],
+   "move": 20,
+   "sight": 20,
+   "light": 20,
+   "sound": 20
+  },
+  {
+   "_key": "!scenes.walls!3ZHKCl2fONsOH8Tb.Udg8Dzx91Tdi75RI",
+   "_id": "Udg8Dzx91Tdi75RI",
+   "c": [
+    204,
+    2804,
+    204,
+    2500
+   ],
+   "levels": [
+    "1aXZLxhlxpf1tdpm"
+   ],
+   "move": 20,
+   "sight": 20,
+   "light": 20,
+   "sound": 20
+  },
+  {
+   "_key": "!scenes.walls!3ZHKCl2fONsOH8Tb.rQs6Hq5YAZPrXPoF",
+   "_id": "rQs6Hq5YAZPrXPoF",
+   "c": [
+    726,
+    2434,
+    988,
+    2434
+   ],
+   "levels": [
+    "1aXZLxhlxpf1tdpm"
+   ],
+   "move": 20,
+   "sight": 20,
+   "light": 20,
+   "sound": 20
+  },
+  {
+   "_key": "!scenes.walls!3ZHKCl2fONsOH8Tb.EWlaiPhaKCwEPqta",
+   "_id": "EWlaiPhaKCwEPqta",
+   "c": [
+    988,
+    2434,
+    988,
+    2804
+   ],
+   "levels": [
+    "1aXZLxhlxpf1tdpm"
+   ],
+   "move": 20,
+   "sight": 20,
+   "light": 20,
+   "sound": 20
+  },
+  {
+   "_key": "!scenes.walls!3ZHKCl2fONsOH8Tb.Csmd1YPTbTFHpR5T",
+   "_id": "Csmd1YPTbTFHpR5T",
+   "c": [
+    988,
+    2804,
+    726,
+    2804
+   ],
+   "levels": [
+    "1aXZLxhlxpf1tdpm"
+   ],
+   "move": 20,
+   "sight": 20,
+   "light": 20,
+   "sound": 20
+  },
+  {
+   "_key": "!scenes.walls!3ZHKCl2fONsOH8Tb.ePdo0pIET347Stgf",
+   "_id": "ePdo0pIET347Stgf",
+   "c": [
+    726,
+    2804,
+    726,
+    2434
+   ],
+   "levels": [
+    "1aXZLxhlxpf1tdpm"
+   ],
+   "move": 20,
+   "sight": 20,
+   "light": 20,
+   "sound": 20
+  },
+  {
+   "_key": "!scenes.walls!3ZHKCl2fONsOH8Tb.gem1saXhMqWukl7B",
+   "_id": "gem1saXhMqWukl7B",
+   "c": [
+    996,
+    2478,
+    1314,
+    2478
+   ],
+   "levels": [
+    "1aXZLxhlxpf1tdpm"
+   ],
+   "move": 20,
+   "sight": 20,
+   "light": 20,
+   "sound": 20
+  },
+  {
+   "_key": "!scenes.walls!3ZHKCl2fONsOH8Tb.OyEFjSxRgjMtVZjk",
+   "_id": "OyEFjSxRgjMtVZjk",
+   "c": [
+    1314,
+    2478,
+    1314,
+    2804
+   ],
+   "levels": [
+    "1aXZLxhlxpf1tdpm"
+   ],
+   "move": 20,
+   "sight": 20,
+   "light": 20,
+   "sound": 20
+  },
+  {
+   "_key": "!scenes.walls!3ZHKCl2fONsOH8Tb.afiVZjbLpbUU2DTd",
+   "_id": "afiVZjbLpbUU2DTd",
+   "c": [
+    1314,
+    2804,
+    996,
+    2804
+   ],
+   "levels": [
+    "1aXZLxhlxpf1tdpm"
+   ],
+   "move": 20,
+   "sight": 20,
+   "light": 20,
+   "sound": 20
+  },
+  {
+   "_key": "!scenes.walls!3ZHKCl2fONsOH8Tb.7M1ajH313cQ9cAql",
+   "_id": "7M1ajH313cQ9cAql",
+   "c": [
+    996,
+    2804,
+    996,
+    2478
+   ],
+   "levels": [
+    "1aXZLxhlxpf1tdpm"
+   ],
+   "move": 20,
+   "sight": 20,
+   "light": 20,
+   "sound": 20
+  },
+  {
+   "_key": "!scenes.walls!3ZHKCl2fONsOH8Tb.51dN03bctobEQfO8",
+   "_id": "51dN03bctobEQfO8",
+   "c": [
+    1402,
+    2565,
+    1650,
+    2565
+   ],
+   "levels": [
+    "1aXZLxhlxpf1tdpm"
+   ],
+   "move": 20,
+   "sight": 20,
+   "light": 20,
+   "sound": 20
+  },
+  {
+   "_key": "!scenes.walls!3ZHKCl2fONsOH8Tb.YfKTNFzNP570Y41E",
+   "_id": "YfKTNFzNP570Y41E",
+   "c": [
+    1650,
+    2565,
+    1650,
+    2804
+   ],
+   "levels": [
+    "1aXZLxhlxpf1tdpm"
+   ],
+   "move": 20,
+   "sight": 20,
+   "light": 20,
+   "sound": 20
+  },
+  {
+   "_key": "!scenes.walls!3ZHKCl2fONsOH8Tb.ma48ilSsLHSiuU37",
+   "_id": "ma48ilSsLHSiuU37",
+   "c": [
+    1650,
+    2804,
+    1402,
+    2804
+   ],
+   "levels": [
+    "1aXZLxhlxpf1tdpm"
+   ],
+   "move": 20,
+   "sight": 20,
+   "light": 20,
+   "sound": 20
+  },
+  {
+   "_key": "!scenes.walls!3ZHKCl2fONsOH8Tb.kYXESOxDKcBgGgR1",
+   "_id": "kYXESOxDKcBgGgR1",
+   "c": [
+    1402,
+    2804,
+    1402,
+    2565
+   ],
+   "levels": [
+    "1aXZLxhlxpf1tdpm"
+   ],
+   "move": 20,
+   "sight": 20,
+   "light": 20,
+   "sound": 20
+  },
+  {
+   "_key": "!scenes.walls!3ZHKCl2fONsOH8Tb.lz9QP7jbCYteRAPV",
+   "_id": "lz9QP7jbCYteRAPV",
+   "c": [
+    1524,
+    2151,
+    1837,
+    2151
+   ],
+   "levels": [
+    "1aXZLxhlxpf1tdpm"
+   ],
+   "move": 20,
+   "sight": 20,
+   "light": 20,
+   "sound": 20
+  },
+  {
+   "_key": "!scenes.walls!3ZHKCl2fONsOH8Tb.xg4OrmMCFMaSsX34",
+   "_id": "xg4OrmMCFMaSsX34",
+   "c": [
+    1837,
+    2151,
+    1837,
+    2412
+   ],
+   "levels": [
+    "1aXZLxhlxpf1tdpm"
+   ],
+   "move": 20,
+   "sight": 20,
+   "light": 20,
+   "sound": 20
+  },
+  {
+   "_key": "!scenes.walls!3ZHKCl2fONsOH8Tb.S9TGFkqXfUtQ2Vh4",
+   "_id": "S9TGFkqXfUtQ2Vh4",
+   "c": [
+    1837,
+    2412,
+    1524,
+    2412
+   ],
+   "levels": [
+    "1aXZLxhlxpf1tdpm"
+   ],
+   "move": 20,
+   "sight": 20,
+   "light": 20,
+   "sound": 20
+  },
+  {
+   "_key": "!scenes.walls!3ZHKCl2fONsOH8Tb.0dUX1v4U9JU2VgV3",
+   "_id": "0dUX1v4U9JU2VgV3",
+   "c": [
+    1524,
+    2412,
+    1524,
+    2151
+   ],
+   "levels": [
+    "1aXZLxhlxpf1tdpm"
+   ],
+   "move": 20,
+   "sight": 20,
+   "light": 20,
+   "sound": 20
+  }
+ ],
  "lights": [],
  "tokens": [],
  "notes": [],

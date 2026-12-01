@@ -1,0 +1,26 @@
+# Gerado por scripts/paredes_c3.py; coordenadas em quadrados.
+code: C3-029
+niveis:
+  terreo:
+    paredes:
+      - {tipo: parede, caminho: [[2.25, 1.91], [33.75, 1.91], [33.75, 22.31], [22.95, 22.31]]}
+      - {tipo: parede, caminho: [[21.07, 22.31], [14.51, 22.31]]}
+      - {tipo: parede, caminho: [[12.64, 22.31], [2.25, 22.31], [2.25, 1.91]]}
+      - {tipo: porta, caminho: [[12.64, 22.31], [14.51, 22.31]]}
+      - {tipo: porta, caminho: [[21.07, 22.31], [22.95, 22.31]]}
+      - {tipo: parede, caminho: [[10.2, 1.91], [10.2, 12.67]]}
+      - {tipo: porta, caminho: [[10.2, 12.67], [10.2, 14.55]]}
+      - {tipo: parede, caminho: [[10.2, 14.55], [10.2, 22.31]]}
+      - {tipo: parede, caminho: [[25.65, 1.91], [25.65, 12.67]]}
+      - {tipo: porta, caminho: [[25.65, 12.67], [25.65, 14.55]]}
+      - {tipo: parede, caminho: [[25.65, 14.55], [25.65, 22.31]]}
+      - {tipo: parede, caminho: [[7.76, 1.91], [7.76, 7.05]]}
+      - {tipo: parede, caminho: [[7.76, 9.11], [7.76, 14.17]]}
+      - {tipo: parede, caminho: [[7.76, 16.43], [7.76, 22.31]]}
+      - {tipo: parede, caminho: [[2.25, 8.29], [7.76, 8.29]]}
+      - {tipo: parede, caminho: [[2.25, 15.49], [7.76, 15.49]]}
+      - {tipo: parede, caminho: [[25.65, 9.49], [33.75, 9.49]]}
+      - {tipo: parede, caminho: [[28.01, 9.49], [28.01, 11.17]]}
+      - {tipo: parede, caminho: [[28.01, 13.24], [28.01, 18.68]]}
+      - {tipo: parede, caminho: [[28.01, 20.55], [28.01, 22.31]]}
+      - {tipo: parede, caminho: [[28.01, 15.49], [33.75, 15.49]]}

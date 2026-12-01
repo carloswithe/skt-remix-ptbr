@@ -20632,10 +20632,291 @@
      "sound": 20
     }
    ],
-   "lights": [],
+   "lights": [
+    {
+     "_id": "tvpK3DI92ekYosp7",
+     "x": 2859,
+     "y": 657,
+     "levels": [
+      "l1ZA3YWI6Wl6FaV4"
+     ],
+     "walls": true,
+     "vision": false,
+     "config": {
+      "bright": 20,
+      "dim": 40,
+      "color": "#ff9a3c",
+      "animation": {
+       "type": "torch",
+       "speed": 3,
+       "intensity": 3
+      }
+     }
+    },
+    {
+     "_id": "XT7bguAP7IW6OxqN",
+     "x": 3243,
+     "y": 1796,
+     "levels": [
+      "l1ZA3YWI6Wl6FaV4"
+     ],
+     "walls": true,
+     "vision": false,
+     "config": {
+      "bright": 20,
+      "dim": 40,
+      "color": "#ff9a3c",
+      "animation": {
+       "type": "torch",
+       "speed": 3,
+       "intensity": 3
+      }
+     }
+    },
+    {
+     "_id": "KcVGiuUtKi7Ac82g",
+     "x": 1966,
+     "y": 2919,
+     "levels": [
+      "l1ZA3YWI6Wl6FaV4"
+     ],
+     "walls": true,
+     "vision": false,
+     "config": {
+      "bright": 20,
+      "dim": 40,
+      "color": "#ff9a3c",
+      "animation": {
+       "type": "torch",
+       "speed": 3,
+       "intensity": 3
+      }
+     }
+    },
+    {
+     "_id": "r679vlrjH4kgsTnd",
+     "x": 1186,
+     "y": 3208,
+     "levels": [
+      "l1ZA3YWI6Wl6FaV4"
+     ],
+     "walls": true,
+     "vision": false,
+     "config": {
+      "bright": 20,
+      "dim": 40,
+      "color": "#ff9a3c",
+      "animation": {
+       "type": "torch",
+       "speed": 3,
+       "intensity": 3
+      }
+     }
+    },
+    {
+     "_id": "PWzohcbJLDNhbXCq",
+     "x": 2638,
+     "y": 775,
+     "levels": [
+      "l1ZA3YWI6Wl6FaV4"
+     ],
+     "walls": true,
+     "vision": false,
+     "config": {
+      "bright": 20,
+      "dim": 40,
+      "color": "#ffb457",
+      "animation": {
+       "type": "torch",
+       "speed": 3,
+       "intensity": 3
+      }
+     }
+    },
+    {
+     "_id": "Lxi6EqN1Jb7WM1cT",
+     "x": 3196,
+     "y": 1590,
+     "levels": [
+      "l1ZA3YWI6Wl6FaV4"
+     ],
+     "walls": true,
+     "vision": false,
+     "config": {
+      "bright": 20,
+      "dim": 40,
+      "color": "#ffb457",
+      "animation": {
+       "type": "torch",
+       "speed": 3,
+       "intensity": 3
+      }
+     }
+    },
+    {
+     "_id": "0F6P6ySoT8kIyNVr",
+     "x": 649,
+     "y": 3049,
+     "levels": [
+      "l1ZA3YWI6Wl6FaV4"
+     ],
+     "walls": true,
+     "vision": false,
+     "config": {
+      "bright": 20,
+      "dim": 40,
+      "color": "#ffb457",
+      "animation": {
+       "type": "torch",
+       "speed": 3,
+       "intensity": 3
+      }
+     }
+    },
+    {
+     "_id": "2Rax7Oz9gh1IePGS",
+     "x": 1384,
+     "y": 3247,
+     "levels": [
+      "l1ZA3YWI6Wl6FaV4"
+     ],
+     "walls": true,
+     "vision": false,
+     "config": {
+      "bright": 20,
+      "dim": 40,
+      "color": "#ffb457",
+      "animation": {
+       "type": "torch",
+       "speed": 3,
+       "intensity": 3
+      }
+     }
+    },
+    {
+     "_id": "tIZXUDcckXJolxfY",
+     "x": 1206,
+     "y": 4299,
+     "levels": [
+      "l1ZA3YWI6Wl6FaV4"
+     ],
+     "walls": true,
+     "vision": false,
+     "config": {
+      "bright": 20,
+      "dim": 40,
+      "color": "#ffb457",
+      "animation": {
+       "type": "torch",
+       "speed": 3,
+       "intensity": 3
+      }
+     }
+    },
+    {
+     "_id": "PMM09yS2N6bL7pp1",
+     "x": 3041,
+     "y": 3741,
+     "levels": [
+      "l1ZA3YWI6Wl6FaV4"
+     ],
+     "walls": true,
+     "vision": false,
+     "config": {
+      "bright": 20,
+      "dim": 40,
+      "color": "#ffb457",
+      "animation": {
+       "type": "torch",
+       "speed": 3,
+       "intensity": 3
+      }
+     }
+    },
+    {
+     "_id": "OupJsIrG5RVYmyhF",
+     "x": 3346,
+     "y": 4173,
+     "levels": [
+      "l1ZA3YWI6Wl6FaV4"
+     ],
+     "walls": true,
+     "vision": false,
+     "config": {
+      "bright": 20,
+      "dim": 40,
+      "color": "#ffb457",
+      "animation": {
+       "type": "torch",
+       "speed": 3,
+       "intensity": 3
+      }
+     }
+    },
+    {
+     "_id": "fdkZqX71dBmAJhIt",
+     "x": 2634,
+     "y": 4283,
+     "levels": [
+      "l1ZA3YWI6Wl6FaV4"
+     ],
+     "walls": true,
+     "vision": false,
+     "config": {
+      "bright": 20,
+      "dim": 40,
+      "color": "#ffb457",
+      "animation": {
+       "type": "torch",
+       "speed": 3,
+       "intensity": 3
+      }
+     }
+    },
+    {
+     "_id": "1hxEJCywaLYoIiyM",
+     "x": 3124,
+     "y": 4908,
+     "levels": [
+      "l1ZA3YWI6Wl6FaV4"
+     ],
+     "walls": true,
+     "vision": false,
+     "config": {
+      "bright": 20,
+      "dim": 40,
+      "color": "#ffb457",
+      "animation": {
+       "type": "torch",
+       "speed": 3,
+       "intensity": 3
+      }
+     }
+    },
+    {
+     "_id": "RVW9FhmbQcb7tAj2",
+     "x": 3354,
+     "y": 4817,
+     "levels": [
+      "l1ZA3YWI6Wl6FaV4"
+     ],
+     "walls": true,
+     "vision": false,
+     "config": {
+      "bright": 20,
+      "dim": 40,
+      "color": "#ffb457",
+      "animation": {
+       "type": "torch",
+       "speed": 3,
+       "intensity": 3
+      }
+     }
+    }
+   ],
    "tokens": [
     {
-     "_id": "AWkbgfKYg0TfCXw3",
+     "_id": "jmLBlqiZ0m7EOvNv",
      "name": "Hydia Moonmusk",
      "actorId": "VlTvAhyBouhLH7FC",
      "actorLink": true,
@@ -20654,7 +20935,7 @@
      "flags": {}
     },
     {
-     "_id": "6CK82OpkU5Xzf9rU",
+     "_id": "2rDSTg3ejZdnQo4z",
      "name": "Urso das cavernas",
      "actorId": "hEhXXk1WBvyDTMha",
      "actorLink": false,
@@ -20673,7 +20954,7 @@
      "flags": {}
     },
     {
-     "_id": "AhR0xB2qixe4QR0v",
+     "_id": "V0avyqRcTHWwgaw3",
      "name": "Urso das cavernas",
      "actorId": "hEhXXk1WBvyDTMha",
      "actorLink": false,
@@ -20692,7 +20973,7 @@
      "flags": {}
     },
     {
-     "_id": "jd7fBfX9a8RgPhmO",
+     "_id": "8VXOWR5ZixpjGD28",
      "name": "Roca do desfiladeiro",
      "actorId": "Xg2XqiopZDSADXgZ",
      "actorLink": false,
@@ -20711,7 +20992,7 @@
      "flags": {}
     },
     {
-     "_id": "89ctoug31DxbfhvY",
+     "_id": "VpPF31xAIPjtWEAE",
      "name": "Thane Kayalithica",
      "actorId": "ZN9IBItlUdSXjkoB",
      "actorLink": true,
@@ -20734,7 +21015,7 @@
      }
     },
     {
-     "_id": "GasHuUB2b86ZgLXi",
+     "_id": "5B7PiGsXMgTMLkOe",
      "name": "Thane Kayalithica",
      "actorId": "tkp4fdCunMSuhkXW",
      "actorLink": true,
@@ -20757,7 +21038,7 @@
      }
     },
     {
-     "_id": "7TAEUhB0ij773gwz",
+     "_id": "3SCoiT8Iwns4HrBL",
      "name": "Roca do desfiladeiro",
      "actorId": "Xg2XqiopZDSADXgZ",
      "actorLink": false,
@@ -20780,7 +21061,7 @@
      }
     },
     {
-     "_id": "CGq6m1cTZveWS3LB",
+     "_id": "dj6XM3uC2cKl6yAj",
      "name": "Thane Kayalithica",
      "actorId": "aSrlJQ4m8KhyKUe7",
      "actorLink": true,
@@ -20803,7 +21084,7 @@
      }
     },
     {
-     "_id": "EPMlnIShNl6lQ1Mz",
+     "_id": "rZ4jfQihHd3RbTjg",
      "name": "Roca do desfiladeiro",
      "actorId": "Xg2XqiopZDSADXgZ",
      "actorLink": false,
@@ -20826,7 +21107,7 @@
      }
     },
     {
-     "_id": "CfdbYCFWQHcC3cFI",
+     "_id": "PPGxLKzAJgsnMzQr",
      "name": "Stone Giant",
      "actorId": "ZN0sJCH7RTMayiqe",
      "actorLink": false,
@@ -20851,7 +21132,7 @@
    ],
    "notes": [
     {
-     "_id": "cRClMdbFfp0cWPYI",
+     "_id": "92PB3RIObt6IEIu8",
      "entryId": "MmOhUuMrgADCZtms",
      "pageId": "w6mNdQCGclloLdk4",
      "text": "Área 1",
@@ -20868,7 +21149,7 @@
      "global": false
     },
     {
-     "_id": "OCbUpMfzNoevjpA1",
+     "_id": "xCNFWZlfvD6UQgdV",
      "entryId": "MmOhUuMrgADCZtms",
      "pageId": "aahYtUOfojEJKD3w",
      "text": "Área 2",
@@ -20885,7 +21166,7 @@
      "global": false
     },
     {
-     "_id": "xM7lD69YI2v5DlG4",
+     "_id": "Pm0KjMz09dbLUyCF",
      "entryId": "MmOhUuMrgADCZtms",
      "pageId": "02up0ARK0ZLXk5Yb",
      "text": "Área 3",
@@ -20902,7 +21183,7 @@
      "global": false
     },
     {
-     "_id": "drtMFbcPIvy8XJsR",
+     "_id": "PwhQFq4kGdNwBTsK",
      "entryId": "MmOhUuMrgADCZtms",
      "pageId": "ZlhTOrVRJTELLV3o",
      "text": "Área 4",
@@ -20919,7 +21200,7 @@
      "global": false
     },
     {
-     "_id": "yXOF2UeK5BKyWmgp",
+     "_id": "NuUW32p4uPdO0ghS",
      "entryId": "MmOhUuMrgADCZtms",
      "pageId": "HONPqDAClPmBSy7i",
      "text": "Área 5",
@@ -20936,7 +21217,7 @@
      "global": false
     },
     {
-     "_id": "SCQMkev7oPYDZ21y",
+     "_id": "KreW3ip7cnxVSEt0",
      "entryId": "MmOhUuMrgADCZtms",
      "pageId": "hGlL3MF9Xq8lqcQN",
      "text": "Área 6",
@@ -20953,7 +21234,7 @@
      "global": false
     },
     {
-     "_id": "yBMrcHPDOxS5vd1I",
+     "_id": "x0AXFNu09VPhGPOU",
      "entryId": "MmOhUuMrgADCZtms",
      "pageId": "NmfwLiwTRq3EVSOB",
      "text": "Área 7",
@@ -20970,7 +21251,7 @@
      "global": false
     },
     {
-     "_id": "y9Adep7NhSSCArlM",
+     "_id": "qCrHVHLg5J64ghxH",
      "entryId": "MmOhUuMrgADCZtms",
      "pageId": "jUvMNQGQWto58qDa",
      "text": "Área 8",
@@ -20987,7 +21268,7 @@
      "global": false
     },
     {
-     "_id": "RQpXgjGdSGRydlqu",
+     "_id": "MhKFJi7yS1JjmWY4",
      "entryId": "MmOhUuMrgADCZtms",
      "pageId": "NoK5QhfiPxRsYAFV",
      "text": "Área 9",
@@ -21004,7 +21285,7 @@
      "global": false
     },
     {
-     "_id": "iso0WWzuNf9xTUQT",
+     "_id": "xu0L7gUDGWt68aOO",
      "entryId": "MmOhUuMrgADCZtms",
      "pageId": "ctuRzQMe3L6oNMjM",
      "text": "Área 10",
@@ -21021,7 +21302,7 @@
      "global": false
     },
     {
-     "_id": "LRf5WBvNfuO7dkfq",
+     "_id": "TvXJkFRDqDtrnIHr",
      "entryId": "MmOhUuMrgADCZtms",
      "pageId": "0OiMb4b3mrN5gEjB",
      "text": "Área 11",
@@ -21038,7 +21319,7 @@
      "global": false
     },
     {
-     "_id": "qI3fKNRknwuAYm0V",
+     "_id": "6kyO1ahFXHcs5y0f",
      "entryId": "MmOhUuMrgADCZtms",
      "pageId": "J4nYGbTWfTabtcLH",
      "text": "Área 12",
@@ -21055,7 +21336,7 @@
      "global": false
     },
     {
-     "_id": "4hsQ2cm2XcOKqZsp",
+     "_id": "vWSzRLBlnAdA09JU",
      "entryId": "MmOhUuMrgADCZtms",
      "pageId": "0KSOJFfyAydR5fQj",
      "text": "Área 13",
@@ -21072,7 +21353,7 @@
      "global": false
     },
     {
-     "_id": "S6sqzAnqYEzYG1Bw",
+     "_id": "9hrHA9nkCqysITkR",
      "entryId": "MmOhUuMrgADCZtms",
      "pageId": "RJ8RC7M5tmuntp5K",
      "text": "Área 14",
@@ -21089,7 +21370,7 @@
      "global": false
     },
     {
-     "_id": "92PB3RIObt6IEIu8",
+     "_id": "1VkPAuFj3vHG4t91",
      "entryId": "MmOhUuMrgADCZtms",
      "pageId": "vphOYEj0FMfqXqyE",
      "text": "Área 15A",
@@ -21106,7 +21387,7 @@
      "global": false
     },
     {
-     "_id": "xCNFWZlfvD6UQgdV",
+     "_id": "c4Bzg4CDSRlO62YD",
      "entryId": "MmOhUuMrgADCZtms",
      "pageId": "vphOYEj0FMfqXqyE",
      "text": "Área 15B",
@@ -21123,7 +21404,7 @@
      "global": false
     },
     {
-     "_id": "Pm0KjMz09dbLUyCF",
+     "_id": "WNysfeR5ovYuI7Ic",
      "entryId": "MmOhUuMrgADCZtms",
      "pageId": "vphOYEj0FMfqXqyE",
      "text": "Área 15C",
@@ -21140,7 +21421,7 @@
      "global": false
     },
     {
-     "_id": "PwhQFq4kGdNwBTsK",
+     "_id": "Zlioa7ZpanAzmGcv",
      "entryId": "MmOhUuMrgADCZtms",
      "pageId": "vphOYEj0FMfqXqyE",
      "text": "Área 15D",

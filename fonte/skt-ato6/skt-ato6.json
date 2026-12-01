@@ -1508,9 +1508,9 @@
     "mode": 1
    },
    "environment": {
-    "darknessLevel": 0,
+    "darknessLevel": 1,
     "globalLight": {
-     "enabled": true
+     "enabled": false
     }
    },
    "initialLevel": "rJgYzoTegBJ8Hwgu",
@@ -6810,10 +6810,26 @@
      "sound": 20
     }
    ],
-   "lights": [],
+   "lights": [
+    {
+     "_id": "YGyGCB7C97GsITDJ",
+     "x": 1884,
+     "y": 1560,
+     "levels": [
+      "rJgYzoTegBJ8Hwgu"
+     ],
+     "walls": true,
+     "vision": false,
+     "config": {
+      "bright": 30,
+      "dim": 60,
+      "color": "#ffd890"
+     }
+    }
+   ],
    "tokens": [
     {
-     "_id": "lqGThkNmNKhFHteI",
+     "_id": "S0IETmKVpvapA2cn",
      "name": "Iymrith",
      "actorId": "mTgUHFT59IAYEyzR",
      "actorLink": true,
@@ -6832,7 +6848,7 @@
      "flags": {}
     },
     {
-     "_id": "S0IETmKVpvapA2cn",
+     "_id": "u1nVN7bx2bha7SPC",
      "name": "Elemental do ar do tesouro",
      "actorId": "hDqF1yGoGRriw2cr",
      "actorLink": false,
@@ -6851,7 +6867,7 @@
      "flags": {}
     },
     {
-     "_id": "u1nVN7bx2bha7SPC",
+     "_id": "2ClSJb9MHWhqsGDX",
      "name": "Elemental do ar do tesouro",
      "actorId": "hDqF1yGoGRriw2cr",
      "actorLink": false,
@@ -6870,7 +6886,7 @@
      "flags": {}
     },
     {
-     "_id": "2ClSJb9MHWhqsGDX",
+     "_id": "V4BEGLjCxLFoIyoJ",
      "name": "Shaxan Kazraat (senhor das múmias)",
      "actorId": "T5iTtwWDbmEBMsbF",
      "actorLink": true,
@@ -6889,7 +6905,7 @@
      "flags": {}
     },
     {
-     "_id": "V4BEGLjCxLFoIyoJ",
+     "_id": "EvPRbMHoH8Tdy8gf",
      "name": "Filhote de verme púrpura",
      "actorId": "6KGvE5Ny3ZKDZB6V",
      "actorLink": false,
@@ -6908,7 +6924,7 @@
      "flags": {}
     },
     {
-     "_id": "EvPRbMHoH8Tdy8gf",
+     "_id": "D9yGAzsbnveLIxRk",
      "name": "Filhote de verme púrpura",
      "actorId": "6KGvE5Ny3ZKDZB6V",
      "actorLink": false,
@@ -6927,7 +6943,7 @@
      "flags": {}
     },
     {
-     "_id": "D9yGAzsbnveLIxRk",
+     "_id": "ruYJrobMf9Fm6PQ8",
      "name": "Filhote de verme púrpura",
      "actorId": "6KGvE5Ny3ZKDZB6V",
      "actorLink": false,
@@ -6948,7 +6964,7 @@
    ],
    "notes": [
     {
-     "_id": "1hnJbc89QJBLbGGJ",
+     "_id": "r0oiWfLst4vnsZfT",
      "entryId": "YqRCaVqtsFfOoM4B",
      "pageId": "2BybvLfs1XvLPhtn",
      "text": "Área 2",
@@ -6965,7 +6981,7 @@
      "global": false
     },
     {
-     "_id": "r0oiWfLst4vnsZfT",
+     "_id": "Gkdl8Kt2ZxRTNOK1",
      "entryId": "YqRCaVqtsFfOoM4B",
      "pageId": "mSgad6naipR5OttJ",
      "text": "Área 3",
@@ -6982,7 +6998,7 @@
      "global": false
     },
     {
-     "_id": "Gkdl8Kt2ZxRTNOK1",
+     "_id": "SJRT5hd8au2UQHYw",
      "entryId": "YqRCaVqtsFfOoM4B",
      "pageId": "y9agSJMaiIG4CyC5",
      "text": "Área 4",
@@ -6999,7 +7015,7 @@
      "global": false
     },
     {
-     "_id": "SJRT5hd8au2UQHYw",
+     "_id": "Hx8UVylNFtMrKtO7",
      "entryId": "YqRCaVqtsFfOoM4B",
      "pageId": "SV4763Sh5nCXdypA",
      "text": "Área 5",

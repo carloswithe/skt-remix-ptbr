@@ -116,7 +116,10 @@ def cena(codigo: str, cfg: dict, mapas: dict, originais: dict, journal_cod: str,
     info = mapas[codigo]["cena"]
     pes = mapas[codigo]["pes_impresso"] / mapas[codigo]["subdivisao"]
     primeiro = f"{ASSETS}/{info['niveis'][0]['arquivo']}"
-    c = Cena(codigo, cfg["nome"], info["largura"], info["altura"], info["quadrado"], round(pes), 0, True,
+    luzes = yaml.safe_load((m.RAIZ / "dados" / "luzes_oficiais.yaml").read_text(encoding="utf-8"))
+    luz = luzes["cenas"].get(codigo)
+    escuridao, global_ = luzes["perfis"][luz["perfil"] if luz else "D"]
+    c = Cena(codigo, cfg["nome"], info["largura"], info["altura"], info["quadrado"], round(pes), escuridao, global_,
              m.miniatura(codigo, primeiro))
     c.doc["folder"] = pasta_id
     nivel = info["niveis"][0]
@@ -127,6 +130,12 @@ def cena(codigo: str, cfg: dict, mapas: dict, originais: dict, journal_cod: str,
             for de, para in zip(p["caminho"], p["caminho"][1:]):
                 if de != para:
                     c.parede(p["tipo"], de, para, nivel["slug"])
+    if luz:
+        por_quadrado = luzes["vista"] / max(info["quadrados"])
+        for tipo, pontos in luz["pontos"].items():
+            claro, penumbra, cor, animacao = luzes["tipos"][tipo]
+            for x, y in pontos:
+                c.luz((x / por_quadrado, y / por_quadrado), claro, penumbra, nivel["slug"], cor, animacao)
     converter = conversor(mapas[codigo])
     original = originais[codigo]
     maximo_x, maximo_y = info["quadrados"]

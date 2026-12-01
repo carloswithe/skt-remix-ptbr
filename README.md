@@ -44,7 +44,7 @@ Todos ficam na pasta **Storm King's Thunder** e só o Mestre os vê.
 
 O que já vem no pacote: os 40 mapas oficiais (versão dos jogadores), 9 versões do Mestre e 196 tokens.
 
-**Como usar:** importe primeiro o `skt-ato0`, depois o `skt-ato1` (abra o compêndio, abra a aventura e use **Import**). Comece pelo journal `J1.1`. Os tokens das cenas entram escondidos. Em Nightstone, o interior das construções é jogado nas plantas à direita do mapa. Nos covis, a macro **Versão do lorde** (M-04) revela os tokens `n8`, `n10` ou `n12`. Na pirâmide, `P-01` é o térreo e `P-02` a câmara do ritual: a passagem entre elas é a porta secreta ao lado do sarcófago 18, e a troca de cena é manual. As cenas dos Atos 4 a 6 têm paredes e portas, mas não têm fontes de luz. Reimportar substitui os documentos de mesmo ID no mundo, então faça backup antes.
+**Como usar:** importe primeiro o `skt-ato0`, depois o `skt-ato1` (abra o compêndio, abra a aventura e use **Import**). Comece pelo journal `J1.1`. Os tokens das cenas entram escondidos. Em Nightstone, o interior das construções é jogado nas plantas à direita do mapa. Nos covis, a macro **Versão do lorde** (M-04) revela os tokens `n8`, `n10` ou `n12`. Na pirâmide, `P-01` é o térreo e `P-02` a câmara do ritual: a passagem entre elas é a porta secreta ao lado do sarcófago 18, e a troca de cena é manual. As cenas dos Atos 4 a 6 têm paredes e portas. Só `R-01` a `R-03` têm fontes de luz; as outras usam luz global. Em `R-02` (porto, escuro), os personagens sem visão no escuro precisam de luz própria. Reimportar substitui os documentos de mesmo ID no mundo, então faça backup antes.
 
 ## Roteiro
 

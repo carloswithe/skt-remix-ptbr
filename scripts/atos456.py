@@ -7,6 +7,7 @@ import re
 
 import yaml
 
+import mapas_c3
 import montar as m
 import piramide
 from documentos import ASSETS, MOD, Cena, aventura, macro
@@ -177,14 +178,20 @@ def cena(codigo: str, cfg: dict, mapas: dict, originais: dict, journal_cod: str,
 
 
 def cena_remix(codigo: str, journal_cod: str, slug: str, pasta_id: str) -> dict:
-    """Mapa gerado, grade de 5 pés com 100 px por quadrado. Paredes de dados/paredes_c3.txt."""
+    """Mapa gerado, grade de 5 pés com 100 px por quadrado. Paredes de dados/paredes_c3.txt, luzes de luzes_remix."""
     nome, arquivo = SUBMERSAS[codigo]
     src = f"{ASSETS}/maps/remix/{arquivo}.webp"
     with m.Image.open(m.MODULO / "assets" / "maps" / "remix" / f"{arquivo}.webp") as im:
         largura, altura = im.size
-    c = Cena(codigo, nome, largura, altura, 100, 5, 0, True, m.miniatura(codigo, src))
+    luzes = yaml.safe_load((m.RAIZ / "dados" / "luzes_remix.yaml").read_text(encoding="utf-8"))
+    tipos, cfg = luzes["tipos"], luzes[codigo]
+    escuridao, global_ = mapas_c3.LUZ[cfg["luz"]]
+    c = Cena(codigo, nome, largura, altura, 100, 5, escuridao, global_, m.miniatura(codigo, src))
     c.doc["folder"] = pasta_id
     c.nivel("terreo", "Térreo", src, 0, 20)
+    for x, y, tipo in cfg["pontos"]:
+        claro, penumbra, cor, animacao = tipos[tipo]
+        c.luz((x / cfg["px"], y / cfg["px"]), claro, penumbra, "terreo", cor, animacao)
     arquivo_paredes = m.RAIZ / "dados" / "paredes" / f"{codigo}.yaml"
     for p in yaml.safe_load(arquivo_paredes.read_text(encoding="utf-8"))["niveis"]["terreo"]["paredes"]:
         for de, para in zip(p["caminho"], p["caminho"][1:]):

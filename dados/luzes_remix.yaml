@@ -1,0 +1,79 @@
+# Luzes de R-01 a R-03, nos pontos pintados em cada mapa. Lido por scripts/atos456.py.
+# luz: perfil do documento 01, seção 14.5. pontos: [x, y, tipo], em pixels do mapa visto a 'px' por quadrado.
+# tipos: [raio claro em pés, penumbra em pés, cor, animação]
+
+tipos:
+  vela: [5, 10, "#ff9a3c", torch]
+  lampiao: [10, 20, "#ff9a3c", torch]
+  fogueira: [20, 40, "#ff9a3c", torch]
+  anemona: [5, 15, "#ff9a3c", pulse]
+  cristal: [5, 15, "#4fe0c0", pulse]
+  luar: [20, 40, "#bcd8ff", null]
+  espelho: [15, 30, "#a8c8ff", pulse]
+
+R-01:
+  luz: N
+  px: 40
+  pontos:
+    - [730, 185, anemona]
+    - [440, 413, anemona]
+    - [455, 658, anemona]
+    - [600, 852, anemona]
+    - [1150, 652, anemona]
+    - [1262, 920, anemona]
+    - [150, 945, anemona]
+    - [292, 1086, anemona]
+    - [678, 48, cristal]
+    - [1008, 55, cristal]
+    - [1345, 525, cristal]
+    - [1088, 1010, cristal]
+
+R-02:
+  luz: E
+  px: 40
+  pontos:
+    - [1016, 105, fogueira]
+    - [372, 322, fogueira]
+    - [358, 207, lampiao]
+    - [631, 146, lampiao]
+    - [754, 262, lampiao]
+    - [508, 312, lampiao]
+    - [305, 704, lampiao]
+    - [606, 550, lampiao]
+    - [513, 662, lampiao]
+    - [773, 548, lampiao]
+    - [1070, 430, lampiao]
+    - [1146, 312, lampiao]
+    - [1465, 400, lampiao]
+    - [1095, 150, lampiao]
+    - [203, 958, lampiao]
+    - [417, 938, lampiao]
+    - [950, 35, cristal]
+    - [1372, 35, cristal]
+    - [1455, 175, cristal]
+    - [1572, 548, cristal]
+    - [135, 1010, cristal]
+    - [235, 1070, cristal]
+
+R-03:
+  luz: N
+  px: 50
+  pontos:
+    - [775, 75, luar]
+    - [750, 515, espelho]
+    - [265, 132, vela]
+    - [142, 250, vela]
+    - [1233, 132, vela]
+    - [1358, 255, vela]
+    - [138, 670, vela]
+    - [138, 828, vela]
+    - [192, 988, vela]
+    - [353, 986, vela]
+    - [272, 1050, vela]
+    - [1335, 512, vela]
+    - [1335, 648, vela]
+    - [1350, 580, lampiao]
+    - [575, 365, vela]
+    - [928, 362, vela]
+    - [582, 695, vela]
+    - [915, 695, vela]

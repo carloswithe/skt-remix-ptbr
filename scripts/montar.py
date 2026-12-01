@@ -13,6 +13,7 @@ from pathlib import Path
 
 import andares
 import markdown
+import povoar
 import yaml
 from PIL import Image
 
@@ -204,6 +205,7 @@ def cena_tatica(codigo: str, cfg: dict, mapas: dict, journals: dict, pasta_id: s
                 raise ValueError(f"{codigo}: a página {jor}#{slug} não existe")
             cena.nota(texto, (x, y), nivel, doc_id("journal", jor), doc_id("page", f"{jor}|{slug}"))
     andares.aplicar(cena, codigo)
+    povoar.aplicar(cena, codigo, ATORES)
     return cena.doc
 
 
@@ -247,6 +249,27 @@ def atores_do_ato(n: int) -> list[str]:
                   "Elementais e construtos"]
     ids = {doc_id("folder", f"ator|ato{n}|{c}") for c in categorias}
     return sorted(s for s, a in ATORES.items() if a["folder"] in ids)
+
+
+def atores_e_pastas(slugs: list[str], cenas: list[dict], docs_pastas: list[dict]) -> tuple[list[str], list[dict]]:
+    """Soma os atores dos tokens das cenas e as pastas deles, mesmo que sejam de outro ato."""
+    por_id = {a["_id"]: s for s, a in ATORES.items()}
+    todos = list(dict.fromkeys(slugs + sorted({por_id[t["actorId"]] for c in cenas for t in c["tokens"]})))
+    categorias = ["PdMs", "Gigantes", "Dragões", "Humanoides", "Bestas e monstros", "Mortos-vivos",
+                  "Elementais e construtos"]
+    conhecidas = {doc_id("folder", f"ator|ato{n}|{c}"): (n, c) for n in range(1, 8) for c in categorias}
+    docs = {d["_id"]: d for d in docs_pastas}
+    for slug in todos:
+        ident = ATORES[slug]["folder"]
+        if ident in docs or ident not in conhecidas:
+            continue
+        n, categoria = conhecidas[ident]
+        raiz = pasta("Actor", "SKT", "Actor|SKT")
+        ato = pasta("Actor", f"Ato {n}", f"Actor|Ato {n}", raiz["_id"]) if n < 7 else pasta(
+            "Actor", "Corte das Escamas", "Actor|Corte", raiz["_id"])
+        for d in (raiz, ato, pasta("Actor", categoria, f"ator|ato{n}|{categoria}", ato["_id"])):
+            docs.setdefault(d["_id"], d)
+    return todos, list(docs.values())
 
 
 def tabela_faixas(chave: str, nome: str, dado: int, faixas: list, pasta_id: str, ordem: int = 0) -> dict:
@@ -439,11 +462,12 @@ def main() -> None:
     h02 = montar_journal("H-02", textos["H-02"], lig, ids["JournalEntry"])
     h02["pages"].insert(0, pagina_imagem("H-02|imagem", "Placa", f"{ASSETS}/art/handouts/h-02-placa.webp", 0))
     cenas = [cena_tatica(c, cenas_cfg[c], mapas, textos, ids["Scene"]) for c in ("S1-01", "S1-02", "S1-03")]
+    slugs1, docs_pastas = atores_e_pastas(atores_do_ato(1), cenas, docs_pastas)
     ato1 = aventura("ato1", "SKT 1: A Grande Agitação",
                     "<p>Níveis 1 a 5. Comece por J1.1. Cenas: Nightstone, Dripping Caves e a torre de Zephyros. "
                     "Os tokens entram escondidos.</p>", 100,
                     folders=docs_pastas,
-                    actors=[f"../_comum/atores/{s}.json" for s in atores_do_ato(1)],
+                    actors=[f"../_comum/atores/{s}.json" for s in slugs1],
                     items=[f"../_comum/itens/{s}.json" for s in TESOURO_ATO1],
                     journal=journals + [h02], scenes=cenas)
     ato1["img"] = f"{ASSETS}/art/capas/capa-ato1.webp"
@@ -525,11 +549,20 @@ def main() -> None:
     extras3 = com_itens({"folders": docs_pastas}, textos,
                         ["J3.1", "J3.2", "J3.4", "J3.5", "J3.6", "J3.7", "J3.8", "J3.9", "J3.10", "J3.11", "J3.12"])
     docs_pastas = extras3["folders"]
+    slugs3, docs_pastas = atores_e_pastas(atores_do_ato(3), cenas, docs_pastas)
     ato3 = aventura("ato3", "SKT 3: Fronteira Selvagem",
                     "<p>Níveis 6 a 7. Atlas, tabelas, montes espirituais, Eye of the All-Father e dirigível.</p>",
                     300, folders=docs_pastas,
-                    actors=[f"../_comum/atores/{s}.json" for s in atores_do_ato(3)],
+                    actors=[f"../_comum/atores/{s}.json" for s in slugs3],
                     journal=journals, scenes=cenas, tables=tabelas, macros=[m02], items=extras3.get("items", []))
+    everlund = next(c for c in cenas if c["name"].startswith("S3-14"))
+    pagina = f"a{numeros['Everlund']}"
+    everlund["notes"].append({
+        "_id": doc_id("note", "S3-14|everlund"), "entryId": doc_id("journal", "J3.A"),
+        "pageId": doc_id("page", f"J3.A|{pagina}"), "text": "Everlund", "x": 2000, "y": 1700,
+        "levels": [everlund["levels"][0]["_id"]], "texture": {"src": "icons/svg/book.svg"}, "iconSize": 40,
+        "fontSize": 28, "global": False})
+    ato3["scenes"] = cenas
     if (MODULO / "assets" / "art" / "capas" / "capa-ato3.webp").is_file():
         ato3["img"] = f"{ASSETS}/art/capas/capa-ato3.webp"
     ato3["caption"] = "<p>Níveis 6 a 7</p>"

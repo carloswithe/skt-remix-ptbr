@@ -105,6 +105,24 @@
    "color": null
   },
   {
+   "_id": "uhjm8GSN0wwUke2K",
+   "name": "Ato 2",
+   "type": "Actor",
+   "folder": "aiQBSy8KtEIHzdt1",
+   "sorting": "a",
+   "sort": 0,
+   "color": null
+  },
+  {
+   "_id": "ol6mHgd8jCl0Mx0a",
+   "name": "Bestas e monstros",
+   "type": "Actor",
+   "folder": "uhjm8GSN0wwUke2K",
+   "sorting": "a",
+   "sort": 0,
+   "color": null
+  },
+  {
    "_id": "qdLWmGC9f97dtHH6",
    "name": "Ato 3",
    "type": "Actor",
@@ -197,10 +215,12 @@
  ],
  "actors": [
   "../_comum/atores/air-elemental.json",
+  "../_comum/atores/awakened-shrub.json",
   "../_comum/atores/cloud-giant.json",
   "../_comum/atores/cressaro.json",
   "../_comum/atores/felgolos.json",
   "../_comum/atores/grifo-armaal.json",
+  "../_comum/atores/helmed-horror.json",
   "../_comum/atores/invisible-stalker.json",
   "../_comum/atores/ogre.json",
   "../_comum/atores/sansuri-n10.json",
@@ -2890,6 +2910,272 @@
        "versao": "n12"
       }
      }
+    },
+    {
+     "_id": "PKOxx5GOpMsO6XFt",
+     "name": "Simulacro de aarakocra",
+     "actorId": "4whjJBdVZNfcYyD3",
+     "actorLink": false,
+     "x": 1934,
+     "y": 1466,
+     "level": "hLzriVWhQxYfoEUD",
+     "elevation": 0,
+     "width": 0.5,
+     "height": 0.5,
+     "texture": {
+      "src": "modules/skt-remix-ptbr/assets/tokens/aarakocra-simulacra.webp"
+     },
+     "disposition": -1,
+     "hidden": true,
+     "displayName": 20,
+     "flags": {}
+    },
+    {
+     "_id": "3kGLeHdRmH2LTuVv",
+     "name": "Simulacro de aarakocra",
+     "actorId": "4whjJBdVZNfcYyD3",
+     "actorLink": false,
+     "x": 1960,
+     "y": 1466,
+     "level": "hLzriVWhQxYfoEUD",
+     "elevation": 0,
+     "width": 0.5,
+     "height": 0.5,
+     "texture": {
+      "src": "modules/skt-remix-ptbr/assets/tokens/aarakocra-simulacra.webp"
+     },
+     "disposition": -1,
+     "hidden": true,
+     "displayName": 20,
+     "flags": {}
+    },
+    {
+     "_id": "3Hvhw17TSribgKcJ",
+     "name": "Simulacro de aarakocra",
+     "actorId": "4whjJBdVZNfcYyD3",
+     "actorLink": false,
+     "x": 1934,
+     "y": 1492,
+     "level": "hLzriVWhQxYfoEUD",
+     "elevation": 0,
+     "width": 0.5,
+     "height": 0.5,
+     "texture": {
+      "src": "modules/skt-remix-ptbr/assets/tokens/aarakocra-simulacra.webp"
+     },
+     "disposition": -1,
+     "hidden": true,
+     "displayName": 20,
+     "flags": {}
+    },
+    {
+     "_id": "2xRLF2EoXsrH537y",
+     "name": "Simulacro de aarakocra",
+     "actorId": "4whjJBdVZNfcYyD3",
+     "actorLink": false,
+     "x": 1906,
+     "y": 1466,
+     "level": "hLzriVWhQxYfoEUD",
+     "elevation": 0,
+     "width": 0.5,
+     "height": 0.5,
+     "texture": {
+      "src": "modules/skt-remix-ptbr/assets/tokens/aarakocra-simulacra.webp"
+     },
+     "disposition": -1,
+     "hidden": true,
+     "displayName": 20,
+     "flags": {}
+    },
+    {
+     "_id": "L7N0a8oJvZY0Dwty",
+     "name": "Cloud Giant",
+     "actorId": "0jR53uxpfFONtup4",
+     "actorLink": false,
+     "x": 1988,
+     "y": 686,
+     "level": "hLzriVWhQxYfoEUD",
+     "elevation": 0,
+     "width": 1.5,
+     "height": 1.5,
+     "texture": {
+      "src": "modules/skt-remix-ptbr/assets/tokens/cloud-giant.webp"
+     },
+     "disposition": -1,
+     "hidden": true,
+     "displayName": 20,
+     "flags": {}
+    },
+    {
+     "_id": "1PPo25e45v9AWenW",
+     "name": "Cloud Giant",
+     "actorId": "0jR53uxpfFONtup4",
+     "actorLink": false,
+     "x": 2068,
+     "y": 686,
+     "level": "hLzriVWhQxYfoEUD",
+     "elevation": 0,
+     "width": 1.5,
+     "height": 1.5,
+     "texture": {
+      "src": "modules/skt-remix-ptbr/assets/tokens/cloud-giant.webp"
+     },
+     "disposition": -1,
+     "hidden": true,
+     "displayName": 20,
+     "flags": {}
+    },
+    {
+     "_id": "dESHGy0yKYOP7wef",
+     "name": "Cloud Giant",
+     "actorId": "0jR53uxpfFONtup4",
+     "actorLink": false,
+     "x": 1988,
+     "y": 766,
+     "level": "hLzriVWhQxYfoEUD",
+     "elevation": 0,
+     "width": 1.5,
+     "height": 1.5,
+     "texture": {
+      "src": "modules/skt-remix-ptbr/assets/tokens/cloud-giant.webp"
+     },
+     "disposition": -1,
+     "hidden": true,
+     "displayName": 20,
+     "flags": {}
+    },
+    {
+     "_id": "k4vXu2bkD2iwx6vH",
+     "name": "Cloud Giant",
+     "actorId": "0jR53uxpfFONtup4",
+     "actorLink": false,
+     "x": 1906,
+     "y": 686,
+     "level": "hLzriVWhQxYfoEUD",
+     "elevation": 0,
+     "width": 1.5,
+     "height": 1.5,
+     "texture": {
+      "src": "modules/skt-remix-ptbr/assets/tokens/cloud-giant.webp"
+     },
+     "disposition": -1,
+     "hidden": true,
+     "displayName": 20,
+     "flags": {}
+    },
+    {
+     "_id": "ig3ECKxfZ3tzoWwJ",
+     "name": "Cloud Giant",
+     "actorId": "0jR53uxpfFONtup4",
+     "actorLink": false,
+     "x": 1988,
+     "y": 604,
+     "level": "hLzriVWhQxYfoEUD",
+     "elevation": 0,
+     "width": 1.5,
+     "height": 1.5,
+     "texture": {
+      "src": "modules/skt-remix-ptbr/assets/tokens/cloud-giant.webp"
+     },
+     "disposition": -1,
+     "hidden": true,
+     "displayName": 20,
+     "flags": {}
+    },
+    {
+     "_id": "qG5f9dcrv1jqDGyk",
+     "name": "Grifo de Lyn Armaal",
+     "actorId": "TrnpewVCkqoL1gxW",
+     "actorLink": false,
+     "x": 1567,
+     "y": 2408,
+     "level": "hLzriVWhQxYfoEUD",
+     "elevation": 0,
+     "width": 1.0,
+     "height": 1.0,
+     "texture": {
+      "src": "modules/skt-remix-ptbr/assets/tokens/griffin.webp"
+     },
+     "disposition": -1,
+     "hidden": true,
+     "displayName": 20,
+     "flags": {}
+    },
+    {
+     "_id": "zIoCK9qOYBqC7EYa",
+     "name": "Grifo de Lyn Armaal",
+     "actorId": "TrnpewVCkqoL1gxW",
+     "actorLink": false,
+     "x": 1621,
+     "y": 2408,
+     "level": "hLzriVWhQxYfoEUD",
+     "elevation": 0,
+     "width": 1.0,
+     "height": 1.0,
+     "texture": {
+      "src": "modules/skt-remix-ptbr/assets/tokens/griffin.webp"
+     },
+     "disposition": -1,
+     "hidden": true,
+     "displayName": 20,
+     "flags": {}
+    },
+    {
+     "_id": "gIsD8ggRzdFYLbRL",
+     "name": "Grifo de Lyn Armaal",
+     "actorId": "TrnpewVCkqoL1gxW",
+     "actorLink": false,
+     "x": 1567,
+     "y": 2462,
+     "level": "hLzriVWhQxYfoEUD",
+     "elevation": 0,
+     "width": 1.0,
+     "height": 1.0,
+     "texture": {
+      "src": "modules/skt-remix-ptbr/assets/tokens/griffin.webp"
+     },
+     "disposition": -1,
+     "hidden": true,
+     "displayName": 20,
+     "flags": {}
+    },
+    {
+     "_id": "cEyUQzCDDobONXag",
+     "name": "Grifo de Lyn Armaal",
+     "actorId": "TrnpewVCkqoL1gxW",
+     "actorLink": false,
+     "x": 1513,
+     "y": 2408,
+     "level": "hLzriVWhQxYfoEUD",
+     "elevation": 0,
+     "width": 1.0,
+     "height": 1.0,
+     "texture": {
+      "src": "modules/skt-remix-ptbr/assets/tokens/griffin.webp"
+     },
+     "disposition": -1,
+     "hidden": true,
+     "displayName": 20,
+     "flags": {}
+    },
+    {
+     "_id": "ZRdBgbWOT2eOREkg",
+     "name": "Grifo de Lyn Armaal",
+     "actorId": "TrnpewVCkqoL1gxW",
+     "actorLink": false,
+     "x": 1567,
+     "y": 2354,
+     "level": "hLzriVWhQxYfoEUD",
+     "elevation": 0,
+     "width": 1.0,
+     "height": 1.0,
+     "texture": {
+      "src": "modules/skt-remix-ptbr/assets/tokens/griffin.webp"
+     },
+     "disposition": -1,
+     "hidden": true,
+     "displayName": 20,
+     "flags": {}
     }
    ],
    "notes": [
@@ -5086,7 +5372,236 @@
      }
     }
    ],
-   "tokens": [],
+   "tokens": [
+    {
+     "_id": "1RgvmSIM7PzK3Uxi",
+     "name": "Air Elemental",
+     "actorId": "9TaLADK1JsOQInHe",
+     "actorLink": false,
+     "x": 3643,
+     "y": 1532,
+     "level": "eIEXs8I0y4qMQeRq",
+     "elevation": 0,
+     "width": 1.0,
+     "height": 1.0,
+     "texture": {
+      "src": "modules/skt-remix-ptbr/assets/tokens/air-elemental.webp"
+     },
+     "disposition": -1,
+     "hidden": true,
+     "displayName": 20,
+     "flags": {}
+    },
+    {
+     "_id": "hj89HGNlNKgEfyyg",
+     "name": "Air Elemental",
+     "actorId": "9TaLADK1JsOQInHe",
+     "actorLink": false,
+     "x": 3697,
+     "y": 1532,
+     "level": "eIEXs8I0y4qMQeRq",
+     "elevation": 0,
+     "width": 1.0,
+     "height": 1.0,
+     "texture": {
+      "src": "modules/skt-remix-ptbr/assets/tokens/air-elemental.webp"
+     },
+     "disposition": -1,
+     "hidden": true,
+     "displayName": 20,
+     "flags": {}
+    },
+    {
+     "_id": "kf69PWoT7VuuXMM5",
+     "name": "Simulacro de aarakocra",
+     "actorId": "4whjJBdVZNfcYyD3",
+     "actorLink": false,
+     "x": 2338,
+     "y": 1438,
+     "level": "eIEXs8I0y4qMQeRq",
+     "elevation": 0,
+     "width": 0.5,
+     "height": 0.5,
+     "texture": {
+      "src": "modules/skt-remix-ptbr/assets/tokens/aarakocra-simulacra.webp"
+     },
+     "disposition": -1,
+     "hidden": true,
+     "displayName": 20,
+     "flags": {}
+    },
+    {
+     "_id": "BBJFaTgg4xdbkkfd",
+     "name": "Simulacro de aarakocra",
+     "actorId": "4whjJBdVZNfcYyD3",
+     "actorLink": false,
+     "x": 2366,
+     "y": 1438,
+     "level": "eIEXs8I0y4qMQeRq",
+     "elevation": 0,
+     "width": 0.5,
+     "height": 0.5,
+     "texture": {
+      "src": "modules/skt-remix-ptbr/assets/tokens/aarakocra-simulacra.webp"
+     },
+     "disposition": -1,
+     "hidden": true,
+     "displayName": 20,
+     "flags": {}
+    },
+    {
+     "_id": "strkkQ8ezJXCS57B",
+     "name": "Ogre",
+     "actorId": "tkd6o6OtbUEYU7A7",
+     "actorLink": false,
+     "x": 1974,
+     "y": 1344,
+     "level": "eIEXs8I0y4qMQeRq",
+     "elevation": 0,
+     "width": 1.0,
+     "height": 1.0,
+     "texture": {
+      "src": "modules/skt-remix-ptbr/assets/tokens/ogre.webp"
+     },
+     "disposition": -1,
+     "hidden": true,
+     "displayName": 20,
+     "flags": {}
+    },
+    {
+     "_id": "NmJEgOfNQbCrCerM",
+     "name": "Ogre",
+     "actorId": "tkd6o6OtbUEYU7A7",
+     "actorLink": false,
+     "x": 2028,
+     "y": 1344,
+     "level": "eIEXs8I0y4qMQeRq",
+     "elevation": 0,
+     "width": 1.0,
+     "height": 1.0,
+     "texture": {
+      "src": "modules/skt-remix-ptbr/assets/tokens/ogre.webp"
+     },
+     "disposition": -1,
+     "hidden": true,
+     "displayName": 20,
+     "flags": {}
+    },
+    {
+     "_id": "Z3WpmQ333NIz1hAu",
+     "name": "Ogre",
+     "actorId": "tkd6o6OtbUEYU7A7",
+     "actorLink": false,
+     "x": 1974,
+     "y": 1398,
+     "level": "eIEXs8I0y4qMQeRq",
+     "elevation": 0,
+     "width": 1.0,
+     "height": 1.0,
+     "texture": {
+      "src": "modules/skt-remix-ptbr/assets/tokens/ogre.webp"
+     },
+     "disposition": -1,
+     "hidden": true,
+     "displayName": 20,
+     "flags": {}
+    },
+    {
+     "_id": "Y7xShYONJBuHsFNo",
+     "name": "Cressaro",
+     "actorId": "RcKh7iV0bGHB2z18",
+     "actorLink": true,
+     "x": 1654,
+     "y": 1822,
+     "level": "eIEXs8I0y4qMQeRq",
+     "elevation": 0,
+     "width": 1.5,
+     "height": 1.5,
+     "texture": {
+      "src": "modules/skt-remix-ptbr/assets/tokens/cloud-giant.webp"
+     },
+     "disposition": 0,
+     "hidden": true,
+     "displayName": 20,
+     "flags": {}
+    },
+    {
+     "_id": "8aauh80l7uzr7lMM",
+     "name": "Cloud Giant",
+     "actorId": "0jR53uxpfFONtup4",
+     "actorLink": false,
+     "x": 1674,
+     "y": 606,
+     "level": "eIEXs8I0y4qMQeRq",
+     "elevation": 0,
+     "width": 1.5,
+     "height": 1.5,
+     "texture": {
+      "src": "modules/skt-remix-ptbr/assets/tokens/cloud-giant.webp"
+     },
+     "disposition": -1,
+     "hidden": true,
+     "displayName": 20,
+     "flags": {}
+    },
+    {
+     "_id": "V8NxWiGpYLnCRGrM",
+     "name": "Cloud Giant",
+     "actorId": "0jR53uxpfFONtup4",
+     "actorLink": false,
+     "x": 486,
+     "y": 1530,
+     "level": "eIEXs8I0y4qMQeRq",
+     "elevation": 0,
+     "width": 1.5,
+     "height": 1.5,
+     "texture": {
+      "src": "modules/skt-remix-ptbr/assets/tokens/cloud-giant.webp"
+     },
+     "disposition": -1,
+     "hidden": true,
+     "displayName": 20,
+     "flags": {}
+    },
+    {
+     "_id": "FWnQ8U0hFZmDpW46",
+     "name": "Cloud Giant",
+     "actorId": "0jR53uxpfFONtup4",
+     "actorLink": false,
+     "x": 543,
+     "y": 1588,
+     "level": "eIEXs8I0y4qMQeRq",
+     "elevation": 0,
+     "width": 1.5,
+     "height": 1.5,
+     "texture": {
+      "src": "modules/skt-remix-ptbr/assets/tokens/cloud-giant.webp"
+     },
+     "disposition": -1,
+     "hidden": true,
+     "displayName": 20,
+     "flags": {}
+    },
+    {
+     "_id": "7sBk40SJciktU5tG",
+     "name": "Cloud Giant",
+     "actorId": "0jR53uxpfFONtup4",
+     "actorLink": false,
+     "x": 1702,
+     "y": 2464,
+     "level": "eIEXs8I0y4qMQeRq",
+     "elevation": 0,
+     "width": 1.5,
+     "height": 1.5,
+     "texture": {
+      "src": "modules/skt-remix-ptbr/assets/tokens/cloud-giant.webp"
+     },
+     "disposition": -1,
+     "hidden": true,
+     "displayName": 20,
+     "flags": {}
+    }
+   ],
    "notes": [
     {
      "_id": "MhjQqgt8AI4Ur2Z0",
@@ -9501,7 +10016,540 @@
      }
     }
    ],
-   "tokens": [],
+   "tokens": [
+    {
+     "_id": "zgKpXqkQ6bsbNwba",
+     "name": "Cloud Giant",
+     "actorId": "0jR53uxpfFONtup4",
+     "actorLink": false,
+     "x": 940,
+     "y": 2425,
+     "level": "SURUZLljLh0b7uFg",
+     "elevation": 0,
+     "width": 3.0,
+     "height": 3.0,
+     "texture": {
+      "src": "modules/skt-remix-ptbr/assets/tokens/cloud-giant.webp"
+     },
+     "disposition": -1,
+     "hidden": true,
+     "displayName": 20,
+     "flags": {}
+    },
+    {
+     "_id": "Gtb1oesDXCz8H30U",
+     "name": "Cloud Giant",
+     "actorId": "0jR53uxpfFONtup4",
+     "actorLink": false,
+     "x": 1090,
+     "y": 2425,
+     "level": "SURUZLljLh0b7uFg",
+     "elevation": 0,
+     "width": 3.0,
+     "height": 3.0,
+     "texture": {
+      "src": "modules/skt-remix-ptbr/assets/tokens/cloud-giant.webp"
+     },
+     "disposition": -1,
+     "hidden": true,
+     "displayName": 20,
+     "flags": {}
+    },
+    {
+     "_id": "slDG8IuDCjR3hbxW",
+     "name": "Cloud Giant",
+     "actorId": "0jR53uxpfFONtup4",
+     "actorLink": false,
+     "x": 2014,
+     "y": 2830,
+     "level": "SURUZLljLh0b7uFg",
+     "elevation": 0,
+     "width": 3.0,
+     "height": 3.0,
+     "texture": {
+      "src": "modules/skt-remix-ptbr/assets/tokens/cloud-giant.webp"
+     },
+     "disposition": -1,
+     "hidden": true,
+     "displayName": 20,
+     "flags": {}
+    },
+    {
+     "_id": "btBNcDX8XXjjk5SR",
+     "name": "Simulacro de aarakocra",
+     "actorId": "4whjJBdVZNfcYyD3",
+     "actorLink": false,
+     "x": 1457,
+     "y": 1661,
+     "level": "SURUZLljLh0b7uFg",
+     "elevation": 0,
+     "width": 1.0,
+     "height": 1.0,
+     "texture": {
+      "src": "modules/skt-remix-ptbr/assets/tokens/aarakocra-simulacra.webp"
+     },
+     "disposition": -1,
+     "hidden": true,
+     "displayName": 20,
+     "flags": {}
+    },
+    {
+     "_id": "GeopWqMDJgwCVI1c",
+     "name": "Simulacro de aarakocra",
+     "actorId": "4whjJBdVZNfcYyD3",
+     "actorLink": false,
+     "x": 1507,
+     "y": 1661,
+     "level": "SURUZLljLh0b7uFg",
+     "elevation": 0,
+     "width": 1.0,
+     "height": 1.0,
+     "texture": {
+      "src": "modules/skt-remix-ptbr/assets/tokens/aarakocra-simulacra.webp"
+     },
+     "disposition": -1,
+     "hidden": true,
+     "displayName": 20,
+     "flags": {}
+    },
+    {
+     "_id": "cOCdIqZA84CawJLw",
+     "name": "Simulacro de aarakocra",
+     "actorId": "4whjJBdVZNfcYyD3",
+     "actorLink": false,
+     "x": 1457,
+     "y": 1711,
+     "level": "SURUZLljLh0b7uFg",
+     "elevation": 0,
+     "width": 1.0,
+     "height": 1.0,
+     "texture": {
+      "src": "modules/skt-remix-ptbr/assets/tokens/aarakocra-simulacra.webp"
+     },
+     "disposition": -1,
+     "hidden": true,
+     "displayName": 20,
+     "flags": {}
+    },
+    {
+     "_id": "PPGtYhLYuDbd6iJB",
+     "name": "Simulacro de aarakocra",
+     "actorId": "4whjJBdVZNfcYyD3",
+     "actorLink": false,
+     "x": 1407,
+     "y": 1661,
+     "level": "SURUZLljLh0b7uFg",
+     "elevation": 0,
+     "width": 1.0,
+     "height": 1.0,
+     "texture": {
+      "src": "modules/skt-remix-ptbr/assets/tokens/aarakocra-simulacra.webp"
+     },
+     "disposition": -1,
+     "hidden": true,
+     "displayName": 20,
+     "flags": {}
+    },
+    {
+     "_id": "7IzIDXgXPw2XfK3v",
+     "name": "Simulacro de aarakocra",
+     "actorId": "4whjJBdVZNfcYyD3",
+     "actorLink": false,
+     "x": 1457,
+     "y": 1611,
+     "level": "SURUZLljLh0b7uFg",
+     "elevation": 0,
+     "width": 1.0,
+     "height": 1.0,
+     "texture": {
+      "src": "modules/skt-remix-ptbr/assets/tokens/aarakocra-simulacra.webp"
+     },
+     "disposition": -1,
+     "hidden": true,
+     "displayName": 20,
+     "flags": {}
+    },
+    {
+     "_id": "4MfVD57LBKna3pm7",
+     "name": "Simulacro de aarakocra",
+     "actorId": "4whjJBdVZNfcYyD3",
+     "actorLink": false,
+     "x": 1557,
+     "y": 1661,
+     "level": "SURUZLljLh0b7uFg",
+     "elevation": 0,
+     "width": 1.0,
+     "height": 1.0,
+     "texture": {
+      "src": "modules/skt-remix-ptbr/assets/tokens/aarakocra-simulacra.webp"
+     },
+     "disposition": -1,
+     "hidden": true,
+     "displayName": 20,
+     "flags": {}
+    },
+    {
+     "_id": "66pF8d6OnNSzn7JC",
+     "name": "Water Elemental",
+     "actorId": "iaQRN7HOJwFsmnzw",
+     "actorLink": false,
+     "x": 1632,
+     "y": 1636,
+     "level": "SURUZLljLh0b7uFg",
+     "elevation": 0,
+     "width": 2.0,
+     "height": 2.0,
+     "texture": {
+      "src": "modules/skt-remix-ptbr/assets/tokens/water-elemental.webp"
+     },
+     "disposition": -1,
+     "hidden": true,
+     "displayName": 20,
+     "flags": {}
+    },
+    {
+     "_id": "RqVKXJ5LenVGOSwB",
+     "name": "Horror de elmo",
+     "actorId": "qeEc27B1S3jxjUOd",
+     "actorLink": false,
+     "x": 1493,
+     "y": 4722,
+     "level": "SURUZLljLh0b7uFg",
+     "elevation": 0,
+     "width": 1.0,
+     "height": 1.0,
+     "texture": {
+      "src": "modules/skt-remix-ptbr/assets/tokens/helmed-horror.webp"
+     },
+     "disposition": -1,
+     "hidden": true,
+     "displayName": 20,
+     "flags": {}
+    },
+    {
+     "_id": "luDHuoi4cRtGaQPh",
+     "name": "Horror de elmo",
+     "actorId": "qeEc27B1S3jxjUOd",
+     "actorLink": false,
+     "x": 1543,
+     "y": 4722,
+     "level": "SURUZLljLh0b7uFg",
+     "elevation": 0,
+     "width": 1.0,
+     "height": 1.0,
+     "texture": {
+      "src": "modules/skt-remix-ptbr/assets/tokens/helmed-horror.webp"
+     },
+     "disposition": -1,
+     "hidden": true,
+     "displayName": 20,
+     "flags": {}
+    },
+    {
+     "_id": "DCwxlyX7ZlZnpQnH",
+     "name": "Count Thullen",
+     "actorId": "TcVSueE5fMu4KJdH",
+     "actorLink": true,
+     "x": 1142,
+     "y": 5144,
+     "level": "SURUZLljLh0b7uFg",
+     "elevation": 0,
+     "width": 3.0,
+     "height": 3.0,
+     "texture": {
+      "src": "modules/skt-remix-ptbr/assets/tokens/cloud-giant.webp"
+     },
+     "disposition": 0,
+     "hidden": true,
+     "displayName": 20,
+     "flags": {}
+    },
+    {
+     "_id": "j0bNVfEZIQhJMy1r",
+     "name": "Awakened Shrub",
+     "actorId": "LxpKTHXADGahvKsj",
+     "actorLink": false,
+     "x": 1292,
+     "y": 5194,
+     "level": "SURUZLljLh0b7uFg",
+     "elevation": 0,
+     "width": 1.0,
+     "height": 1.0,
+     "texture": {
+      "src": "modules/skt-remix-ptbr/assets/tokens/awakened-shrub.webp"
+     },
+     "disposition": -1,
+     "hidden": true,
+     "displayName": 20,
+     "flags": {}
+    },
+    {
+     "_id": "3HZNnDfiLxJqY3be",
+     "name": "Awakened Shrub",
+     "actorId": "LxpKTHXADGahvKsj",
+     "actorLink": false,
+     "x": 1263,
+     "y": 5265,
+     "level": "SURUZLljLh0b7uFg",
+     "elevation": 0,
+     "width": 1.0,
+     "height": 1.0,
+     "texture": {
+      "src": "modules/skt-remix-ptbr/assets/tokens/awakened-shrub.webp"
+     },
+     "disposition": -1,
+     "hidden": true,
+     "displayName": 20,
+     "flags": {}
+    },
+    {
+     "_id": "hZ3AjhW5jVxb47YG",
+     "name": "Awakened Shrub",
+     "actorId": "LxpKTHXADGahvKsj",
+     "actorLink": false,
+     "x": 1192,
+     "y": 5294,
+     "level": "SURUZLljLh0b7uFg",
+     "elevation": 0,
+     "width": 1.0,
+     "height": 1.0,
+     "texture": {
+      "src": "modules/skt-remix-ptbr/assets/tokens/awakened-shrub.webp"
+     },
+     "disposition": -1,
+     "hidden": true,
+     "displayName": 20,
+     "flags": {}
+    },
+    {
+     "_id": "rz3w2Y1xbZUFqlk5",
+     "name": "Awakened Shrub",
+     "actorId": "LxpKTHXADGahvKsj",
+     "actorLink": false,
+     "x": 1121,
+     "y": 5265,
+     "level": "SURUZLljLh0b7uFg",
+     "elevation": 0,
+     "width": 1.0,
+     "height": 1.0,
+     "texture": {
+      "src": "modules/skt-remix-ptbr/assets/tokens/awakened-shrub.webp"
+     },
+     "disposition": -1,
+     "hidden": true,
+     "displayName": 20,
+     "flags": {}
+    },
+    {
+     "_id": "viGP8EwhNGd7A4wz",
+     "name": "Awakened Shrub",
+     "actorId": "LxpKTHXADGahvKsj",
+     "actorLink": false,
+     "x": 1092,
+     "y": 5194,
+     "level": "SURUZLljLh0b7uFg",
+     "elevation": 0,
+     "width": 1.0,
+     "height": 1.0,
+     "texture": {
+      "src": "modules/skt-remix-ptbr/assets/tokens/awakened-shrub.webp"
+     },
+     "disposition": -1,
+     "hidden": true,
+     "displayName": 20,
+     "flags": {}
+    },
+    {
+     "_id": "qRjpAwnx6hjeOSA7",
+     "name": "Awakened Shrub",
+     "actorId": "LxpKTHXADGahvKsj",
+     "actorLink": false,
+     "x": 1121,
+     "y": 5123,
+     "level": "SURUZLljLh0b7uFg",
+     "elevation": 0,
+     "width": 1.0,
+     "height": 1.0,
+     "texture": {
+      "src": "modules/skt-remix-ptbr/assets/tokens/awakened-shrub.webp"
+     },
+     "disposition": -1,
+     "hidden": true,
+     "displayName": 20,
+     "flags": {}
+    },
+    {
+     "_id": "6lncmvQF0rhQqOoG",
+     "name": "Awakened Shrub",
+     "actorId": "LxpKTHXADGahvKsj",
+     "actorLink": false,
+     "x": 1192,
+     "y": 5094,
+     "level": "SURUZLljLh0b7uFg",
+     "elevation": 0,
+     "width": 1.0,
+     "height": 1.0,
+     "texture": {
+      "src": "modules/skt-remix-ptbr/assets/tokens/awakened-shrub.webp"
+     },
+     "disposition": -1,
+     "hidden": true,
+     "displayName": 20,
+     "flags": {}
+    },
+    {
+     "_id": "h1DEH68gWG4G3llP",
+     "name": "Simulacro de aarakocra",
+     "actorId": "4whjJBdVZNfcYyD3",
+     "actorLink": false,
+     "x": 2061,
+     "y": 2588,
+     "level": "gzhgF3dkAAU2OqbP",
+     "elevation": 10,
+     "width": 1.0,
+     "height": 1.0,
+     "texture": {
+      "src": "modules/skt-remix-ptbr/assets/tokens/aarakocra-simulacra.webp"
+     },
+     "disposition": -1,
+     "hidden": true,
+     "displayName": 20,
+     "flags": {}
+    },
+    {
+     "_id": "53fa266DOjV5siFK",
+     "name": "Simulacro de aarakocra",
+     "actorId": "4whjJBdVZNfcYyD3",
+     "actorLink": false,
+     "x": 2111,
+     "y": 2588,
+     "level": "gzhgF3dkAAU2OqbP",
+     "elevation": 10,
+     "width": 1.0,
+     "height": 1.0,
+     "texture": {
+      "src": "modules/skt-remix-ptbr/assets/tokens/aarakocra-simulacra.webp"
+     },
+     "disposition": -1,
+     "hidden": true,
+     "displayName": 20,
+     "flags": {}
+    },
+    {
+     "_id": "aXoCXE0IQ2qyHRGA",
+     "name": "Simulacro de aarakocra",
+     "actorId": "4whjJBdVZNfcYyD3",
+     "actorLink": false,
+     "x": 2061,
+     "y": 2638,
+     "level": "gzhgF3dkAAU2OqbP",
+     "elevation": 10,
+     "width": 1.0,
+     "height": 1.0,
+     "texture": {
+      "src": "modules/skt-remix-ptbr/assets/tokens/aarakocra-simulacra.webp"
+     },
+     "disposition": -1,
+     "hidden": true,
+     "displayName": 20,
+     "flags": {}
+    },
+    {
+     "_id": "4ta7Ggc9v2o7ndKS",
+     "name": "Simulacro de aarakocra",
+     "actorId": "4whjJBdVZNfcYyD3",
+     "actorLink": false,
+     "x": 2011,
+     "y": 2588,
+     "level": "gzhgF3dkAAU2OqbP",
+     "elevation": 10,
+     "width": 1.0,
+     "height": 1.0,
+     "texture": {
+      "src": "modules/skt-remix-ptbr/assets/tokens/aarakocra-simulacra.webp"
+     },
+     "disposition": -1,
+     "hidden": true,
+     "displayName": 20,
+     "flags": {}
+    },
+    {
+     "_id": "roMegzf0nsYXG49y",
+     "name": "Simulacro de aarakocra",
+     "actorId": "4whjJBdVZNfcYyD3",
+     "actorLink": false,
+     "x": 2061,
+     "y": 2538,
+     "level": "gzhgF3dkAAU2OqbP",
+     "elevation": 10,
+     "width": 1.0,
+     "height": 1.0,
+     "texture": {
+      "src": "modules/skt-remix-ptbr/assets/tokens/aarakocra-simulacra.webp"
+     },
+     "disposition": -1,
+     "hidden": true,
+     "displayName": 20,
+     "flags": {}
+    },
+    {
+     "_id": "sInQwh67LdZaNMNB",
+     "name": "Simulacro de aarakocra",
+     "actorId": "4whjJBdVZNfcYyD3",
+     "actorLink": false,
+     "x": 2161,
+     "y": 2588,
+     "level": "gzhgF3dkAAU2OqbP",
+     "elevation": 10,
+     "width": 1.0,
+     "height": 1.0,
+     "texture": {
+      "src": "modules/skt-remix-ptbr/assets/tokens/aarakocra-simulacra.webp"
+     },
+     "disposition": -1,
+     "hidden": true,
+     "displayName": 20,
+     "flags": {}
+    },
+    {
+     "_id": "tfdnVl0b6xdVhlsG",
+     "name": "Invisible Stalker",
+     "actorId": "N9UoQdh3aiZlyLg9",
+     "actorLink": false,
+     "x": 2085,
+     "y": 4200,
+     "level": "wDjPUS04VRQDg8CS",
+     "elevation": 20,
+     "width": 1.0,
+     "height": 1.0,
+     "texture": {
+      "src": "modules/skt-remix-ptbr/assets/tokens/invisible-stalker.webp"
+     },
+     "disposition": -1,
+     "hidden": true,
+     "displayName": 20,
+     "flags": {}
+    },
+    {
+     "_id": "BUD73aXLsp6LWINt",
+     "name": "Invisible Stalker",
+     "actorId": "N9UoQdh3aiZlyLg9",
+     "actorLink": false,
+     "x": 2135,
+     "y": 4200,
+     "level": "wDjPUS04VRQDg8CS",
+     "elevation": 20,
+     "width": 1.0,
+     "height": 1.0,
+     "texture": {
+      "src": "modules/skt-remix-ptbr/assets/tokens/invisible-stalker.webp"
+     },
+     "disposition": -1,
+     "hidden": true,
+     "displayName": 20,
+     "flags": {}
+    }
+   ],
    "notes": [
     {
      "_id": "qMizolQJQS4jb7BU",

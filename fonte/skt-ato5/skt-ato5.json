@@ -60,6 +60,24 @@
    "color": null
   },
   {
+   "_id": "uhjm8GSN0wwUke2K",
+   "name": "Ato 2",
+   "type": "Actor",
+   "folder": "aiQBSy8KtEIHzdt1",
+   "sorting": "a",
+   "sort": 0,
+   "color": null
+  },
+  {
+   "_id": "WkJbSPOv7vI9ylFu",
+   "name": "Humanoides",
+   "type": "Actor",
+   "folder": "uhjm8GSN0wwUke2K",
+   "sorting": "a",
+   "sort": 0,
+   "color": null
+  },
+  {
    "_id": "qdLWmGC9f97dtHH6",
    "name": "Ato 3",
    "type": "Actor",
@@ -180,6 +198,7 @@
   "../_comum/atores/laeral.json",
   "../_comum/atores/lider-reefkin.json",
   "../_comum/atores/marinheiro.json",
+  "../_comum/atores/merrow.json",
   "../_comum/atores/mirran.json",
   "../_comum/atores/nelvin.json",
   "../_comum/atores/nimir.json",
@@ -188,6 +207,7 @@
   "../_comum/atores/pow-ming.json",
   "../_comum/atores/rool.json",
   "../_comum/atores/roper.json",
+  "../_comum/atores/sahuagin.json",
   "../_comum/atores/serissa.json",
   "../_comum/atores/sharlasta.json",
   "../_comum/atores/skum-lord.json",
@@ -199,7 +219,8 @@
   "../_comum/atores/unferth.json",
   "../_comum/atores/uthor.json",
   "../_comum/atores/vaal.json",
-  "../_comum/atores/vaasha.json"
+  "../_comum/atores/vaasha.json",
+  "../_comum/atores/veterano.json"
  ],
  "items": [
   "../_comum/itens-atos/cetro-korolnor.json",
@@ -1126,7 +1147,7 @@
      },
      "text": {
       "format": 1,
-      "content": "<p>A cidade submersa é o coração da teia [Remix]. Cenas: @UUID[Scene.yBJwEWC5DJpveLRN]{R-01 · Ascarle: praça submersa}, @UUID[Scene.Kqtnhz3qpAbfkenr]{R-02 · Skullport: porto subterrâneo} e @UUID[Scene.3OOYzz0Nq2al868R]{R-03 · Salão do Luar Refletido}, ainda sem paredes.</p>"
+      "content": "<p>A cidade submersa é o coração da teia [Remix]. Cenas: @UUID[Scene.yBJwEWC5DJpveLRN]{R-01 · Ascarle: praça submersa} (praça submersa: @UUID[Actor.TMihf2ZdL2iWmWz9]{Bruxo merrow de Ascarle}, @UUID[Actor.FnMSN2Z0iHpx4UcR]{Merrow} e @UUID[Actor.5gBXIdvaOdaMIt7Z]{Sahuagin}), @UUID[Scene.Kqtnhz3qpAbfkenr]{R-02 · Skullport: porto subterrâneo} (porto onde a teia embarca cativos: @UUID[Actor.rTvKsg0pkvTP7hhX]{Agente do Kraken}) e @UUID[Scene.3OOYzz0Nq2al868R]{R-03 · Salão do Luar Refletido} (salão de culto: @UUID[Actor.gX5W7fSO8TGtOixh]{Cultista da Sociedade Kraken} e @UUID[Actor.6OgAN2rfRUmc5NtH]{Ghald}). As quantidades nas cenas são sugestão (conferir).</p>"
      },
      "sort": 300000,
      "ownership": {
@@ -39566,7 +39587,27 @@
      }
     }
    ],
-   "tokens": [],
+   "tokens": [
+    {
+     "_id": "bmPY3lyDkwIzejoI",
+     "name": "Storm Giant",
+     "actorId": "2bpfeDjdwCMD4zBa",
+     "actorLink": false,
+     "x": 5644,
+     "y": 2880,
+     "level": "0GiVd8QvzU1ZZ90Z",
+     "elevation": 0,
+     "width": 3.0,
+     "height": 3.0,
+     "texture": {
+      "src": "modules/skt-remix-ptbr/assets/tokens/storm-giant.webp"
+     },
+     "disposition": -1,
+     "hidden": true,
+     "displayName": 20,
+     "flags": {}
+    }
+   ],
    "notes": [
     {
      "_id": "wqLYswuqSDa7t7yn",
@@ -45046,15 +45087,168 @@
      }
     }
    ],
-   "tokens": [],
+   "tokens": [
+    {
+     "_id": "Eyk4tguH7SsNiXo6",
+     "name": "Bruxo merrow de Ascarle",
+     "actorId": "TMihf2ZdL2iWmWz9",
+     "actorLink": true,
+     "x": 1900,
+     "y": 1600,
+     "level": "tslslUqA4WYkzxFy",
+     "elevation": 0,
+     "width": 2.0,
+     "height": 2.0,
+     "texture": {
+      "src": "modules/skt-remix-ptbr/assets/tokens/x-10-bruxo-merrow-token.webp"
+     },
+     "disposition": -1,
+     "hidden": true,
+     "displayName": 20,
+     "flags": {}
+    },
+    {
+     "_id": "XoD8WA4VAtnNaRFA",
+     "name": "Merrow",
+     "actorId": "FnMSN2Z0iHpx4UcR",
+     "actorLink": false,
+     "x": 2100,
+     "y": 1600,
+     "level": "tslslUqA4WYkzxFy",
+     "elevation": 0,
+     "width": 2.0,
+     "height": 2.0,
+     "texture": {
+      "src": "modules/skt-remix-ptbr/assets/tokens/merrow.webp"
+     },
+     "disposition": -1,
+     "hidden": true,
+     "displayName": 20,
+     "flags": {}
+    },
+    {
+     "_id": "RBntdLENODZZF6hv",
+     "name": "Merrow",
+     "actorId": "FnMSN2Z0iHpx4UcR",
+     "actorLink": false,
+     "x": 1900,
+     "y": 1800,
+     "level": "tslslUqA4WYkzxFy",
+     "elevation": 0,
+     "width": 2.0,
+     "height": 2.0,
+     "texture": {
+      "src": "modules/skt-remix-ptbr/assets/tokens/merrow.webp"
+     },
+     "disposition": -1,
+     "hidden": true,
+     "displayName": 20,
+     "flags": {}
+    },
+    {
+     "_id": "T74a4VidQfgCAxIu",
+     "name": "Merrow",
+     "actorId": "FnMSN2Z0iHpx4UcR",
+     "actorLink": false,
+     "x": 1700,
+     "y": 1600,
+     "level": "tslslUqA4WYkzxFy",
+     "elevation": 0,
+     "width": 2.0,
+     "height": 2.0,
+     "texture": {
+      "src": "modules/skt-remix-ptbr/assets/tokens/merrow.webp"
+     },
+     "disposition": -1,
+     "hidden": true,
+     "displayName": 20,
+     "flags": {}
+    },
+    {
+     "_id": "i9eeWvl2JMIeFG1G",
+     "name": "Sahuagin",
+     "actorId": "5gBXIdvaOdaMIt7Z",
+     "actorLink": false,
+     "x": 2091,
+     "y": 1791,
+     "level": "tslslUqA4WYkzxFy",
+     "elevation": 0,
+     "width": 1.0,
+     "height": 1.0,
+     "texture": {
+      "src": "modules/skt-remix-ptbr/assets/tokens/merrow.webp"
+     },
+     "disposition": -1,
+     "hidden": true,
+     "displayName": 20,
+     "flags": {}
+    },
+    {
+     "_id": "Gb0E1ayVXYWsyWFo",
+     "name": "Sahuagin",
+     "actorId": "5gBXIdvaOdaMIt7Z",
+     "actorLink": false,
+     "x": 1809,
+     "y": 1791,
+     "level": "tslslUqA4WYkzxFy",
+     "elevation": 0,
+     "width": 1.0,
+     "height": 1.0,
+     "texture": {
+      "src": "modules/skt-remix-ptbr/assets/tokens/merrow.webp"
+     },
+     "disposition": -1,
+     "hidden": true,
+     "displayName": 20,
+     "flags": {}
+    },
+    {
+     "_id": "pvQHZTefNq03hurI",
+     "name": "Sahuagin",
+     "actorId": "5gBXIdvaOdaMIt7Z",
+     "actorLink": false,
+     "x": 1809,
+     "y": 1509,
+     "level": "tslslUqA4WYkzxFy",
+     "elevation": 0,
+     "width": 1.0,
+     "height": 1.0,
+     "texture": {
+      "src": "modules/skt-remix-ptbr/assets/tokens/merrow.webp"
+     },
+     "disposition": -1,
+     "hidden": true,
+     "displayName": 20,
+     "flags": {}
+    },
+    {
+     "_id": "lSnNDRoZ97Fh6tWv",
+     "name": "Sahuagin",
+     "actorId": "5gBXIdvaOdaMIt7Z",
+     "actorLink": false,
+     "x": 1950,
+     "y": 1450,
+     "level": "tslslUqA4WYkzxFy",
+     "elevation": 0,
+     "width": 1.0,
+     "height": 1.0,
+     "texture": {
+      "src": "modules/skt-remix-ptbr/assets/tokens/merrow.webp"
+     },
+     "disposition": -1,
+     "hidden": true,
+     "displayName": 20,
+     "flags": {}
+    }
+   ],
    "notes": [
     {
      "_id": "q41luXHeatyHnzfu",
      "entryId": "QLHa3WMHbwzvIW0t",
      "pageId": "nL6824tOvOLKK4Hz",
      "text": "Ascarle: praça submersa",
-     "x": 200,
-     "y": 200,
+     "x": 2000,
+     "y": 1700,
      "levels": [
       "tslslUqA4WYkzxFy"
      ],
@@ -47650,15 +47844,130 @@
      }
     }
    ],
-   "tokens": [],
+   "tokens": [
+    {
+     "_id": "hILkSE7kqV1Cklw8",
+     "name": "Agente do Kraken",
+     "actorId": "rTvKsg0pkvTP7hhX",
+     "actorLink": false,
+     "x": 1250,
+     "y": 650,
+     "level": "Q2UHVPInEFfIh7ra",
+     "elevation": 0,
+     "width": 1.0,
+     "height": 1.0,
+     "texture": {
+      "src": "modules/skt-remix-ptbr/assets/tokens/x-09-agente-do-kraken-token.webp"
+     },
+     "disposition": -1,
+     "hidden": true,
+     "displayName": 20,
+     "flags": {}
+    },
+    {
+     "_id": "AruA1oCNupMuBTGC",
+     "name": "Agente do Kraken",
+     "actorId": "rTvKsg0pkvTP7hhX",
+     "actorLink": false,
+     "x": 1350,
+     "y": 650,
+     "level": "Q2UHVPInEFfIh7ra",
+     "elevation": 0,
+     "width": 1.0,
+     "height": 1.0,
+     "texture": {
+      "src": "modules/skt-remix-ptbr/assets/tokens/x-09-agente-do-kraken-token.webp"
+     },
+     "disposition": -1,
+     "hidden": true,
+     "displayName": 20,
+     "flags": {}
+    },
+    {
+     "_id": "KzqCsD63eSyJ5mge",
+     "name": "Agente do Kraken",
+     "actorId": "rTvKsg0pkvTP7hhX",
+     "actorLink": false,
+     "x": 1250,
+     "y": 750,
+     "level": "Q2UHVPInEFfIh7ra",
+     "elevation": 0,
+     "width": 1.0,
+     "height": 1.0,
+     "texture": {
+      "src": "modules/skt-remix-ptbr/assets/tokens/x-09-agente-do-kraken-token.webp"
+     },
+     "disposition": -1,
+     "hidden": true,
+     "displayName": 20,
+     "flags": {}
+    },
+    {
+     "_id": "6qMWy8IhVsbOluws",
+     "name": "Agente do Kraken",
+     "actorId": "rTvKsg0pkvTP7hhX",
+     "actorLink": false,
+     "x": 1150,
+     "y": 650,
+     "level": "Q2UHVPInEFfIh7ra",
+     "elevation": 0,
+     "width": 1.0,
+     "height": 1.0,
+     "texture": {
+      "src": "modules/skt-remix-ptbr/assets/tokens/x-09-agente-do-kraken-token.webp"
+     },
+     "disposition": -1,
+     "hidden": true,
+     "displayName": 20,
+     "flags": {}
+    },
+    {
+     "_id": "HzqOSWDBZ15zPMMR",
+     "name": "Veterano",
+     "actorId": "B5sKh0keia4NXReh",
+     "actorLink": false,
+     "x": 1250,
+     "y": 550,
+     "level": "Q2UHVPInEFfIh7ra",
+     "elevation": 0,
+     "width": 1.0,
+     "height": 1.0,
+     "texture": {
+      "src": "modules/skt-remix-ptbr/assets/tokens/veteran.webp"
+     },
+     "disposition": -1,
+     "hidden": true,
+     "displayName": 20,
+     "flags": {}
+    },
+    {
+     "_id": "V5a8JUcfXvVjkWE1",
+     "name": "Veterano",
+     "actorId": "B5sKh0keia4NXReh",
+     "actorLink": false,
+     "x": 1250,
+     "y": 850,
+     "level": "Q2UHVPInEFfIh7ra",
+     "elevation": 0,
+     "width": 1.0,
+     "height": 1.0,
+     "texture": {
+      "src": "modules/skt-remix-ptbr/assets/tokens/veteran.webp"
+     },
+     "disposition": -1,
+     "hidden": true,
+     "displayName": 20,
+     "flags": {}
+    }
+   ],
    "notes": [
     {
      "_id": "UsrNfzYIa4ljG2MU",
      "entryId": "QLHa3WMHbwzvIW0t",
      "pageId": "nL6824tOvOLKK4Hz",
      "text": "Skullport: porto subterrâneo",
-     "x": 200,
-     "y": 200,
+     "x": 1300,
+     "y": 700,
      "levels": [
       "Q2UHVPInEFfIh7ra"
      ],
@@ -50581,15 +50890,111 @@
      }
     }
    ],
-   "tokens": [],
+   "tokens": [
+    {
+     "_id": "s8ZZL4EcG68cbWRX",
+     "name": "Cultista da Sociedade Kraken",
+     "actorId": "gX5W7fSO8TGtOixh",
+     "actorLink": false,
+     "x": 1450,
+     "y": 650,
+     "level": "6k9WiYGuPWe8Zn99",
+     "elevation": 0,
+     "width": 1.0,
+     "height": 1.0,
+     "texture": {
+      "src": "modules/skt-remix-ptbr/assets/tokens/x-09-agente-do-kraken-token.webp"
+     },
+     "disposition": -1,
+     "hidden": true,
+     "displayName": 20,
+     "flags": {}
+    },
+    {
+     "_id": "dAuHRX1DfzBIvX1J",
+     "name": "Cultista da Sociedade Kraken",
+     "actorId": "gX5W7fSO8TGtOixh",
+     "actorLink": false,
+     "x": 1550,
+     "y": 650,
+     "level": "6k9WiYGuPWe8Zn99",
+     "elevation": 0,
+     "width": 1.0,
+     "height": 1.0,
+     "texture": {
+      "src": "modules/skt-remix-ptbr/assets/tokens/x-09-agente-do-kraken-token.webp"
+     },
+     "disposition": -1,
+     "hidden": true,
+     "displayName": 20,
+     "flags": {}
+    },
+    {
+     "_id": "9FQWpwMbgiCVUWeV",
+     "name": "Cultista da Sociedade Kraken",
+     "actorId": "gX5W7fSO8TGtOixh",
+     "actorLink": false,
+     "x": 1450,
+     "y": 750,
+     "level": "6k9WiYGuPWe8Zn99",
+     "elevation": 0,
+     "width": 1.0,
+     "height": 1.0,
+     "texture": {
+      "src": "modules/skt-remix-ptbr/assets/tokens/x-09-agente-do-kraken-token.webp"
+     },
+     "disposition": -1,
+     "hidden": true,
+     "displayName": 20,
+     "flags": {}
+    },
+    {
+     "_id": "ypkvov2w7hFvoflO",
+     "name": "Cultista da Sociedade Kraken",
+     "actorId": "gX5W7fSO8TGtOixh",
+     "actorLink": false,
+     "x": 1350,
+     "y": 650,
+     "level": "6k9WiYGuPWe8Zn99",
+     "elevation": 0,
+     "width": 1.0,
+     "height": 1.0,
+     "texture": {
+      "src": "modules/skt-remix-ptbr/assets/tokens/x-09-agente-do-kraken-token.webp"
+     },
+     "disposition": -1,
+     "hidden": true,
+     "displayName": 20,
+     "flags": {}
+    },
+    {
+     "_id": "ddhJ2w3AlYd92NmX",
+     "name": "Ghald",
+     "actorId": "6OgAN2rfRUmc5NtH",
+     "actorLink": true,
+     "x": 1450,
+     "y": 550,
+     "level": "6k9WiYGuPWe8Zn99",
+     "elevation": 0,
+     "width": 1.0,
+     "height": 1.0,
+     "texture": {
+      "src": "modules/skt-remix-ptbr/assets/tokens/x-06-ghald-token.webp"
+     },
+     "disposition": -1,
+     "hidden": true,
+     "displayName": 20,
+     "flags": {}
+    }
+   ],
    "notes": [
     {
      "_id": "hxA4WHUI7abMp9oV",
      "entryId": "QLHa3WMHbwzvIW0t",
      "pageId": "nL6824tOvOLKK4Hz",
      "text": "Salão do Luar Refletido",
-     "x": 200,
-     "y": 200,
+     "x": 1500,
+     "y": 700,
      "levels": [
       "6k9WiYGuPWe8Zn99"
      ],

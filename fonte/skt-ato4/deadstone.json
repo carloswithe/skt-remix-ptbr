@@ -209,6 +209,7 @@
   "../_comum/atores/black-pudding.json",
   "../_comum/atores/cave-bear.json",
   "../_comum/atores/dissidente.json",
+  "../_comum/atores/goat.json",
   "../_comum/atores/golem-pedra.json",
   "../_comum/atores/hydia.json",
   "../_comum/atores/kayalithica-n10.json",
@@ -21184,6 +21185,1260 @@
        "versao": "n12"
       }
      }
+    },
+    {
+     "_id": "ErV4gzJupg1kPtxj",
+     "name": "Stone Giant",
+     "actorId": "ZN0sJCH7RTMayiqe",
+     "actorLink": false,
+     "x": 2728,
+     "y": 4538,
+     "level": "l1ZA3YWI6Wl6FaV4",
+     "elevation": 0,
+     "width": 1.5,
+     "height": 1.5,
+     "texture": {
+      "src": "modules/skt-remix-ptbr/assets/tokens/stone-giant.webp"
+     },
+     "disposition": -1,
+     "hidden": true,
+     "displayName": 20,
+     "flags": {}
+    },
+    {
+     "_id": "aHPZQk6GDOzIxt39",
+     "name": "Stone Giant",
+     "actorId": "ZN0sJCH7RTMayiqe",
+     "actorLink": false,
+     "x": 3179,
+     "y": 4004,
+     "level": "l1ZA3YWI6Wl6FaV4",
+     "elevation": 0,
+     "width": 1.5,
+     "height": 1.5,
+     "texture": {
+      "src": "modules/skt-remix-ptbr/assets/tokens/stone-giant.webp"
+     },
+     "disposition": -1,
+     "hidden": true,
+     "displayName": 20,
+     "flags": {}
+    },
+    {
+     "_id": "ptet1K3oNBXooPyI",
+     "name": "Stone Giant",
+     "actorId": "ZN0sJCH7RTMayiqe",
+     "actorLink": false,
+     "x": 3263,
+     "y": 4004,
+     "level": "l1ZA3YWI6Wl6FaV4",
+     "elevation": 0,
+     "width": 1.5,
+     "height": 1.5,
+     "texture": {
+      "src": "modules/skt-remix-ptbr/assets/tokens/stone-giant.webp"
+     },
+     "disposition": -1,
+     "hidden": true,
+     "displayName": 20,
+     "flags": {}
+    },
+    {
+     "_id": "PsmktZLkmAqbFpMv",
+     "name": "Stone Giant",
+     "actorId": "ZN0sJCH7RTMayiqe",
+     "actorLink": false,
+     "x": 1048,
+     "y": 4311,
+     "level": "l1ZA3YWI6Wl6FaV4",
+     "elevation": 0,
+     "width": 1.5,
+     "height": 1.5,
+     "texture": {
+      "src": "modules/skt-remix-ptbr/assets/tokens/stone-giant.webp"
+     },
+     "disposition": -1,
+     "hidden": true,
+     "displayName": 20,
+     "flags": {}
+    },
+    {
+     "_id": "AW5pDcJHcnYw7yp0",
+     "name": "Stone Giant",
+     "actorId": "ZN0sJCH7RTMayiqe",
+     "actorLink": false,
+     "x": 1882,
+     "y": 2759,
+     "level": "l1ZA3YWI6Wl6FaV4",
+     "elevation": 0,
+     "width": 1.5,
+     "height": 1.5,
+     "texture": {
+      "src": "modules/skt-remix-ptbr/assets/tokens/stone-giant.webp"
+     },
+     "disposition": -1,
+     "hidden": true,
+     "displayName": 20,
+     "flags": {}
+    },
+    {
+     "_id": "z4C6JoE0G0S0jTsp",
+     "name": "Stone Giant",
+     "actorId": "ZN0sJCH7RTMayiqe",
+     "actorLink": false,
+     "x": 1966,
+     "y": 2759,
+     "level": "l1ZA3YWI6Wl6FaV4",
+     "elevation": 0,
+     "width": 1.5,
+     "height": 1.5,
+     "texture": {
+      "src": "modules/skt-remix-ptbr/assets/tokens/stone-giant.webp"
+     },
+     "disposition": -1,
+     "hidden": true,
+     "displayName": 20,
+     "flags": {}
+    },
+    {
+     "_id": "fwqNPFNQWfPLNSvL",
+     "name": "Goat",
+     "actorId": "mDcbyvcJDTwNgmlG",
+     "actorLink": false,
+     "x": 1950,
+     "y": 2827,
+     "level": "l1ZA3YWI6Wl6FaV4",
+     "elevation": 0,
+     "width": 0.5,
+     "height": 0.5,
+     "texture": {
+      "src": "modules/skt-remix-ptbr/assets/tokens/yak.webp"
+     },
+     "disposition": 0,
+     "hidden": true,
+     "displayName": 20,
+     "flags": {}
+    },
+    {
+     "_id": "GntwnZ7ouJM6thbO",
+     "name": "Goat",
+     "actorId": "mDcbyvcJDTwNgmlG",
+     "actorLink": false,
+     "x": 1910,
+     "y": 2843,
+     "level": "l1ZA3YWI6Wl6FaV4",
+     "elevation": 0,
+     "width": 0.5,
+     "height": 0.5,
+     "texture": {
+      "src": "modules/skt-remix-ptbr/assets/tokens/yak.webp"
+     },
+     "disposition": 0,
+     "hidden": true,
+     "displayName": 20,
+     "flags": {}
+    },
+    {
+     "_id": "sxD6STWKpRZZZ4x6",
+     "name": "Goat",
+     "actorId": "mDcbyvcJDTwNgmlG",
+     "actorLink": false,
+     "x": 1870,
+     "y": 2827,
+     "level": "l1ZA3YWI6Wl6FaV4",
+     "elevation": 0,
+     "width": 0.5,
+     "height": 0.5,
+     "texture": {
+      "src": "modules/skt-remix-ptbr/assets/tokens/yak.webp"
+     },
+     "disposition": 0,
+     "hidden": true,
+     "displayName": 20,
+     "flags": {}
+    },
+    {
+     "_id": "ERt95lipBglt58nc",
+     "name": "Goat",
+     "actorId": "mDcbyvcJDTwNgmlG",
+     "actorLink": false,
+     "x": 1854,
+     "y": 2787,
+     "level": "l1ZA3YWI6Wl6FaV4",
+     "elevation": 0,
+     "width": 0.5,
+     "height": 0.5,
+     "texture": {
+      "src": "modules/skt-remix-ptbr/assets/tokens/yak.webp"
+     },
+     "disposition": 0,
+     "hidden": true,
+     "displayName": 20,
+     "flags": {}
+    },
+    {
+     "_id": "RU5Beh6owlWhTDZ7",
+     "name": "Goat",
+     "actorId": "mDcbyvcJDTwNgmlG",
+     "actorLink": false,
+     "x": 1870,
+     "y": 2747,
+     "level": "l1ZA3YWI6Wl6FaV4",
+     "elevation": 0,
+     "width": 0.5,
+     "height": 0.5,
+     "texture": {
+      "src": "modules/skt-remix-ptbr/assets/tokens/yak.webp"
+     },
+     "disposition": 0,
+     "hidden": true,
+     "displayName": 20,
+     "flags": {}
+    },
+    {
+     "_id": "linSNxOu1e9JTCec",
+     "name": "Goat",
+     "actorId": "mDcbyvcJDTwNgmlG",
+     "actorLink": false,
+     "x": 1910,
+     "y": 2731,
+     "level": "l1ZA3YWI6Wl6FaV4",
+     "elevation": 0,
+     "width": 0.5,
+     "height": 0.5,
+     "texture": {
+      "src": "modules/skt-remix-ptbr/assets/tokens/yak.webp"
+     },
+     "disposition": 0,
+     "hidden": true,
+     "displayName": 20,
+     "flags": {}
+    },
+    {
+     "_id": "BIyUO9QvdLZ7pvMO",
+     "name": "Goat",
+     "actorId": "mDcbyvcJDTwNgmlG",
+     "actorLink": false,
+     "x": 1950,
+     "y": 2747,
+     "level": "l1ZA3YWI6Wl6FaV4",
+     "elevation": 0,
+     "width": 0.5,
+     "height": 0.5,
+     "texture": {
+      "src": "modules/skt-remix-ptbr/assets/tokens/yak.webp"
+     },
+     "disposition": 0,
+     "hidden": true,
+     "displayName": 20,
+     "flags": {}
+    },
+    {
+     "_id": "bLVnsqNEC2g1RA9e",
+     "name": "Goat",
+     "actorId": "mDcbyvcJDTwNgmlG",
+     "actorLink": false,
+     "x": 1969,
+     "y": 2846,
+     "level": "l1ZA3YWI6Wl6FaV4",
+     "elevation": 0,
+     "width": 0.5,
+     "height": 0.5,
+     "texture": {
+      "src": "modules/skt-remix-ptbr/assets/tokens/yak.webp"
+     },
+     "disposition": 0,
+     "hidden": true,
+     "displayName": 20,
+     "flags": {}
+    },
+    {
+     "_id": "s0VPTkzWnQB2noeS",
+     "name": "Goat",
+     "actorId": "mDcbyvcJDTwNgmlG",
+     "actorLink": false,
+     "x": 1932,
+     "y": 2868,
+     "level": "l1ZA3YWI6Wl6FaV4",
+     "elevation": 0,
+     "width": 0.5,
+     "height": 0.5,
+     "texture": {
+      "src": "modules/skt-remix-ptbr/assets/tokens/yak.webp"
+     },
+     "disposition": 0,
+     "hidden": true,
+     "displayName": 20,
+     "flags": {}
+    },
+    {
+     "_id": "qFkzUAIDbAiL7Iag",
+     "name": "Goat",
+     "actorId": "mDcbyvcJDTwNgmlG",
+     "actorLink": false,
+     "x": 1888,
+     "y": 2868,
+     "level": "l1ZA3YWI6Wl6FaV4",
+     "elevation": 0,
+     "width": 0.5,
+     "height": 0.5,
+     "texture": {
+      "src": "modules/skt-remix-ptbr/assets/tokens/yak.webp"
+     },
+     "disposition": 0,
+     "hidden": true,
+     "displayName": 20,
+     "flags": {}
+    },
+    {
+     "_id": "DQrTYR4eLXwvNF7j",
+     "name": "Goat",
+     "actorId": "mDcbyvcJDTwNgmlG",
+     "actorLink": false,
+     "x": 1851,
+     "y": 2846,
+     "level": "l1ZA3YWI6Wl6FaV4",
+     "elevation": 0,
+     "width": 0.5,
+     "height": 0.5,
+     "texture": {
+      "src": "modules/skt-remix-ptbr/assets/tokens/yak.webp"
+     },
+     "disposition": 0,
+     "hidden": true,
+     "displayName": 20,
+     "flags": {}
+    },
+    {
+     "_id": "cAjhAtCHLu25hUbu",
+     "name": "Goat",
+     "actorId": "mDcbyvcJDTwNgmlG",
+     "actorLink": false,
+     "x": 1829,
+     "y": 2809,
+     "level": "l1ZA3YWI6Wl6FaV4",
+     "elevation": 0,
+     "width": 0.5,
+     "height": 0.5,
+     "texture": {
+      "src": "modules/skt-remix-ptbr/assets/tokens/yak.webp"
+     },
+     "disposition": 0,
+     "hidden": true,
+     "displayName": 20,
+     "flags": {}
+    },
+    {
+     "_id": "STwRPfzD7yhQTOsc",
+     "name": "Goat",
+     "actorId": "mDcbyvcJDTwNgmlG",
+     "actorLink": false,
+     "x": 1829,
+     "y": 2765,
+     "level": "l1ZA3YWI6Wl6FaV4",
+     "elevation": 0,
+     "width": 0.5,
+     "height": 0.5,
+     "texture": {
+      "src": "modules/skt-remix-ptbr/assets/tokens/yak.webp"
+     },
+     "disposition": 0,
+     "hidden": true,
+     "displayName": 20,
+     "flags": {}
+    },
+    {
+     "_id": "jCbYvuQ93UwkHIKW",
+     "name": "Goat",
+     "actorId": "mDcbyvcJDTwNgmlG",
+     "actorLink": false,
+     "x": 1851,
+     "y": 2728,
+     "level": "l1ZA3YWI6Wl6FaV4",
+     "elevation": 0,
+     "width": 0.5,
+     "height": 0.5,
+     "texture": {
+      "src": "modules/skt-remix-ptbr/assets/tokens/yak.webp"
+     },
+     "disposition": 0,
+     "hidden": true,
+     "displayName": 20,
+     "flags": {}
+    },
+    {
+     "_id": "THfEi8ncuxET6fe6",
+     "name": "Goat",
+     "actorId": "mDcbyvcJDTwNgmlG",
+     "actorLink": false,
+     "x": 1888,
+     "y": 2706,
+     "level": "l1ZA3YWI6Wl6FaV4",
+     "elevation": 0,
+     "width": 0.5,
+     "height": 0.5,
+     "texture": {
+      "src": "modules/skt-remix-ptbr/assets/tokens/yak.webp"
+     },
+     "disposition": 0,
+     "hidden": true,
+     "displayName": 20,
+     "flags": {}
+    },
+    {
+     "_id": "E4A66wwTArRjDYER",
+     "name": "Goat",
+     "actorId": "mDcbyvcJDTwNgmlG",
+     "actorLink": false,
+     "x": 1932,
+     "y": 2706,
+     "level": "l1ZA3YWI6Wl6FaV4",
+     "elevation": 0,
+     "width": 0.5,
+     "height": 0.5,
+     "texture": {
+      "src": "modules/skt-remix-ptbr/assets/tokens/yak.webp"
+     },
+     "disposition": 0,
+     "hidden": true,
+     "displayName": 20,
+     "flags": {}
+    },
+    {
+     "_id": "GWXNHmXvIl6L4Fv0",
+     "name": "Stone Giant",
+     "actorId": "ZN0sJCH7RTMayiqe",
+     "actorLink": false,
+     "x": 3614,
+     "y": 2906,
+     "level": "l1ZA3YWI6Wl6FaV4",
+     "elevation": 0,
+     "width": 1.5,
+     "height": 1.5,
+     "texture": {
+      "src": "modules/skt-remix-ptbr/assets/tokens/stone-giant.webp"
+     },
+     "disposition": -1,
+     "hidden": true,
+     "displayName": 20,
+     "flags": {}
+    },
+    {
+     "_id": "2SHaNC8CGkwLpOWc",
+     "name": "Piercer",
+     "actorId": "wUT4Jk6wuuAIhrZD",
+     "actorLink": false,
+     "x": 3698,
+     "y": 2934,
+     "level": "l1ZA3YWI6Wl6FaV4",
+     "elevation": 0,
+     "width": 0.5,
+     "height": 0.5,
+     "texture": {
+      "src": "modules/skt-remix-ptbr/assets/tokens/piercer.webp"
+     },
+     "disposition": -1,
+     "hidden": true,
+     "displayName": 20,
+     "flags": {}
+    },
+    {
+     "_id": "ZCdMccv2cwNt5xQb",
+     "name": "Piercer",
+     "actorId": "wUT4Jk6wuuAIhrZD",
+     "actorLink": false,
+     "x": 3682,
+     "y": 2974,
+     "level": "l1ZA3YWI6Wl6FaV4",
+     "elevation": 0,
+     "width": 0.5,
+     "height": 0.5,
+     "texture": {
+      "src": "modules/skt-remix-ptbr/assets/tokens/piercer.webp"
+     },
+     "disposition": -1,
+     "hidden": true,
+     "displayName": 20,
+     "flags": {}
+    },
+    {
+     "_id": "sfCJhOytaixRh6Ou",
+     "name": "Piercer",
+     "actorId": "wUT4Jk6wuuAIhrZD",
+     "actorLink": false,
+     "x": 3642,
+     "y": 2990,
+     "level": "l1ZA3YWI6Wl6FaV4",
+     "elevation": 0,
+     "width": 0.5,
+     "height": 0.5,
+     "texture": {
+      "src": "modules/skt-remix-ptbr/assets/tokens/piercer.webp"
+     },
+     "disposition": -1,
+     "hidden": true,
+     "displayName": 20,
+     "flags": {}
+    },
+    {
+     "_id": "YF8Qgu82XiVAorV7",
+     "name": "Piercer",
+     "actorId": "wUT4Jk6wuuAIhrZD",
+     "actorLink": false,
+     "x": 3602,
+     "y": 2974,
+     "level": "l1ZA3YWI6Wl6FaV4",
+     "elevation": 0,
+     "width": 0.5,
+     "height": 0.5,
+     "texture": {
+      "src": "modules/skt-remix-ptbr/assets/tokens/piercer.webp"
+     },
+     "disposition": -1,
+     "hidden": true,
+     "displayName": 20,
+     "flags": {}
+    },
+    {
+     "_id": "6QqDNEtZv1vYS3g8",
+     "name": "Piercer",
+     "actorId": "wUT4Jk6wuuAIhrZD",
+     "actorLink": false,
+     "x": 3586,
+     "y": 2934,
+     "level": "l1ZA3YWI6Wl6FaV4",
+     "elevation": 0,
+     "width": 0.5,
+     "height": 0.5,
+     "texture": {
+      "src": "modules/skt-remix-ptbr/assets/tokens/piercer.webp"
+     },
+     "disposition": -1,
+     "hidden": true,
+     "displayName": 20,
+     "flags": {}
+    },
+    {
+     "_id": "JFl3xasDs90cWGU8",
+     "name": "Piercer",
+     "actorId": "wUT4Jk6wuuAIhrZD",
+     "actorLink": false,
+     "x": 3602,
+     "y": 2894,
+     "level": "l1ZA3YWI6Wl6FaV4",
+     "elevation": 0,
+     "width": 0.5,
+     "height": 0.5,
+     "texture": {
+      "src": "modules/skt-remix-ptbr/assets/tokens/piercer.webp"
+     },
+     "disposition": -1,
+     "hidden": true,
+     "displayName": 20,
+     "flags": {}
+    },
+    {
+     "_id": "vcml6Mx0R5Kc8rsA",
+     "name": "Piercer",
+     "actorId": "wUT4Jk6wuuAIhrZD",
+     "actorLink": false,
+     "x": 3642,
+     "y": 2878,
+     "level": "l1ZA3YWI6Wl6FaV4",
+     "elevation": 0,
+     "width": 0.5,
+     "height": 0.5,
+     "texture": {
+      "src": "modules/skt-remix-ptbr/assets/tokens/piercer.webp"
+     },
+     "disposition": -1,
+     "hidden": true,
+     "displayName": 20,
+     "flags": {}
+    },
+    {
+     "_id": "TxVckgDSgdYfioU6",
+     "name": "Piercer",
+     "actorId": "wUT4Jk6wuuAIhrZD",
+     "actorLink": false,
+     "x": 3682,
+     "y": 2894,
+     "level": "l1ZA3YWI6Wl6FaV4",
+     "elevation": 0,
+     "width": 0.5,
+     "height": 0.5,
+     "texture": {
+      "src": "modules/skt-remix-ptbr/assets/tokens/piercer.webp"
+     },
+     "disposition": -1,
+     "hidden": true,
+     "displayName": 20,
+     "flags": {}
+    },
+    {
+     "_id": "VHttkumB5dxSov1v",
+     "name": "Piercer",
+     "actorId": "wUT4Jk6wuuAIhrZD",
+     "actorLink": false,
+     "x": 3726,
+     "y": 2934,
+     "level": "l1ZA3YWI6Wl6FaV4",
+     "elevation": 0,
+     "width": 0.5,
+     "height": 0.5,
+     "texture": {
+      "src": "modules/skt-remix-ptbr/assets/tokens/piercer.webp"
+     },
+     "disposition": -1,
+     "hidden": true,
+     "displayName": 20,
+     "flags": {}
+    },
+    {
+     "_id": "OEIwGqsPwAZdHcAb",
+     "name": "Piercer",
+     "actorId": "wUT4Jk6wuuAIhrZD",
+     "actorLink": false,
+     "x": 3715,
+     "y": 2976,
+     "level": "l1ZA3YWI6Wl6FaV4",
+     "elevation": 0,
+     "width": 0.5,
+     "height": 0.5,
+     "texture": {
+      "src": "modules/skt-remix-ptbr/assets/tokens/piercer.webp"
+     },
+     "disposition": -1,
+     "hidden": true,
+     "displayName": 20,
+     "flags": {}
+    },
+    {
+     "_id": "3aoisLxxCtMRMa2m",
+     "name": "Black Pudding (o Blob)",
+     "actorId": "6UpKPobj7VFij4j7",
+     "actorLink": false,
+     "x": 3452,
+     "y": 2210,
+     "level": "l1ZA3YWI6Wl6FaV4",
+     "elevation": 0,
+     "width": 1.0,
+     "height": 1.0,
+     "texture": {
+      "src": "modules/skt-remix-ptbr/assets/tokens/black-pudding.webp"
+     },
+     "disposition": -1,
+     "hidden": true,
+     "displayName": 20,
+     "flags": {}
+    },
+    {
+     "_id": "iEGNppYCZeYQ3yLt",
+     "name": "Black Pudding (o Blob)",
+     "actorId": "6UpKPobj7VFij4j7",
+     "actorLink": false,
+     "x": 3508,
+     "y": 2210,
+     "level": "l1ZA3YWI6Wl6FaV4",
+     "elevation": 0,
+     "width": 1.0,
+     "height": 1.0,
+     "texture": {
+      "src": "modules/skt-remix-ptbr/assets/tokens/black-pudding.webp"
+     },
+     "disposition": -1,
+     "hidden": true,
+     "displayName": 20,
+     "flags": {}
+    },
+    {
+     "_id": "BbrDeuKmOLNa5249",
+     "name": "Roper",
+     "actorId": "J0R19Om7BcpuiDvt",
+     "actorLink": false,
+     "x": 3189,
+     "y": 838,
+     "level": "l1ZA3YWI6Wl6FaV4",
+     "elevation": 0,
+     "width": 1.0,
+     "height": 1.0,
+     "texture": {
+      "src": "modules/skt-remix-ptbr/assets/tokens/roper.webp"
+     },
+     "disposition": -1,
+     "hidden": true,
+     "displayName": 20,
+     "flags": {}
+    },
+    {
+     "_id": "W76gIxKdhnZqa7R6",
+     "name": "Stone Giant",
+     "actorId": "ZN0sJCH7RTMayiqe",
+     "actorLink": false,
+     "x": 1894,
+     "y": 365,
+     "level": "l1ZA3YWI6Wl6FaV4",
+     "elevation": 0,
+     "width": 1.5,
+     "height": 1.5,
+     "texture": {
+      "src": "modules/skt-remix-ptbr/assets/tokens/stone-giant.webp"
+     },
+     "disposition": -1,
+     "hidden": true,
+     "displayName": 20,
+     "flags": {}
+    },
+    {
+     "_id": "RBuhjHupbJOS7It5",
+     "name": "Stone Giant",
+     "actorId": "ZN0sJCH7RTMayiqe",
+     "actorLink": false,
+     "x": 1953,
+     "y": 424,
+     "level": "l1ZA3YWI6Wl6FaV4",
+     "elevation": 0,
+     "width": 1.5,
+     "height": 1.5,
+     "texture": {
+      "src": "modules/skt-remix-ptbr/assets/tokens/stone-giant.webp"
+     },
+     "disposition": -1,
+     "hidden": true,
+     "displayName": 20,
+     "flags": {}
+    },
+    {
+     "_id": "2GW55BzuImGQ9n6w",
+     "name": "Golem de pedra (fossilizado)",
+     "actorId": "jDDMftpk7gNPn04E",
+     "actorLink": false,
+     "x": 1226,
+     "y": 1225,
+     "level": "l1ZA3YWI6Wl6FaV4",
+     "elevation": 0,
+     "width": 1.0,
+     "height": 1.0,
+     "texture": {
+      "src": "modules/skt-remix-ptbr/assets/tokens/stone-golem.webp"
+     },
+     "disposition": -1,
+     "hidden": true,
+     "displayName": 20,
+     "flags": {}
+    },
+    {
+     "_id": "xGYiJ6mxhpObAvJg",
+     "name": "Tribal Warrior",
+     "actorId": "h8sQ792DZ6OD1lY7",
+     "actorLink": false,
+     "x": 3187,
+     "y": 4762,
+     "level": "l1ZA3YWI6Wl6FaV4",
+     "elevation": 0,
+     "width": 0.5,
+     "height": 0.5,
+     "texture": {
+      "src": "modules/skt-remix-ptbr/assets/tokens/tribal-warrior.webp"
+     },
+     "disposition": -1,
+     "hidden": true,
+     "displayName": 20,
+     "flags": {}
+    },
+    {
+     "_id": "dfNZPbrrS408mcfS",
+     "name": "Tribal Warrior",
+     "actorId": "h8sQ792DZ6OD1lY7",
+     "actorLink": false,
+     "x": 3215,
+     "y": 4762,
+     "level": "l1ZA3YWI6Wl6FaV4",
+     "elevation": 0,
+     "width": 0.5,
+     "height": 0.5,
+     "texture": {
+      "src": "modules/skt-remix-ptbr/assets/tokens/tribal-warrior.webp"
+     },
+     "disposition": -1,
+     "hidden": true,
+     "displayName": 20,
+     "flags": {}
+    },
+    {
+     "_id": "L5kDuuEgG7jwamhq",
+     "name": "Tribal Warrior",
+     "actorId": "h8sQ792DZ6OD1lY7",
+     "actorLink": false,
+     "x": 3187,
+     "y": 4790,
+     "level": "l1ZA3YWI6Wl6FaV4",
+     "elevation": 0,
+     "width": 0.5,
+     "height": 0.5,
+     "texture": {
+      "src": "modules/skt-remix-ptbr/assets/tokens/tribal-warrior.webp"
+     },
+     "disposition": -1,
+     "hidden": true,
+     "displayName": 20,
+     "flags": {}
+    },
+    {
+     "_id": "mcMNHuxj4GJ0x7x1",
+     "name": "Tribal Warrior",
+     "actorId": "h8sQ792DZ6OD1lY7",
+     "actorLink": false,
+     "x": 3159,
+     "y": 4762,
+     "level": "l1ZA3YWI6Wl6FaV4",
+     "elevation": 0,
+     "width": 0.5,
+     "height": 0.5,
+     "texture": {
+      "src": "modules/skt-remix-ptbr/assets/tokens/tribal-warrior.webp"
+     },
+     "disposition": -1,
+     "hidden": true,
+     "displayName": 20,
+     "flags": {}
+    },
+    {
+     "_id": "f1LTH2riuEU8xrFy",
+     "name": "Tribal Warrior",
+     "actorId": "h8sQ792DZ6OD1lY7",
+     "actorLink": false,
+     "x": 3187,
+     "y": 4734,
+     "level": "l1ZA3YWI6Wl6FaV4",
+     "elevation": 0,
+     "width": 0.5,
+     "height": 0.5,
+     "texture": {
+      "src": "modules/skt-remix-ptbr/assets/tokens/tribal-warrior.webp"
+     },
+     "disposition": -1,
+     "hidden": true,
+     "displayName": 20,
+     "flags": {}
+    },
+    {
+     "_id": "VwiO5x5bBMLgp0NM",
+     "name": "Tribal Warrior",
+     "actorId": "h8sQ792DZ6OD1lY7",
+     "actorLink": false,
+     "x": 1224,
+     "y": 3078,
+     "level": "l1ZA3YWI6Wl6FaV4",
+     "elevation": 0,
+     "width": 0.5,
+     "height": 0.5,
+     "texture": {
+      "src": "modules/skt-remix-ptbr/assets/tokens/tribal-warrior.webp"
+     },
+     "disposition": -1,
+     "hidden": true,
+     "displayName": 20,
+     "flags": {}
+    },
+    {
+     "_id": "pMxtAiNu0Ou1LhSe",
+     "name": "Tribal Warrior",
+     "actorId": "h8sQ792DZ6OD1lY7",
+     "actorLink": false,
+     "x": 1252,
+     "y": 3078,
+     "level": "l1ZA3YWI6Wl6FaV4",
+     "elevation": 0,
+     "width": 0.5,
+     "height": 0.5,
+     "texture": {
+      "src": "modules/skt-remix-ptbr/assets/tokens/tribal-warrior.webp"
+     },
+     "disposition": -1,
+     "hidden": true,
+     "displayName": 20,
+     "flags": {}
+    },
+    {
+     "_id": "tSEdH4obD3GFbjw8",
+     "name": "Tribal Warrior",
+     "actorId": "h8sQ792DZ6OD1lY7",
+     "actorLink": false,
+     "x": 1224,
+     "y": 3106,
+     "level": "l1ZA3YWI6Wl6FaV4",
+     "elevation": 0,
+     "width": 0.5,
+     "height": 0.5,
+     "texture": {
+      "src": "modules/skt-remix-ptbr/assets/tokens/tribal-warrior.webp"
+     },
+     "disposition": -1,
+     "hidden": true,
+     "displayName": 20,
+     "flags": {}
+    },
+    {
+     "_id": "Td3o3LJsPOwQcgRa",
+     "name": "Tribal Warrior",
+     "actorId": "h8sQ792DZ6OD1lY7",
+     "actorLink": false,
+     "x": 1196,
+     "y": 3078,
+     "level": "l1ZA3YWI6Wl6FaV4",
+     "elevation": 0,
+     "width": 0.5,
+     "height": 0.5,
+     "texture": {
+      "src": "modules/skt-remix-ptbr/assets/tokens/tribal-warrior.webp"
+     },
+     "disposition": -1,
+     "hidden": true,
+     "displayName": 20,
+     "flags": {}
+    },
+    {
+     "_id": "L6aJQ2qyPoSURlR5",
+     "name": "Tribal Warrior",
+     "actorId": "h8sQ792DZ6OD1lY7",
+     "actorLink": false,
+     "x": 1224,
+     "y": 3050,
+     "level": "l1ZA3YWI6Wl6FaV4",
+     "elevation": 0,
+     "width": 0.5,
+     "height": 0.5,
+     "texture": {
+      "src": "modules/skt-remix-ptbr/assets/tokens/tribal-warrior.webp"
+     },
+     "disposition": -1,
+     "hidden": true,
+     "displayName": 20,
+     "flags": {}
+    },
+    {
+     "_id": "r1LOhBGdAbaLt0Lc",
+     "name": "Tribal Warrior",
+     "actorId": "h8sQ792DZ6OD1lY7",
+     "actorLink": false,
+     "x": 1280,
+     "y": 3078,
+     "level": "l1ZA3YWI6Wl6FaV4",
+     "elevation": 0,
+     "width": 0.5,
+     "height": 0.5,
+     "texture": {
+      "src": "modules/skt-remix-ptbr/assets/tokens/tribal-warrior.webp"
+     },
+     "disposition": -1,
+     "hidden": true,
+     "displayName": 20,
+     "flags": {}
+    },
+    {
+     "_id": "QMa32gNktBZfTVT9",
+     "name": "Tribal Warrior",
+     "actorId": "h8sQ792DZ6OD1lY7",
+     "actorLink": false,
+     "x": 1264,
+     "y": 3118,
+     "level": "l1ZA3YWI6Wl6FaV4",
+     "elevation": 0,
+     "width": 0.5,
+     "height": 0.5,
+     "texture": {
+      "src": "modules/skt-remix-ptbr/assets/tokens/tribal-warrior.webp"
+     },
+     "disposition": -1,
+     "hidden": true,
+     "displayName": 20,
+     "flags": {}
+    },
+    {
+     "_id": "Bnb3e5jjpHVg27VX",
+     "name": "Tribal Warrior",
+     "actorId": "h8sQ792DZ6OD1lY7",
+     "actorLink": false,
+     "x": 1224,
+     "y": 3134,
+     "level": "l1ZA3YWI6Wl6FaV4",
+     "elevation": 0,
+     "width": 0.5,
+     "height": 0.5,
+     "texture": {
+      "src": "modules/skt-remix-ptbr/assets/tokens/tribal-warrior.webp"
+     },
+     "disposition": -1,
+     "hidden": true,
+     "displayName": 20,
+     "flags": {}
+    },
+    {
+     "_id": "UZpHc62bv1jpYq83",
+     "name": "Tribal Warrior",
+     "actorId": "h8sQ792DZ6OD1lY7",
+     "actorLink": false,
+     "x": 1184,
+     "y": 3118,
+     "level": "l1ZA3YWI6Wl6FaV4",
+     "elevation": 0,
+     "width": 0.5,
+     "height": 0.5,
+     "texture": {
+      "src": "modules/skt-remix-ptbr/assets/tokens/tribal-warrior.webp"
+     },
+     "disposition": -1,
+     "hidden": true,
+     "displayName": 20,
+     "flags": {}
+    },
+    {
+     "_id": "XS3qFHHOcxVch4WN",
+     "name": "Tribal Warrior",
+     "actorId": "h8sQ792DZ6OD1lY7",
+     "actorLink": false,
+     "x": 1168,
+     "y": 3078,
+     "level": "l1ZA3YWI6Wl6FaV4",
+     "elevation": 0,
+     "width": 0.5,
+     "height": 0.5,
+     "texture": {
+      "src": "modules/skt-remix-ptbr/assets/tokens/tribal-warrior.webp"
+     },
+     "disposition": -1,
+     "hidden": true,
+     "displayName": 20,
+     "flags": {}
+    },
+    {
+     "_id": "GetlfcSzLjOhAjyf",
+     "name": "Berserker",
+     "actorId": "nDc1MH5ZXGqy8ShD",
+     "actorLink": false,
+     "x": 3338,
+     "y": 1674,
+     "level": "l1ZA3YWI6Wl6FaV4",
+     "elevation": 0,
+     "width": 0.5,
+     "height": 0.5,
+     "texture": {
+      "src": "modules/skt-remix-ptbr/assets/tokens/berserker.webp"
+     },
+     "disposition": -1,
+     "hidden": true,
+     "displayName": 20,
+     "flags": {}
+    },
+    {
+     "_id": "VMlywyAnBVNwgeaR",
+     "name": "Berserker",
+     "actorId": "nDc1MH5ZXGqy8ShD",
+     "actorLink": false,
+     "x": 3366,
+     "y": 1674,
+     "level": "l1ZA3YWI6Wl6FaV4",
+     "elevation": 0,
+     "width": 0.5,
+     "height": 0.5,
+     "texture": {
+      "src": "modules/skt-remix-ptbr/assets/tokens/berserker.webp"
+     },
+     "disposition": -1,
+     "hidden": true,
+     "displayName": 20,
+     "flags": {}
+    },
+    {
+     "_id": "rGcJdzLUN895iVEQ",
+     "name": "Berserker",
+     "actorId": "nDc1MH5ZXGqy8ShD",
+     "actorLink": false,
+     "x": 3338,
+     "y": 1702,
+     "level": "l1ZA3YWI6Wl6FaV4",
+     "elevation": 0,
+     "width": 0.5,
+     "height": 0.5,
+     "texture": {
+      "src": "modules/skt-remix-ptbr/assets/tokens/berserker.webp"
+     },
+     "disposition": -1,
+     "hidden": true,
+     "displayName": 20,
+     "flags": {}
+    },
+    {
+     "_id": "3GvyS1bK9XyZw9NY",
+     "name": "Uthgardt Shaman",
+     "actorId": "XVjGDivFilEi9g5P",
+     "actorLink": false,
+     "x": 3310,
+     "y": 1674,
+     "level": "l1ZA3YWI6Wl6FaV4",
+     "elevation": 0,
+     "width": 0.5,
+     "height": 0.5,
+     "texture": {
+      "src": "modules/skt-remix-ptbr/assets/tokens/uthgardt-shaman.webp"
+     },
+     "disposition": -1,
+     "hidden": true,
+     "displayName": 20,
+     "flags": {}
+    },
+    {
+     "_id": "AURHSLhAFJ9xRSb7",
+     "name": "Tribal Warrior",
+     "actorId": "h8sQ792DZ6OD1lY7",
+     "actorLink": false,
+     "x": 2640,
+     "y": 660,
+     "level": "l1ZA3YWI6Wl6FaV4",
+     "elevation": 0,
+     "width": 0.5,
+     "height": 0.5,
+     "texture": {
+      "src": "modules/skt-remix-ptbr/assets/tokens/tribal-warrior.webp"
+     },
+     "disposition": -1,
+     "hidden": true,
+     "displayName": 20,
+     "flags": {}
+    },
+    {
+     "_id": "4lzWZ1ui88h8kGIS",
+     "name": "Tribal Warrior",
+     "actorId": "h8sQ792DZ6OD1lY7",
+     "actorLink": false,
+     "x": 2668,
+     "y": 660,
+     "level": "l1ZA3YWI6Wl6FaV4",
+     "elevation": 0,
+     "width": 0.5,
+     "height": 0.5,
+     "texture": {
+      "src": "modules/skt-remix-ptbr/assets/tokens/tribal-warrior.webp"
+     },
+     "disposition": -1,
+     "hidden": true,
+     "displayName": 20,
+     "flags": {}
+    },
+    {
+     "_id": "6HfbdQA8Pp8AgvoM",
+     "name": "Tribal Warrior",
+     "actorId": "h8sQ792DZ6OD1lY7",
+     "actorLink": false,
+     "x": 2640,
+     "y": 688,
+     "level": "l1ZA3YWI6Wl6FaV4",
+     "elevation": 0,
+     "width": 0.5,
+     "height": 0.5,
+     "texture": {
+      "src": "modules/skt-remix-ptbr/assets/tokens/tribal-warrior.webp"
+     },
+     "disposition": -1,
+     "hidden": true,
+     "displayName": 20,
+     "flags": {}
+    },
+    {
+     "_id": "rDIkeT7XxPqVBDn3",
+     "name": "Tribal Warrior",
+     "actorId": "h8sQ792DZ6OD1lY7",
+     "actorLink": false,
+     "x": 2612,
+     "y": 660,
+     "level": "l1ZA3YWI6Wl6FaV4",
+     "elevation": 0,
+     "width": 0.5,
+     "height": 0.5,
+     "texture": {
+      "src": "modules/skt-remix-ptbr/assets/tokens/tribal-warrior.webp"
+     },
+     "disposition": -1,
+     "hidden": true,
+     "displayName": 20,
+     "flags": {}
+    },
+    {
+     "_id": "L2RRd8dHlBhIMgCK",
+     "name": "Tribal Warrior",
+     "actorId": "h8sQ792DZ6OD1lY7",
+     "actorLink": false,
+     "x": 2640,
+     "y": 632,
+     "level": "l1ZA3YWI6Wl6FaV4",
+     "elevation": 0,
+     "width": 0.5,
+     "height": 0.5,
+     "texture": {
+      "src": "modules/skt-remix-ptbr/assets/tokens/tribal-warrior.webp"
+     },
+     "disposition": -1,
+     "hidden": true,
+     "displayName": 20,
+     "flags": {}
+    },
+    {
+     "_id": "MQo8LTL7nCrFWUwT",
+     "name": "Tribal Warrior",
+     "actorId": "h8sQ792DZ6OD1lY7",
+     "actorLink": false,
+     "x": 2696,
+     "y": 660,
+     "level": "l1ZA3YWI6Wl6FaV4",
+     "elevation": 0,
+     "width": 0.5,
+     "height": 0.5,
+     "texture": {
+      "src": "modules/skt-remix-ptbr/assets/tokens/tribal-warrior.webp"
+     },
+     "disposition": -1,
+     "hidden": true,
+     "displayName": 20,
+     "flags": {}
+    },
+    {
+     "_id": "kqHv7iQhQYory83x",
+     "name": "Rust Monster",
+     "actorId": "rhL5UMDUtjHRbuZP",
+     "actorLink": false,
+     "x": 2680,
+     "y": 700,
+     "level": "l1ZA3YWI6Wl6FaV4",
+     "elevation": 0,
+     "width": 0.5,
+     "height": 0.5,
+     "texture": {
+      "src": "modules/skt-remix-ptbr/assets/tokens/rust-monster.webp"
+     },
+     "disposition": -1,
+     "hidden": true,
+     "displayName": 20,
+     "flags": {}
+    },
+    {
+     "_id": "iy71XvuOUx4tx5Dr",
+     "name": "Rust Monster",
+     "actorId": "rhL5UMDUtjHRbuZP",
+     "actorLink": false,
+     "x": 2640,
+     "y": 716,
+     "level": "l1ZA3YWI6Wl6FaV4",
+     "elevation": 0,
+     "width": 0.5,
+     "height": 0.5,
+     "texture": {
+      "src": "modules/skt-remix-ptbr/assets/tokens/rust-monster.webp"
+     },
+     "disposition": -1,
+     "hidden": true,
+     "displayName": 20,
+     "flags": {}
     }
    ],
    "notes": [

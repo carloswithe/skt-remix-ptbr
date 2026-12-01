@@ -94,6 +94,12 @@ PDMS = {
     "mage": ("mage", "Mage", "mage", 5, "Humanoides", False, -1, ""),
     "shield-guardian": ("shield-guardian", "Shield Guardian", "shield-guardian", 5, "Elementais e construtos",
                         False, -1, ""),
+    "centaur": ("centaur", "Centauro amaldiçoado", "centaur", 3, "Bestas e monstros", False, -1, ""),
+    "dryad": ("dryad", "Dríade", "dryad", 3, "Bestas e monstros", False, 0, ""),
+    "couatl": ("couatl", "Couatl", "coautl", 3, "Elementais e construtos", False, 0, ""),
+    "griffon-selvagem": ("griffon", "Grifo faminto", "griffin", 3, "Bestas e monstros", False, -1, ""),
+    "helmed-horror": ("animated-armor", "Horror de elmo", "helmed-horror", 4, "Elementais e construtos", False, -1,
+                      "Substituto do documento 01: armadura animada com 60 PV, voa e é imune a magic missile."),
     "goat": ("goat", "Goat", "yak", 4, "Bestas e monstros", False, 0, ""),
 }
 
@@ -115,6 +121,9 @@ def todos() -> dict:
             ator["system"]["attributes"]["ac"].update(flat=13, calc="flat")
             ator["system"]["traits"]["dv"] = {"value": ["bludgeoning"], "bypasses": [], "custom": ""}
             ator["system"]["details"]["type"]["value"] = "undead"
+        if slug == "helmed-horror":
+            pv(ator, 60, formula="")
+            ator["system"]["attributes"]["movement"]["fly"] = 30
         saida[slug] = ator
     return saida
 

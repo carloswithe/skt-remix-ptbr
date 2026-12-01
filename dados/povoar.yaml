@@ -1,0 +1,95 @@
+# Tokens em cenas que não os tinham: perto do pino da área, escondidos, sem atravessar paredes.
+# Quantidades: quadros de alarme dos covis (livro) e coluna de encontro do atlas (documento 01, seção 8).
+# As marcadas (conferir) são escolha do módulo, onde a fonte não dá número.
+# chave: texto do pino, ou o número da área. Lido por scripts/povoar.py.
+
+S3-03: {"Relíquias": [[tribal-warrior, 10]]}
+S3-04: {"Relíquias": [[elk, 2]]}
+S3-05: {"Relíquias": [[centaur, 2], [dryad, 2]]}          # (conferir) quantidades
+S3-06: {"Relíquias": [[tribal-warrior, 6], [remorhaz, 2], [couatl, 1]]}   # (conferir) quantidades
+S3-07: {"Relíquias": [[thunderbeast, 4]]}
+S3-08: {"Relíquias": [[veterano-culto, 1], [bulette, 1]]}  # Tau montado no bulette
+S3-10: {"Relíquias": [[griffon-selvagem, 4]]}
+S3-11: {"Relíquias": [[ghost, 3]]}                         # (conferir) quantidade
+
+S4-01:
+  "1": [[hill-giant, 1]]
+  "2": [[hill-giant, 5], [ogre, 4], [goblin, 6]]
+  "3": [[wolf, 4]]
+  "4": [[orc-comum, 5]]
+  "5": [[goblin, 6]]
+  "7": [[hobgoblin, 1]]
+  "8": [[hobgoblin, 4]]
+S4-02:
+  "9": [[orc-comum, 10]]
+  "10": [[hill-giant, 2]]
+  "12": [[bugbear, 7]]
+  "13": [[bugbear, 2]]
+  "14": [[hill-giant, 1]]
+  "16": [[hobgoblin, 1], [goblin, 2]]
+S4-03:
+  "4": [[stone-giant, 1]]
+  "5": [[stone-giant, 2]]
+  "6": [[stone-giant, 1]]
+  "9": [[stone-giant, 2], [goat, 16]]
+  "10": [[stone-giant, 1], [piercer, 10]]
+  "11": [[black-pudding, 2]]
+  "12": [[roper, 1]]
+  "13": [[stone-giant, 2]]
+  "14": [[golem-pedra, 1]]
+  "15A": [[tribal-warrior, 5]]
+  "15B": [[tribal-warrior, 10]]
+  "15C": [[berserker, 3], [xama-uthgardt, 1]]
+  "15D": [[tribal-warrior, 6], [rust-monster, 2]]
+S4-04:
+  "5": [[yeti, 8]]
+  "7": [[frost-giant, 1], [tribal-warrior, 18], [yeti, 3]]
+  "9": [[frost-giant, 2]]
+S4-05:
+  "1": [[ice-mephit, 8], [nilraun, 1], [frost-giant, 2], [winter-wolf, 2], [young-white-dragon, 1]]
+  "2": [[frost-giant, 3]]
+  "4": [[frost-giant, 2], [harpy, 2]]                     # (conferir) número de harpias
+S4-08:
+  "12": [[fire-giant, 1], [orc-comum, 8]]
+  "15": [[fire-giant, 2], [ogre, 3]]
+  "17": [[salamandra, 1]]
+  "18": [[brazalt, 1], [ogre, 4]]
+  "20": [[ogre, 2]]
+  "21": [[fire-giant, 1]]
+  "22": [[hell-hound, 7]]
+  "23": [[hobgoblin, 6], [orc-comum, 6]]
+S4-09:
+  "25": [[goblin, 30]]
+  "26B": [[grishild, 1], [hobgoblin, 2]]
+  "28": [[hell-hound, 2]]
+  "31": [[ogre, 2], [goblin, 20], [smoke-mephit, 5]]
+  "34": [[fire-giant, 4]]
+  "35A": [[fire-giant, 1]]
+S4-10:
+  "1": [[simulacro, 4]]
+  "5": [[cloud-giant, 5]]
+  "7": [[grifo-armaal, 5]]
+S4-11:
+  "10": [[air-elemental, 2]]
+  "11": [[simulacro, 2]]
+  "13": [[ogre, 3]]
+  "14": [[cressaro, 1]]
+  "16": [[cloud-giant, 1]]
+  "17": [[cloud-giant, 2]]
+  "18": [[cloud-giant, 1]]
+S4-12:
+  "22": [[cloud-giant, 2]]
+  "24": [[cloud-giant, 1]]
+  "26": [[simulacro, 6], [water-elemental, 1]]
+  "27": [[helmed-horror, 2]]
+  "28": [[thullen, 1], [awakened-shrub, 7]]
+  "29": [[simulacro, 6]]
+  "32": [[invisible-stalker, 2]]
+S5-03:
+  "34": [[storm-giant, 1]]                                 # (conferir) posto de guarda
+R-01:
+  "Ascarle: praça submersa": [[bruxo-merrow, 1], [merrow, 3], [sahuagin, 4]]      # (conferir)
+R-02:
+  "Skullport: porto subterrâneo": [[agente-do-kraken, 4], [veterano, 2]]          # (conferir)
+R-03:
+  "Salão do Luar Refletido": [[kraken-cultist, 4], [ghald, 1]]                    # (conferir)

@@ -11,6 +11,7 @@ import andares
 import mapas_c3
 import montar as m
 import piramide
+import povoar
 from documentos import ASSETS, MOD, Cena, aventura, macro
 from ids import doc_id
 
@@ -26,6 +27,7 @@ SUBMERSAS = {"R-01": ("R-01 · Ascarle: praça submersa", "r-01-ascarle-praca"),
              "R-03": ("R-03 · Salão do Luar Refletido", "r-03-salao-do-luar")}
 PIRAMIDE = {"P-01": "P-01 · Pirâmide de Dorsnarg: térreo",
             "P-02": "P-02 · Pirâmide de Dorsnarg: câmara do ritual"}
+PINO_REMIX = {"R-01": (20, 17), "R-02": (13, 7), "R-03": (15, 7)}
 LADO_VISTA = 1600
 
 
@@ -185,6 +187,7 @@ def cena(codigo: str, cfg: dict, mapas: dict, originais: dict, journal_cod: str,
                     desvio, esquerda = -esquerda, esquerda + largura(slug_ator)
                 token(slug_ator, centro, versao, desvio)
     andares.aplicar(c, codigo)
+    povoar.aplicar(c, codigo, m.ATORES)
     return c.doc
 
 
@@ -208,8 +211,9 @@ def cena_remix(codigo: str, journal_cod: str, slug: str, pasta_id: str) -> dict:
         for de, para in zip(p["caminho"], p["caminho"][1:]):
             if de != para:
                 c.parede(p["tipo"], de, para, "terreo")
-    c.nota(nome.split(" · ")[1], (2, 2), "terreo", doc_id("journal", journal_cod),
+    c.nota(nome.split(" · ")[1], tuple(PINO_REMIX[codigo]), "terreo", doc_id("journal", journal_cod),
            doc_id("page", f"{journal_cod}|{slug}"))
+    povoar.aplicar(c, codigo, m.ATORES)
     return c.doc
 
 

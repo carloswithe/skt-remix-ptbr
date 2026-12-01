@@ -1,0 +1,6 @@
+# Gerado por scripts/paredes_montes.py; coordenadas em quadrados.
+code: S3-11
+niveis:
+  terreo:
+    paredes:
+      - {tipo: terreno, caminho: [[17.73, 14.9], [17.32, 15.89], [16.33, 16.3], [15.34, 15.89], [14.93, 14.9], [15.34, 13.91], [16.33, 13.5], [17.32, 13.91], [17.73, 14.9]]}

@@ -1,0 +1,5 @@
+# Gerado por scripts/paredes_montes.py; coordenadas em quadrados.
+code: S3-07
+niveis:
+  terreo:
+    paredes: []

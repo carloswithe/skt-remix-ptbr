@@ -1,0 +1,74 @@
+{
+  "_id": "ueVMTcNjVwrw1eP0",
+  "name": "Pérola do Pântano",
+  "type": "consumable",
+  "img": "modules/skt-remix-ptbr/assets/art/itens/a2-4-perola-do-pantano.webp",
+  "system": {
+    "description": {
+      "value": "<p>Respirar na água e enxergar até 18 m em água turva. Reação, uma vez por amanhecer: resistência a dano ácido até o fim do próximo turno.</p>",
+      "chat": ""
+    },
+    "source": {
+      "custom": "",
+      "book": "",
+      "page": "",
+      "license": "CC-BY-4.0",
+      "rules": "2014"
+    },
+    "quantity": 1,
+    "weight": {
+      "value": 0.1,
+      "units": "lb"
+    },
+    "attunement": "required",
+    "equipped": false,
+    "rarity": "rare",
+    "identified": true,
+    "uses": {
+      "max": "",
+      "spent": 0,
+      "recovery": []
+    },
+    "damage": {
+      "base": {
+        "number": null,
+        "denomination": null,
+        "types": [],
+        "custom": {
+          "enabled": false
+        },
+        "scaling": {
+          "number": 1
+        }
+      },
+      "replace": false
+    },
+    "type": {
+      "value": "trinket",
+      "subtype": ""
+    },
+    "unidentified": {
+      "description": ""
+    },
+    "container": null,
+    "properties": [
+      "mgc"
+    ],
+    "magicalBonus": null,
+    "activities": {},
+    "attuned": false,
+    "identifier": "pearl-of-power"
+  },
+  "effects": [],
+  "folder": "SoDdLvQt1ujrQmcJ",
+  "sort": 1000000,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "dnd5e",
+    "systemVersion": "6.1.2"
+  }
+}

@@ -1,0 +1,137 @@
+# Aventuras dos seis arcos. Lido por scripts/atos_dragoes.py.
+# luz: perfil do documento 02. tokens: [ator, x, y] em quadrados (canto superior esquerdo), todos escondidos.
+# arte: página do journal -> [título, caminho em assets].
+
+comum:
+  arte: {ysolde: [Ysolde Varkas, art/npcs/y-1-ysolde-varkas-retrato.webp]}
+
+arcos:
+  a1:
+    nome: "A Corte 1: O Banquete da Velha Morde-Ossos"
+    journal: J7.1
+    cartas: {H-09: h-09-carta-purpura, H-13: a1-7-recado-de-casca}
+    arte:
+      dragao: [Claugiyliamatar, art/npcs/a1-1-claugiyliamatar-retrato.webp]
+      cena3: [O covil profundo, art/locais/a1-3-covil-profundo-arte.webp]
+    cenas:
+      D-01: {pagina: cena1, luz: D, nome: Bosque de ossos, tokens: [[claugiyliamatar, 13, 5]]}
+      D-03:
+        pagina: cena2
+        luz: N
+        nome: Santuário druídico sob cerco
+        tokens: [[hesper, 30, 8], [awakened-tree, 26, 10], [awakened-tree, 33, 9], [awakened-tree, 30, 12],
+                 [cultista-fanatico, 18, 18], [cultista-fanatico, 19, 21], [zumbi, 3, 8], [zumbi, 5, 9], [zumbi, 7, 8],
+                 [zumbi, 4, 11], [zumbi, 6, 12], [zumbi, 8, 10], [zumbi, 2, 12], [zumbi, 8, 13], [wight, 11, 20],
+                 [veterano-culto, 9, 19], [veterano-culto, 12, 22]]
+      D-02: {pagina: cena3, luz: E, nome: Covil nas profundezas, tokens: [[claugiyliamatar, 18, 4]]}
+  a2:
+    nome: "A Corte 2: Duas Sombras no Pântano"
+    journal: J7.2
+    cartas: {H-14: a2-7-caderno-de-patrulha}
+    arte:
+      dragao: [Os gêmeos do pântano, art/npcs/a2-1-gemeos-do-pantano-retrato.webp]
+      cena3: [O covil gêmeo, art/locais/a2-3-covil-gemeo-arte.webp]
+    cenas:
+      D-04:
+        pagina: cena1
+        luz: N
+        nome: Passarela no pântano
+        tokens: [[odile, 4, 25], [troll, 17, 14], [troll, 24, 9], [will-o-wisp, 8, 7], [will-o-wisp, 33, 7],
+                 [will-o-wisp, 10, 22]]
+      D-05:
+        pagina: cena2
+        luz: N
+        nome: Torre submersa
+        tokens: [[lizardfolk, 6, 6], [lizardfolk, 9, 8], [lizardfolk, 13, 9], [lizardfolk, 20, 12],
+                 [lizardfolk, 21, 18], [lizardfolk, 11, 27], [lizardfolk, 6, 30], [lizardfolk, 22, 34],
+                 [giant-crocodile, 4, 18]]
+      D-06:
+        pagina: cena3
+        luz: E
+        nome: Covil das duas sombras
+        tokens: [[voaraghamanthar, 8, 10], [waervaerendor, 29, 20], [hydra, 18, 21]]
+  a3:
+    nome: "A Corte 3: Os Herdeiros da Perdição"
+    journal: J7.3
+    cartas: {H-15: a3-8-mapa-na-areia}
+    arte:
+      dragao: [Os herdeiros, art/npcs/a3-1-herdeiros-retrato.webp]
+      cena1: [Os navios de pedra, art/locais/a3-4-navios-de-pedra-arte.webp]
+    cenas:
+      D-07:
+        pagina: cena1
+        luz: D
+        nome: Navios de pedra dos herdeiros
+        tokens: [[anaxaster, 11, 3], [chezzaran, 27, 3], [gargula, 6, 12], [gargula, 9, 20], [gargula, 15, 7],
+                 [gargula, 25, 8], [gargula, 31, 19], [gargula, 35, 24], [tamsin, 20, 22]]
+      D-08:
+        pagina: cena2
+        luz: E
+        nome: Porão do navio de pedra
+        tokens: [[young-blue-dragon, 10, 10], [chezzaran, 20, 10]]
+      D-09: {pagina: cena3, luz: D, nome: Duelo no campo de vidro, tokens: [[anaxaster, 7, 12], [chezzaran, 29, 9]]}
+  a4:
+    nome: "A Corte 4: A Viúva Branca"
+    journal: J7.4
+    cartas: {H-16: a4-7-pagina-de-diario}
+    arte:
+      dragao: [Arveiaturace, art/npcs/a4-1-arveiaturace-retrato.webp]
+      cena2: [O iceberg oco, art/locais/a4-3-iceberg-oco-arte.webp]
+    cenas:
+      D-11:
+        pagina: cena1
+        luz: D
+        nome: Caçada na banquisa
+        tokens: [[frost-giant, 20, 21], [winter-wolf, 26, 23], [korra, 22, 28], [arveiaturace, 27, 4]]
+      D-10:
+        pagina: cena2
+        luz: C
+        nome: Iceberg oco
+        tokens: [[young-white-dragon, 26, 13], [ice-mephit, 12, 9], [ice-mephit, 23, 8], [ice-mephit, 13, 21],
+                 [ice-mephit, 25, 20], [arveiaturace, 14, 6]]
+      D-12: {pagina: cena3, luz: C, nome: Torre de Meltharond, tokens: [[arveiaturace, 17, 27], [korra, 9, 33]]}
+  a5:
+    nome: "A Corte 5: O Preço do Presente"
+    journal: J7.5
+    cartas: {H-17: a5-7-carta-de-delsephine}
+    arte:
+      dragao: [Klauth, art/npcs/a5-1-klauth-retrato.webp]
+      cena1: [O vale aquecido, art/locais/a5-3-vale-aquecido-arte.webp]
+    cenas:
+      D-13:
+        pagina: cena1
+        luz: D
+        nome: Vale aquecido
+        tokens: [[delsephine, 5, 26], [ysolde, 22, 11], [mago-culto, 15, 21], [veterano-culto, 13, 19],
+                 [veterano-culto, 18, 23], [cultista-fanatico, 13, 24], [cultista-fanatico, 19, 18]]
+      D-14:
+        pagina: cena2
+        luz: E
+        nome: Túneis do tesouro
+        tokens: [[salamandra, 11, 23], [salamandra, 29, 13], [half-red-veteran, 9, 14]]
+      D-15: {pagina: cena3, luz: N, nome: Fenda de fuga, tokens: [[klauth, 9, 1]]}
+  a6:
+    nome: "A Corte 6: O Coração que Devora"
+    journal: J7.6
+    cartas: {H-18: a6-7-tabua-do-culto}
+    arte:
+      dragao: [Eco de Ashardalon, art/npcs/a6-1-eco-de-ashardalon-retrato.webp]
+      cena3: [O bastião, art/locais/a6-3-bastiao-arte.webp]
+    cenas:
+      D-16:
+        pagina: cena1
+        luz: N
+        nome: Santuário da fenda
+        tokens: [[mago-culto, 14, 9], [hell-hound, 9, 13], [hell-hound, 20, 13], [cultista-fanatico, 8, 7],
+                 [cultista-fanatico, 21, 7], [cultista-fanatico, 14, 13]]
+      D-17:
+        pagina: cena2
+        luz: C
+        nome: Ponte das almas
+        tokens: [[vrock, 6, 16], [vrock, 11, 26], [dretch, 10, 3], [dretch, 12, 6], [dretch, 7, 14], [dretch, 7, 20],
+                 [dretch, 11, 30], [dretch, 13, 32]]
+      D-18:
+        pagina: cena3
+        luz: C
+        nome: Fonte do bastião
+        tokens: [[eco, 18, 3], [coracao-ammet, 19, 7], [dydd, 19, 24]]

@@ -39,7 +39,7 @@ Todos ficam na pasta **Storm King's Thunder** e só o Mestre os vê.
 | `skt-ato4` | Lordes Gigantes: um documento por covil | 6 covis: 12 cenas com pinos de área, lordes em 3 versões, macro M-04 |
 | `skt-ato5` | O Rei Desaparecido: Maelstrom e a teia do Kraken | 8 cenas, 26 atores, 13 journals |
 | `skt-ato6` | A Nova Ordning: covil de Iymrith e desfechos | 2 cenas, 6 atores, 7 journals |
-| `skt-dragoes` | A Corte das Escamas: um documento por dragão | vazio |
+| `skt-dragoes` | A Corte das Escamas: um documento por dragão | 6 arcos: 18 cenas, 47 atores, 8 itens |
 | `skt-mapas-fronteira` | 100 mapas do Capítulo 3, em pastas por região | 100 cenas em 7 regiões, 87 com paredes e portas |
 
 O que já vem no pacote: os 40 mapas oficiais (versão dos jogadores), 9 versões do Mestre e 196 tokens.
@@ -55,13 +55,13 @@ O que já vem no pacote: os 40 mapas oficiais (versão dos jogadores), 9 versõe
 - [x] 5. Mapas do Capítulo 3: cenas, paredes e links, aguardando teste
 - [ ] 6. Ato 4: base e paredes prontas; faltam andares e mapas da pirâmide
 - [ ] 7. Atos 5 e 6: base e paredes prontas; faltam andares e as cenas R-01 a R-03
-- [ ] 8. Arcos de dragão
+- [x] 8. Arcos de dragão, aguardando teste
 
 Os documentos são gerados por código (`scripts/documentos.py`), sem arquivo modelo exportado do Foundry. O formato do v14 foi testado e aprovado no The Forge (v0.1.2). Os campos estão em `dados/formatos.md`.
 
 ## Imagens
 
-As 217 imagens do documento 02 foram geradas no Magnific e importadas: capas, cartas, retratos, tokens e mapas. Os 100 mapas do Capítulo 3 têm cenas no compêndio `skt-mapas-fronteira`; os 18 mapas dos dragões ainda não.
+As 217 imagens do documento 02 foram geradas no Magnific e importadas: capas, cartas, retratos, tokens e mapas. Os 100 mapas do Capítulo 3 têm cenas no compêndio `skt-mapas-fronteira` e os 18 mapas dos dragões, no `skt-dragoes`.
 
 ## Estrutura do repositório
 
@@ -86,6 +86,8 @@ skt-remix-ptbr/
     ├── montar.py                junta textos, paredes, tokens e imagens em fonte/
     ├── atos456.py               aventuras, cenas e pinos dos Atos 4 a 6
     ├── mapas_c3.py              cenas dos 100 mapas do Capítulo 3
+    ├── atores_dragoes.py        atores e itens dos arcos de dragão
+    ├── atos_dragoes.py          as seis aventuras dos arcos
     ├── paredes_c3.py            paredes desses mapas (dados/paredes_c3.txt)
     ├── importar_arte.py         arte gerada para o módulo
     ├── grade.py                 mede a grade, gera prévias e corta os mapas oficiais
@@ -110,6 +112,7 @@ python scripts/atores.py
 python scripts/atores_ato2.py
 python scripts/atores_ato3.py
 python scripts/atores_ato456.py
+python scripts/atores_dragoes.py
 python scripts/paredes_auto.py
 python scripts/paredes_c3.py gerar
 python scripts/montar.py

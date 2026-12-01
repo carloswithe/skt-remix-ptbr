@@ -24,7 +24,7 @@ ATORES = {
     "wormblod": ("berserker", "Wormblod", "berserker", "PdMs", True),
     "noori": ("berserker", "Noori", "berserker", "PdMs", True),
     "xama-uthgardt": ("druid", "Uthgardt Shaman", "uthgardt-shaman", "Humanoides", False),
-    "delsephine": ("cult-fanatic", "Delsephine", "cult-fanatic", "PdMs", True),
+    "delsephine": ("cult-fanatic", "Delsephine", "a5-6-delsephine-token", "PdMs", True),
     "tripulante": ("cultist", "Tripulante do Culto", "cultist", "Humanoides", False),
     "eigeron": ("ghost", "Fantasma de Eigeron", "eigeron-s-ghost", "PdMs", True),
     "iymrith": ("ancient-blue-dragon", "Iymrith", "iymrith", "PdMs", True),
@@ -138,6 +138,8 @@ def main() -> None:
             faltando.append(base)
             continue
         ajustar(slug, ator)
+        if slug == "delsephine":
+            ator["img"] = f"{ASSETS}/art/npcs/a5-5-delsephine-retrato.webp"
         if slug in BIOS:
             bio(ator, f"<p>{BIOS[slug]}</p>")
         if slug in ("harshnag", "krowen", "harthos", "delsephine", "tripulante"):

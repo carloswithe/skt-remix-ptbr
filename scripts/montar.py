@@ -508,6 +508,10 @@ def main() -> None:
     import mapas_c3
     mapas_c3.montar(MODULO, RAIZ, DOC01.read_text(encoding="utf-8"))
 
+    # ---- Arcos de dragão
+    import atos_dragoes
+    atos_dragoes.montar(textos, nomes_cenas)
+
     # ---- Atos 4 a 6
     import atos456
     demais = [c for d in atos456.montar(textos, nomes_cenas) for c in d["scenes"]]

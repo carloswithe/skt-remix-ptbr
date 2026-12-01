@@ -1,0 +1,74 @@
+{
+  "_id": "Zsoh2PUQSBWVLSJp",
+  "name": "Brasa do Coração de Ammet",
+  "type": "consumable",
+  "img": "modules/skt-remix-ptbr/assets/art/itens/a6-4-brasa-do-coracao.webp",
+  "system": {
+    "description": {
+      "value": "<p>Amaldiçoada. +1 nos ataques e na CD de magias e resistência a fogo. Ao fim de cada descanso longo, Carisma CD 15 ou o portador não recupera dados de vida. Só remove curse sobre a pessoa quebra a sintonização.</p>",
+      "chat": ""
+    },
+    "source": {
+      "custom": "",
+      "book": "",
+      "page": "",
+      "license": "CC-BY-4.0",
+      "rules": "2014"
+    },
+    "quantity": 1,
+    "weight": {
+      "value": 0.1,
+      "units": "lb"
+    },
+    "attunement": "required",
+    "equipped": false,
+    "rarity": "veryRare",
+    "identified": true,
+    "uses": {
+      "max": "",
+      "spent": 0,
+      "recovery": []
+    },
+    "damage": {
+      "base": {
+        "number": null,
+        "denomination": null,
+        "types": [],
+        "custom": {
+          "enabled": false
+        },
+        "scaling": {
+          "number": 1
+        }
+      },
+      "replace": false
+    },
+    "type": {
+      "value": "trinket",
+      "subtype": ""
+    },
+    "unidentified": {
+      "description": ""
+    },
+    "container": null,
+    "properties": [
+      "mgc"
+    ],
+    "magicalBonus": null,
+    "activities": {},
+    "attuned": false,
+    "identifier": "pearl-of-power"
+  },
+  "effects": [],
+  "folder": "SoDdLvQt1ujrQmcJ",
+  "sort": 1000000,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "dnd5e",
+    "systemVersion": "6.1.2"
+  }
+}

@@ -2,7 +2,7 @@
   "_id": "gVGySM8XuJGkwl2r",
   "name": "Delsephine",
   "type": "npc",
-  "img": "modules/skt-remix-ptbr/assets/tokens/cult-fanatic.webp",
+  "img": "modules/skt-remix-ptbr/assets/art/npcs/a5-5-delsephine-retrato.webp",
   "system": {
     "identifier": "cultist-fanatic",
     "abilities": {
@@ -565,7 +565,7 @@
       "priority": 0
     },
     "texture": {
-      "src": "modules/skt-remix-ptbr/assets/tokens/cult-fanatic.webp",
+      "src": "modules/skt-remix-ptbr/assets/tokens/a5-6-delsephine-token.webp",
       "tint": "#ffffff",
       "scaleX": 1,
       "scaleY": 1,

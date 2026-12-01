@@ -1,0 +1,2225 @@
+{
+ "_key": "!adventures!mAUlk0cMDbkqKwXT",
+ "_id": "mAUlk0cMDbkqKwXT",
+ "name": "A Corte 3: Os Herdeiros da Perdição",
+ "img": "modules/skt-remix-ptbr/assets/art/capas/capa-corte-das-escamas.webp",
+ "caption": "<p>Arco A3</p>",
+ "description": "<p>Arco opcional da Corte das Escamas. Comece pelo journal J7.0. Os tokens entram escondidos.</p>",
+ "folder": null,
+ "sort": 730,
+ "flags": {},
+ "_stats": {
+  "coreVersion": "14.371",
+  "systemId": "dnd5e",
+  "systemVersion": "6.1.2"
+ },
+ "folders": [
+  {
+   "_id": "HBtIhI23UDacvgSa",
+   "name": "SKT",
+   "type": "JournalEntry",
+   "folder": null,
+   "sorting": "a",
+   "sort": 0,
+   "color": null
+  },
+  {
+   "_id": "3KOj8QGXR5J3P6eL",
+   "name": "Corte das Escamas",
+   "type": "JournalEntry",
+   "folder": "HBtIhI23UDacvgSa",
+   "sorting": "a",
+   "sort": 0,
+   "color": null
+  },
+  {
+   "_id": "xKlMOiunlsyOH2yn",
+   "name": "SKT",
+   "type": "Scene",
+   "folder": null,
+   "sorting": "a",
+   "sort": 0,
+   "color": null
+  },
+  {
+   "_id": "62Nxo5zLnFAPlJAl",
+   "name": "Corte das Escamas",
+   "type": "Scene",
+   "folder": "xKlMOiunlsyOH2yn",
+   "sorting": "a",
+   "sort": 0,
+   "color": null
+  },
+  {
+   "_id": "aiQBSy8KtEIHzdt1",
+   "name": "SKT",
+   "type": "Actor",
+   "folder": null,
+   "sorting": "a",
+   "sort": 0,
+   "color": null
+  },
+  {
+   "_id": "x7mZHUH8vCd3LaYg",
+   "name": "Ato 6",
+   "type": "Actor",
+   "folder": "aiQBSy8KtEIHzdt1",
+   "sorting": "a",
+   "sort": 0,
+   "color": null
+  },
+  {
+   "_id": "hBZ93I4etlJETyz7",
+   "name": "Elementais e construtos",
+   "type": "Actor",
+   "folder": "x7mZHUH8vCd3LaYg",
+   "sorting": "a",
+   "sort": 0,
+   "color": null
+  },
+  {
+   "_id": "brEMpM5rFmpblYeI",
+   "name": "Corte das Escamas",
+   "type": "Actor",
+   "folder": "aiQBSy8KtEIHzdt1",
+   "sorting": "a",
+   "sort": 0,
+   "color": null
+  },
+  {
+   "_id": "MMD1vTDDqt6CaQQZ",
+   "name": "Dragões",
+   "type": "Actor",
+   "folder": "brEMpM5rFmpblYeI",
+   "sorting": "a",
+   "sort": 0,
+   "color": null
+  },
+  {
+   "_id": "eInrZ7Fv2VPJXrQ7",
+   "name": "PdMs",
+   "type": "Actor",
+   "folder": "brEMpM5rFmpblYeI",
+   "sorting": "a",
+   "sort": 0,
+   "color": null
+  },
+  {
+   "_id": "c8cwIYltCqHal9Zt",
+   "name": "SKT",
+   "type": "Item",
+   "folder": null,
+   "sorting": "a",
+   "sort": 0,
+   "color": null
+  },
+  {
+   "_id": "qnyJAM0TpmebsRP3",
+   "name": "Corte das Escamas",
+   "type": "Item",
+   "folder": "c8cwIYltCqHal9Zt",
+   "sorting": "a",
+   "sort": 0,
+   "color": null
+  },
+  {
+   "_id": "SoDdLvQt1ujrQmcJ",
+   "name": "Tesouro",
+   "type": "Item",
+   "folder": "qnyJAM0TpmebsRP3",
+   "sorting": "a",
+   "sort": 0,
+   "color": null
+  }
+ ],
+ "actors": [
+  "../_comum/atores/anaxaster.json",
+  "../_comum/atores/chezzaran.json",
+  "../_comum/atores/gargula.json",
+  "../_comum/atores/tamsin.json",
+  "../_comum/atores/young-blue-dragon.json",
+  "../_comum/atores/ysolde.json"
+ ],
+ "items": [
+  "../_comum/itens-dragoes/escama-chave.json"
+ ],
+ "journal": [
+  {
+   "_id": "vTDkzQFa1lQ9YrDr",
+   "name": "J7.0 A Corte das Escamas",
+   "pages": [
+    {
+     "_id": "oeoqBm68uN7Xsv2l",
+     "name": "Visão geral",
+     "type": "text",
+     "title": {
+      "show": true,
+      "level": 2
+     },
+     "text": {
+      "format": 1,
+      "content": "<p>Conteúdo opcional. Cada arco é independente, vale um marco e entrega uma pista, um item e um aliado. Três arcos é um bom número: um cedo (A1 ou A2), um no meio (A3 ou A4) e um tarde (A5 ou A6).</p>\n<table>\n<thead>\n<tr>\n<th>Arco</th>\n<th>Dragão</th>\n<th>Região</th>\n<th>Nível</th>\n<th>Melhor momento</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>A1</td>\n<td>Claugiyliamatar</td>\n<td>Kryptgarden Forest</td>\n<td>6 a 8</td>\n<td>Ato 3, antes do Eye</td>\n</tr>\n<tr>\n<td>A2</td>\n<td>Voaraghamanthar e o gêmeo</td>\n<td>Mere of Dead Men</td>\n<td>7 a 9</td>\n<td>Ato 3 ou entre covis</td>\n</tr>\n<tr>\n<td>A3</td>\n<td>Anaxaster e Chezzaran</td>\n<td>Ascore</td>\n<td>8 a 9</td>\n<td>Antes do Ato 6</td>\n</tr>\n<tr>\n<td>A4</td>\n<td>Arveiaturace</td>\n<td>Sea of Moving Ice</td>\n<td>8 a 10</td>\n<td>Antes de Svardborg</td>\n</tr>\n<tr>\n<td>A5</td>\n<td>Klauth</td>\n<td>Klauthen Vale</td>\n<td>10 a 11</td>\n<td>Depois do resgate de Hekaton</td>\n</tr>\n<tr>\n<td>A6</td>\n<td>Eco de Ashardalon</td>\n<td>Star Mounts</td>\n<td>10 a 12</td>\n<td>Entre o Ato 5 e o Ato 6</td>\n</tr>\n</tbody>\n</table>"
+     },
+     "sort": 100000,
+     "ownership": {
+      "default": -1
+     }
+    },
+    {
+     "_id": "3puy7qBRyUKx2C22",
+     "name": "Ysolde Varkas",
+     "type": "image",
+     "title": {
+      "show": true,
+      "level": 1
+     },
+     "src": "modules/skt-remix-ptbr/assets/art/npcs/y-1-ysolde-varkas-retrato.webp",
+     "image": {
+      "caption": ""
+     },
+     "sort": 150000,
+     "ownership": {
+      "default": -1
+     }
+    },
+    {
+     "_id": "BGlU0REgNGGFGpIN",
+     "name": "Ysolde Varkas",
+     "type": "text",
+     "title": {
+      "show": true,
+      "level": 2
+     },
+     "text": {
+      "format": 1,
+      "content": "<p>A Voz Púrpura [Novo]: @UUID[Actor.AWpJBN1e4e35kufz]{Ysolde Varkas}. Percebeu que o antigo inimigo dos dragões está dividido e oferece a cada ancião aquilo que ele mais teme perder, em troca de adesão a uma cruzada do Culto. Aos velhos, oferece virar dracolich.</p>\n<ul>\n<li><strong>Quer:</strong> entregar pelo menos três anciões antes que os gigantes se reorganizem.</li>\n<li><strong>Teme:</strong> ser descartada por um dragão e perder o prestígio.</li>\n<li><strong>Onde aparece:</strong> carta no A1, barco que acabou de partir no A2, presente a um dos irmãos no A3, proposta direta no A4, mesa de negociação no A5, e no A6 o ódio aos hereges.</li>\n<li><strong>Destino:</strong> use-a uma vez em pessoa (sugestão: A5). Se escapar, comanda a cruzada no Ato 6. Capturada, entrega a lista dos dragões comprometidos. Tabela @UUID[RollTable.eR7R1wMkzyL4PQT3]{A mão de Ysolde} no Ato 3.</li>\n</ul>\n<p>Carta dela: @UUID[JournalEntry.G9IbDT7D8lJ3HAGS]{H-09 Carta púrpura de Ysolde}.</p>"
+     },
+     "sort": 200000,
+     "ownership": {
+      "default": -1
+     }
+    },
+    {
+     "_id": "zJnflQee3nu3IktN",
+     "name": "Pacto das Escamas",
+     "type": "text",
+     "title": {
+      "show": true,
+      "level": 2
+     },
+     "text": {
+      "format": 1,
+      "content": "<p>Relógio de 6 segmentos.</p>\n<table>\n<thead>\n<tr>\n<th>Resultado do arco</th>\n<th>Efeito</th>\n<th>Dragão bloqueado?</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>Aliança</td>\n<td>Apaga 1</td>\n<td>Sim</td>\n</tr>\n<tr>\n<td>Neutralidade</td>\n<td>Não muda</td>\n<td>Sim</td>\n</tr>\n<tr>\n<td>Dragão morto ou expulso</td>\n<td>Apaga 1</td>\n<td>Sim</td>\n</tr>\n<tr>\n<td>Inimizade</td>\n<td>Marca 2</td>\n<td>Não</td>\n</tr>\n</tbody>\n</table>\n<ul>\n<li><strong>Relógio cheio antes do fim:</strong> a cruzada começa. No Ato 6, um dragão não bloqueado ataca durante a guerra.</li>\n<li><strong>Quatro ou mais bloqueados:</strong> os aliados entram na guerra final.</li>\n</ul>"
+     },
+     "sort": 300000,
+     "ownership": {
+      "default": -1
+     }
+    },
+    {
+     "_id": "rkp7lSjADgJ50v2A",
+     "name": "Audiência com um dragão",
+     "type": "text",
+     "title": {
+      "show": true,
+      "level": 2
+     },
+     "text": {
+      "format": 1,
+      "content": "<p>Cada arco tem uma Disposição que começa em 0.</p>\n<table>\n<thead>\n<tr>\n<th>Ação do grupo</th>\n<th>Disposição</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>Entrega algo ligado ao que o dragão quer</td>\n<td>+1</td>\n</tr>\n<tr>\n<td>Descobre o segredo e não o usa como ameaça</td>\n<td>+1</td>\n</tr>\n<tr>\n<td>Resolve o problema da cena 2</td>\n<td>+1</td>\n</tr>\n<tr>\n<td>Mentira descoberta ou insulto</td>\n<td>-1</td>\n</tr>\n<tr>\n<td>Roubo percebido</td>\n<td>-1</td>\n</tr>\n<tr>\n<td>Ataque</td>\n<td>-2</td>\n</tr>\n</tbody>\n</table>\n<p><strong>+2 ou mais:</strong> aliança. <strong>0 ou +1:</strong> neutralidade. <strong>-1 ou menos:</strong> inimizade. Testes de Carisma mudam só a reação do momento.</p>\n<p><strong>Retirada:</strong> ancião vai embora ao perder um quarto dos PV, no fim da terceira rodada ou quando conseguir o que queria. Anuncie a presença antes de qualquer sopro e deixe cobertura. Um grupo de nível 10 não vence um ancião de frente.</p>"
+     },
+     "sort": 400000,
+     "ownership": {
+      "default": -1
+     }
+    },
+    {
+     "_id": "V877NYwvpexVq6s3",
+     "name": "Ganhos e guerra final",
+     "type": "text",
+     "title": {
+      "show": true,
+      "level": 2
+     },
+     "text": {
+      "format": 1,
+      "content": "<table>\n<thead>\n<tr>\n<th>Aliado</th>\n<th>Efeito no Ato 6</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>Claugiyliamatar</td>\n<td>O grupo sabe de uma emboscada antes dela</td>\n</tr>\n<tr>\n<td>Um dos gêmeos</td>\n<td>Elimina os reforços de um lorde inimigo</td>\n</tr>\n<tr>\n<td>Chezzaran</td>\n<td>Metade das gárgulas do covil não aparece</td>\n</tr>\n<tr>\n<td>Arveiaturace</td>\n<td>Um ataque aéreo, se não foi usado em Svardborg</td>\n</tr>\n<tr>\n<td>Klauth</td>\n<td>Um sopro contra Iymrith antes de fugir</td>\n</tr>\n<tr>\n<td>Dydd</td>\n<td>Vantagem contra o sopro por 1 minuto</td>\n</tr>\n</tbody>\n</table>\n<p>Cada aliado age uma vez e sai de cena.</p>\n<p><strong>Ajuste dos encontros:</strong> um nível abaixo, retire um inimigo de cada linha; um nível acima, some um do tipo mais fraco.</p>"
+     },
+     "sort": 500000,
+     "ownership": {
+      "default": -1
+     }
+    }
+   ],
+   "folder": "3KOj8QGXR5J3P6eL",
+   "ownership": {
+    "default": 0
+   },
+   "flags": {
+    "skt-remix-ptbr": {
+     "code": "J7.0"
+    }
+   },
+   "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "dnd5e",
+    "systemVersion": "6.1.2"
+   }
+  },
+  {
+   "_id": "U5CVfGuk6lJj9vUH",
+   "name": "J7.3 Os Herdeiros da Perdição",
+   "pages": [
+    {
+     "_id": "MV4N0jkZj2YWp8PG",
+     "name": "Ficha rápida",
+     "type": "text",
+     "title": {
+      "show": true,
+      "level": 2
+     },
+     "text": {
+      "format": 1,
+      "content": "<ul>\n<li><strong>Dragões:</strong> @UUID[Actor.gmdmIO8ANsZhQFtg]{Anaxaster} e @UUID[Actor.QK0TwqDdgYMMjApH]{Chezzaran}, azuis adultos, filhos de Iymrith.</li>\n<li><strong>Local:</strong> Ascore, os navios de pedra. <strong>Nível:</strong> 8 a 9, 2 sessões.</li>\n<li><strong>Facções:</strong> Harpers, gigantes da tempestade, Culto do Dragão.</li>\n<li><strong>Revelações:</strong> RV14 (caminho 3), RV09 (caminho 4).</li>\n<li><strong>Cenas:</strong> @UUID[Scene.jLTNMUwCtnehF6Dg]{D-07 · Navios de pedra dos herdeiros}, @UUID[Scene.A1e6ROr7pGPmDaAW]{D-08 · Porão do navio de pedra}, @UUID[Scene.L6HkbuCfR9v439h8]{D-09 · Duelo no campo de vidro}.</li>\n</ul>"
+     },
+     "sort": 100000,
+     "ownership": {
+      "default": -1
+     }
+    },
+    {
+     "_id": "cEOJL1CvJaRkUoX9",
+     "name": "Os herdeiros",
+     "type": "image",
+     "title": {
+      "show": true,
+      "level": 1
+     },
+     "src": "modules/skt-remix-ptbr/assets/art/npcs/a3-1-herdeiros-retrato.webp",
+     "image": {
+      "caption": ""
+     },
+     "sort": 150000,
+     "ownership": {
+      "default": -1
+     }
+    },
+    {
+     "_id": "ETVDnlCDjCiUGnQD",
+     "name": "Os dragões",
+     "type": "text",
+     "title": {
+      "show": true,
+      "level": 2
+     },
+     "text": {
+      "format": 1,
+      "content": "<p>No livro (p. 75), cada um fez covil num enorme navio de pedra, brigam no céu soltando raios e voltam depois de cerca de uma hora. Atacam quem entra na cidade enquanto estão no ar. Há gárgulas de vigia e tesouro sob a areia.</p>\n<table>\n<thead>\n<tr>\n<th></th>\n<th>Anaxaster</th>\n<th>Chezzaran</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>Quer</td>\n<td>Herdar o covil e ser temido</td>\n<td>Sobreviver à mãe</td>\n</tr>\n<tr>\n<td>Teme</td>\n<td>Parecer fraco</td>\n<td>Ser devorado por Iymrith</td>\n</tr>\n<tr>\n<td>Segredo</td>\n<td>Aceitou um presente de Ysolde</td>\n<td>Sabe que a mãe se disfarça de gigante</td>\n</tr>\n<tr>\n<td>Oferece</td>\n<td>Parte do tesouro do irmão</td>\n<td>A verdade sobre a mãe e a Escama-Chave</td>\n</tr>\n<tr>\n<td>Voz</td>\n<td>Discursos longos, fala de si</td>\n<td>Sussurra, faz perguntas curtas</td>\n</tr>\n</tbody>\n</table>\n<p><strong>Novo:</strong> Iymrith avisou que só um filho herdará o covil.</p>"
+     },
+     "sort": 200000,
+     "ownership": {
+      "default": -1
+     }
+    },
+    {
+     "_id": "55u8Ug7IeUMvCRvU",
+     "name": "Ganchos",
+     "type": "text",
+     "title": {
+      "show": true,
+      "level": 2
+     },
+     "text": {
+      "format": 1,
+      "content": "<ol>\n<li>Os Harpers pedem o resgate de @UUID[Actor.CY4zXR706SKIhQSP]{Tamsin Vell}.</li>\n<li>O grupo segue gigantes do deserto até Ascore.</li>\n<li>Um dos irmãos intercepta o dirigível e propõe negócio.</li>\n</ol>"
+     },
+     "sort": 300000,
+     "ownership": {
+      "default": -1
+     }
+    },
+    {
+     "_id": "yEGZKAEXvyeY2E3J",
+     "name": "Os navios de pedra",
+     "type": "image",
+     "title": {
+      "show": true,
+      "level": 1
+     },
+     "src": "modules/skt-remix-ptbr/assets/art/locais/a3-4-navios-de-pedra-arte.webp",
+     "image": {
+      "caption": ""
+     },
+     "sort": 350000,
+     "ownership": {
+      "default": -1
+     }
+    },
+    {
+     "_id": "MKGUykFTckRJxGgE",
+     "name": "Cena 1: Briga no céu",
+     "type": "text",
+     "title": {
+      "show": true,
+      "level": 2
+     },
+     "text": {
+      "format": 1,
+      "content": "<p>Cena @UUID[Scene.jLTNMUwCtnehF6Dg]{D-07 · Navios de pedra dos herdeiros}. Janela de 1 hora. Furtividade em grupo CD 14 para cruzar a areia e achar Tamsin, com o mapa @UUID[JournalEntry.CzxAwGr67RfM94Je]{H-15 Mapa riscado na areia}. Se percebidos, encontro <strong>3a:</strong> 6 @UUID[Actor.ziOYC3vVbZUZtCiI]{Gárgula}.</p>"
+     },
+     "sort": 400000,
+     "ownership": {
+      "default": -1
+     }
+    },
+    {
+     "_id": "PQzxcp6YnnyZLS7s",
+     "name": "Cena 2: O porão",
+     "type": "text",
+     "title": {
+      "show": true,
+      "level": 2
+     },
+     "text": {
+      "format": 1,
+      "content": "<p>Cena @UUID[Scene.A1e6ROr7pGPmDaAW]{D-08 · Porão do navio de pedra}. Negociação com o irmão escolhido. A cria favorita de Anaxaster vigia o tesouro, encontro <strong>3b:</strong> 1 @UUID[Actor.pRFO6hNWE9tnpYwy]{Cria favorita de Anaxaster}. Vencê-la ou enganá-la prova valor para Chezzaran.</p>"
+     },
+     "sort": 500000,
+     "ownership": {
+      "default": -1
+     }
+    },
+    {
+     "_id": "ho5pgeYn6YMj0r1r",
+     "name": "Cena 3: Duelo no campo de vidro",
+     "type": "text",
+     "title": {
+      "show": true,
+      "level": 2
+     },
+     "text": {
+      "format": 1,
+      "content": "<p>Cena @UUID[Scene.L6HkbuCfR9v439h8]{D-09 · Duelo no campo de vidro}. Os irmãos acertam as contas e o grupo apoia um (ou foge). Eles gastam a maior parte dos ataques um no outro; o inimigo usa no máximo um ataque ou o sopro contra o grupo por rodada. Quem cair à metade dos PV foge.</p>"
+     },
+     "sort": 600000,
+     "ownership": {
+      "default": -1
+     }
+    },
+    {
+     "_id": "zjQFRBNz1rbwLdVW",
+     "name": "Desfechos e ganhos",
+     "type": "text",
+     "title": {
+      "show": true,
+      "level": 2
+     },
+     "text": {
+      "format": 1,
+      "content": "<table>\n<thead>\n<tr>\n<th>Desfecho</th>\n<th>O que acontece</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>Aliança com Chezzaran</td>\n<td>RV14, Escama-Chave, informes; no Ato 6 metade das gárgulas não aparece</td>\n</tr>\n<tr>\n<td>Aliança com Anaxaster</td>\n<td>Tesouro extra; trai o grupo no Ato 6 se a mãe estiver vencendo</td>\n</tr>\n<tr>\n<td>Neutralidade</td>\n<td>Tamsin entrega a RV09; os irmãos seguem brigando</td>\n</tr>\n<tr>\n<td>Inimizade</td>\n<td>O sobrevivente avisa a mãe: Iymrith ganha uma emboscada</td>\n</tr>\n</tbody>\n</table>\n<p><strong>Item:</strong> @UUID[Item.2xUf9IJARcMLW6Vk]{Escama-Chave}. <strong>Aliada:</strong> @UUID[Actor.CY4zXR706SKIhQSP]{Tamsin Vell}.</p>"
+     },
+     "sort": 700000,
+     "ownership": {
+      "default": -1
+     }
+    },
+    {
+     "_id": "YD7ljYjD3ap716Bb",
+     "name": "Pistas e relógio",
+     "type": "text",
+     "title": {
+      "show": true,
+      "level": 2
+     },
+     "text": {
+      "format": 1,
+      "content": "<p>RV14 e RV09. Aplique o resultado no Pacto das Escamas.</p>"
+     },
+     "sort": 800000,
+     "ownership": {
+      "default": -1
+     }
+    }
+   ],
+   "folder": "3KOj8QGXR5J3P6eL",
+   "ownership": {
+    "default": 0
+   },
+   "flags": {
+    "skt-remix-ptbr": {
+     "code": "J7.3"
+    }
+   },
+   "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "dnd5e",
+    "systemVersion": "6.1.2"
+   }
+  },
+  {
+   "_id": "G9IbDT7D8lJ3HAGS",
+   "name": "H-09 Carta púrpura de Ysolde",
+   "pages": [
+    {
+     "_id": "wjVdWYUdi0GgXjvI",
+     "name": "H-09 Carta púrpura de Ysolde",
+     "type": "image",
+     "title": {
+      "show": true,
+      "level": 1
+     },
+     "src": "modules/skt-remix-ptbr/assets/art/handouts/h-09-carta-purpura.webp",
+     "image": {
+      "caption": ""
+     },
+     "sort": 0,
+     "ownership": {
+      "default": -1
+     }
+    },
+    {
+     "_id": "UaIySc4bj9U1WlNP",
+     "name": "A carta",
+     "type": "text",
+     "title": {
+      "show": true,
+      "level": 2
+     },
+     "text": {
+      "format": 1,
+      "content": "<blockquote>\n<p>À senhora da floresta, com o respeito que a idade exige. Os que nos caçavam hoje se mordem entre si. Não pedimos guerra, pedimos presença. Em troca, oferecemos o que nenhuma coroa pode: o dia seguinte ao último dia. Voltarei quando as folhas caírem. Ysolde Varkas.</p>\n</blockquote>"
+     },
+     "sort": 100000,
+     "ownership": {
+      "default": -1
+     }
+    }
+   ],
+   "folder": "3KOj8QGXR5J3P6eL",
+   "ownership": {
+    "default": 0
+   },
+   "flags": {
+    "skt-remix-ptbr": {
+     "code": "H-09"
+    }
+   },
+   "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "dnd5e",
+    "systemVersion": "6.1.2"
+   }
+  },
+  {
+   "_id": "CzxAwGr67RfM94Je",
+   "name": "H-15 Mapa riscado na areia",
+   "pages": [
+    {
+     "_id": "czv5Vzwc37GIQyoU",
+     "name": "H-15 Mapa riscado na areia",
+     "type": "image",
+     "title": {
+      "show": true,
+      "level": 1
+     },
+     "src": "modules/skt-remix-ptbr/assets/art/handouts/a3-8-mapa-na-areia.webp",
+     "image": {
+      "caption": ""
+     },
+     "sort": 0,
+     "ownership": {
+      "default": -1
+     }
+    },
+    {
+     "_id": "ODdRb99FyAVSo3QR",
+     "name": "O mapa",
+     "type": "text",
+     "title": {
+      "show": true,
+      "level": 2
+     },
+     "text": {
+      "format": 1,
+      "content": "<blockquote>\n<p>Dois navios de pedra, uma linha de pontos entre eles e um X sob a proa do menor. Alguém escreveu: andem quando o céu brigar.</p>\n</blockquote>"
+     },
+     "sort": 100000,
+     "ownership": {
+      "default": -1
+     }
+    }
+   ],
+   "folder": "3KOj8QGXR5J3P6eL",
+   "ownership": {
+    "default": 0
+   },
+   "flags": {
+    "skt-remix-ptbr": {
+     "code": "H-15"
+    }
+   },
+   "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "dnd5e",
+    "systemVersion": "6.1.2"
+   }
+  }
+ ],
+ "scenes": [
+  {
+   "_id": "jLTNMUwCtnehF6Dg",
+   "name": "D-07 · Navios de pedra dos herdeiros",
+   "navigation": false,
+   "width": 4000,
+   "height": 3000,
+   "padding": 0,
+   "grid": {
+    "type": 1,
+    "size": 100,
+    "distance": 5,
+    "units": "ft",
+    "alpha": 0.15
+   },
+   "tokenVision": true,
+   "fog": {
+    "mode": 1
+   },
+   "environment": {
+    "darknessLevel": 0,
+    "globalLight": {
+     "enabled": true
+    }
+   },
+   "initialLevel": "h7VTLegmDMQee4Pb",
+   "levels": [
+    {
+     "_id": "h7VTLegmDMQee4Pb",
+     "name": "Térreo",
+     "elevation": {
+      "bottom": 0,
+      "top": 20
+     },
+     "background": {
+      "src": "modules/skt-remix-ptbr/assets/maps/dragoes/d-07-navios-dos-herdeiros.webp"
+     },
+     "sort": 0
+    }
+   ],
+   "walls": [
+    {
+     "_id": "NTs8cM3fbvAvX5kB",
+     "c": [
+      8,
+      2908,
+      133,
+      2492
+     ],
+     "levels": [
+      "h7VTLegmDMQee4Pb"
+     ],
+     "move": 20,
+     "sight": 10,
+     "light": 10,
+     "sound": 10
+    },
+    {
+     "_id": "NpnoP4caEgZpuw40",
+     "c": [
+      133,
+      2492,
+      300,
+      1992
+     ],
+     "levels": [
+      "h7VTLegmDMQee4Pb"
+     ],
+     "move": 20,
+     "sight": 10,
+     "light": 10,
+     "sound": 10
+    },
+    {
+     "_id": "jf0S0SBPaVlogCiK",
+     "c": [
+      300,
+      1992,
+      592,
+      1367
+     ],
+     "levels": [
+      "h7VTLegmDMQee4Pb"
+     ],
+     "move": 20,
+     "sight": 10,
+     "light": 10,
+     "sound": 10
+    },
+    {
+     "_id": "nhGPzgZSxm9LObv2",
+     "c": [
+      592,
+      1367,
+      925,
+      742
+     ],
+     "levels": [
+      "h7VTLegmDMQee4Pb"
+     ],
+     "move": 20,
+     "sight": 10,
+     "light": 10,
+     "sound": 10
+    },
+    {
+     "_id": "i3yj8JocNkfaxVz0",
+     "c": [
+      925,
+      742,
+      1258,
+      325
+     ],
+     "levels": [
+      "h7VTLegmDMQee4Pb"
+     ],
+     "move": 20,
+     "sight": 10,
+     "light": 10,
+     "sound": 10
+    },
+    {
+     "_id": "NwXDHUylkxm9Nwlu",
+     "c": [
+      1258,
+      325,
+      1550,
+      200
+     ],
+     "levels": [
+      "h7VTLegmDMQee4Pb"
+     ],
+     "move": 20,
+     "sight": 10,
+     "light": 10,
+     "sound": 10
+    },
+    {
+     "_id": "7dN3LrEAHDo8EkZQ",
+     "c": [
+      1550,
+      200,
+      1675,
+      367
+     ],
+     "levels": [
+      "h7VTLegmDMQee4Pb"
+     ],
+     "move": 20,
+     "sight": 10,
+     "light": 10,
+     "sound": 10
+    },
+    {
+     "_id": "6e7fnjWIJ3vt12D2",
+     "c": [
+      1675,
+      367,
+      1717,
+      908
+     ],
+     "levels": [
+      "h7VTLegmDMQee4Pb"
+     ],
+     "move": 20,
+     "sight": 10,
+     "light": 10,
+     "sound": 10
+    },
+    {
+     "_id": "8ZL1hwTrrXS3lL8J",
+     "c": [
+      1717,
+      908,
+      1550,
+      1450
+     ],
+     "levels": [
+      "h7VTLegmDMQee4Pb"
+     ],
+     "move": 20,
+     "sight": 10,
+     "light": 10,
+     "sound": 10
+    },
+    {
+     "_id": "GvAun2BAyZbNR9V5",
+     "c": [
+      1508,
+      1492,
+      1258,
+      2158
+     ],
+     "levels": [
+      "h7VTLegmDMQee4Pb"
+     ],
+     "move": 20,
+     "sight": 10,
+     "light": 10,
+     "sound": 10
+    },
+    {
+     "_id": "4702FFIf2tPMRLca",
+     "c": [
+      1258,
+      2158,
+      1133,
+      2575
+     ],
+     "levels": [
+      "h7VTLegmDMQee4Pb"
+     ],
+     "move": 20,
+     "sight": 10,
+     "light": 10,
+     "sound": 10
+    },
+    {
+     "_id": "2gjSDtZ5hIyL7tLb",
+     "c": [
+      1133,
+      2575,
+      1008,
+      2575
+     ],
+     "levels": [
+      "h7VTLegmDMQee4Pb"
+     ],
+     "move": 20,
+     "sight": 10,
+     "light": 10,
+     "sound": 10
+    },
+    {
+     "_id": "252SUhTRl5QoAa9s",
+     "c": [
+      1008,
+      2575,
+      842,
+      2158
+     ],
+     "levels": [
+      "h7VTLegmDMQee4Pb"
+     ],
+     "move": 20,
+     "sight": 10,
+     "light": 10,
+     "sound": 10
+    },
+    {
+     "_id": "DbOLC9dPjryaVRK0",
+     "c": [
+      842,
+      2908,
+      1092,
+      2492
+     ],
+     "levels": [
+      "h7VTLegmDMQee4Pb"
+     ],
+     "move": 20,
+     "sight": 10,
+     "light": 10,
+     "sound": 10
+    },
+    {
+     "_id": "cc4VFxCgVceRugMb",
+     "c": [
+      1092,
+      2492,
+      1050,
+      2408
+     ],
+     "levels": [
+      "h7VTLegmDMQee4Pb"
+     ],
+     "move": 20,
+     "sight": 10,
+     "light": 10,
+     "sound": 10
+    },
+    {
+     "_id": "xPJhMcVzyQVMdN3b",
+     "c": [
+      2383,
+      200,
+      2758,
+      283
+     ],
+     "levels": [
+      "h7VTLegmDMQee4Pb"
+     ],
+     "move": 20,
+     "sight": 10,
+     "light": 10,
+     "sound": 10
+    },
+    {
+     "_id": "fG5vlR6smaeZmgAO",
+     "c": [
+      2758,
+      283,
+      3133,
+      783
+     ],
+     "levels": [
+      "h7VTLegmDMQee4Pb"
+     ],
+     "move": 20,
+     "sight": 10,
+     "light": 10,
+     "sound": 10
+    },
+    {
+     "_id": "9JmJRZsoqY3PukO1",
+     "c": [
+      3133,
+      783,
+      3550,
+      1408
+     ],
+     "levels": [
+      "h7VTLegmDMQee4Pb"
+     ],
+     "move": 20,
+     "sight": 10,
+     "light": 10,
+     "sound": 10
+    },
+    {
+     "_id": "uABoCoqsGXI7tFJo",
+     "c": [
+      3550,
+      1408,
+      3842,
+      1825
+     ],
+     "levels": [
+      "h7VTLegmDMQee4Pb"
+     ],
+     "move": 20,
+     "sight": 10,
+     "light": 10,
+     "sound": 10
+    },
+    {
+     "_id": "4PesmtTAXwITXAzu",
+     "c": [
+      3842,
+      1825,
+      4000,
+      2325
+     ],
+     "levels": [
+      "h7VTLegmDMQee4Pb"
+     ],
+     "move": 20,
+     "sight": 10,
+     "light": 10,
+     "sound": 10
+    },
+    {
+     "_id": "VDtwrcHWXdwD7VbN",
+     "c": [
+      2342,
+      242,
+      2300,
+      908
+     ],
+     "levels": [
+      "h7VTLegmDMQee4Pb"
+     ],
+     "move": 20,
+     "sight": 10,
+     "light": 10,
+     "sound": 10
+    },
+    {
+     "_id": "e9JorgKgEvcXGYgH",
+     "c": [
+      2300,
+      908,
+      2467,
+      1575
+     ],
+     "levels": [
+      "h7VTLegmDMQee4Pb"
+     ],
+     "move": 20,
+     "sight": 10,
+     "light": 10,
+     "sound": 10
+    },
+    {
+     "_id": "OxTwpln6AkgUHq2a",
+     "c": [
+      2467,
+      1575,
+      2800,
+      2158
+     ],
+     "levels": [
+      "h7VTLegmDMQee4Pb"
+     ],
+     "move": 20,
+     "sight": 10,
+     "light": 10,
+     "sound": 10
+    },
+    {
+     "_id": "fYsVIvRVxRVBYZ3f",
+     "c": [
+      2800,
+      2158,
+      2925,
+      2200
+     ],
+     "levels": [
+      "h7VTLegmDMQee4Pb"
+     ],
+     "move": 20,
+     "sight": 10,
+     "light": 10,
+     "sound": 10
+    },
+    {
+     "_id": "lJJAHyWDyBUTaXi7",
+     "c": [
+      2925,
+      2492,
+      3175,
+      2825
+     ],
+     "levels": [
+      "h7VTLegmDMQee4Pb"
+     ],
+     "move": 20,
+     "sight": 10,
+     "light": 10,
+     "sound": 10
+    },
+    {
+     "_id": "eyEUL5RT43JFSSfY",
+     "c": [
+      3175,
+      2825,
+      3342,
+      3000
+     ],
+     "levels": [
+      "h7VTLegmDMQee4Pb"
+     ],
+     "move": 20,
+     "sight": 10,
+     "light": 10,
+     "sound": 10
+    },
+    {
+     "_id": "zcfIAcrrkDH6QSi5",
+     "c": [
+      675,
+      721,
+      1050,
+      908
+     ],
+     "levels": [
+      "h7VTLegmDMQee4Pb"
+     ],
+     "move": 20,
+     "sight": 20,
+     "light": 20,
+     "sound": 20
+    },
+    {
+     "_id": "YvvIeGSggsQgXztd",
+     "c": [
+      1133,
+      950,
+      1508,
+      1117
+     ],
+     "levels": [
+      "h7VTLegmDMQee4Pb"
+     ],
+     "move": 20,
+     "sight": 20,
+     "light": 20,
+     "sound": 20
+    },
+    {
+     "_id": "tbBcwtdqunlzETMk",
+     "c": [
+      550,
+      1242,
+      1092,
+      1429
+     ],
+     "levels": [
+      "h7VTLegmDMQee4Pb"
+     ],
+     "move": 20,
+     "sight": 20,
+     "light": 20,
+     "sound": 20
+    },
+    {
+     "_id": "HmQer0yPkqBqdrkC",
+     "c": [
+      300,
+      1825,
+      717,
+      1992
+     ],
+     "levels": [
+      "h7VTLegmDMQee4Pb"
+     ],
+     "move": 20,
+     "sight": 20,
+     "light": 20,
+     "sound": 20
+    },
+    {
+     "_id": "v5RQTBbUI4U4FGMy",
+     "c": [
+      1404,
+      2075,
+      1675,
+      2117
+     ],
+     "levels": [
+      "h7VTLegmDMQee4Pb"
+     ],
+     "move": 20,
+     "sight": 20,
+     "light": 20,
+     "sound": 20
+    },
+    {
+     "_id": "noJXtaUezDiGkyxQ",
+     "c": [
+      1675,
+      2117,
+      1883,
+      2117
+     ],
+     "levels": [
+      "h7VTLegmDMQee4Pb"
+     ],
+     "move": 20,
+     "sight": 20,
+     "light": 20,
+     "sound": 20
+    },
+    {
+     "_id": "yHSQRraI5QBF5Yph",
+     "c": [
+      1883,
+      2117,
+      1883,
+      1867
+     ],
+     "levels": [
+      "h7VTLegmDMQee4Pb"
+     ],
+     "move": 20,
+     "sight": 20,
+     "light": 20,
+     "sound": 20
+    },
+    {
+     "_id": "tfzw4xbF011Z6dJp",
+     "c": [
+      2196,
+      2096,
+      2633,
+      2117
+     ],
+     "levels": [
+      "h7VTLegmDMQee4Pb"
+     ],
+     "move": 20,
+     "sight": 20,
+     "light": 20,
+     "sound": 20
+    }
+   ],
+   "lights": [],
+   "tokens": [
+    {
+     "_id": "b6enQU5tCz6Nx1FM",
+     "name": "Anaxaster",
+     "actorId": "gmdmIO8ANsZhQFtg",
+     "actorLink": true,
+     "x": 1100,
+     "y": 300,
+     "level": "h7VTLegmDMQee4Pb",
+     "elevation": 0,
+     "width": 3,
+     "height": 3,
+     "texture": {
+      "src": "modules/skt-remix-ptbr/assets/tokens/a3-2-anaxaster-token.webp"
+     },
+     "disposition": 0,
+     "hidden": true,
+     "displayName": 20,
+     "flags": {}
+    },
+    {
+     "_id": "LWA0bTmFX13zWJei",
+     "name": "Chezzaran",
+     "actorId": "QK0TwqDdgYMMjApH",
+     "actorLink": true,
+     "x": 2700,
+     "y": 300,
+     "level": "h7VTLegmDMQee4Pb",
+     "elevation": 0,
+     "width": 3,
+     "height": 3,
+     "texture": {
+      "src": "modules/skt-remix-ptbr/assets/tokens/a3-3-chezzaran-token.webp"
+     },
+     "disposition": 0,
+     "hidden": true,
+     "displayName": 20,
+     "flags": {}
+    },
+    {
+     "_id": "TrQfsYrpHafLqcMH",
+     "name": "Gárgula",
+     "actorId": "ziOYC3vVbZUZtCiI",
+     "actorLink": false,
+     "x": 600,
+     "y": 1200,
+     "level": "h7VTLegmDMQee4Pb",
+     "elevation": 0,
+     "width": 1,
+     "height": 1,
+     "texture": {
+      "src": "modules/skt-remix-ptbr/assets/tokens/gargoyle.webp"
+     },
+     "disposition": -1,
+     "hidden": true,
+     "displayName": 20,
+     "flags": {}
+    },
+    {
+     "_id": "kkgmP8nlKTrUeCHQ",
+     "name": "Gárgula",
+     "actorId": "ziOYC3vVbZUZtCiI",
+     "actorLink": false,
+     "x": 900,
+     "y": 2000,
+     "level": "h7VTLegmDMQee4Pb",
+     "elevation": 0,
+     "width": 1,
+     "height": 1,
+     "texture": {
+      "src": "modules/skt-remix-ptbr/assets/tokens/gargoyle.webp"
+     },
+     "disposition": -1,
+     "hidden": true,
+     "displayName": 20,
+     "flags": {}
+    },
+    {
+     "_id": "LPjoCslx667nnyxw",
+     "name": "Gárgula",
+     "actorId": "ziOYC3vVbZUZtCiI",
+     "actorLink": false,
+     "x": 1500,
+     "y": 700,
+     "level": "h7VTLegmDMQee4Pb",
+     "elevation": 0,
+     "width": 1,
+     "height": 1,
+     "texture": {
+      "src": "modules/skt-remix-ptbr/assets/tokens/gargoyle.webp"
+     },
+     "disposition": -1,
+     "hidden": true,
+     "displayName": 20,
+     "flags": {}
+    },
+    {
+     "_id": "E5XNqqTybKAVmDXf",
+     "name": "Gárgula",
+     "actorId": "ziOYC3vVbZUZtCiI",
+     "actorLink": false,
+     "x": 2500,
+     "y": 800,
+     "level": "h7VTLegmDMQee4Pb",
+     "elevation": 0,
+     "width": 1,
+     "height": 1,
+     "texture": {
+      "src": "modules/skt-remix-ptbr/assets/tokens/gargoyle.webp"
+     },
+     "disposition": -1,
+     "hidden": true,
+     "displayName": 20,
+     "flags": {}
+    },
+    {
+     "_id": "vNJ4kxXrEQdUOk78",
+     "name": "Gárgula",
+     "actorId": "ziOYC3vVbZUZtCiI",
+     "actorLink": false,
+     "x": 3100,
+     "y": 1900,
+     "level": "h7VTLegmDMQee4Pb",
+     "elevation": 0,
+     "width": 1,
+     "height": 1,
+     "texture": {
+      "src": "modules/skt-remix-ptbr/assets/tokens/gargoyle.webp"
+     },
+     "disposition": -1,
+     "hidden": true,
+     "displayName": 20,
+     "flags": {}
+    },
+    {
+     "_id": "rahJtQCQpRWMbAuQ",
+     "name": "Gárgula",
+     "actorId": "ziOYC3vVbZUZtCiI",
+     "actorLink": false,
+     "x": 3500,
+     "y": 2400,
+     "level": "h7VTLegmDMQee4Pb",
+     "elevation": 0,
+     "width": 1,
+     "height": 1,
+     "texture": {
+      "src": "modules/skt-remix-ptbr/assets/tokens/gargoyle.webp"
+     },
+     "disposition": -1,
+     "hidden": true,
+     "displayName": 20,
+     "flags": {}
+    },
+    {
+     "_id": "X1q9m5WKHNAXlMdG",
+     "name": "Tamsin Vell",
+     "actorId": "CY4zXR706SKIhQSP",
+     "actorLink": true,
+     "x": 2000,
+     "y": 2200,
+     "level": "h7VTLegmDMQee4Pb",
+     "elevation": 0,
+     "width": 1,
+     "height": 1,
+     "texture": {
+      "src": "modules/skt-remix-ptbr/assets/tokens/a3-7-tamsin-vell-token.webp"
+     },
+     "disposition": 1,
+     "hidden": true,
+     "displayName": 20,
+     "flags": {}
+    }
+   ],
+   "notes": [
+    {
+     "_id": "zKpZ2v18fVBL11gc",
+     "entryId": "U5CVfGuk6lJj9vUH",
+     "pageId": "MKGUykFTckRJxGgE",
+     "text": "Navios de pedra dos herdeiros",
+     "x": 150,
+     "y": 150,
+     "levels": [
+      "h7VTLegmDMQee4Pb"
+     ],
+     "texture": {
+      "src": "icons/svg/book.svg"
+     },
+     "iconSize": 40,
+     "fontSize": 28,
+     "global": false
+    }
+   ],
+   "regions": [],
+   "tiles": [],
+   "drawings": [],
+   "sounds": [],
+   "thumb": "modules/skt-remix-ptbr/assets/thumbs/d-07.webp",
+   "folder": "62Nxo5zLnFAPlJAl",
+   "sort": 0,
+   "ownership": {
+    "default": 0
+   },
+   "flags": {
+    "skt-remix-ptbr": {
+     "code": "D-07"
+    }
+   },
+   "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "dnd5e",
+    "systemVersion": "6.1.2"
+   }
+  },
+  {
+   "_id": "A1e6ROr7pGPmDaAW",
+   "name": "D-08 · Porão do navio de pedra",
+   "navigation": false,
+   "width": 3600,
+   "height": 2400,
+   "padding": 0,
+   "grid": {
+    "type": 1,
+    "size": 100,
+    "distance": 5,
+    "units": "ft",
+    "alpha": 0.15
+   },
+   "tokenVision": true,
+   "fog": {
+    "mode": 1
+   },
+   "environment": {
+    "darknessLevel": 1,
+    "globalLight": {
+     "enabled": false
+    }
+   },
+   "initialLevel": "MvnWhpfhPKRrZJ3X",
+   "levels": [
+    {
+     "_id": "MvnWhpfhPKRrZJ3X",
+     "name": "Térreo",
+     "elevation": {
+      "bottom": 0,
+      "top": 20
+     },
+     "background": {
+      "src": "modules/skt-remix-ptbr/assets/maps/dragoes/d-08-porao-de-pedra.webp"
+     },
+     "sort": 0
+    }
+   ],
+   "walls": [
+    {
+     "_id": "0amT6fxjFaqk3rfn",
+     "c": [
+      75,
+      1192,
+      112,
+      705
+     ],
+     "levels": [
+      "MvnWhpfhPKRrZJ3X"
+     ],
+     "move": 20,
+     "sight": 20,
+     "light": 20,
+     "sound": 20
+    },
+    {
+     "_id": "kazzdirqnTzXZSTL",
+     "c": [
+      112,
+      705,
+      225,
+      405
+     ],
+     "levels": [
+      "MvnWhpfhPKRrZJ3X"
+     ],
+     "move": 20,
+     "sight": 20,
+     "light": 20,
+     "sound": 20
+    },
+    {
+     "_id": "jbCNbj5q7b6BA20O",
+     "c": [
+      225,
+      405,
+      450,
+      217
+     ],
+     "levels": [
+      "MvnWhpfhPKRrZJ3X"
+     ],
+     "move": 20,
+     "sight": 20,
+     "light": 20,
+     "sound": 20
+    },
+    {
+     "_id": "w14XXoY5rJ3gJFo6",
+     "c": [
+      450,
+      217,
+      1012,
+      105
+     ],
+     "levels": [
+      "MvnWhpfhPKRrZJ3X"
+     ],
+     "move": 20,
+     "sight": 20,
+     "light": 20,
+     "sound": 20
+    },
+    {
+     "_id": "6g2UHQLbw4CFWK0u",
+     "c": [
+      1012,
+      105,
+      1500,
+      86
+     ],
+     "levels": [
+      "MvnWhpfhPKRrZJ3X"
+     ],
+     "move": 20,
+     "sight": 20,
+     "light": 20,
+     "sound": 20
+    },
+    {
+     "_id": "fo1LFKt15Zjl2SPZ",
+     "c": [
+      1500,
+      86,
+      1988,
+      180
+     ],
+     "levels": [
+      "MvnWhpfhPKRrZJ3X"
+     ],
+     "move": 20,
+     "sight": 20,
+     "light": 20,
+     "sound": 20
+    },
+    {
+     "_id": "n7ga30HXu8J8cK9m",
+     "c": [
+      1988,
+      180,
+      2512,
+      311
+     ],
+     "levels": [
+      "MvnWhpfhPKRrZJ3X"
+     ],
+     "move": 20,
+     "sight": 20,
+     "light": 20,
+     "sound": 20
+    },
+    {
+     "_id": "v0MDIV0zkdYrxgCH",
+     "c": [
+      2512,
+      311,
+      2888,
+      499
+     ],
+     "levels": [
+      "MvnWhpfhPKRrZJ3X"
+     ],
+     "move": 20,
+     "sight": 20,
+     "light": 20,
+     "sound": 20
+    },
+    {
+     "_id": "J4GLbq1uemk62wU9",
+     "c": [
+      2888,
+      499,
+      3150,
+      705
+     ],
+     "levels": [
+      "MvnWhpfhPKRrZJ3X"
+     ],
+     "move": 20,
+     "sight": 20,
+     "light": 20,
+     "sound": 20
+    },
+    {
+     "_id": "a6XjOJBBah3DCkHJ",
+     "c": [
+      3150,
+      705,
+      3450,
+      1080
+     ],
+     "levels": [
+      "MvnWhpfhPKRrZJ3X"
+     ],
+     "move": 20,
+     "sight": 20,
+     "light": 20,
+     "sound": 20
+    },
+    {
+     "_id": "4KJ0Z9FScLv3WLei",
+     "c": [
+      3450,
+      1080,
+      3562,
+      1192
+     ],
+     "levels": [
+      "MvnWhpfhPKRrZJ3X"
+     ],
+     "move": 20,
+     "sight": 20,
+     "light": 20,
+     "sound": 20
+    },
+    {
+     "_id": "Olc93fze7uANVf5H",
+     "c": [
+      3562,
+      1192,
+      3412,
+      1342
+     ],
+     "levels": [
+      "MvnWhpfhPKRrZJ3X"
+     ],
+     "move": 20,
+     "sight": 20,
+     "light": 20,
+     "sound": 20
+    },
+    {
+     "_id": "XJM4fBOAZOv8c2Ex",
+     "c": [
+      3412,
+      1342,
+      3150,
+      1680
+     ],
+     "levels": [
+      "MvnWhpfhPKRrZJ3X"
+     ],
+     "move": 20,
+     "sight": 20,
+     "light": 20,
+     "sound": 20
+    },
+    {
+     "_id": "1fTSUOyTSeQT0Ej8",
+     "c": [
+      3150,
+      1680,
+      2812,
+      1980
+     ],
+     "levels": [
+      "MvnWhpfhPKRrZJ3X"
+     ],
+     "move": 20,
+     "sight": 20,
+     "light": 20,
+     "sound": 20
+    },
+    {
+     "_id": "Q3ig3E911NtNAp4c",
+     "c": [
+      2812,
+      1980,
+      2325,
+      2205
+     ],
+     "levels": [
+      "MvnWhpfhPKRrZJ3X"
+     ],
+     "move": 20,
+     "sight": 20,
+     "light": 20,
+     "sound": 20
+    },
+    {
+     "_id": "6hY3wdFwLTuUCgOg",
+     "c": [
+      2325,
+      2205,
+      1762,
+      2299
+     ],
+     "levels": [
+      "MvnWhpfhPKRrZJ3X"
+     ],
+     "move": 20,
+     "sight": 20,
+     "light": 20,
+     "sound": 20
+    },
+    {
+     "_id": "V38pUkNwfhTN8M4t",
+     "c": [
+      1762,
+      2299,
+      1200,
+      2280
+     ],
+     "levels": [
+      "MvnWhpfhPKRrZJ3X"
+     ],
+     "move": 20,
+     "sight": 20,
+     "light": 20,
+     "sound": 20
+    },
+    {
+     "_id": "oQG9griQa6FCSzC3",
+     "c": [
+      1200,
+      2280,
+      638,
+      2205
+     ],
+     "levels": [
+      "MvnWhpfhPKRrZJ3X"
+     ],
+     "move": 20,
+     "sight": 20,
+     "light": 20,
+     "sound": 20
+    },
+    {
+     "_id": "LrXCxnOAooyz9CUB",
+     "c": [
+      638,
+      2205,
+      262,
+      2055
+     ],
+     "levels": [
+      "MvnWhpfhPKRrZJ3X"
+     ],
+     "move": 20,
+     "sight": 20,
+     "light": 20,
+     "sound": 20
+    },
+    {
+     "_id": "7pRMs8trNBjgr0np",
+     "c": [
+      262,
+      2055,
+      112,
+      1718
+     ],
+     "levels": [
+      "MvnWhpfhPKRrZJ3X"
+     ],
+     "move": 20,
+     "sight": 20,
+     "light": 20,
+     "sound": 20
+    },
+    {
+     "_id": "ItxbeePACfiRMZW6",
+     "c": [
+      112,
+      1718,
+      75,
+      1192
+     ],
+     "levels": [
+      "MvnWhpfhPKRrZJ3X"
+     ],
+     "move": 20,
+     "sight": 20,
+     "light": 20,
+     "sound": 20
+    },
+    {
+     "_id": "IUslfNlfFB6IUCme",
+     "c": [
+      720,
+      217,
+      720,
+      705
+     ],
+     "levels": [
+      "MvnWhpfhPKRrZJ3X"
+     ],
+     "move": 20,
+     "sight": 20,
+     "light": 20,
+     "sound": 20
+    },
+    {
+     "_id": "QGsZpjalFjDqCHgF",
+     "c": [
+      720,
+      817,
+      720,
+      1155
+     ],
+     "levels": [
+      "MvnWhpfhPKRrZJ3X"
+     ],
+     "move": 20,
+     "sight": 20,
+     "light": 20,
+     "sound": 20
+    },
+    {
+     "_id": "3UCRkVrjnOAMpKst",
+     "c": [
+      720,
+      1267,
+      720,
+      1680
+     ],
+     "levels": [
+      "MvnWhpfhPKRrZJ3X"
+     ],
+     "move": 20,
+     "sight": 20,
+     "light": 20,
+     "sound": 20
+    },
+    {
+     "_id": "tu9ixSDdl3fUJxVd",
+     "c": [
+      1500,
+      217,
+      1500,
+      1080
+     ],
+     "levels": [
+      "MvnWhpfhPKRrZJ3X"
+     ],
+     "move": 20,
+     "sight": 20,
+     "light": 20,
+     "sound": 20
+    },
+    {
+     "_id": "dABZmdlYdw3j74bs",
+     "c": [
+      720,
+      697,
+      1050,
+      697
+     ],
+     "levels": [
+      "MvnWhpfhPKRrZJ3X"
+     ],
+     "move": 20,
+     "sight": 20,
+     "light": 20,
+     "sound": 20
+    },
+    {
+     "_id": "6G5hbvtdq8PsIh0U",
+     "c": [
+      1181,
+      697,
+      1650,
+      697
+     ],
+     "levels": [
+      "MvnWhpfhPKRrZJ3X"
+     ],
+     "move": 20,
+     "sight": 20,
+     "light": 20,
+     "sound": 20
+    },
+    {
+     "_id": "y5rYPuGlaXP0tA6e",
+     "c": [
+      720,
+      1605,
+      1800,
+      1605
+     ],
+     "levels": [
+      "MvnWhpfhPKRrZJ3X"
+     ],
+     "move": 20,
+     "sight": 20,
+     "light": 20,
+     "sound": 20
+    },
+    {
+     "_id": "JcYfM0HVzR1xGSyb",
+     "c": [
+      1950,
+      1605,
+      2475,
+      1605
+     ],
+     "levels": [
+      "MvnWhpfhPKRrZJ3X"
+     ],
+     "move": 20,
+     "sight": 20,
+     "light": 20,
+     "sound": 20
+    },
+    {
+     "_id": "UXrIMgrwQWN9i8eR",
+     "c": [
+      2475,
+      517,
+      2475,
+      1099
+     ],
+     "levels": [
+      "MvnWhpfhPKRrZJ3X"
+     ],
+     "move": 20,
+     "sight": 20,
+     "light": 20,
+     "sound": 20
+    },
+    {
+     "_id": "On8X73kdT0aEY44L",
+     "c": [
+      2475,
+      1230,
+      2475,
+      1830
+     ],
+     "levels": [
+      "MvnWhpfhPKRrZJ3X"
+     ],
+     "move": 20,
+     "sight": 20,
+     "light": 20,
+     "sound": 20
+    },
+    {
+     "_id": "p3dLrd38ZIOnLlDf",
+     "c": [
+      1500,
+      1342,
+      1500,
+      1774
+     ],
+     "levels": [
+      "MvnWhpfhPKRrZJ3X"
+     ],
+     "move": 20,
+     "sight": 20,
+     "light": 20,
+     "sound": 20
+    },
+    {
+     "_id": "iwxxocraLvn74Spm",
+     "c": [
+      169,
+      922,
+      720,
+      922
+     ],
+     "levels": [
+      "MvnWhpfhPKRrZJ3X"
+     ],
+     "move": 20,
+     "sight": 20,
+     "light": 20,
+     "sound": 20
+    },
+    {
+     "_id": "rL5KHNR5s7c5DUH1",
+     "c": [
+      169,
+      1399,
+      581,
+      1399
+     ],
+     "levels": [
+      "MvnWhpfhPKRrZJ3X"
+     ],
+     "move": 20,
+     "sight": 20,
+     "light": 20,
+     "sound": 20
+    },
+    {
+     "_id": "E72xzcFOKQaMKey5",
+     "c": [
+      581,
+      1399,
+      581,
+      1624
+     ],
+     "levels": [
+      "MvnWhpfhPKRrZJ3X"
+     ],
+     "move": 20,
+     "sight": 20,
+     "light": 20,
+     "sound": 20
+    },
+    {
+     "_id": "m7EhGZfPA3xAZbpY",
+     "c": [
+      581,
+      1624,
+      169,
+      1624
+     ],
+     "levels": [
+      "MvnWhpfhPKRrZJ3X"
+     ],
+     "move": 20,
+     "sight": 20,
+     "light": 20,
+     "sound": 20
+    },
+    {
+     "_id": "DbxZ3CGwNVevWXpM",
+     "c": [
+      2475,
+      1080,
+      2888,
+      1080
+     ],
+     "levels": [
+      "MvnWhpfhPKRrZJ3X"
+     ],
+     "move": 20,
+     "sight": 20,
+     "light": 20,
+     "sound": 20
+    },
+    {
+     "_id": "Jr3t8eQu2Yw3KR83",
+     "c": [
+      2475,
+      1305,
+      2888,
+      1305
+     ],
+     "levels": [
+      "MvnWhpfhPKRrZJ3X"
+     ],
+     "move": 20,
+     "sight": 20,
+     "light": 20,
+     "sound": 20
+    }
+   ],
+   "lights": [],
+   "tokens": [
+    {
+     "_id": "8jqiG2B7A10hrTMe",
+     "name": "Cria favorita de Anaxaster",
+     "actorId": "pRFO6hNWE9tnpYwy",
+     "actorLink": false,
+     "x": 1000,
+     "y": 1000,
+     "level": "MvnWhpfhPKRrZJ3X",
+     "elevation": 0,
+     "width": 2,
+     "height": 2,
+     "texture": {
+      "src": "modules/skt-remix-ptbr/assets/tokens/blue-dragon.webp"
+     },
+     "disposition": -1,
+     "hidden": true,
+     "displayName": 20,
+     "flags": {}
+    },
+    {
+     "_id": "qh7YhCgG8FoLwzza",
+     "name": "Chezzaran",
+     "actorId": "QK0TwqDdgYMMjApH",
+     "actorLink": true,
+     "x": 2000,
+     "y": 1000,
+     "level": "MvnWhpfhPKRrZJ3X",
+     "elevation": 0,
+     "width": 3,
+     "height": 3,
+     "texture": {
+      "src": "modules/skt-remix-ptbr/assets/tokens/a3-3-chezzaran-token.webp"
+     },
+     "disposition": 0,
+     "hidden": true,
+     "displayName": 20,
+     "flags": {}
+    }
+   ],
+   "notes": [
+    {
+     "_id": "GVgIL9Qdb2zwN5aE",
+     "entryId": "U5CVfGuk6lJj9vUH",
+     "pageId": "PQzxcp6YnnyZLS7s",
+     "text": "Porão do navio de pedra",
+     "x": 150,
+     "y": 150,
+     "levels": [
+      "MvnWhpfhPKRrZJ3X"
+     ],
+     "texture": {
+      "src": "icons/svg/book.svg"
+     },
+     "iconSize": 40,
+     "fontSize": 28,
+     "global": false
+    }
+   ],
+   "regions": [],
+   "tiles": [],
+   "drawings": [],
+   "sounds": [],
+   "thumb": "modules/skt-remix-ptbr/assets/thumbs/d-08.webp",
+   "folder": "62Nxo5zLnFAPlJAl",
+   "sort": 0,
+   "ownership": {
+    "default": 0
+   },
+   "flags": {
+    "skt-remix-ptbr": {
+     "code": "D-08"
+    }
+   },
+   "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "dnd5e",
+    "systemVersion": "6.1.2"
+   }
+  },
+  {
+   "_id": "L6HkbuCfR9v439h8",
+   "name": "D-09 · Duelo no campo de vidro",
+   "navigation": false,
+   "width": 4000,
+   "height": 3000,
+   "padding": 0,
+   "grid": {
+    "type": 1,
+    "size": 100,
+    "distance": 5,
+    "units": "ft",
+    "alpha": 0.15
+   },
+   "tokenVision": true,
+   "fog": {
+    "mode": 1
+   },
+   "environment": {
+    "darknessLevel": 0,
+    "globalLight": {
+     "enabled": true
+    }
+   },
+   "initialLevel": "8O8R2psOv5e41MXi",
+   "levels": [
+    {
+     "_id": "8O8R2psOv5e41MXi",
+     "name": "Térreo",
+     "elevation": {
+      "bottom": 0,
+      "top": 20
+     },
+     "background": {
+      "src": "modules/skt-remix-ptbr/assets/maps/dragoes/d-09-campo-de-vidro.webp"
+     },
+     "sort": 0
+    }
+   ],
+   "walls": [],
+   "lights": [],
+   "tokens": [
+    {
+     "_id": "2LwEJYwWd25imLdh",
+     "name": "Anaxaster",
+     "actorId": "gmdmIO8ANsZhQFtg",
+     "actorLink": true,
+     "x": 700,
+     "y": 1200,
+     "level": "8O8R2psOv5e41MXi",
+     "elevation": 0,
+     "width": 3,
+     "height": 3,
+     "texture": {
+      "src": "modules/skt-remix-ptbr/assets/tokens/a3-2-anaxaster-token.webp"
+     },
+     "disposition": 0,
+     "hidden": true,
+     "displayName": 20,
+     "flags": {}
+    },
+    {
+     "_id": "XHZuA4K2KAHen6PN",
+     "name": "Chezzaran",
+     "actorId": "QK0TwqDdgYMMjApH",
+     "actorLink": true,
+     "x": 2900,
+     "y": 900,
+     "level": "8O8R2psOv5e41MXi",
+     "elevation": 0,
+     "width": 3,
+     "height": 3,
+     "texture": {
+      "src": "modules/skt-remix-ptbr/assets/tokens/a3-3-chezzaran-token.webp"
+     },
+     "disposition": 0,
+     "hidden": true,
+     "displayName": 20,
+     "flags": {}
+    }
+   ],
+   "notes": [
+    {
+     "_id": "SvKXKrs3mTFlIWyy",
+     "entryId": "U5CVfGuk6lJj9vUH",
+     "pageId": "ho5pgeYn6YMj0r1r",
+     "text": "Duelo no campo de vidro",
+     "x": 150,
+     "y": 150,
+     "levels": [
+      "8O8R2psOv5e41MXi"
+     ],
+     "texture": {
+      "src": "icons/svg/book.svg"
+     },
+     "iconSize": 40,
+     "fontSize": 28,
+     "global": false
+    }
+   ],
+   "regions": [],
+   "tiles": [],
+   "drawings": [],
+   "sounds": [],
+   "thumb": "modules/skt-remix-ptbr/assets/thumbs/d-09.webp",
+   "folder": "62Nxo5zLnFAPlJAl",
+   "sort": 0,
+   "ownership": {
+    "default": 0
+   },
+   "flags": {
+    "skt-remix-ptbr": {
+     "code": "D-09"
+    }
+   },
+   "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "dnd5e",
+    "systemVersion": "6.1.2"
+   }
+  }
+ ],
+ "tables": [],
+ "macros": [],
+ "playlists": [],
+ "cards": [],
+ "combats": []
+}

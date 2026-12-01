@@ -29,7 +29,13 @@ Image.MAX_IMAGE_PIXELS = 120_000_000
 
 
 def imagem(codigo: str) -> Path:
-    return next(MAPAS.glob(f"{codigo.lower()}-*.webp"))
+    """Mapas C3 ficam em maps/c3; os dos arcos de dragão (D-xx), em maps/dragoes."""
+    onde = MAPAS.parent / "dragoes" if codigo.startswith("D-") else MAPAS
+    return next(onde.glob(f"{codigo.lower()}-*.webp"))
+
+
+# arcos: mapas com paredes (os de parede baixa, D-04, D-09 e D-11, ficam de fora)
+DRAGOES = [f"D-{i:02d}" for i in range(1, 19) if i not in (4, 9, 11)]
 
 
 def alvos() -> list[str]:
@@ -97,12 +103,13 @@ def ler() -> dict[str, list[tuple[str, list]]]:
             continue
         if linha.startswith("@"):
             _, numero, fator = linha.split()
-            todos = alvos()
+            todos = DRAGOES if numero.startswith("D") else alvos()
+            numero = numero.lstrip("D")
             inicio = (int(numero) - 1) * 4
             lugares = disposicao(todos[inicio:inicio + 4])
             folha_n = float(fator)
             continue
-        if linha.startswith("C3-"):
+        if linha.startswith(("C3-", "D-")):
             codigo = linha
             atual = saida.setdefault(linha, [])
             continue

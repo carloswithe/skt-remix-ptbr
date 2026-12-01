@@ -1,0 +1,15 @@
+# Gerado por scripts/paredes_c3.py; coordenadas em quadrados.
+code: C3-078
+niveis:
+  terreo:
+    paredes:
+      - {tipo: parede, caminho: [[7.24, 14.53], [7.24, 10.84], [9.86, 10.84]]}
+      - {tipo: parede, caminho: [[11.49, 10.84], [19.43, 10.84], [19.43, 19.6], [7.24, 19.6], [7.24, 15.94]]}
+      - {tipo: parede, caminho: [[13.29, 10.84], [13.29, 14.04]]}
+      - {tipo: parede, caminho: [[13.29, 15.42], [13.29, 19.6]]}
+      - {tipo: parede, caminho: [[18.19, 13.72], [20.31, 13.72]]}
+      - {tipo: parede, caminho: [[20.31, 13.72], [20.31, 16.59]]}
+      - {tipo: parede, caminho: [[20.31, 16.59], [18.19, 16.59]]}
+      - {tipo: parede, caminho: [[18.19, 16.59], [18.19, 13.72]]}
+      - {tipo: parede, caminho: [[24.07, 18.03], [27.99, 18.03], [27.99, 27.18], [20.8, 27.18], [20.8, 23.84], [22.11, 23.84]]}
+      - {tipo: parede, caminho: [[12.57, 20.97], [17.05, 20.97], [17.05, 24.01], [12.57, 24.01], [12.57, 20.97]]}

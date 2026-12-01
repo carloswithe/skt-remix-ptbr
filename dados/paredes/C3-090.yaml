@@ -1,0 +1,48 @@
+# Gerado por scripts/paredes_c3.py; coordenadas em quadrados.
+code: C3-090
+niveis:
+  terreo:
+    paredes:
+      - {tipo: parede, caminho: [[15, 7.42], [14.5, 9.29], [13.12, 10.66], [11.25, 11.17], [9.38, 10.66], [8, 9.29], [7.5, 7.42], [8, 5.54], [9.37, 4.17], [11.25, 3.67], [13.12, 4.17], [14.5, 5.54], [15, 7.42]]}
+      - {tipo: parede, caminho: [[10.21, 5.96], [13.12, 5.96]]}
+      - {tipo: parede, caminho: [[13.12, 5.96], [13.12, 8.88]]}
+      - {tipo: parede, caminho: [[13.12, 8.88], [12.67, 8.88]]}
+      - {tipo: porta, caminho: [[12.67, 8.88], [10.67, 8.88]]}
+      - {tipo: parede, caminho: [[10.67, 8.88], [10.21, 8.88]]}
+      - {tipo: parede, caminho: [[10.21, 8.88], [10.21, 5.96]]}
+      - {tipo: parede, caminho: [[15.83, 6.58], [20.42, 5.75], [23.75, 6.58], [26.25, 8.67], [27.5, 11.58], [27.71, 15.75], [27.5, 19.08], [25.42, 21.58], [22.08, 23.88]]}
+      - {tipo: parede, caminho: [[17.71, 24.08], [14.17, 23.25], [11.25, 20.75], [9.58, 17.42], [9.38, 14.08], [10, 11.79]]}
+      - {tipo: porta, caminho: [[18, 27.42], [19.79, 27.42]]}
+      - {tipo: parede, caminho: [[19.92, 6.92], [22.92, 6.92]]}
+      - {tipo: parede, caminho: [[22.92, 6.92], [22.92, 8.88]]}
+      - {tipo: parede, caminho: [[22.92, 8.88], [19.92, 8.88]]}
+      - {tipo: parede, caminho: [[19.92, 8.88], [19.92, 6.92]]}
+      - {tipo: parede, caminho: [[18.67, 9.71], [20.62, 10.54], [19.58, 12.62], [17.71, 12.21], [18.67, 9.71]]}
+      - {tipo: parede, caminho: [[25, 10.96], [26.88, 10.96]]}
+      - {tipo: parede, caminho: [[26.88, 10.96], [26.88, 13.25]]}
+      - {tipo: parede, caminho: [[26.88, 13.25], [25, 13.25]]}
+      - {tipo: parede, caminho: [[25, 13.25], [25, 10.96]]}
+      - {tipo: parede, caminho: [[14.79, 17.62], [17.92, 17.62]]}
+      - {tipo: parede, caminho: [[17.92, 17.62], [17.92, 19.29]]}
+      - {tipo: parede, caminho: [[17.92, 19.29], [14.79, 19.29]]}
+      - {tipo: parede, caminho: [[14.79, 19.29], [14.79, 17.62]]}
+      - {tipo: parede, caminho: [[1.46, 18.25], [5, 18.25]]}
+      - {tipo: parede, caminho: [[5, 18.25], [5, 22]]}
+      - {tipo: parede, caminho: [[5, 22], [1.46, 22]]}
+      - {tipo: parede, caminho: [[1.46, 22], [1.46, 18.25]]}
+      - {tipo: parede, caminho: [[2.5, 25.33], [6.88, 25.33]]}
+      - {tipo: parede, caminho: [[6.88, 25.33], [6.88, 29.08]]}
+      - {tipo: parede, caminho: [[6.88, 29.08], [2.5, 29.08]]}
+      - {tipo: parede, caminho: [[2.5, 29.08], [2.5, 25.33]]}
+      - {tipo: parede, caminho: [[11.25, 25.33], [15, 25.33]]}
+      - {tipo: parede, caminho: [[15, 25.33], [15, 28.67]]}
+      - {tipo: parede, caminho: [[15, 28.67], [11.25, 28.67]]}
+      - {tipo: parede, caminho: [[11.25, 28.67], [11.25, 25.33]]}
+      - {tipo: parede, caminho: [[31.25, 22.42], [34.58, 22.42]]}
+      - {tipo: parede, caminho: [[34.58, 22.42], [34.58, 25.75]]}
+      - {tipo: parede, caminho: [[34.58, 25.75], [31.25, 25.75]]}
+      - {tipo: parede, caminho: [[31.25, 25.75], [31.25, 22.42]]}
+      - {tipo: parede, caminho: [[25, 26.58], [29.79, 26.58]]}
+      - {tipo: parede, caminho: [[29.79, 26.58], [29.79, 29.5]]}
+      - {tipo: parede, caminho: [[29.79, 29.5], [25, 29.5]]}
+      - {tipo: parede, caminho: [[25, 29.5], [25, 26.58]]}

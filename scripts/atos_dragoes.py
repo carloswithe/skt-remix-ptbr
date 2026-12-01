@@ -38,6 +38,7 @@ def cena(codigo: str, cfg: dict, journal_cod: str, pasta_id: str) -> dict:
                     c.parede(p["tipo"], a, b, "terreo")
     for x, y, cor in luz:
         c.luz((x, y), 15, 30, "terreo", cor, "torch" if cor == "#ff9a3c" else None)
+    mapas_c3.luzes_extra(c, codigo, m.RAIZ)
     for slug, x, y in cfg["tokens"]:
         ator = m.ATORES[slug]
         proto = ator["prototypeToken"]

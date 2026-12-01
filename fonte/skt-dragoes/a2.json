@@ -617,7 +617,7 @@
    "environment": {
     "darknessLevel": 0.6,
     "globalLight": {
-     "enabled": true
+     "enabled": false
     }
    },
    "initialLevel": "yJSJpX4WRSiwDRrR",
@@ -716,11 +716,91 @@
        "intensity": 3
       }
      }
+    },
+    {
+     "_id": "R1r1woIc9UAcavk2",
+     "x": 460,
+     "y": 760,
+     "levels": [
+      "yJSJpX4WRSiwDRrR"
+     ],
+     "walls": true,
+     "vision": false,
+     "config": {
+      "bright": 10,
+      "dim": 20,
+      "color": "#4fe0c0",
+      "animation": {
+       "type": "pulse",
+       "speed": 3,
+       "intensity": 3
+      }
+     }
+    },
+    {
+     "_id": "efmCWGP2sPQTmpmm",
+     "x": 3380,
+     "y": 830,
+     "levels": [
+      "yJSJpX4WRSiwDRrR"
+     ],
+     "walls": true,
+     "vision": false,
+     "config": {
+      "bright": 10,
+      "dim": 20,
+      "color": "#4fe0c0",
+      "animation": {
+       "type": "pulse",
+       "speed": 3,
+       "intensity": 3
+      }
+     }
+    },
+    {
+     "_id": "TAoxbUmKJp2pd8P5",
+     "x": 3570,
+     "y": 140,
+     "levels": [
+      "yJSJpX4WRSiwDRrR"
+     ],
+     "walls": true,
+     "vision": false,
+     "config": {
+      "bright": 10,
+      "dim": 20,
+      "color": "#4fe0c0",
+      "animation": {
+       "type": "pulse",
+       "speed": 3,
+       "intensity": 3
+      }
+     }
+    },
+    {
+     "_id": "HbpqIkJn5BdsY829",
+     "x": 3810,
+     "y": 390,
+     "levels": [
+      "yJSJpX4WRSiwDRrR"
+     ],
+     "walls": true,
+     "vision": false,
+     "config": {
+      "bright": 10,
+      "dim": 20,
+      "color": "#ffb457",
+      "animation": {
+       "type": "torch",
+       "speed": 3,
+       "intensity": 3
+      }
+     }
     }
    ],
    "tokens": [
     {
-     "_id": "jd7BNfQI2dCzXy8R",
+     "_id": "sGCOYuRiYQh2Lr6A",
      "name": "Capitã Odile Marrec",
      "actorId": "pkGZp7Qc3hv9X4Jl",
      "actorLink": true,
@@ -739,7 +819,7 @@
      "flags": {}
     },
     {
-     "_id": "iLCQJl6RQAbd86kV",
+     "_id": "hAhgoCnOUaRpDkjK",
      "name": "Troll",
      "actorId": "yk4MTEAPbeM5a9tT",
      "actorLink": false,
@@ -758,7 +838,7 @@
      "flags": {}
     },
     {
-     "_id": "MyPFZ0QAp6CtrISV",
+     "_id": "NP5az8nIhu5bnkOw",
      "name": "Troll",
      "actorId": "yk4MTEAPbeM5a9tT",
      "actorLink": false,
@@ -777,7 +857,7 @@
      "flags": {}
     },
     {
-     "_id": "8SbrYr0XZ515p198",
+     "_id": "TK5ThBGiawbsNLfS",
      "name": "Will-o'-Wisp",
      "actorId": "j6Cyr5hcnM0XmJSA",
      "actorLink": false,
@@ -796,7 +876,7 @@
      "flags": {}
     },
     {
-     "_id": "sGCOYuRiYQh2Lr6A",
+     "_id": "xTHAHVcbRSyw6KBy",
      "name": "Will-o'-Wisp",
      "actorId": "j6Cyr5hcnM0XmJSA",
      "actorLink": false,
@@ -815,7 +895,7 @@
      "flags": {}
     },
     {
-     "_id": "hAhgoCnOUaRpDkjK",
+     "_id": "Yg2iziD8gSltrrwS",
      "name": "Will-o'-Wisp",
      "actorId": "j6Cyr5hcnM0XmJSA",
      "actorLink": false,
@@ -836,7 +916,7 @@
    ],
    "notes": [
     {
-     "_id": "NM3DVbd36pPfn6Ck",
+     "_id": "ZRuyuabCMEF9bQFA",
      "entryId": "ehgMf7fGiV7emL7V",
      "pageId": "ETlTQ2oChWoYP6Pf",
      "text": "Passarela no pântano",
@@ -895,7 +975,7 @@
    "environment": {
     "darknessLevel": 0.6,
     "globalLight": {
-     "enabled": true
+     "enabled": false
     }
    },
    "initialLevel": "YQl6ZH2MdEevtneU",
@@ -2083,10 +2163,211 @@
      "sound": 20
     }
    ],
-   "lights": [],
+   "lights": [
+    {
+     "_id": "e4QTyZfUcla0QSiD",
+     "x": 2600,
+     "y": 390,
+     "levels": [
+      "YQl6ZH2MdEevtneU"
+     ],
+     "walls": true,
+     "vision": false,
+     "config": {
+      "bright": 20,
+      "dim": 40,
+      "color": "#ffb457",
+      "animation": {
+       "type": "torch",
+       "speed": 3,
+       "intensity": 3
+      }
+     }
+    },
+    {
+     "_id": "RRSXgsZ5F1ANDmRG",
+     "x": 1790,
+     "y": 810,
+     "levels": [
+      "YQl6ZH2MdEevtneU"
+     ],
+     "walls": true,
+     "vision": false,
+     "config": {
+      "bright": 20,
+      "dim": 40,
+      "color": "#ffb457",
+      "animation": {
+       "type": "torch",
+       "speed": 3,
+       "intensity": 3
+      }
+     }
+    },
+    {
+     "_id": "7OxPMk2HV9lVcuzH",
+     "x": 1380,
+     "y": 1060,
+     "levels": [
+      "YQl6ZH2MdEevtneU"
+     ],
+     "walls": true,
+     "vision": false,
+     "config": {
+      "bright": 20,
+      "dim": 40,
+      "color": "#ffb457",
+      "animation": {
+       "type": "torch",
+       "speed": 3,
+       "intensity": 3
+      }
+     }
+    },
+    {
+     "_id": "Bkol1mNhvQlj7uB2",
+     "x": 2500,
+     "y": 1650,
+     "levels": [
+      "YQl6ZH2MdEevtneU"
+     ],
+     "walls": true,
+     "vision": false,
+     "config": {
+      "bright": 20,
+      "dim": 40,
+      "color": "#ffb457",
+      "animation": {
+       "type": "torch",
+       "speed": 3,
+       "intensity": 3
+      }
+     }
+    },
+    {
+     "_id": "TqajdCnKD4lQk8mA",
+     "x": 2480,
+     "y": 3030,
+     "levels": [
+      "YQl6ZH2MdEevtneU"
+     ],
+     "walls": true,
+     "vision": false,
+     "config": {
+      "bright": 20,
+      "dim": 40,
+      "color": "#ffb457",
+      "animation": {
+       "type": "torch",
+       "speed": 3,
+       "intensity": 3
+      }
+     }
+    },
+    {
+     "_id": "MqsZPur5ktAb3z26",
+     "x": 2720,
+     "y": 3320,
+     "levels": [
+      "YQl6ZH2MdEevtneU"
+     ],
+     "walls": true,
+     "vision": false,
+     "config": {
+      "bright": 20,
+      "dim": 40,
+      "color": "#ffb457",
+      "animation": {
+       "type": "torch",
+       "speed": 3,
+       "intensity": 3
+      }
+     }
+    },
+    {
+     "_id": "zoZtllZkJbIAIHUP",
+     "x": 960,
+     "y": 1430,
+     "levels": [
+      "YQl6ZH2MdEevtneU"
+     ],
+     "walls": true,
+     "vision": false,
+     "config": {
+      "bright": 20,
+      "dim": 40,
+      "color": "#ffb457",
+      "animation": {
+       "type": "torch",
+       "speed": 3,
+       "intensity": 3
+      }
+     }
+    },
+    {
+     "_id": "I5YLSERfHTHN1j7f",
+     "x": 950,
+     "y": 1360,
+     "levels": [
+      "YQl6ZH2MdEevtneU"
+     ],
+     "walls": true,
+     "vision": false,
+     "config": {
+      "bright": 10,
+      "dim": 20,
+      "color": "#4fe0c0",
+      "animation": {
+       "type": "pulse",
+       "speed": 3,
+       "intensity": 3
+      }
+     }
+    },
+    {
+     "_id": "IRQRFheC57J5wO0l",
+     "x": 770,
+     "y": 1690,
+     "levels": [
+      "YQl6ZH2MdEevtneU"
+     ],
+     "walls": true,
+     "vision": false,
+     "config": {
+      "bright": 10,
+      "dim": 20,
+      "color": "#4fe0c0",
+      "animation": {
+       "type": "pulse",
+       "speed": 3,
+       "intensity": 3
+      }
+     }
+    },
+    {
+     "_id": "OeuhCwGIfiInCu6G",
+     "x": 650,
+     "y": 2770,
+     "levels": [
+      "YQl6ZH2MdEevtneU"
+     ],
+     "walls": true,
+     "vision": false,
+     "config": {
+      "bright": 10,
+      "dim": 20,
+      "color": "#4fe0c0",
+      "animation": {
+       "type": "pulse",
+       "speed": 3,
+       "intensity": 3
+      }
+     }
+    }
+   ],
    "tokens": [
     {
-     "_id": "MVPpc2bm3nWFgLyz",
+     "_id": "feEqDvtZ8mFBOhYI",
      "name": "Lizardfolk",
      "actorId": "iyhHn6yNBuCdoMJm",
      "actorLink": false,
@@ -2105,7 +2386,7 @@
      "flags": {}
     },
     {
-     "_id": "gHgZz9se0UdfRlPm",
+     "_id": "7RCb4CIuOa4IMeyK",
      "name": "Lizardfolk",
      "actorId": "iyhHn6yNBuCdoMJm",
      "actorLink": false,
@@ -2124,7 +2405,7 @@
      "flags": {}
     },
     {
-     "_id": "lqPplMY6SzHYrUjx",
+     "_id": "kUf6dUHzFq22KkuU",
      "name": "Lizardfolk",
      "actorId": "iyhHn6yNBuCdoMJm",
      "actorLink": false,
@@ -2143,7 +2424,7 @@
      "flags": {}
     },
     {
-     "_id": "2lZz05ko8VUh7XOv",
+     "_id": "KJs6W3ue9spdGygt",
      "name": "Lizardfolk",
      "actorId": "iyhHn6yNBuCdoMJm",
      "actorLink": false,
@@ -2162,7 +2443,7 @@
      "flags": {}
     },
     {
-     "_id": "RInnfOnvOHWjvKsj",
+     "_id": "JC7J596kC9vzlJPF",
      "name": "Lizardfolk",
      "actorId": "iyhHn6yNBuCdoMJm",
      "actorLink": false,
@@ -2181,7 +2462,7 @@
      "flags": {}
     },
     {
-     "_id": "QiAAjX0f7qvs6AyP",
+     "_id": "GSFEaGUhRGvjWXs3",
      "name": "Lizardfolk",
      "actorId": "iyhHn6yNBuCdoMJm",
      "actorLink": false,
@@ -2200,7 +2481,7 @@
      "flags": {}
     },
     {
-     "_id": "yMtyoGuoQPUhzkSN",
+     "_id": "y5uJj9SYm90S5A1k",
      "name": "Lizardfolk",
      "actorId": "iyhHn6yNBuCdoMJm",
      "actorLink": false,
@@ -2219,7 +2500,7 @@
      "flags": {}
     },
     {
-     "_id": "V4I1vdOjd6pdRcH4",
+     "_id": "FEo7VWwERVqGsbkB",
      "name": "Lizardfolk",
      "actorId": "iyhHn6yNBuCdoMJm",
      "actorLink": false,
@@ -2238,7 +2519,7 @@
      "flags": {}
     },
     {
-     "_id": "uUVT9Fm7lWGd4BeQ",
+     "_id": "dhTlQBNr4oMbNWBx",
      "name": "Giant Crocodile",
      "actorId": "kpX2RIyScbBgscwB",
      "actorLink": false,
@@ -2259,7 +2540,7 @@
    ],
    "notes": [
     {
-     "_id": "eh9OzX0sjYHHmwq9",
+     "_id": "qpl2sihwsp9VOzDa",
      "entryId": "ehgMf7fGiV7emL7V",
      "pageId": "MZeNO6pmS2dPfdFP",
      "text": "Torre submersa",
@@ -3458,10 +3739,201 @@
      "sound": 20
     }
    ],
-   "lights": [],
+   "lights": [
+    {
+     "_id": "L4J5ykibT8ZEALZT",
+     "x": 990,
+     "y": 1330,
+     "levels": [
+      "HBBWSLnB5iCofIiK"
+     ],
+     "walls": true,
+     "vision": false,
+     "config": {
+      "bright": 10,
+      "dim": 20,
+      "color": "#ffd36a"
+     }
+    },
+    {
+     "_id": "Yw8mDmHgNm1FBsVO",
+     "x": 2990,
+     "y": 1330,
+     "levels": [
+      "HBBWSLnB5iCofIiK"
+     ],
+     "walls": true,
+     "vision": false,
+     "config": {
+      "bright": 10,
+      "dim": 20,
+      "color": "#ffd36a"
+     }
+    },
+    {
+     "_id": "lbRcHD05UA1no9sb",
+     "x": 310,
+     "y": 950,
+     "levels": [
+      "HBBWSLnB5iCofIiK"
+     ],
+     "walls": true,
+     "vision": false,
+     "config": {
+      "bright": 10,
+      "dim": 20,
+      "color": "#4fe0c0",
+      "animation": {
+       "type": "pulse",
+       "speed": 3,
+       "intensity": 3
+      }
+     }
+    },
+    {
+     "_id": "5wKkId6iM8EK0Bfh",
+     "x": 330,
+     "y": 2190,
+     "levels": [
+      "HBBWSLnB5iCofIiK"
+     ],
+     "walls": true,
+     "vision": false,
+     "config": {
+      "bright": 10,
+      "dim": 20,
+      "color": "#4fe0c0",
+      "animation": {
+       "type": "pulse",
+       "speed": 3,
+       "intensity": 3
+      }
+     }
+    },
+    {
+     "_id": "cJrrgbpVJPw5vhmW",
+     "x": 1550,
+     "y": 1410,
+     "levels": [
+      "HBBWSLnB5iCofIiK"
+     ],
+     "walls": true,
+     "vision": false,
+     "config": {
+      "bright": 10,
+      "dim": 20,
+      "color": "#4fe0c0",
+      "animation": {
+       "type": "pulse",
+       "speed": 3,
+       "intensity": 3
+      }
+     }
+    },
+    {
+     "_id": "pWjKq14HoUbRyjsO",
+     "x": 2430,
+     "y": 1180,
+     "levels": [
+      "HBBWSLnB5iCofIiK"
+     ],
+     "walls": true,
+     "vision": false,
+     "config": {
+      "bright": 10,
+      "dim": 20,
+      "color": "#4fe0c0",
+      "animation": {
+       "type": "pulse",
+       "speed": 3,
+       "intensity": 3
+      }
+     }
+    },
+    {
+     "_id": "0xvNDiHSveYxTExT",
+     "x": 3660,
+     "y": 1270,
+     "levels": [
+      "HBBWSLnB5iCofIiK"
+     ],
+     "walls": true,
+     "vision": false,
+     "config": {
+      "bright": 10,
+      "dim": 20,
+      "color": "#4fe0c0",
+      "animation": {
+       "type": "pulse",
+       "speed": 3,
+       "intensity": 3
+      }
+     }
+    },
+    {
+     "_id": "D8VOh0BQWss0cMI7",
+     "x": 1200,
+     "y": 630,
+     "levels": [
+      "HBBWSLnB5iCofIiK"
+     ],
+     "walls": true,
+     "vision": false,
+     "config": {
+      "bright": 10,
+      "dim": 20,
+      "color": "#4fe0c0",
+      "animation": {
+       "type": "pulse",
+       "speed": 3,
+       "intensity": 3
+      }
+     }
+    },
+    {
+     "_id": "hJgjjNpvgWGb8hlO",
+     "x": 3150,
+     "y": 610,
+     "levels": [
+      "HBBWSLnB5iCofIiK"
+     ],
+     "walls": true,
+     "vision": false,
+     "config": {
+      "bright": 10,
+      "dim": 20,
+      "color": "#4fe0c0",
+      "animation": {
+       "type": "pulse",
+       "speed": 3,
+       "intensity": 3
+      }
+     }
+    },
+    {
+     "_id": "VJ9bo8vNjs3RnyEj",
+     "x": 3060,
+     "y": 2700,
+     "levels": [
+      "HBBWSLnB5iCofIiK"
+     ],
+     "walls": true,
+     "vision": false,
+     "config": {
+      "bright": 10,
+      "dim": 20,
+      "color": "#4fe0c0",
+      "animation": {
+       "type": "pulse",
+       "speed": 3,
+       "intensity": 3
+      }
+     }
+    }
+   ],
    "tokens": [
     {
-     "_id": "S5OkxtcMuRfvbZtM",
+     "_id": "kLHKDj1glWRzsQOI",
      "name": "Voaraghamanthar",
      "actorId": "wRcCFKoS2Fv9EULJ",
      "actorLink": true,
@@ -3480,7 +3952,7 @@
      "flags": {}
     },
     {
-     "_id": "WcvXwqLjSB0xLA0e",
+     "_id": "JQ3uNqUgJ3twLKG5",
      "name": "Waervaerendor",
      "actorId": "Viql5DcBUHH9xKjd",
      "actorLink": true,
@@ -3499,7 +3971,7 @@
      "flags": {}
     },
     {
-     "_id": "E1QWtVfE6daExn47",
+     "_id": "FFJZsY2R0Rz7BiEL",
      "name": "Hydra",
      "actorId": "7OuV7RV9qQivtqqZ",
      "actorLink": false,
@@ -3520,7 +3992,7 @@
    ],
    "notes": [
     {
-     "_id": "m6XkEjJVLEpAbUG6",
+     "_id": "ZIZ81iY061zjfIpR",
      "entryId": "ehgMf7fGiV7emL7V",
      "pageId": "3e2dwhIGm9ExscBW",
      "text": "Covil das duas sombras",

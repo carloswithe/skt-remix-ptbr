@@ -14,8 +14,8 @@ from documentos import ASSETS, MOD, Cena, pasta, stats
 from ids import doc_id
 
 PACOTE = "skt-mapas-fronteira"
-# luz do documento 01: (escuridão, luz global)
-LUZ = {"D": (0, True), "C": (0, True), "N": (0.6, True), "E": (1, False), "I": (0.2, True)}
+# perfil de luz do documento 01, valores da seção 9.3 do documento 03: (escuridão, luz global)
+LUZ = {"D": (0, True), "C": (0, True), "N": (0.6, False), "E": (1, False), "I": (0.5, False)}
 COM_FOCOS = {"N", "E", "I"}
 
 
@@ -101,6 +101,7 @@ def cena(mapa: dict, modulo, raiz, pasta_id: str, imagens: dict) -> dict:
         with Image.open(arquivo) as im:
             for x, y, cor in focos(im.convert("RGB"), mapa["grade"]):
                 c.luz((x, y), 15, 30, "terreo", cor, "torch" if cor == "#ff9a3c" else None)
+    luzes_extra(c, codigo, raiz)
     return c.doc
 
 
@@ -111,6 +112,15 @@ def com_chaves(doc: dict) -> dict:
     for colecao in ("levels", "walls", "lights", "tokens", "notes", "regions", "tiles", "drawings", "sounds"):
         doc[colecao] = [{"_key": f"!scenes.{colecao}!{ident}.{item['_id']}", **item} for item in doc[colecao]]
     return doc
+
+
+def luzes_extra(cena, codigo: str, raiz) -> None:
+    """Soma as fontes marcadas à mão em dados/luzes_extra.yaml."""
+    dados = yaml.safe_load((raiz / "dados" / "luzes_extra.yaml").read_text(encoding="utf-8"))
+    for tipo, pontos in dados["cenas"].get(codigo, {}).items():
+        claro, penumbra, cor, animacao = dados["tipos"][tipo]
+        for x, y in pontos:
+            cena.luz((x, y), claro, penumbra, "terreo", cor, animacao)
 
 
 def montar(modulo, raiz, doc01: str) -> None:

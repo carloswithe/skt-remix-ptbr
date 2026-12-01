@@ -42202,7 +42202,7 @@
    "environment": {
     "darknessLevel": 0.6,
     "globalLight": {
-     "enabled": true
+     "enabled": false
     }
    },
    "initialLevel": "tslslUqA4WYkzxFy",
@@ -47248,7 +47248,7 @@
    "environment": {
     "darknessLevel": 0.6,
     "globalLight": {
-     "enabled": true
+     "enabled": false
     }
    },
    "initialLevel": "6k9WiYGuPWe8Zn99",

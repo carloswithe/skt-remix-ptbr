@@ -1757,6 +1757,27 @@
     "dim": 30,
     "color": "#4fe0c0"
    }
+  },
+  {
+   "_key": "!scenes.lights!otMnXyjG8NORLjR4.Cf2goY6LAKq3224h",
+   "_id": "Cf2goY6LAKq3224h",
+   "x": 570,
+   "y": 1730,
+   "levels": [
+    "IBQxf3SC0kvI0OEm"
+   ],
+   "walls": true,
+   "vision": false,
+   "config": {
+    "bright": 10,
+    "dim": 20,
+    "color": "#4fe0c0",
+    "animation": {
+     "type": "pulse",
+     "speed": 3,
+     "intensity": 3
+    }
+   }
   }
  ],
  "tokens": [],

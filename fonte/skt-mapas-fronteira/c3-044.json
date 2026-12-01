@@ -20,7 +20,7 @@
  "environment": {
   "darknessLevel": 0.6,
   "globalLight": {
-   "enabled": true
+   "enabled": false
   }
  },
  "initialLevel": "Y8UKP2KjF8mmKDbr",
@@ -1280,6 +1280,27 @@
     "bright": 15,
     "dim": 30,
     "color": "#ff9a3c",
+    "animation": {
+     "type": "torch",
+     "speed": 3,
+     "intensity": 3
+    }
+   }
+  },
+  {
+   "_key": "!scenes.lights!WtlW2Bes7ESqqx95.cT6Mt3Y1WSvb4PHQ",
+   "_id": "cT6Mt3Y1WSvb4PHQ",
+   "x": 2010,
+   "y": 890,
+   "levels": [
+    "Y8UKP2KjF8mmKDbr"
+   ],
+   "walls": true,
+   "vision": false,
+   "config": {
+    "bright": 10,
+    "dim": 20,
+    "color": "#ffb457",
     "animation": {
      "type": "torch",
      "speed": 3,

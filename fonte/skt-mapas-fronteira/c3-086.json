@@ -20,7 +20,7 @@
  "environment": {
   "darknessLevel": 0.6,
   "globalLight": {
-   "enabled": true
+   "enabled": false
   }
  },
  "initialLevel": "vsgQGBR12KRJRT3d",
@@ -1571,6 +1571,111 @@
     "color": "#ff9a3c",
     "animation": {
      "type": "torch",
+     "speed": 3,
+     "intensity": 3
+    }
+   }
+  },
+  {
+   "_key": "!scenes.lights!Udzo2Qf2lZVJ7Pmk.MxW9BD7WaqIdQSPg",
+   "_id": "MxW9BD7WaqIdQSPg",
+   "x": 1240,
+   "y": 790,
+   "levels": [
+    "vsgQGBR12KRJRT3d"
+   ],
+   "walls": true,
+   "vision": false,
+   "config": {
+    "bright": 10,
+    "dim": 20,
+    "color": "#ffb457",
+    "animation": {
+     "type": "torch",
+     "speed": 3,
+     "intensity": 3
+    }
+   }
+  },
+  {
+   "_key": "!scenes.lights!Udzo2Qf2lZVJ7Pmk.KN66JfEd67Vk6xzQ",
+   "_id": "KN66JfEd67Vk6xzQ",
+   "x": 1670,
+   "y": 1070,
+   "levels": [
+    "vsgQGBR12KRJRT3d"
+   ],
+   "walls": true,
+   "vision": false,
+   "config": {
+    "bright": 5,
+    "dim": 10,
+    "color": "#ff7a2a",
+    "animation": {
+     "type": "pulse",
+     "speed": 3,
+     "intensity": 3
+    }
+   }
+  },
+  {
+   "_key": "!scenes.lights!Udzo2Qf2lZVJ7Pmk.CB4s2ELN95nPrTYi",
+   "_id": "CB4s2ELN95nPrTYi",
+   "x": 2030,
+   "y": 1300,
+   "levels": [
+    "vsgQGBR12KRJRT3d"
+   ],
+   "walls": true,
+   "vision": false,
+   "config": {
+    "bright": 5,
+    "dim": 10,
+    "color": "#ff7a2a",
+    "animation": {
+     "type": "pulse",
+     "speed": 3,
+     "intensity": 3
+    }
+   }
+  },
+  {
+   "_key": "!scenes.lights!Udzo2Qf2lZVJ7Pmk.ea8EzpsLsFLwOYzf",
+   "_id": "ea8EzpsLsFLwOYzf",
+   "x": 1630,
+   "y": 1830,
+   "levels": [
+    "vsgQGBR12KRJRT3d"
+   ],
+   "walls": true,
+   "vision": false,
+   "config": {
+    "bright": 5,
+    "dim": 10,
+    "color": "#ff7a2a",
+    "animation": {
+     "type": "pulse",
+     "speed": 3,
+     "intensity": 3
+    }
+   }
+  },
+  {
+   "_key": "!scenes.lights!Udzo2Qf2lZVJ7Pmk.J2YdxBr1GbI3LMST",
+   "_id": "J2YdxBr1GbI3LMST",
+   "x": 2260,
+   "y": 1680,
+   "levels": [
+    "vsgQGBR12KRJRT3d"
+   ],
+   "walls": true,
+   "vision": false,
+   "config": {
+    "bright": 5,
+    "dim": 10,
+    "color": "#ff7a2a",
+    "animation": {
+     "type": "pulse",
      "speed": 3,
      "intensity": 3
     }

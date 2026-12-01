@@ -844,6 +844,38 @@
      "intensity": 3
     }
    }
+  },
+  {
+   "_key": "!scenes.lights!6fqWYm5PZ0f5xwlH.61BO7yUz4i63whYu",
+   "_id": "61BO7yUz4i63whYu",
+   "x": 1970,
+   "y": 1680,
+   "levels": [
+    "S3F7bNbMII8qp01I"
+   ],
+   "walls": true,
+   "vision": false,
+   "config": {
+    "bright": 5,
+    "dim": 15,
+    "color": "#6fe8a0"
+   }
+  },
+  {
+   "_key": "!scenes.lights!6fqWYm5PZ0f5xwlH.PiTie6kOyi5qFtMI",
+   "_id": "PiTie6kOyi5qFtMI",
+   "x": 1740,
+   "y": 1980,
+   "levels": [
+    "S3F7bNbMII8qp01I"
+   ],
+   "walls": true,
+   "vision": false,
+   "config": {
+    "bright": 5,
+    "dim": 15,
+    "color": "#6fe8a0"
+   }
   }
  ],
  "tokens": [],

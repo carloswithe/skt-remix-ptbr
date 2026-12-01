@@ -2,13 +2,13 @@
   "id": "skt-remix-ptbr",
   "title": "Storm King's Thunder: Remix PT-BR (privado)",
   "description": "Módulo de mesa para uso privado. Não distribuir.",
-  "version": "0.14.0",
+  "version": "0.15.0",
   "authors": [
     { "name": "Carlos Withe (Cacá)", "url": "https://github.com/carloswithe" }
   ],
   "url": "https://github.com/carloswithe/skt-remix-ptbr",
   "manifest": "https://github.com/carloswithe/skt-remix-ptbr/releases/latest/download/module.json",
-  "download": "https://github.com/carloswithe/skt-remix-ptbr/releases/download/v0.14.0/module.zip",
+  "download": "https://github.com/carloswithe/skt-remix-ptbr/releases/download/v0.15.0/module.zip",
   "bugs": "https://github.com/carloswithe/skt-remix-ptbr/issues",
   "readme": "https://github.com/carloswithe/skt-remix-ptbr/blob/main/README.md",
   "compatibility": { "minimum": "14", "verified": "14.371" },

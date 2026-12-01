@@ -2310,7 +2310,7 @@
    "environment": {
     "darknessLevel": 0.6,
     "globalLight": {
-     "enabled": true
+     "enabled": false
     }
    },
    "initialLevel": "8tE2GvwlIon7klUa",
@@ -5830,10 +5830,211 @@
      "sound": 20
     }
    ],
-   "lights": [],
+   "lights": [
+    {
+     "_id": "tUUg7KQHtPM2nrnz",
+     "x": 710,
+     "y": 1160,
+     "levels": [
+      "hp8ZxtXfhbHgVdB0"
+     ],
+     "walls": true,
+     "vision": false,
+     "config": {
+      "bright": 10,
+      "dim": 20,
+      "color": "#4fe0c0",
+      "animation": {
+       "type": "pulse",
+       "speed": 3,
+       "intensity": 3
+      }
+     }
+    },
+    {
+     "_id": "OD5neAxhsWz30wbo",
+     "x": 790,
+     "y": 1020,
+     "levels": [
+      "hp8ZxtXfhbHgVdB0"
+     ],
+     "walls": true,
+     "vision": false,
+     "config": {
+      "bright": 10,
+      "dim": 20,
+      "color": "#4fe0c0",
+      "animation": {
+       "type": "pulse",
+       "speed": 3,
+       "intensity": 3
+      }
+     }
+    },
+    {
+     "_id": "7bGJWD6osDu13Hvg",
+     "x": 920,
+     "y": 900,
+     "levels": [
+      "hp8ZxtXfhbHgVdB0"
+     ],
+     "walls": true,
+     "vision": false,
+     "config": {
+      "bright": 10,
+      "dim": 20,
+      "color": "#4fe0c0",
+      "animation": {
+       "type": "pulse",
+       "speed": 3,
+       "intensity": 3
+      }
+     }
+    },
+    {
+     "_id": "6XpjJTo3PaXlp94e",
+     "x": 1080,
+     "y": 830,
+     "levels": [
+      "hp8ZxtXfhbHgVdB0"
+     ],
+     "walls": true,
+     "vision": false,
+     "config": {
+      "bright": 10,
+      "dim": 20,
+      "color": "#4fe0c0",
+      "animation": {
+       "type": "pulse",
+       "speed": 3,
+       "intensity": 3
+      }
+     }
+    },
+    {
+     "_id": "NtfMdKYHcG3R0Nhy",
+     "x": 630,
+     "y": 1810,
+     "levels": [
+      "hp8ZxtXfhbHgVdB0"
+     ],
+     "walls": true,
+     "vision": false,
+     "config": {
+      "bright": 5,
+      "dim": 15,
+      "color": "#6fe8a0"
+     }
+    },
+    {
+     "_id": "TbN2juhfyNxV1mZQ",
+     "x": 2840,
+     "y": 830,
+     "levels": [
+      "hp8ZxtXfhbHgVdB0"
+     ],
+     "walls": true,
+     "vision": false,
+     "config": {
+      "bright": 5,
+      "dim": 15,
+      "color": "#6fe8a0"
+     }
+    },
+    {
+     "_id": "3ZwFUl4Zn8WLa7dX",
+     "x": 1700,
+     "y": 2620,
+     "levels": [
+      "hp8ZxtXfhbHgVdB0"
+     ],
+     "walls": true,
+     "vision": false,
+     "config": {
+      "bright": 5,
+      "dim": 15,
+      "color": "#6fe8a0"
+     }
+    },
+    {
+     "_id": "RNmiSToU7uwZnHg3",
+     "x": 2300,
+     "y": 2650,
+     "levels": [
+      "hp8ZxtXfhbHgVdB0"
+     ],
+     "walls": true,
+     "vision": false,
+     "config": {
+      "bright": 5,
+      "dim": 15,
+      "color": "#6fe8a0"
+     }
+    },
+    {
+     "_id": "nRjF6DuVq3HNzEDE",
+     "x": 3220,
+     "y": 1130,
+     "levels": [
+      "hp8ZxtXfhbHgVdB0"
+     ],
+     "walls": true,
+     "vision": false,
+     "config": {
+      "bright": 5,
+      "dim": 15,
+      "color": "#6fe8a0"
+     }
+    },
+    {
+     "_id": "GfC6MbvWOdRpJ7b2",
+     "x": 3390,
+     "y": 2270,
+     "levels": [
+      "hp8ZxtXfhbHgVdB0"
+     ],
+     "walls": true,
+     "vision": false,
+     "config": {
+      "bright": 5,
+      "dim": 15,
+      "color": "#6fe8a0"
+     }
+    },
+    {
+     "_id": "btrwfalYqICmIRp7",
+     "x": 910,
+     "y": 2190,
+     "levels": [
+      "hp8ZxtXfhbHgVdB0"
+     ],
+     "walls": true,
+     "vision": false,
+     "config": {
+      "bright": 20,
+      "dim": 40,
+      "color": "#fff0cf"
+     }
+    },
+    {
+     "_id": "Iu1A3Wene16AvhNw",
+     "x": 2200,
+     "y": 420,
+     "levels": [
+      "hp8ZxtXfhbHgVdB0"
+     ],
+     "walls": true,
+     "vision": false,
+     "config": {
+      "bright": 10,
+      "dim": 20,
+      "color": "#ffd36a"
+     }
+    }
+   ],
    "tokens": [
     {
-     "_id": "P74RNWi26rViShyY",
+     "_id": "grNAa14VVjOFiAgV",
      "name": "Claugiyliamatar",
      "actorId": "LvOU1yaACZTiCTyV",
      "actorLink": true,
@@ -5854,7 +6055,7 @@
    ],
    "notes": [
     {
-     "_id": "GdRvGTmQ9BGzOx66",
+     "_id": "5OpFT2IgTBHDn9Up",
      "entryId": "YjzfQEQuHp8i28Nb",
      "pageId": "XHq6kkWDwhhJl4xS",
      "text": "Covil nas profundezas",

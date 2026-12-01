@@ -5444,7 +5444,7 @@
    "environment": {
     "darknessLevel": 0.6,
     "globalLight": {
-     "enabled": true
+     "enabled": false
     }
    },
    "initialLevel": "6AfWGVOeqgvVGiCY",
@@ -5880,11 +5880,31 @@
        "intensity": 3
       }
      }
+    },
+    {
+     "_id": "fv3VpYf7SUx2FOLK",
+     "x": 890,
+     "y": 1560,
+     "levels": [
+      "6AfWGVOeqgvVGiCY"
+     ],
+     "walls": true,
+     "vision": false,
+     "config": {
+      "bright": 20,
+      "dim": 40,
+      "color": "#ffb457",
+      "animation": {
+       "type": "torch",
+       "speed": 3,
+       "intensity": 3
+      }
+     }
     }
    ],
    "tokens": [
     {
-     "_id": "algOrf40vsPHjzOl",
+     "_id": "Kjmxkskop9C8FCU1",
      "name": "Klauth",
      "actorId": "ATvRo0m2Op77Rzth",
      "actorLink": true,
@@ -5905,7 +5925,7 @@
    ],
    "notes": [
     {
-     "_id": "6QV8IjlcJ5ewgnEp",
+     "_id": "t93m48mlQteCMdHg",
      "entryId": "GFDmdDNSsoE7kgrk",
      "pageId": "061klyZdAt1tzqVG",
      "text": "Fenda de fuga",

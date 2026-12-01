@@ -618,7 +618,7 @@
    "environment": {
     "darknessLevel": 0.6,
     "globalLight": {
-     "enabled": true
+     "enabled": false
     }
    },
    "initialLevel": "DuUJX1B9fxxBMysI",
@@ -1724,11 +1724,71 @@
        "intensity": 3
       }
      }
+    },
+    {
+     "_id": "TSmgmPvo4c0iy4CD",
+     "x": 1120,
+     "y": 810,
+     "levels": [
+      "DuUJX1B9fxxBMysI"
+     ],
+     "walls": true,
+     "vision": false,
+     "config": {
+      "bright": 20,
+      "dim": 40,
+      "color": "#ffb457",
+      "animation": {
+       "type": "torch",
+       "speed": 3,
+       "intensity": 3
+      }
+     }
+    },
+    {
+     "_id": "DANQx5FRNtfjzhyf",
+     "x": 1990,
+     "y": 1030,
+     "levels": [
+      "DuUJX1B9fxxBMysI"
+     ],
+     "walls": true,
+     "vision": false,
+     "config": {
+      "bright": 20,
+      "dim": 40,
+      "color": "#ffb457",
+      "animation": {
+       "type": "torch",
+       "speed": 3,
+       "intensity": 3
+      }
+     }
+    },
+    {
+     "_id": "MWMazKDMMnz6p17b",
+     "x": 1470,
+     "y": 540,
+     "levels": [
+      "DuUJX1B9fxxBMysI"
+     ],
+     "walls": true,
+     "vision": false,
+     "config": {
+      "bright": 20,
+      "dim": 40,
+      "color": "#e0508f",
+      "animation": {
+       "type": "pulse",
+       "speed": 3,
+       "intensity": 3
+      }
+     }
     }
    ],
    "tokens": [
     {
-     "_id": "Z9jbFig5mYqRU2u3",
+     "_id": "FaltuwpkSrfnOqtq",
      "name": "Mago do Culto",
      "actorId": "rBBWbKGYr7QjsRz5",
      "actorLink": false,
@@ -1747,7 +1807,7 @@
      "flags": {}
     },
     {
-     "_id": "5FvqezsQKgdX3mym",
+     "_id": "giyt4t8KxXH9aTc7",
      "name": "Hell Hound",
      "actorId": "3bpeQoAAQ4TCblgY",
      "actorLink": false,
@@ -1766,7 +1826,7 @@
      "flags": {}
     },
     {
-     "_id": "POqOPSs2ETSOXroz",
+     "_id": "IiZTLMCK0zyclhCg",
      "name": "Hell Hound",
      "actorId": "3bpeQoAAQ4TCblgY",
      "actorLink": false,
@@ -1785,7 +1845,7 @@
      "flags": {}
     },
     {
-     "_id": "FaltuwpkSrfnOqtq",
+     "_id": "ubqXo2YyNJiqGely",
      "name": "Fanático do Culto",
      "actorId": "yDEkvHEU3hacdJa1",
      "actorLink": false,
@@ -1804,7 +1864,7 @@
      "flags": {}
     },
     {
-     "_id": "giyt4t8KxXH9aTc7",
+     "_id": "ZgNOjXLaC9Ye5Xn9",
      "name": "Fanático do Culto",
      "actorId": "yDEkvHEU3hacdJa1",
      "actorLink": false,
@@ -1823,7 +1883,7 @@
      "flags": {}
     },
     {
-     "_id": "IiZTLMCK0zyclhCg",
+     "_id": "HXRkS9DKMzVlZxzT",
      "name": "Fanático do Culto",
      "actorId": "yDEkvHEU3hacdJa1",
      "actorLink": false,
@@ -1844,7 +1904,7 @@
    ],
    "notes": [
     {
-     "_id": "EKXUAroy1g5E4hM2",
+     "_id": "nrki352fRvAkXDya",
      "entryId": "TiUXZQ9Jhtn8wB1t",
      "pageId": "GLwPcEMixHk5cSFT",
      "text": "Santuário da fenda",

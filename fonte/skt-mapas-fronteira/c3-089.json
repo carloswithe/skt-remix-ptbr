@@ -18,9 +18,9 @@
   "mode": 1
  },
  "environment": {
-  "darknessLevel": 0.2,
+  "darknessLevel": 0.5,
   "globalLight": {
-   "enabled": true
+   "enabled": false
   }
  },
  "initialLevel": "O4qn4LZfZfDnm6hi",

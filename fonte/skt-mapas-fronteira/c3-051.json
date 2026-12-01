@@ -20,7 +20,7 @@
  "environment": {
   "darknessLevel": 0.6,
   "globalLight": {
-   "enabled": true
+   "enabled": false
   }
  },
  "initialLevel": "4j1ckL7wDgbscolq",
@@ -546,6 +546,69 @@
     "bright": 15,
     "dim": 30,
     "color": "#ff9a3c",
+    "animation": {
+     "type": "torch",
+     "speed": 3,
+     "intensity": 3
+    }
+   }
+  },
+  {
+   "_key": "!scenes.lights!P0npCeMzS6wssT0L.HdIw9mTcp86QHBie",
+   "_id": "HdIw9mTcp86QHBie",
+   "x": 1120,
+   "y": 890,
+   "levels": [
+    "4j1ckL7wDgbscolq"
+   ],
+   "walls": true,
+   "vision": false,
+   "config": {
+    "bright": 10,
+    "dim": 20,
+    "color": "#ffb457",
+    "animation": {
+     "type": "torch",
+     "speed": 3,
+     "intensity": 3
+    }
+   }
+  },
+  {
+   "_key": "!scenes.lights!P0npCeMzS6wssT0L.K19Z4DdzICtpm2Gw",
+   "_id": "K19Z4DdzICtpm2Gw",
+   "x": 2170,
+   "y": 1550,
+   "levels": [
+    "4j1ckL7wDgbscolq"
+   ],
+   "walls": true,
+   "vision": false,
+   "config": {
+    "bright": 10,
+    "dim": 20,
+    "color": "#ffb457",
+    "animation": {
+     "type": "torch",
+     "speed": 3,
+     "intensity": 3
+    }
+   }
+  },
+  {
+   "_key": "!scenes.lights!P0npCeMzS6wssT0L.YHCGKwY27aIyia7x",
+   "_id": "YHCGKwY27aIyia7x",
+   "x": 2560,
+   "y": 1860,
+   "levels": [
+    "4j1ckL7wDgbscolq"
+   ],
+   "walls": true,
+   "vision": false,
+   "config": {
+    "bright": 10,
+    "dim": 20,
+    "color": "#ffb457",
     "animation": {
      "type": "torch",
      "speed": 3,

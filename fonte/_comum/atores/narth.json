@@ -2,7 +2,7 @@
   "_id": "qHqzyEWkiN1I5iVb",
   "name": "Narth Tezrin",
   "type": "npc",
-  "img": "modules/skt-remix-ptbr/assets/tokens/narth-tezrin.webp",
+  "img": "modules/skt-remix-ptbr/assets/art/npcs/n30-narth-tezrin-retrato.webp",
   "system": {
     "identifier": "commoner",
     "abilities": {

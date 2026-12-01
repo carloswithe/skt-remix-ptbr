@@ -2,7 +2,7 @@
   "_id": "5nYsl17Gr3NpX5Xm",
   "name": "Harshnag",
   "type": "npc",
-  "img": "modules/skt-remix-ptbr/assets/tokens/harshnag.webp",
+  "img": "modules/skt-remix-ptbr/assets/art/npcs/n02-harshnag-retrato.webp",
   "system": {
     "identifier": "frost-giant",
     "abilities": {

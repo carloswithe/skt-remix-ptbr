@@ -2,6 +2,8 @@
 
 ## Zephyros {#zephyros}
 
+![Zephyros](modules/skt-remix-ptbr/assets/art/npcs/n01-zephyros-retrato.webp)
+
 Ficha: [[ator:zephyros]]. Atos 1 e 6.
 
 - **Aparência:** gigante das nuvens idoso, vestes largas, distraído, sempre com um livro.
@@ -13,6 +15,8 @@ Ficha: [[ator:zephyros]]. Atos 1 e 6.
 - **Se ignorado:** volta aos estudos; o grupo perde a carona e um conselheiro.
 
 ## Harshnag {#harshnag}
+
+![Harshnag](modules/skt-remix-ptbr/assets/art/npcs/n02-harshnag-retrato.webp)
 
 Ficha: [[ator:harshnag]]. Atos 3 e 6.
 
@@ -26,6 +30,8 @@ Ficha: [[ator:harshnag]]. Atos 3 e 6.
 
 ## Princess Serissa {#serissa}
 
+![Princess Serissa](modules/skt-remix-ptbr/assets/art/npcs/n04-serissa-retrato.webp)
+
 Ficha: [[ator:serissa]]. Atos 5 e 6.
 
 - **Aparência:** jovem gigante da tempestade, postura rígida de quem aprendeu a mandar cedo demais.
@@ -37,6 +43,8 @@ Ficha: [[ator:serissa]]. Atos 5 e 6.
 - **Se ignorada:** a corte se esfarela e Iymrith passa a decidir por ela.
 
 ## King Hekaton {#hekaton}
+
+![King Hekaton](modules/skt-remix-ptbr/assets/art/npcs/n03-king-hekaton-retrato.webp)
 
 Ficha: [[ator:hekaton]]. Ato 5.
 
@@ -62,6 +70,8 @@ Ficha: [[ator:uthor]]. Ato 5.
 
 ## Princess Mirran {#mirran}
 
+![Princess Mirran](modules/skt-remix-ptbr/assets/art/npcs/n05-mirran-retrato.webp)
+
 Ficha: [[ator:mirran]]. Ato 5.
 
 - **Aparência:** gigante da tempestade alta, enfeitada, olhar calculista.
@@ -74,6 +84,8 @@ Ficha: [[ator:mirran]]. Ato 5.
 
 ## Princess Nym {#nym}
 
+![Princess Nym](modules/skt-remix-ptbr/assets/art/npcs/n06-nym-retrato.webp)
+
 Ficha: [[ator:nym]]. Ato 5.
 
 - **Aparência:** gigante da tempestade, gestos impacientes, joias demais.
@@ -85,6 +97,8 @@ Ficha: [[ator:nym]]. Ato 5.
 - **Se ignorada:** age por impulso e cria o incidente que acende a guerra.
 
 ## Iymrith {#iymrith}
+
+![Iymrith](modules/skt-remix-ptbr/assets/art/npcs/n07-iymrith-retrato.webp)
 
 Ficha: [[ator:iymrith]], forma de gigante: [[ator:iymrith-gigante]]. Atos 3, 5 e 6.
 
@@ -110,6 +124,8 @@ Ficha: [[ator:slarkrethel]]. Ato 5.
 
 ## Chief Guh {#guh}
 
+![Chief Guh](modules/skt-remix-ptbr/assets/art/npcs/n08-chief-guh-retrato.webp)
+
 Fichas: [[ator:guh-n8]], [[ator:guh-n10]], [[ator:guh-n12]]. Ato 4.
 
 - **Aparência:** gigante da colina enorme, recostada numa carroça.
@@ -121,6 +137,8 @@ Fichas: [[ator:guh-n8]], [[ator:guh-n10]], [[ator:guh-n12]]. Ato 4.
 - **Se ignorada:** os saques crescem e Goldenfields cai.
 
 ## Thane Kayalithica {#kayalithica}
+
+![Thane Kayalithica](modules/skt-remix-ptbr/assets/art/npcs/n09-thane-kayalithica-retrato.webp)
 
 Fichas: [[ator:kayalithica-n8]], [[ator:kayalithica-n10]], [[ator:kayalithica-n12]]. Ato 4.
 
@@ -134,6 +152,8 @@ Fichas: [[ator:kayalithica-n8]], [[ator:kayalithica-n10]], [[ator:kayalithica-n1
 
 ## Jarl Storvald {#storvald}
 
+![Jarl Storvald](modules/skt-remix-ptbr/assets/art/npcs/n10-jarl-storvald-retrato.webp)
+
 Fichas: [[ator:storvald-n8]], [[ator:storvald-n10]], [[ator:storvald-n12]]. Ato 4.
 
 - **Aparência:** gigante do gelo de barba trançada, pedra de sangue no peito.
@@ -146,6 +166,8 @@ Fichas: [[ator:storvald-n8]], [[ator:storvald-n10]], [[ator:storvald-n12]]. Ato 
 
 ## Duke Zalto {#zalto}
 
+![Duke Zalto](modules/skt-remix-ptbr/assets/art/npcs/n11-duke-zalto-retrato.webp)
+
 Fichas: [[ator:zalto-n8]], [[ator:zalto-n10]], [[ator:zalto-n12]]. Ato 4.
 
 - **Aparência:** gigante do fogo largo, mãos de ferreiro, gaiola-martelo.
@@ -157,6 +179,8 @@ Fichas: [[ator:zalto-n8]], [[ator:zalto-n10]], [[ator:zalto-n12]]. Ato 4.
 - **Se ignorado:** o Vonindod fica pronto.
 
 ## Countess Sansuri {#sansuri}
+
+![Countess Sansuri](modules/skt-remix-ptbr/assets/art/npcs/n12-countess-sansuri-retrato.webp)
 
 Fichas: [[ator:sansuri-n8]], [[ator:sansuri-n10]], [[ator:sansuri-n12]]. Ato 4.
 

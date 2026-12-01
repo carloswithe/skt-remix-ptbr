@@ -2,7 +2,7 @@
   "_id": "KXKtv24tcp4zcguK",
   "name": "Captain Tholtz Daggerdark",
   "type": "npc",
-  "img": "modules/skt-remix-ptbr/assets/tokens/tholtz-daggerdark.webp",
+  "img": "modules/skt-remix-ptbr/assets/art/npcs/n47-tholtz-daggerdark-retrato.webp",
   "system": {
     "identifier": "archmage",
     "abilities": {

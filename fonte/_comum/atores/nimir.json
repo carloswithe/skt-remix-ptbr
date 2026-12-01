@@ -2,7 +2,7 @@
   "_id": "JeSqddd1acZ9LtGz",
   "name": "Nimir",
   "type": "npc",
-  "img": "modules/skt-remix-ptbr/assets/tokens/nimir.webp",
+  "img": "modules/skt-remix-ptbr/assets/art/npcs/n42-nimir-retrato.webp",
   "system": {
     "identifier": "storm-giant",
     "abilities": {

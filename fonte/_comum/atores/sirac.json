@@ -2,7 +2,7 @@
   "_id": "qcFlz5FEeToZwqaQ",
   "name": "Sirac of Suzail",
   "type": "npc",
-  "img": "modules/skt-remix-ptbr/assets/tokens/sirac-of-suzail.webp",
+  "img": "modules/skt-remix-ptbr/assets/art/npcs/n17-sirac-of-suzail-retrato.webp",
   "system": {
     "identifier": "commoner",
     "abilities": {

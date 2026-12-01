@@ -2,7 +2,7 @@
   "_id": "85l8JKMGdoNNaV2C",
   "name": "Count Vaal",
   "type": "npc",
-  "img": "modules/skt-remix-ptbr/assets/tokens/vaal.webp",
+  "img": "modules/skt-remix-ptbr/assets/art/npcs/n39-vaal-retrato.webp",
   "system": {
     "identifier": "cloud-giant",
     "abilities": {

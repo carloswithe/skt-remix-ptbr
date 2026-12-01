@@ -2,7 +2,7 @@
   "_id": "H8raMPQz2UDFpCf6",
   "name": "Duvessa Shane",
   "type": "npc",
-  "img": "modules/skt-remix-ptbr/assets/tokens/duvessa-shane.webp",
+  "img": "modules/skt-remix-ptbr/assets/art/npcs/n18-duvessa-shane-retrato.webp",
   "system": {
     "identifier": "commoner",
     "abilities": {

@@ -2,7 +2,7 @@
   "_id": "jmNhVUWfqJ29kHSy",
   "name": "Lord Khaspere Drylund",
   "type": "npc",
-  "img": "modules/skt-remix-ptbr/assets/tokens/khaspere-drylund.webp",
+  "img": "modules/skt-remix-ptbr/assets/art/npcs/n45-khaspere-drylund-retrato.webp",
   "system": {
     "identifier": "noble",
     "abilities": {

@@ -2,7 +2,7 @@
   "_id": "ehSXBsz3HlDMp3hB",
   "name": "Orlekto",
   "type": "npc",
-  "img": "modules/skt-remix-ptbr/assets/tokens/orlekto.webp",
+  "img": "modules/skt-remix-ptbr/assets/art/npcs/n43-orlekto-retrato.webp",
   "system": {
     "identifier": "storm-giant",
     "abilities": {

@@ -2,7 +2,7 @@
   "_id": "zAQ74cXtSz618VMv",
   "name": "Princess Serissa",
   "type": "npc",
-  "img": "modules/skt-remix-ptbr/assets/tokens/serissa.webp",
+  "img": "modules/skt-remix-ptbr/assets/art/npcs/n04-serissa-retrato.webp",
   "system": {
     "identifier": "storm-giant",
     "abilities": {

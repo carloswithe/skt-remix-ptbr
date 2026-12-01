@@ -15,6 +15,7 @@ import ajustes
 import andares
 import markdown
 import povoar
+import retratos
 import yaml
 from PIL import Image
 
@@ -28,6 +29,7 @@ DOC01 = RAIZ / "entrada" / "docs" / "01-estrutura-modulo.md"
 FONTE = RAIZ / "fonte"
 Image.MAX_IMAGE_PIXELS = 120_000_000
 
+retratos.aplicar()  # imagem de ficha dos nomeados com retrato novo (documento 05)
 ATORES = {p.stem: json.loads(p.read_text(encoding="utf-8")) for p in (FONTE / "_comum" / "atores").glob("*.json")}
 ITENS = {p.stem: json.loads(p.read_text(encoding="utf-8")) for p in (FONTE / "_comum" / "itens").glob("*.json")}
 ITENS_ATOS = {p.stem: json.loads(p.read_text(encoding="utf-8"))

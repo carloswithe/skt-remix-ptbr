@@ -2,7 +2,7 @@
   "_id": "tkp4fdCunMSuhkXW",
   "name": "Thane Kayalithica (n10)",
   "type": "npc",
-  "img": "modules/skt-remix-ptbr/assets/tokens/thane-kayalithica.webp",
+  "img": "modules/skt-remix-ptbr/assets/art/npcs/n09-thane-kayalithica-retrato.webp",
   "system": {
     "identifier": "stone-giant",
     "abilities": {

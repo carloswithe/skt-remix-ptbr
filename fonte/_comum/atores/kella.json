@@ -2,7 +2,7 @@
   "_id": "NZOfTOC8HltXm3Wu",
   "name": "Kella Darkhor",
   "type": "npc",
-  "img": "modules/skt-remix-ptbr/assets/tokens/kella-darkhor.webp",
+  "img": "modules/skt-remix-ptbr/assets/art/npcs/n14-kella-darkhor-retrato.webp",
   "system": {
     "identifier": "spy",
     "abilities": {

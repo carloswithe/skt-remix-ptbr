@@ -2,7 +2,7 @@
   "_id": "Zdu3YuALFdZtnIse",
   "name": "Morak Ur'gray",
   "type": "npc",
-  "img": "modules/skt-remix-ptbr/assets/tokens/morak-ur-gray.webp",
+  "img": "modules/skt-remix-ptbr/assets/art/npcs/n13-morak-urgray-retrato.webp",
   "system": {
     "identifier": "commoner",
     "abilities": {

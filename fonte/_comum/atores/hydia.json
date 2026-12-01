@@ -2,7 +2,7 @@
   "_id": "VlTvAhyBouhLH7FC",
   "name": "Hydia Moonmusk",
   "type": "npc",
-  "img": "modules/skt-remix-ptbr/assets/tokens/hydia-moonmusk.webp",
+  "img": "modules/skt-remix-ptbr/assets/art/npcs/n35-hydia-moonmusk-retrato.webp",
   "system": {
     "identifier": "gladiator",
     "abilities": {

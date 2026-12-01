@@ -2,7 +2,7 @@
   "_id": "9UmK8rITebmYUaFs",
   "name": "Princess Nym",
   "type": "npc",
-  "img": "modules/skt-remix-ptbr/assets/tokens/nym.webp",
+  "img": "modules/skt-remix-ptbr/assets/art/npcs/n06-nym-retrato.webp",
   "system": {
     "identifier": "storm-giant",
     "abilities": {

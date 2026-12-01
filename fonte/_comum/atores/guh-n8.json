@@ -2,7 +2,7 @@
   "_id": "YcfzdznJKcczVcot",
   "name": "Chief Guh (n8)",
   "type": "npc",
-  "img": "modules/skt-remix-ptbr/assets/tokens/chief-guh.webp",
+  "img": "modules/skt-remix-ptbr/assets/art/npcs/n08-chief-guh-retrato.webp",
   "system": {
     "identifier": "hill-giant",
     "abilities": {

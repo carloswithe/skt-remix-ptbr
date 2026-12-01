@@ -1047,7 +1047,7 @@
      },
      "text": {
       "format": 1,
-      "content": "<p>Ficha: @UUID[Actor.ls0oDNGQxussEA80]{Zephyros}. Atos 1 e 6.</p>\n<ul>\n<li><strong>Aparência:</strong> gigante das nuvens idoso, vestes largas, distraído, sempre com um livro.</li>\n<li><strong>Voz:</strong> cortês e perdida; interrompe a si mesmo para anotar ideias.</li>\n<li><strong>Quer:</strong> entender o fim do Ordenamento e ajudar os pequenos a sobreviver a ele.</li>\n<li><strong>Teme:</strong> que os próprios gigantes destruam o que resta de sua cultura.</li>\n<li><strong>Segredo:</strong> as visões que o guiam são fragmentadas e às vezes erradas.</li>\n<li><strong>Sabe:</strong> que o Ordenamento caiu e que cada lorde age por conta própria.</li>\n<li><strong>Se ignorado:</strong> volta aos estudos; o grupo perde a carona e um conselheiro.</li>\n</ul>"
+      "content": "<p><img alt=\"Zephyros\" src=\"modules/skt-remix-ptbr/assets/art/npcs/n01-zephyros-retrato.webp\" /></p>\n<p>Ficha: @UUID[Actor.ls0oDNGQxussEA80]{Zephyros}. Atos 1 e 6.</p>\n<ul>\n<li><strong>Aparência:</strong> gigante das nuvens idoso, vestes largas, distraído, sempre com um livro.</li>\n<li><strong>Voz:</strong> cortês e perdida; interrompe a si mesmo para anotar ideias.</li>\n<li><strong>Quer:</strong> entender o fim do Ordenamento e ajudar os pequenos a sobreviver a ele.</li>\n<li><strong>Teme:</strong> que os próprios gigantes destruam o que resta de sua cultura.</li>\n<li><strong>Segredo:</strong> as visões que o guiam são fragmentadas e às vezes erradas.</li>\n<li><strong>Sabe:</strong> que o Ordenamento caiu e que cada lorde age por conta própria.</li>\n<li><strong>Se ignorado:</strong> volta aos estudos; o grupo perde a carona e um conselheiro.</li>\n</ul>"
      },
      "sort": 100000,
      "ownership": {
@@ -1064,7 +1064,7 @@
      },
      "text": {
       "format": 1,
-      "content": "<p>Ficha: @UUID[Actor.5nYsl17Gr3NpX5Xm]{Harshnag}. Atos 3 e 6.</p>\n<ul>\n<li><strong>Aparência:</strong> gigante do gelo grisalho, armadura marcada e o machado de Gurt.</li>\n<li><strong>Voz:</strong> direta, grave, com humor seco.</li>\n<li><strong>Quer:</strong> restaurar a ordem entre os gigantes sem guerra contra os pequenos.</li>\n<li><strong>Teme:</strong> que o Norte passe a ver todo gigante como inimigo.</li>\n<li><strong>Segredo:</strong> sabe que pode não sair vivo do Olho do Pai de Todos.</li>\n<li><strong>Sabe:</strong> onde fica o Olho e como falar com o oráculo.</li>\n<li><strong>Se ignorado:</strong> segue caçando gigantes saqueadores sozinho e chega tarde demais.</li>\n</ul>"
+      "content": "<p><img alt=\"Harshnag\" src=\"modules/skt-remix-ptbr/assets/art/npcs/n02-harshnag-retrato.webp\" /></p>\n<p>Ficha: @UUID[Actor.5nYsl17Gr3NpX5Xm]{Harshnag}. Atos 3 e 6.</p>\n<ul>\n<li><strong>Aparência:</strong> gigante do gelo grisalho, armadura marcada e o machado de Gurt.</li>\n<li><strong>Voz:</strong> direta, grave, com humor seco.</li>\n<li><strong>Quer:</strong> restaurar a ordem entre os gigantes sem guerra contra os pequenos.</li>\n<li><strong>Teme:</strong> que o Norte passe a ver todo gigante como inimigo.</li>\n<li><strong>Segredo:</strong> sabe que pode não sair vivo do Olho do Pai de Todos.</li>\n<li><strong>Sabe:</strong> onde fica o Olho e como falar com o oráculo.</li>\n<li><strong>Se ignorado:</strong> segue caçando gigantes saqueadores sozinho e chega tarde demais.</li>\n</ul>"
      },
      "sort": 200000,
      "ownership": {
@@ -1081,7 +1081,7 @@
      },
      "text": {
       "format": 1,
-      "content": "<p>Ficha: @UUID[Actor.zAQ74cXtSz618VMv]{Princess Serissa}. Atos 5 e 6.</p>\n<ul>\n<li><strong>Aparência:</strong> jovem gigante da tempestade, postura rígida de quem aprendeu a mandar cedo demais.</li>\n<li><strong>Voz:</strong> medida; só se exalta quando falam da mãe.</li>\n<li><strong>Quer:</strong> o pai de volta e a corte de pé.</li>\n<li><strong>Teme:</strong> ter que escolher entre as irmãs e a lei.</li>\n<li><strong>Segredo:</strong> duvida de que seja capaz de ocupar o trono.</li>\n<li><strong>Sabe:</strong> o que aconteceu com a mãe e quem estava na corte quando o rei sumiu.</li>\n<li><strong>Se ignorada:</strong> a corte se esfarela e Iymrith passa a decidir por ela.</li>\n</ul>"
+      "content": "<p><img alt=\"Princess Serissa\" src=\"modules/skt-remix-ptbr/assets/art/npcs/n04-serissa-retrato.webp\" /></p>\n<p>Ficha: @UUID[Actor.zAQ74cXtSz618VMv]{Princess Serissa}. Atos 5 e 6.</p>\n<ul>\n<li><strong>Aparência:</strong> jovem gigante da tempestade, postura rígida de quem aprendeu a mandar cedo demais.</li>\n<li><strong>Voz:</strong> medida; só se exalta quando falam da mãe.</li>\n<li><strong>Quer:</strong> o pai de volta e a corte de pé.</li>\n<li><strong>Teme:</strong> ter que escolher entre as irmãs e a lei.</li>\n<li><strong>Segredo:</strong> duvida de que seja capaz de ocupar o trono.</li>\n<li><strong>Sabe:</strong> o que aconteceu com a mãe e quem estava na corte quando o rei sumiu.</li>\n<li><strong>Se ignorada:</strong> a corte se esfarela e Iymrith passa a decidir por ela.</li>\n</ul>"
      },
      "sort": 300000,
      "ownership": {
@@ -1098,7 +1098,7 @@
      },
      "text": {
       "format": 1,
-      "content": "<p>Ficha: @UUID[Actor.DMo6znm6d3kGisXi]{King Hekaton}. Ato 5.</p>\n<ul>\n<li><strong>Aparência:</strong> gigante da tempestade imenso, enfraquecido pelo cativeiro.</li>\n<li><strong>Voz:</strong> de trovão contido; fala pouco depois de acordar.</li>\n<li><strong>Quer:</strong> vingar Neri e punir quem o traiu.</li>\n<li><strong>Teme:</strong> que o povo dele já tenha escolhido a guerra.</li>\n<li><strong>Segredo:</strong> saiu sozinho atrás dos assassinos da esposa, contra o conselho.</li>\n<li><strong>Sabe:</strong> quem o capturou, mas não toda a trama que há por trás.</li>\n<li><strong>Se ignorado:</strong> continua preso no Morkoth até a Sociedade Kraken se livrar dele.</li>\n</ul>"
+      "content": "<p><img alt=\"King Hekaton\" src=\"modules/skt-remix-ptbr/assets/art/npcs/n03-king-hekaton-retrato.webp\" /></p>\n<p>Ficha: @UUID[Actor.DMo6znm6d3kGisXi]{King Hekaton}. Ato 5.</p>\n<ul>\n<li><strong>Aparência:</strong> gigante da tempestade imenso, enfraquecido pelo cativeiro.</li>\n<li><strong>Voz:</strong> de trovão contido; fala pouco depois de acordar.</li>\n<li><strong>Quer:</strong> vingar Neri e punir quem o traiu.</li>\n<li><strong>Teme:</strong> que o povo dele já tenha escolhido a guerra.</li>\n<li><strong>Segredo:</strong> saiu sozinho atrás dos assassinos da esposa, contra o conselho.</li>\n<li><strong>Sabe:</strong> quem o capturou, mas não toda a trama que há por trás.</li>\n<li><strong>Se ignorado:</strong> continua preso no Morkoth até a Sociedade Kraken se livrar dele.</li>\n</ul>"
      },
      "sort": 400000,
      "ownership": {
@@ -1132,7 +1132,7 @@
      },
      "text": {
       "format": 1,
-      "content": "<p>Ficha: @UUID[Actor.WZ3gHGLUibqBs09m]{Princess Mirran}. Ato 5.</p>\n<ul>\n<li><strong>Aparência:</strong> gigante da tempestade alta, enfeitada, olhar calculista.</li>\n<li><strong>Voz:</strong> doce em público, cortante em particular.</li>\n<li><strong>Quer:</strong> o trono para si.</li>\n<li><strong>Teme:</strong> ser descoberta antes de ter aliados suficientes.</li>\n<li><strong>Segredo:</strong> conspira com a irmã e escuta quem não devia.</li>\n<li><strong>Sabe:</strong> mais sobre o sumiço do pai do que admite. (conferir no livro o quanto)</li>\n<li><strong>Se ignorada:</strong> isola Serissa e prepara um golpe.</li>\n</ul>"
+      "content": "<p><img alt=\"Princess Mirran\" src=\"modules/skt-remix-ptbr/assets/art/npcs/n05-mirran-retrato.webp\" /></p>\n<p>Ficha: @UUID[Actor.WZ3gHGLUibqBs09m]{Princess Mirran}. Ato 5.</p>\n<ul>\n<li><strong>Aparência:</strong> gigante da tempestade alta, enfeitada, olhar calculista.</li>\n<li><strong>Voz:</strong> doce em público, cortante em particular.</li>\n<li><strong>Quer:</strong> o trono para si.</li>\n<li><strong>Teme:</strong> ser descoberta antes de ter aliados suficientes.</li>\n<li><strong>Segredo:</strong> conspira com a irmã e escuta quem não devia.</li>\n<li><strong>Sabe:</strong> mais sobre o sumiço do pai do que admite. (conferir no livro o quanto)</li>\n<li><strong>Se ignorada:</strong> isola Serissa e prepara um golpe.</li>\n</ul>"
      },
      "sort": 600000,
      "ownership": {
@@ -1149,7 +1149,7 @@
      },
      "text": {
       "format": 1,
-      "content": "<p>Ficha: @UUID[Actor.9UmK8rITebmYUaFs]{Princess Nym}. Ato 5.</p>\n<ul>\n<li><strong>Aparência:</strong> gigante da tempestade, gestos impacientes, joias demais.</li>\n<li><strong>Voz:</strong> debochada, rápida.</li>\n<li><strong>Quer:</strong> o que a irmã quer, e uma fatia maior.</li>\n<li><strong>Teme:</strong> ficar para trás na disputa.</li>\n<li><strong>Segredo:</strong> trairia a própria irmã se valesse a pena.</li>\n<li><strong>Sabe:</strong> os planos de Mirran.</li>\n<li><strong>Se ignorada:</strong> age por impulso e cria o incidente que acende a guerra.</li>\n</ul>"
+      "content": "<p><img alt=\"Princess Nym\" src=\"modules/skt-remix-ptbr/assets/art/npcs/n06-nym-retrato.webp\" /></p>\n<p>Ficha: @UUID[Actor.9UmK8rITebmYUaFs]{Princess Nym}. Ato 5.</p>\n<ul>\n<li><strong>Aparência:</strong> gigante da tempestade, gestos impacientes, joias demais.</li>\n<li><strong>Voz:</strong> debochada, rápida.</li>\n<li><strong>Quer:</strong> o que a irmã quer, e uma fatia maior.</li>\n<li><strong>Teme:</strong> ficar para trás na disputa.</li>\n<li><strong>Segredo:</strong> trairia a própria irmã se valesse a pena.</li>\n<li><strong>Sabe:</strong> os planos de Mirran.</li>\n<li><strong>Se ignorada:</strong> age por impulso e cria o incidente que acende a guerra.</li>\n</ul>"
      },
      "sort": 700000,
      "ownership": {
@@ -1166,7 +1166,7 @@
      },
      "text": {
       "format": 1,
-      "content": "<p>Ficha: @UUID[Actor.mTgUHFT59IAYEyzR]{Iymrith}, forma de gigante: @UUID[Actor.iUpSwC4B3LHYqc58]{Iymrith (forma de gigante)}. Atos 3, 5 e 6.</p>\n<ul>\n<li><strong>Aparência:</strong> na corte, uma gigante da tempestade serena; de verdade, uma dragoa azul anciã.</li>\n<li><strong>Voz:</strong> paciente, sempre com a solução que a favorece.</li>\n<li><strong>Quer:</strong> os gigantes destruindo uns aos outros e os pequenos.</li>\n<li><strong>Teme:</strong> ser desmascarada diante da corte.</li>\n<li><strong>Segredo:</strong> é a mão por trás do sumiço do rei e da queda da família.</li>\n<li><strong>Sabe:</strong> quase tudo o que se passa no Turbilhão.</li>\n<li><strong>Se ignorada:</strong> vence sem lutar.</li>\n</ul>"
+      "content": "<p><img alt=\"Iymrith\" src=\"modules/skt-remix-ptbr/assets/art/npcs/n07-iymrith-retrato.webp\" /></p>\n<p>Ficha: @UUID[Actor.mTgUHFT59IAYEyzR]{Iymrith}, forma de gigante: @UUID[Actor.iUpSwC4B3LHYqc58]{Iymrith (forma de gigante)}. Atos 3, 5 e 6.</p>\n<ul>\n<li><strong>Aparência:</strong> na corte, uma gigante da tempestade serena; de verdade, uma dragoa azul anciã.</li>\n<li><strong>Voz:</strong> paciente, sempre com a solução que a favorece.</li>\n<li><strong>Quer:</strong> os gigantes destruindo uns aos outros e os pequenos.</li>\n<li><strong>Teme:</strong> ser desmascarada diante da corte.</li>\n<li><strong>Segredo:</strong> é a mão por trás do sumiço do rei e da queda da família.</li>\n<li><strong>Sabe:</strong> quase tudo o que se passa no Turbilhão.</li>\n<li><strong>Se ignorada:</strong> vence sem lutar.</li>\n</ul>"
      },
      "sort": 800000,
      "ownership": {
@@ -1200,7 +1200,7 @@
      },
      "text": {
       "format": 1,
-      "content": "<p>Fichas: @UUID[Actor.YcfzdznJKcczVcot]{Chief Guh (n8)}, @UUID[Actor.bOIHtx2GOJUJ1X1l]{Chief Guh (n10)}, @UUID[Actor.AVZhuq9DrbSVXCfi]{Chief Guh (n12)}. Ato 4.</p>\n<ul>\n<li><strong>Aparência:</strong> gigante da colina enorme, recostada numa carroça.</li>\n<li><strong>Voz:</strong> boca cheia, infantil e cruel.</li>\n<li><strong>Quer:</strong> comer até ser a maior, e assim a primeira.</li>\n<li><strong>Teme:</strong> passar fome e ser abandonada.</li>\n<li><strong>Segredo:</strong> sem a comida trazida pelos outros, não consegue se mover.</li>\n<li><strong>Sabe:</strong> que os outros lordes também disputam o topo.</li>\n<li><strong>Se ignorada:</strong> os saques crescem e Goldenfields cai.</li>\n</ul>"
+      "content": "<p><img alt=\"Chief Guh\" src=\"modules/skt-remix-ptbr/assets/art/npcs/n08-chief-guh-retrato.webp\" /></p>\n<p>Fichas: @UUID[Actor.YcfzdznJKcczVcot]{Chief Guh (n8)}, @UUID[Actor.bOIHtx2GOJUJ1X1l]{Chief Guh (n10)}, @UUID[Actor.AVZhuq9DrbSVXCfi]{Chief Guh (n12)}. Ato 4.</p>\n<ul>\n<li><strong>Aparência:</strong> gigante da colina enorme, recostada numa carroça.</li>\n<li><strong>Voz:</strong> boca cheia, infantil e cruel.</li>\n<li><strong>Quer:</strong> comer até ser a maior, e assim a primeira.</li>\n<li><strong>Teme:</strong> passar fome e ser abandonada.</li>\n<li><strong>Segredo:</strong> sem a comida trazida pelos outros, não consegue se mover.</li>\n<li><strong>Sabe:</strong> que os outros lordes também disputam o topo.</li>\n<li><strong>Se ignorada:</strong> os saques crescem e Goldenfields cai.</li>\n</ul>"
      },
      "sort": 1000000,
      "ownership": {
@@ -1217,7 +1217,7 @@
      },
      "text": {
       "format": 1,
-      "content": "<p>Fichas: @UUID[Actor.ZN9IBItlUdSXjkoB]{Thane Kayalithica (n8)}, @UUID[Actor.tkp4fdCunMSuhkXW]{Thane Kayalithica (n10)}, @UUID[Actor.aSrlJQ4m8KhyKUe7]{Thane Kayalithica (n12)}. Ato 4.</p>\n<ul>\n<li><strong>Aparência:</strong> gigante de pedra magra, pele riscada de entalhes.</li>\n<li><strong>Voz:</strong> lenta, como quem fala dormindo.</li>\n<li><strong>Quer:</strong> apagar as obras dos pequenos para voltar a ouvir os deuses.</li>\n<li><strong>Teme:</strong> que o silêncio nunca volte.</li>\n<li><strong>Segredo:</strong> as respostas que ela ouve vêm de um primordial preso sob as montanhas.</li>\n<li><strong>Sabe:</strong> os sonhos que movem o clã.</li>\n<li><strong>Se ignorada:</strong> cidades das colinas são derrubadas pedra por pedra.</li>\n</ul>"
+      "content": "<p><img alt=\"Thane Kayalithica\" src=\"modules/skt-remix-ptbr/assets/art/npcs/n09-thane-kayalithica-retrato.webp\" /></p>\n<p>Fichas: @UUID[Actor.ZN9IBItlUdSXjkoB]{Thane Kayalithica (n8)}, @UUID[Actor.tkp4fdCunMSuhkXW]{Thane Kayalithica (n10)}, @UUID[Actor.aSrlJQ4m8KhyKUe7]{Thane Kayalithica (n12)}. Ato 4.</p>\n<ul>\n<li><strong>Aparência:</strong> gigante de pedra magra, pele riscada de entalhes.</li>\n<li><strong>Voz:</strong> lenta, como quem fala dormindo.</li>\n<li><strong>Quer:</strong> apagar as obras dos pequenos para voltar a ouvir os deuses.</li>\n<li><strong>Teme:</strong> que o silêncio nunca volte.</li>\n<li><strong>Segredo:</strong> as respostas que ela ouve vêm de um primordial preso sob as montanhas.</li>\n<li><strong>Sabe:</strong> os sonhos que movem o clã.</li>\n<li><strong>Se ignorada:</strong> cidades das colinas são derrubadas pedra por pedra.</li>\n</ul>"
      },
      "sort": 1100000,
      "ownership": {
@@ -1234,7 +1234,7 @@
      },
      "text": {
       "format": 1,
-      "content": "<p>Fichas: @UUID[Actor.9MdorC065lrTplnY]{Jarl Storvald (n8)}, @UUID[Actor.02lkReTHZ6K0ZYQy]{Jarl Storvald (n10)}, @UUID[Actor.k7waK50wdyqPaxrz]{Jarl Storvald (n12)}. Ato 4.</p>\n<ul>\n<li><strong>Aparência:</strong> gigante do gelo de barba trançada, pedra de sangue no peito.</li>\n<li><strong>Voz:</strong> de capitão no convés, sem paciência.</li>\n<li><strong>Quer:</strong> o Anel do Inverno, para trazer um frio eterno.</li>\n<li><strong>Teme:</strong> voltar de mãos vazias diante dos próprios.</li>\n<li><strong>Segredo:</strong> mantém os dragões brancos pela ameaça aos ovos.</li>\n<li><strong>Sabe:</strong> rotas do Mar de Gelo e o paradeiro de caçadores do anel.</li>\n<li><strong>Se ignorado:</strong> o litoral sofre invernos e saques.</li>\n</ul>"
+      "content": "<p><img alt=\"Jarl Storvald\" src=\"modules/skt-remix-ptbr/assets/art/npcs/n10-jarl-storvald-retrato.webp\" /></p>\n<p>Fichas: @UUID[Actor.9MdorC065lrTplnY]{Jarl Storvald (n8)}, @UUID[Actor.02lkReTHZ6K0ZYQy]{Jarl Storvald (n10)}, @UUID[Actor.k7waK50wdyqPaxrz]{Jarl Storvald (n12)}. Ato 4.</p>\n<ul>\n<li><strong>Aparência:</strong> gigante do gelo de barba trançada, pedra de sangue no peito.</li>\n<li><strong>Voz:</strong> de capitão no convés, sem paciência.</li>\n<li><strong>Quer:</strong> o Anel do Inverno, para trazer um frio eterno.</li>\n<li><strong>Teme:</strong> voltar de mãos vazias diante dos próprios.</li>\n<li><strong>Segredo:</strong> mantém os dragões brancos pela ameaça aos ovos.</li>\n<li><strong>Sabe:</strong> rotas do Mar de Gelo e o paradeiro de caçadores do anel.</li>\n<li><strong>Se ignorado:</strong> o litoral sofre invernos e saques.</li>\n</ul>"
      },
      "sort": 1200000,
      "ownership": {
@@ -1251,7 +1251,7 @@
      },
      "text": {
       "format": 1,
-      "content": "<p>Fichas: @UUID[Actor.4fAGBTzIPphVH2GY]{Duke Zalto (n8)}, @UUID[Actor.guPmMWpE7SO7oBjr]{Duke Zalto (n10)}, @UUID[Actor.0oOpUUtlTTIN8q9q]{Duke Zalto (n12)}. Ato 4.</p>\n<ul>\n<li><strong>Aparência:</strong> gigante do fogo largo, mãos de ferreiro, gaiola-martelo.</li>\n<li><strong>Voz:</strong> calma de artesão, ameaça sem levantar o tom.</li>\n<li><strong>Quer:</strong> reconstruir o Vonindod, o colosso que mata dragões.</li>\n<li><strong>Teme:</strong> que a forja pare.</li>\n<li><strong>Segredo:</strong> conta com os drow para acordar Maegera.</li>\n<li><strong>Sabe:</strong> onde estão os fragmentos do colosso.</li>\n<li><strong>Se ignorado:</strong> o Vonindod fica pronto.</li>\n</ul>"
+      "content": "<p><img alt=\"Duke Zalto\" src=\"modules/skt-remix-ptbr/assets/art/npcs/n11-duke-zalto-retrato.webp\" /></p>\n<p>Fichas: @UUID[Actor.4fAGBTzIPphVH2GY]{Duke Zalto (n8)}, @UUID[Actor.guPmMWpE7SO7oBjr]{Duke Zalto (n10)}, @UUID[Actor.0oOpUUtlTTIN8q9q]{Duke Zalto (n12)}. Ato 4.</p>\n<ul>\n<li><strong>Aparência:</strong> gigante do fogo largo, mãos de ferreiro, gaiola-martelo.</li>\n<li><strong>Voz:</strong> calma de artesão, ameaça sem levantar o tom.</li>\n<li><strong>Quer:</strong> reconstruir o Vonindod, o colosso que mata dragões.</li>\n<li><strong>Teme:</strong> que a forja pare.</li>\n<li><strong>Segredo:</strong> conta com os drow para acordar Maegera.</li>\n<li><strong>Sabe:</strong> onde estão os fragmentos do colosso.</li>\n<li><strong>Se ignorado:</strong> o Vonindod fica pronto.</li>\n</ul>"
      },
      "sort": 1300000,
      "ownership": {
@@ -1268,7 +1268,7 @@
      },
      "text": {
       "format": 1,
-      "content": "<p>Fichas: @UUID[Actor.WpXcEw2RJmnHxqK9]{Countess Sansuri (n8)}, @UUID[Actor.0CZRh5er81jsThku]{Countess Sansuri (n10)}, @UUID[Actor.wJx5mQnlVG1TvBH6]{Countess Sansuri (n12)}. Ato 4.</p>\n<ul>\n<li><strong>Aparência:</strong> gigante das nuvens elegante, mascarada.</li>\n<li><strong>Voz:</strong> polida, nunca diz o que quer na primeira frase.</li>\n<li><strong>Quer:</strong> o segredo da magia dracônica para virar o jogo entre os gigantes.</li>\n<li><strong>Teme:</strong> envelhecer sem herdeiros à altura.</li>\n<li><strong>Segredo:</strong> tortura um dragão de bronze para arrancar respostas.</li>\n<li><strong>Sabe:</strong> muito sobre os outros lordes.</li>\n<li><strong>Se ignorada:</strong> leva o castelo atrás de mais dragões.</li>\n</ul>"
+      "content": "<p><img alt=\"Countess Sansuri\" src=\"modules/skt-remix-ptbr/assets/art/npcs/n12-countess-sansuri-retrato.webp\" /></p>\n<p>Fichas: @UUID[Actor.WpXcEw2RJmnHxqK9]{Countess Sansuri (n8)}, @UUID[Actor.0CZRh5er81jsThku]{Countess Sansuri (n10)}, @UUID[Actor.wJx5mQnlVG1TvBH6]{Countess Sansuri (n12)}. Ato 4.</p>\n<ul>\n<li><strong>Aparência:</strong> gigante das nuvens elegante, mascarada.</li>\n<li><strong>Voz:</strong> polida, nunca diz o que quer na primeira frase.</li>\n<li><strong>Quer:</strong> o segredo da magia dracônica para virar o jogo entre os gigantes.</li>\n<li><strong>Teme:</strong> envelhecer sem herdeiros à altura.</li>\n<li><strong>Segredo:</strong> tortura um dragão de bronze para arrancar respostas.</li>\n<li><strong>Sabe:</strong> muito sobre os outros lordes.</li>\n<li><strong>Se ignorada:</strong> leva o castelo atrás de mais dragões.</li>\n</ul>"
      },
      "sort": 1400000,
      "ownership": {

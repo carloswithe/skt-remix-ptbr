@@ -2,7 +2,7 @@
   "_id": "WZ3gHGLUibqBs09m",
   "name": "Princess Mirran",
   "type": "npc",
-  "img": "modules/skt-remix-ptbr/assets/tokens/mirran.webp",
+  "img": "modules/skt-remix-ptbr/assets/art/npcs/n05-mirran-retrato.webp",
   "system": {
     "identifier": "storm-giant",
     "abilities": {

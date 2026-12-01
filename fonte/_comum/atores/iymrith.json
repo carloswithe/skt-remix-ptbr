@@ -2,7 +2,7 @@
   "_id": "mTgUHFT59IAYEyzR",
   "name": "Iymrith",
   "type": "npc",
-  "img": "modules/skt-remix-ptbr/assets/tokens/iymrith.webp",
+  "img": "modules/skt-remix-ptbr/assets/art/npcs/n07-iymrith-retrato.webp",
   "system": {
     "identifier": "ancient-blue-dragon",
     "abilities": {

@@ -2,7 +2,7 @@
   "_id": "DMo6znm6d3kGisXi",
   "name": "King Hekaton",
   "type": "npc",
-  "img": "modules/skt-remix-ptbr/assets/tokens/king-hekaton.webp",
+  "img": "modules/skt-remix-ptbr/assets/art/npcs/n03-king-hekaton-retrato.webp",
   "system": {
     "identifier": "storm-giant",
     "abilities": {

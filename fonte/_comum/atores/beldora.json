@@ -2,7 +2,7 @@
   "_id": "d6QG65ThdqBMmHOF",
   "name": "Beldora",
   "type": "npc",
-  "img": "modules/skt-remix-ptbr/assets/tokens/beldora.webp",
+  "img": "modules/skt-remix-ptbr/assets/art/npcs/n20-beldora-retrato.webp",
   "system": {
     "identifier": "commoner",
     "abilities": {

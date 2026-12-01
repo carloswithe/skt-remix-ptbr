@@ -2,7 +2,7 @@
   "_id": "UE2oCX4D6fCVNQ2q",
   "name": "Sir Baric Nylef",
   "type": "npc",
-  "img": "modules/skt-remix-ptbr/assets/tokens/sir-baric-nylef.webp",
+  "img": "modules/skt-remix-ptbr/assets/art/npcs/n21-sir-baric-nylef-retrato.webp",
   "system": {
     "identifier": "commoner",
     "abilities": {

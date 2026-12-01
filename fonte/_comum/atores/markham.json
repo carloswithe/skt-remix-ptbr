@@ -2,7 +2,7 @@
   "_id": "LyUX6Fx56G6ogqeM",
   "name": "Markham Southwell",
   "type": "npc",
-  "img": "modules/skt-remix-ptbr/assets/tokens/markham-southwell.webp",
+  "img": "modules/skt-remix-ptbr/assets/art/npcs/n19-markham-southwell-retrato.webp",
   "system": {
     "identifier": "commoner",
     "abilities": {

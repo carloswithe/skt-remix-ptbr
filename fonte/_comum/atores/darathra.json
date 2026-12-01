@@ -2,7 +2,7 @@
   "_id": "Xi2IqgljUt0DaIX1",
   "name": "Darathra Shendrel",
   "type": "npc",
-  "img": "modules/skt-remix-ptbr/assets/tokens/darathra-shendrel.webp",
+  "img": "modules/skt-remix-ptbr/assets/art/npcs/n28-darathra-shendrel-retrato.webp",
   "system": {
     "identifier": "commoner",
     "abilities": {

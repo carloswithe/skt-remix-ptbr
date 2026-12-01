@@ -78,6 +78,8 @@ Os documentos são gerados por código (`scripts/documentos.py`), sem arquivo mo
 
 As 217 imagens do documento 02 foram geradas no Magnific e importadas: capas, cartas, retratos, tokens e mapas. Os 100 mapas do Capítulo 3 têm cenas no compêndio `skt-mapas-fronteira` e os 18 mapas dos dragões, no `skt-dragoes`.
 
+**Personagens nomeados.** Os 47 nomeados têm arte própria (documento 04): o retrato é a imagem de ficha e o token novo foi gravado sobre o arquivo do token oficial, então atores e cenas continuam apontando para o mesmo caminho. Os retratos dos protagonistas `N01` a `N12` aparecem também no journal `J0.G5`. A Iymrith disfarçada mantém o token de gigante da tempestade. A lista está em `dados/nomeados.yaml`; os tokens oficiais ficam guardados em `backup/tokens-oficiais/` (fora do git) e `python scripts/substituir_nomeados.py --reverter --aplicar` os devolve.
+
 ## Estrutura do repositório
 
 ```
@@ -93,6 +95,8 @@ skt-remix-ptbr/
     ├── srd.py                   copia monstros do SRD
     ├── teste_formato.py         aventura temporária de teste
     ├── importar_zips.py         mapas e tokens dos zips para o módulo
+    ├── substituir_nomeados.py   grava a arte nova sobre os tokens oficiais dos nomeados
+    ├── retratos.py              retrato novo como imagem de ficha
     ├── atores.py                fichas e itens do ato a partir do SRD
     ├── atores_ato2.py           os 18 PdMs especiais e os monstros do Ato 2
     ├── atores_ato3.py           PdMs e monstros do Ato 3
@@ -118,7 +122,7 @@ skt-remix-ptbr/
     └── empacotar.py             gera module.zip e module.json da release
 ```
 
-Ficam fora do git: `entrada/` (documentos, livro, suplemento, zips e arte), `previa/`, `entrega/` e os arquivos gerados do módulo.
+Ficam fora do git: `entrada/` (documentos, livro, suplemento, zips e arte), `previa/`, `entrega/`, `backup/` e os arquivos gerados do módulo.
 
 ## Desenvolvimento
 
@@ -129,6 +133,7 @@ npm install
 pip install -r requirements.txt
 python scripts/importar_zips.py
 python scripts/importar_arte.py
+python scripts/substituir_nomeados.py --aplicar --aro "#8A8062"
 python scripts/grade.py aplicar S1-01 S1-02 S1-03   # e os demais códigos de dados/mapas.yaml
 python scripts/atores.py
 python scripts/atores_ato2.py

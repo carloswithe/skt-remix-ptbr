@@ -2,7 +2,7 @@
   "_id": "VDIkeGQN2Zi75csO",
   "name": "Darz Helgar",
   "type": "npc",
-  "img": "modules/skt-remix-ptbr/assets/tokens/darz-helgar.webp",
+  "img": "modules/skt-remix-ptbr/assets/art/npcs/n29-darz-helgar-retrato.webp",
   "system": {
     "identifier": "commoner",
     "abilities": {

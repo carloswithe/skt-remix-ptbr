@@ -1,4 +1,4 @@
-"""Importa a arte gerada para o módulo, usando o arquivo 02 como lista.
+"""Importa a arte gerada para o módulo, usando os arquivos 02 e 04 como lista.
 
 Lê as linhas "Arquivo" e "Final" de cada entrada, acha a imagem em entrada/arte-gerada
 pelo nome base, recorta ao centro na proporção certa, redimensiona e grava em webp.
@@ -14,6 +14,7 @@ from PIL import Image, ImageOps
 
 RAIZ = Path(__file__).resolve().parent.parent
 DOC02 = RAIZ / "entrada" / "docs" / "02-prompts-imagens.md"
+DOC04 = RAIZ / "entrada" / "docs" / "04-pacote-nomeados.md"     # nomeados (códigos N)
 GERADA = RAIZ / "entrada" / "arte-gerada"
 MODULO = RAIZ / "modulo" / "skt-remix-ptbr"
 
@@ -22,6 +23,8 @@ Image.MAX_IMAGE_PIXELS = 120_000_000
 
 def entradas() -> list[dict]:
     texto = DOC02.read_text(encoding="utf-8")
+    if DOC04.is_file():
+        texto += "\n" + DOC04.read_text(encoding="utf-8")
     saida = []
     for bloco in re.split(r"^#### ", texto, flags=re.M)[1:]:
         codigo = bloco.split()[0]

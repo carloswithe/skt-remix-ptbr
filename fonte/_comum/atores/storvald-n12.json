@@ -2,7 +2,7 @@
   "_id": "k7waK50wdyqPaxrz",
   "name": "Jarl Storvald (n12)",
   "type": "npc",
-  "img": "modules/skt-remix-ptbr/assets/tokens/jarl-storvald.webp",
+  "img": "modules/skt-remix-ptbr/assets/art/npcs/n10-jarl-storvald-retrato.webp",
   "system": {
     "identifier": "frost-giant",
     "abilities": {

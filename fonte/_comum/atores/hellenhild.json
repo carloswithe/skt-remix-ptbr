@@ -2,7 +2,7 @@
   "_id": "nwsPBjqgzSuWUPI9",
   "name": "Baron Hellenhild",
   "type": "npc",
-  "img": "modules/skt-remix-ptbr/assets/tokens/hellenhild.webp",
+  "img": "modules/skt-remix-ptbr/assets/art/npcs/n40-hellenhild-retrato.webp",
   "system": {
     "identifier": "frost-giant",
     "abilities": {

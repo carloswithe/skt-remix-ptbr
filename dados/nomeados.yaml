@@ -1,0 +1,49 @@
+# Os 47 nomeados (documento 05, seção 4). Lido por scripts/substituir_nomeados.py e retratos.py.
+nomeados:
+  - {codigo: N01, slug: zephyros, nome: "Zephyros", oficial: "zephyros"}
+  - {codigo: N02, slug: harshnag, nome: "Harshnag", oficial: "harshnag"}
+  - {codigo: N03, slug: king-hekaton, nome: "King Hekaton", oficial: "king hekaton"}
+  - {codigo: N04, slug: serissa, nome: "Princess Serissa", oficial: "serissa"}
+  - {codigo: N05, slug: mirran, nome: "Mirran", oficial: "mirran"}
+  - {codigo: N06, slug: nym, nome: "Nym", oficial: "nym"}
+  - {codigo: N07, slug: iymrith, nome: "Iymrith", oficial: "iymrith"}
+  - {codigo: N08, slug: chief-guh, nome: "Chief Guh", oficial: "chief guh"}
+  - {codigo: N09, slug: thane-kayalithica, nome: "Thane Kayalithica", oficial: "thane kayalithica"}
+  - {codigo: N10, slug: jarl-storvald, nome: "Jarl Storvald", oficial: "jarl storvald"}
+  - {codigo: N11, slug: duke-zalto, nome: "Duke Zalto", oficial: "duke zalto"}
+  - {codigo: N12, slug: countess-sansuri, nome: "Countess Sansuri", oficial: "countess sansuri"}
+  - {codigo: N13, slug: morak-urgray, nome: "Morak Ur'gray", oficial: "morak ur'gray"}
+  - {codigo: N14, slug: kella-darkhor, nome: "Kella Darkhor", oficial: "kella darkhor"}
+  - {codigo: N15, slug: xolkin-alassandar, nome: "Xolkin Alassandar", oficial: "xolkin alassandar"}
+  - {codigo: N16, slug: augrek-brighthelm, nome: "Augrek Brighthelm", oficial: "augrek brighthelm"}
+  - {codigo: N17, slug: sirac-of-suzail, nome: "Sirac of Suzail", oficial: "Sirac of Suzail"}
+  - {codigo: N18, slug: duvessa-shane, nome: "Duvessa Shane", oficial: "duvessa shane"}
+  - {codigo: N19, slug: markham-southwell, nome: "Markham Southwell", oficial: "markham southwell"}
+  - {codigo: N20, slug: beldora, nome: "Beldora", oficial: "beldora"}
+  - {codigo: N21, slug: sir-baric-nylef, nome: "Sir Baric Nylef", oficial: "sir baric nylef"}
+  - {codigo: N22, slug: shalvus-martholio, nome: "Shalvus Martholio", oficial: "shalvus martholio"}
+  - {codigo: N23, slug: lifferlas, nome: "Lifferlas", oficial: "lifferlas"}
+  - {codigo: N24, slug: zi-liang, nome: "Zi Liang", oficial: "zi liang"}
+  - {codigo: N25, slug: miros-xelbrin, nome: "Miros Xelbrin", oficial: "miros xelbrin"}
+  - {codigo: N26, slug: naxene-drathkala, nome: "Naxene Drathkala", oficial: "naxene drathkala"}
+  - {codigo: N27, slug: oren-yogilvy, nome: "Oren Yogilvy", oficial: "oren yogilvy"}
+  - {codigo: N28, slug: darathra-shendrel, nome: "Darathra Shendrel", oficial: "darathra shendrel"}
+  - {codigo: N29, slug: darz-helgar, nome: "Darz Helgar", oficial: "darz helgar"}
+  - {codigo: N30, slug: narth-tezrin, nome: "Narth Tezrin", oficial: "narth tezrin"}
+  - {codigo: N31, slug: urgala-meltimer, nome: "Urgala Meltimer", oficial: "urgala meltimer"}
+  - {codigo: N32, slug: othovir, nome: "Othovir", oficial: "othovir"}
+  - {codigo: N33, slug: ghelryn-foehammer, nome: "Ghelryn Foehammer", oficial: "ghelryn foehammer"}
+  - {codigo: N34, slug: eigerons-ghost, nome: "Eigeron's Ghost", oficial: "eigeron's ghost"}
+  - {codigo: N35, slug: hydia-moonmusk, nome: "Hydia Moonmusk", oficial: "hydia moonmusk"}
+  - {codigo: N36, slug: duchess-brimskarda, nome: "Duchess Brimskarda", oficial: "duchess briskarda"}
+  - {codigo: N37, slug: zaltember, nome: "Zaltember", oficial: "zaltember"}
+  - {codigo: N38, slug: maegera, nome: "Maegera, the Dawn Titan", oficial: "maegera the dawn titan"}
+  - {codigo: N39, slug: vaal, nome: "Vaal", oficial: "vaal"}
+  - {codigo: N40, slug: hellenhild, nome: "Hellenhild", oficial: "hellenhild"}
+  - {codigo: N41, slug: braxow, nome: "Braxow", oficial: "braxow"}
+  - {codigo: N42, slug: nimir, nome: "Nimir", oficial: "nimir"}
+  - {codigo: N43, slug: orlekto, nome: "Orlekto", oficial: "orlekto"}
+  - {codigo: N44, slug: vaasha, nome: "Vaasha", oficial: "vaasha"}
+  - {codigo: N45, slug: khaspere-drylund, nome: "Lord Khaspere Drylund", oficial: "khaspere drylund"}
+  - {codigo: N46, slug: pow-ming, nome: "Pow Ming", oficial: "pow ming"}
+  - {codigo: N47, slug: tholtz-daggerdark, nome: "Tholtz Daggerdark", oficial: "tholtz daggerdark"}

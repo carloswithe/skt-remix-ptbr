@@ -2,7 +2,7 @@
   "_id": "O0VACKnWHIuNHQo5",
   "name": "Vaasha",
   "type": "npc",
-  "img": "modules/skt-remix-ptbr/assets/tokens/vaasha.webp",
+  "img": "modules/skt-remix-ptbr/assets/art/npcs/n44-vaasha-retrato.webp",
   "system": {
     "identifier": "storm-giant",
     "abilities": {

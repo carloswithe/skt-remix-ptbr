@@ -2,7 +2,7 @@
   "_id": "ls0oDNGQxussEA80",
   "name": "Zephyros",
   "type": "npc",
-  "img": "modules/skt-remix-ptbr/assets/tokens/zephyros.webp",
+  "img": "modules/skt-remix-ptbr/assets/art/npcs/n01-zephyros-retrato.webp",
   "system": {
     "identifier": "cloud-giant",
     "abilities": {

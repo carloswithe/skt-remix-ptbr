@@ -2,7 +2,7 @@
   "_id": "daQcjA8d2qBPVLf7",
   "name": "Augrek Brighthelm",
   "type": "npc",
-  "img": "modules/skt-remix-ptbr/assets/tokens/augrek-brighthelm.webp",
+  "img": "modules/skt-remix-ptbr/assets/art/npcs/n16-augrek-brighthelm-retrato.webp",
   "system": {
     "identifier": "commoner",
     "abilities": {

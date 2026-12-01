@@ -2,7 +2,7 @@
   "_id": "eeb3xNqfMTjIcEjz",
   "name": "Zaltember",
   "type": "npc",
-  "img": "modules/skt-remix-ptbr/assets/tokens/zaltember.webp",
+  "img": "modules/skt-remix-ptbr/assets/art/npcs/n37-zaltember-retrato.webp",
   "system": {
     "identifier": "fire-giant",
     "abilities": {

@@ -2,7 +2,7 @@
   "_id": "iafefqanrpHSA5EG",
   "name": "Duchess Brimskarda",
   "type": "npc",
-  "img": "modules/skt-remix-ptbr/assets/tokens/duchess-briskarda.webp",
+  "img": "modules/skt-remix-ptbr/assets/art/npcs/n36-duchess-brimskarda-retrato.webp",
   "system": {
     "identifier": "fire-giant",
     "abilities": {

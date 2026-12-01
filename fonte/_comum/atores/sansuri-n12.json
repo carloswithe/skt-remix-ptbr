@@ -2,7 +2,7 @@
   "_id": "wJx5mQnlVG1TvBH6",
   "name": "Countess Sansuri (n12)",
   "type": "npc",
-  "img": "modules/skt-remix-ptbr/assets/tokens/countess-sansuri.webp",
+  "img": "modules/skt-remix-ptbr/assets/art/npcs/n12-countess-sansuri-retrato.webp",
   "system": {
     "identifier": "cloud-giant",
     "abilities": {

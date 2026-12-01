@@ -2,7 +2,7 @@
   "_id": "2Hy3Mao2MJTpuaVD",
   "name": "Miros Xelbrin",
   "type": "npc",
-  "img": "modules/skt-remix-ptbr/assets/tokens/miros-xelbrin.webp",
+  "img": "modules/skt-remix-ptbr/assets/art/npcs/n25-miros-xelbrin-retrato.webp",
   "system": {
     "identifier": "commoner",
     "abilities": {

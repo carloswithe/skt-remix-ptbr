@@ -2,7 +2,7 @@
   "_id": "oUkhmSugmAupawW9",
   "name": "Zi Liang",
   "type": "npc",
-  "img": "modules/skt-remix-ptbr/assets/tokens/zi-liang.webp",
+  "img": "modules/skt-remix-ptbr/assets/art/npcs/n24-zi-liang-retrato.webp",
   "system": {
     "identifier": "commoner",
     "abilities": {

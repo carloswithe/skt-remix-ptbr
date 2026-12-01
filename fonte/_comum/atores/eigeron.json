@@ -2,7 +2,7 @@
   "_id": "J1Rr20Crzt4tv0J2",
   "name": "Fantasma de Eigeron",
   "type": "npc",
-  "img": "modules/skt-remix-ptbr/assets/tokens/eigeron-s-ghost.webp",
+  "img": "modules/skt-remix-ptbr/assets/art/npcs/n34-eigerons-ghost-retrato.webp",
   "system": {
     "identifier": "ghost",
     "abilities": {

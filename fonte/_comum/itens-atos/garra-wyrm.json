@@ -1,0 +1,70 @@
+{
+  "_id": "CKBWgSQ6rjmUDj7F",
+  "name": "Garra da Runa Wyrm",
+  "type": "consumable",
+  "img": "icons/commodities/gems/pearl-natural.webp",
+  "system": {
+    "description": {
+      "value": "<p>Garra de dragão banhada em prata com a runa wyrm.</p><p><strong>Matadora</strong> (ação, 3 usos por amanhecer): um dragão a até 9 m faz resistência de Constituição ou fica vulnerável a todo dano até o fim do próximo turno dele.</p><p><strong>Escudo:</strong> resistência ao dano de sopros de dragão.</p><p><strong>Dádiva:</strong> em 8 horas, a garra vira uma esfera fixa de 30 m de raio onde dragões têm desvantagem em resistências e voam no máximo 3 m.</p>",
+      "chat": ""
+    },
+    "source": {
+      "book": "Livro, apêndice B"
+    },
+    "quantity": 1,
+    "weight": {
+      "value": 0.1,
+      "units": "lb"
+    },
+    "attunement": "required",
+    "equipped": false,
+    "rarity": "rare",
+    "identified": true,
+    "uses": {
+      "max": "",
+      "spent": 0,
+      "recovery": []
+    },
+    "damage": {
+      "base": {
+        "number": null,
+        "denomination": null,
+        "types": [],
+        "custom": {
+          "enabled": false
+        },
+        "scaling": {
+          "number": 1
+        }
+      },
+      "replace": false
+    },
+    "type": {
+      "value": "trinket",
+      "subtype": ""
+    },
+    "unidentified": {
+      "description": ""
+    },
+    "container": null,
+    "properties": [
+      "mgc"
+    ],
+    "magicalBonus": null,
+    "activities": {},
+    "attuned": false,
+    "identifier": "pearl-of-power"
+  },
+  "effects": [],
+  "folder": "7IuF32SCcWJDkctI",
+  "sort": 1000000,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "dnd5e",
+    "systemVersion": "6.1.2"
+  }
+}

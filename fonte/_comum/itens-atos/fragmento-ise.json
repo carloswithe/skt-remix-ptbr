@@ -1,0 +1,70 @@
+{
+  "_id": "CGLAztuAvmVWUkg7",
+  "name": "Fragmento da Runa Ise",
+  "type": "consumable",
+  "img": "icons/commodities/gems/pearl-natural.webp",
+  "system": {
+    "description": {
+      "value": "<p>Lâmina de gelo do tamanho de uma adaga com a runa ise acesa dentro.</p><p>Resistência a fogo. Ações, cada uma uma vez por descanso: congelar uma esfera de 3 m de raio de água; manto de gelo que anula o próximo golpe físico em 1 minuto; tempestade de gelo (CD 17).</p><p><strong>Dádiva:</strong> passa para um manto (resistência a fogo e vantagem em Furtividade na neve) ou botas (ignorar terreno difícil e andar sobre a água).</p>",
+      "chat": ""
+    },
+    "source": {
+      "book": "Livro, apêndice B"
+    },
+    "quantity": 1,
+    "weight": {
+      "value": 0.1,
+      "units": "lb"
+    },
+    "attunement": "required",
+    "equipped": false,
+    "rarity": "veryRare",
+    "identified": true,
+    "uses": {
+      "max": "",
+      "spent": 0,
+      "recovery": []
+    },
+    "damage": {
+      "base": {
+        "number": null,
+        "denomination": null,
+        "types": [],
+        "custom": {
+          "enabled": false
+        },
+        "scaling": {
+          "number": 1
+        }
+      },
+      "replace": false
+    },
+    "type": {
+      "value": "trinket",
+      "subtype": ""
+    },
+    "unidentified": {
+      "description": ""
+    },
+    "container": null,
+    "properties": [
+      "mgc"
+    ],
+    "magicalBonus": null,
+    "activities": {},
+    "attuned": false,
+    "identifier": "pearl-of-power"
+  },
+  "effects": [],
+  "folder": "7IuF32SCcWJDkctI",
+  "sort": 1000000,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "dnd5e",
+    "systemVersion": "6.1.2"
+  }
+}

@@ -1,0 +1,70 @@
+{
+  "_id": "nAlZDhFSumC3FXQG",
+  "name": "Diamante da Runa Stig",
+  "type": "consumable",
+  "img": "modules/skt-remix-ptbr/assets/art/itens/it-01-diamante-stig.webp",
+  "system": {
+    "description": {
+      "value": "<p>Esfera de diamante com a runa stig (luz) ardendo dentro. Está no altar do templo de Grumbar.</p><p>Resistência a dano radiante. Ação, uma vez por descanso: farol da esperança.</p><p><strong>Explosão cegante</strong> (ação, descanso): raio de 9 m, Constituição CD 17 ou cego por 1 minuto, repetindo no fim de cada turno.</p><p>Ação: luz plena em 18 m e penumbra por mais 18 m, ou apenas 1,5 m de cada.</p><p><strong>Dádiva:</strong> em 8 horas, a runa passa para uma arma ou tocha, e o diamante se desfaz.</p>",
+      "chat": ""
+    },
+    "source": {
+      "book": "Suplemento"
+    },
+    "quantity": 1,
+    "weight": {
+      "value": 0.1,
+      "units": "lb"
+    },
+    "attunement": "required",
+    "equipped": false,
+    "rarity": "rare",
+    "identified": true,
+    "uses": {
+      "max": "",
+      "spent": 0,
+      "recovery": []
+    },
+    "damage": {
+      "base": {
+        "number": null,
+        "denomination": null,
+        "types": [],
+        "custom": {
+          "enabled": false
+        },
+        "scaling": {
+          "number": 1
+        }
+      },
+      "replace": false
+    },
+    "type": {
+      "value": "trinket",
+      "subtype": ""
+    },
+    "unidentified": {
+      "description": ""
+    },
+    "container": null,
+    "properties": [
+      "mgc"
+    ],
+    "magicalBonus": null,
+    "activities": {},
+    "attuned": false,
+    "identifier": "pearl-of-power"
+  },
+  "effects": [],
+  "folder": "7IuF32SCcWJDkctI",
+  "sort": 1000000,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "dnd5e",
+    "systemVersion": "6.1.2"
+  }
+}

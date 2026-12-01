@@ -166,6 +166,24 @@
    "sorting": "a",
    "sort": 0,
    "color": null
+  },
+  {
+   "_id": "c8cwIYltCqHal9Zt",
+   "name": "SKT",
+   "type": "Item",
+   "folder": null,
+   "sorting": "a",
+   "sort": 0,
+   "color": null
+  },
+  {
+   "_id": "7IuF32SCcWJDkctI",
+   "name": "Apêndice B e suplemento",
+   "type": "Item",
+   "folder": "c8cwIYltCqHal9Zt",
+   "sorting": "a",
+   "sort": 0,
+   "color": null
   }
  ],
  "actors": [
@@ -219,7 +237,11 @@
   "../_comum/atores/young-silver-dragon.json",
   "../_comum/atores/young-white-dragon.json"
  ],
- "items": [],
+ "items": [
+  "../_comum/itens-atos/fragmento-ise.json",
+  "../_comum/itens-atos/machado-de-gurt.json",
+  "../_comum/itens-atos/opala-ild.json"
+ ],
  "journal": [
   {
    "_id": "xNkZpoBvjM1bsf85",
@@ -3435,7 +3457,7 @@
      },
      "text": {
       "format": 1,
-      "content": "<p>RV01, RV02, RV03 e RV10. Conhece a forma geral do Eye (menos os túneis das aranhas) e identifica a runa ise. Não sabe das armadilhas.</p>"
+      "content": "<p>RV01, RV02, RV03 e RV10. Conhece a forma geral do Eye (menos os túneis das aranhas) e identifica a runa ise. Não sabe das armadilhas.</p>\n<p><strong>Itens:</strong> @UUID[Item.96ZdLqQuRmGXNYub]{Machado de Gurt}.</p>"
      },
      "sort": 300000,
      "ownership": {
@@ -3608,7 +3630,7 @@
      },
      "text": {
       "format": 1,
-      "content": "<p><strong>Resumo.</strong> Quartos meio desmoronados. Uma sacola num leito tem 1d4 itens de gigante, o fragmento da runa Ise e três cabeças de anões congeladas.</p>"
+      "content": "<p><strong>Resumo.</strong> Quartos meio desmoronados. Uma sacola num leito tem 1d4 itens de gigante, o fragmento da runa Ise e três cabeças de anões congeladas.</p>\n<p><strong>Itens:</strong> @UUID[Item.CGLAztuAvmVWUkg7]{Fragmento da Runa Ise}.</p>"
      },
      "sort": 900000,
      "ownership": {
@@ -3625,7 +3647,7 @@
      },
      "text": {
       "format": 1,
-      "content": "<p><strong>Resumo.</strong> Câmara blindada contra adivinhação, alcançada só pelo arco.</p>\n<p><strong>O que está aqui.</strong> O cadáver de Eigeron e seu @UUID[Actor.J1Rr20Crzt4tv0J2]{fantasma}, que se ergue se chegarem a 3 m. Peitoral de ouro. Um círculo de runas no chão é o oráculo (@UUID[JournalEntry.cX86uVL2v9rmx1NF]{J3.10 O Oráculo}). O arco de volta fecha com o outro.</p>"
+      "content": "<p><strong>Resumo.</strong> Câmara blindada contra adivinhação, alcançada só pelo arco.</p>\n<p><strong>O que está aqui.</strong> O cadáver de Eigeron e seu @UUID[Actor.J1Rr20Crzt4tv0J2]{fantasma}, que se ergue se chegarem a 3 m. Peitoral de ouro. Um círculo de runas no chão é o oráculo (@UUID[JournalEntry.cX86uVL2v9rmx1NF]{J3.10 O Oráculo}). O arco de volta fecha com o outro.</p>\n<p><strong>Itens:</strong> @UUID[Item.HmqykztlO5ZUwYBr]{Opala da Runa Ild}.</p>"
      },
      "sort": 1000000,
      "ownership": {

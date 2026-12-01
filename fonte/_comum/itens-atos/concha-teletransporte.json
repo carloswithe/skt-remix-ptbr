@@ -1,0 +1,70 @@
+{
+  "_id": "5r1NanrHZKriDuvR",
+  "name": "Concha de Teletransporte",
+  "type": "consumable",
+  "img": "icons/commodities/gems/pearl-natural.webp",
+  "system": {
+    "description": {
+      "value": "<p>Concha enorme (75 cm, 9 kg) com a runa uvar. Cada lorde gigante tem uma.</p><p>Como ação, ao soprar, leva quem estiver sintonizado e o grupo ao destino fixo gravado nela, sem erro. Neste módulo, o destino é Turbilhão. Só funciona de novo depois do amanhecer.</p>",
+      "chat": ""
+    },
+    "source": {
+      "book": "Livro, apêndice B"
+    },
+    "quantity": 1,
+    "weight": {
+      "value": 0.1,
+      "units": "lb"
+    },
+    "attunement": "required",
+    "equipped": false,
+    "rarity": "rare",
+    "identified": true,
+    "uses": {
+      "max": "",
+      "spent": 0,
+      "recovery": []
+    },
+    "damage": {
+      "base": {
+        "number": null,
+        "denomination": null,
+        "types": [],
+        "custom": {
+          "enabled": false
+        },
+        "scaling": {
+          "number": 1
+        }
+      },
+      "replace": false
+    },
+    "type": {
+      "value": "trinket",
+      "subtype": ""
+    },
+    "unidentified": {
+      "description": ""
+    },
+    "container": null,
+    "properties": [
+      "mgc"
+    ],
+    "magicalBonus": null,
+    "activities": {},
+    "attuned": false,
+    "identifier": "pearl-of-power"
+  },
+  "effects": [],
+  "folder": "7IuF32SCcWJDkctI",
+  "sort": 1000000,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "dnd5e",
+    "systemVersion": "6.1.2"
+  }
+}

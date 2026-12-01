@@ -175,6 +175,24 @@
    "sorting": "a",
    "sort": 0,
    "color": null
+  },
+  {
+   "_id": "c8cwIYltCqHal9Zt",
+   "name": "SKT",
+   "type": "Item",
+   "folder": null,
+   "sorting": "a",
+   "sort": 0,
+   "color": null
+  },
+  {
+   "_id": "7IuF32SCcWJDkctI",
+   "name": "Apêndice B e suplemento",
+   "type": "Item",
+   "folder": "c8cwIYltCqHal9Zt",
+   "sorting": "a",
+   "sort": 0,
+   "color": null
   }
  ],
  "actors": [
@@ -192,7 +210,11 @@
   "../_comum/atores/thullen.json",
   "../_comum/atores/water-elemental.json"
  ],
- "items": [],
+ "items": [
+  "../_comum/itens-atos/bandeira-krig.json",
+  "../_comum/itens-atos/concha-teletransporte.json",
+  "../_comum/itens-atos/orbe-de-navegacao.json"
+ ],
  "journal": [
   {
    "_id": "CUVCM3dBZxsP8VFL",
@@ -463,7 +485,7 @@
      },
      "text": {
       "format": 1,
-      "content": "<p><strong>Pegadinha:</strong> a concha está numa arca secreta de Leomund que só Sansuri invoca. A máscara vale 250 po como arte. Livro p. 189 e 194.</p>"
+      "content": "<p><strong>Pegadinha:</strong> a concha está numa arca secreta de Leomund que só Sansuri invoca. A máscara vale 250 po como arte. Livro p. 189 e 194.</p>\n<p><strong>Itens:</strong> @UUID[Item.JWt7ahFurUy97Gjj]{Bandeira da Runa Krig}, @UUID[Item.coAzdoLkbPBg2Zx4]{Orbe de Navegação}, @UUID[Item.5r1NanrHZKriDuvR]{Concha de Teletransporte}.</p>"
      },
      "sort": 1600000,
      "ownership": {

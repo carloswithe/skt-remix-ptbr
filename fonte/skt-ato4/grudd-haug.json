@@ -229,6 +229,24 @@
    "sorting": "a",
    "sort": 0,
    "color": null
+  },
+  {
+   "_id": "c8cwIYltCqHal9Zt",
+   "name": "SKT",
+   "type": "Item",
+   "folder": null,
+   "sorting": "a",
+   "sort": 0,
+   "color": null
+  },
+  {
+   "_id": "7IuF32SCcWJDkctI",
+   "name": "Apêndice B e suplemento",
+   "type": "Item",
+   "folder": "c8cwIYltCqHal9Zt",
+   "sorting": "a",
+   "sort": 0,
+   "color": null
   }
  ],
  "actors": [
@@ -252,7 +270,10 @@
   "../_comum/atores/wolf.json",
   "../_comum/atores/wyvern.json"
  ],
- "items": [],
+ "items": [
+  "../_comum/itens-atos/concha-teletransporte.json",
+  "../_comum/itens-atos/malhete-venn.json"
+ ],
  "journal": [
   {
    "_id": "Kojs2gJX9lPWtu7X",
@@ -625,7 +646,7 @@
      },
      "text": {
       "format": 1,
-      "content": "<p>A concha de Guh e os objetos de valor ficam no \"trono\" dela. Cada estrado das cavernas tem uma sacola com moedas. Valores: livro p. 142 a 146.</p>\n<p><strong>Vitória sem combate:</strong> envenenar ou subornar com comida, soltar a represa, virar os maridos contra ela.</p>"
+      "content": "<p>A concha de Guh e os objetos de valor ficam no \"trono\" dela. Cada estrado das cavernas tem uma sacola com moedas. Valores: livro p. 142 a 146.</p>\n<p><strong>Vitória sem combate:</strong> envenenar ou subornar com comida, soltar a represa, virar os maridos contra ela.</p>\n<p><strong>Itens:</strong> @UUID[Item.hbjvl1JPJroEyFKS]{Malhete da Runa Venn}, @UUID[Item.5r1NanrHZKriDuvR]{Concha de Teletransporte}.</p>"
      },
      "sort": 2200000,
      "ownership": {

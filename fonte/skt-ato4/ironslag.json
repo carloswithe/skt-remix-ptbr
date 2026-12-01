@@ -184,6 +184,24 @@
    "sorting": "a",
    "sort": 0,
    "color": null
+  },
+  {
+   "_id": "c8cwIYltCqHal9Zt",
+   "name": "SKT",
+   "type": "Item",
+   "folder": null,
+   "sorting": "a",
+   "sort": 0,
+   "color": null
+  },
+  {
+   "_id": "7IuF32SCcWJDkctI",
+   "name": "Apêndice B e suplemento",
+   "type": "Item",
+   "folder": "c8cwIYltCqHal9Zt",
+   "sorting": "a",
+   "sort": 0,
+   "color": null
   }
  ],
  "actors": [
@@ -206,7 +224,12 @@
   "../_comum/atores/zalto-n12.json",
   "../_comum/atores/zalto-n8.json"
  ],
- "items": [],
+ "items": [
+  "../_comum/itens-atos/bastao-do-vonindod.json",
+  "../_comum/itens-atos/concha-teletransporte.json",
+  "../_comum/itens-atos/lingote-skold.json",
+  "../_comum/itens-atos/opala-ild.json"
+ ],
  "journal": [
   {
    "_id": "4RNripwqxjYOvJy0",
@@ -494,7 +517,7 @@
      },
      "text": {
       "format": 1,
-      "content": "<p>A concha está com Zalto. A carta dele aos outros lordes está em @UUID[JournalEntry.TiDYr30okKuzvQ6h]{H-04 Carta de Zalto aos lordes}.</p>"
+      "content": "<p>A concha está com Zalto. A carta dele aos outros lordes está em @UUID[JournalEntry.TiDYr30okKuzvQ6h]{H-04 Carta de Zalto aos lordes}.</p>\n<p><strong>Itens:</strong> @UUID[Item.LZlVVomI5ecnFEZj]{Lingote da Runa Skold}, @UUID[Item.HmqykztlO5ZUwYBr]{Opala da Runa Ild}, @UUID[Item.TUV7nzYBbDmmbk0W]{Bastão do Vonindod}, @UUID[Item.5r1NanrHZKriDuvR]{Concha de Teletransporte}.</p>"
      },
      "sort": 1700000,
      "ownership": {

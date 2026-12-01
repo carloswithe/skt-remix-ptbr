@@ -166,6 +166,24 @@
    "sorting": "a",
    "sort": 0,
    "color": null
+  },
+  {
+   "_id": "c8cwIYltCqHal9Zt",
+   "name": "SKT",
+   "type": "Item",
+   "folder": null,
+   "sorting": "a",
+   "sort": 0,
+   "color": null
+  },
+  {
+   "_id": "7IuF32SCcWJDkctI",
+   "name": "Apêndice B e suplemento",
+   "type": "Item",
+   "folder": "c8cwIYltCqHal9Zt",
+   "sorting": "a",
+   "sort": 0,
+   "color": null
   }
  ],
  "actors": [
@@ -184,7 +202,12 @@
   "../_comum/atores/oozasis.json",
   "../_comum/atores/ulmay.json"
  ],
- "items": [],
+ "items": [
+  "../_comum/itens-atos/calice-de-ouro.json",
+  "../_comum/itens-atos/concha-teletransporte.json",
+  "../_comum/itens-atos/diamante-stig.json",
+  "../_comum/itens-atos/flame-tongue-de-ayla.json"
+ ],
  "journal": [
   {
    "_id": "JWayTHEe4dyeOIiU",
@@ -659,7 +682,7 @@
      },
      "text": {
       "format": 1,
-      "content": "<p>A falchion flame tongue (que encolhe para quem se sintoniza), a concha de teletransporte no cinto de Ayla e o diamante do turbante (7.500 po).</p>"
+      "content": "<p>A falchion flame tongue (que encolhe para quem se sintoniza), a concha de teletransporte no cinto de Ayla e o diamante do turbante (7.500 po).</p>\n<p><strong>Itens:</strong> @UUID[Item.nAlZDhFSumC3FXQG]{Diamante da Runa Stig}, @UUID[Item.A4Snd79pUgQmy661]{Língua de Fogo de Ayla}, @UUID[Item.gnbHChUyB49hALwk]{Cálice de ouro de Ulmay}, @UUID[Item.5r1NanrHZKriDuvR]{Concha de Teletransporte}.</p>"
      },
      "sort": 2600000,
      "ownership": {

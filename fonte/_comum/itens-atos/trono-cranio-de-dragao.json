@@ -1,0 +1,70 @@
+{
+  "_id": "6W1rrDwPvFo90U1U",
+  "name": "Trono do Crânio de Dragão",
+  "type": "consumable",
+  "img": "icons/commodities/gems/pearl-natural.webp",
+  "system": {
+    "description": {
+      "value": "<p>Trono de obsidiana flutuante sobre quatro crânios de dragões azuis anciões. Fica na sala do trono.</p><p>Quem se sentar sem um Cetro Regente fica paralisado num campo de força.</p><p>Com o cetro: voa 9 m e atravessa pedra. 9 cargas ao amanhecer. 1: relâmpago (CD 19, 14d6). 2: globo de invulnerabilidade. 3: dragão azul espectral por 1 minuto, com uma mordida e duas garras no fim do seu turno.</p><p>Só se destrói quebrando cinco Cetros Regentes sobre ele ao mesmo tempo.</p>",
+      "chat": ""
+    },
+    "source": {
+      "book": "Livro, apêndice B"
+    },
+    "quantity": 1,
+    "weight": {
+      "value": 0.1,
+      "units": "lb"
+    },
+    "attunement": "",
+    "equipped": false,
+    "rarity": "artifact",
+    "identified": true,
+    "uses": {
+      "max": "",
+      "spent": 0,
+      "recovery": []
+    },
+    "damage": {
+      "base": {
+        "number": null,
+        "denomination": null,
+        "types": [],
+        "custom": {
+          "enabled": false
+        },
+        "scaling": {
+          "number": 1
+        }
+      },
+      "replace": false
+    },
+    "type": {
+      "value": "trinket",
+      "subtype": ""
+    },
+    "unidentified": {
+      "description": ""
+    },
+    "container": null,
+    "properties": [
+      "mgc"
+    ],
+    "magicalBonus": null,
+    "activities": {},
+    "attuned": false,
+    "identifier": "pearl-of-power"
+  },
+  "effects": [],
+  "folder": "7IuF32SCcWJDkctI",
+  "sort": 1000000,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "dnd5e",
+    "systemVersion": "6.1.2"
+  }
+}

@@ -27,6 +27,10 @@ Image.MAX_IMAGE_PIXELS = 120_000_000
 
 ATORES = {p.stem: json.loads(p.read_text(encoding="utf-8")) for p in (FONTE / "_comum" / "atores").glob("*.json")}
 ITENS = {p.stem: json.loads(p.read_text(encoding="utf-8")) for p in (FONTE / "_comum" / "itens").glob("*.json")}
+ITENS_ATOS = {p.stem: json.loads(p.read_text(encoding="utf-8"))
+              for p in (FONTE / "_comum" / "itens-atos").glob("*.json")}
+TESOURO_ATO1 = sorted(ITENS)
+ITENS.update(ITENS_ATOS)
 ATORES_APELIDOS = {"dwarf": "anao-escudo"}
 PLAYLISTS = ["Cidade", "Estrada", "Ermo gelado", "Floresta", "Pântano", "Caverna", "Deserto", "Mar",
              "Salão de gigantes", "Combate", "Combate de chefe", "Dragão se aproxima", "Mistério", "Descanso"]
@@ -353,6 +357,27 @@ def pastas(ato: str, tipos: dict[str, list[str]]) -> tuple[list[dict], dict]:
     return docs, ids
 
 
+def itens_citados(textos: dict, journals: list[str]) -> list[str]:
+    citados = set()
+    for codigo in journals:
+        for _slug, _titulo, texto in textos[codigo]["paginas"]:
+            citados.update(re.findall(r"\[\[item:([^\]|]+)", texto))
+    return sorted(citados & set(ITENS_ATOS))
+
+
+def com_itens(colecoes: dict, textos: dict, journals: list[str]) -> dict:
+    """Soma à aventura os itens citados nos journals e a pasta deles."""
+    citados = itens_citados(textos, journals)
+    if not citados:
+        return colecoes
+    raiz = pasta("Item", "SKT", "Item|SKT")
+    folha = pasta("Item", "Apêndice B e suplemento", "item|apendice", raiz["_id"])
+    existentes = {d["_id"] for d in colecoes["folders"]}
+    colecoes["folders"] = colecoes["folders"] + [d for d in (raiz, folha) if d["_id"] not in existentes]
+    colecoes["items"] = colecoes.get("items", []) + [f"../_comum/itens-atos/{s}.json" for s in citados]
+    return colecoes
+
+
 def gravar(pacote: str, doc: dict) -> None:
     destino = FONTE / pacote / f"{pacote}.json"
     destino.parent.mkdir(parents=True, exist_ok=True)
@@ -417,7 +442,7 @@ def main() -> None:
                     "Os tokens entram escondidos.</p>", 100,
                     folders=docs_pastas,
                     actors=[f"../_comum/atores/{s}.json" for s in atores_do_ato(1)],
-                    items=[f"../_comum/itens/{s}.json" for s in sorted(ITENS)],
+                    items=[f"../_comum/itens/{s}.json" for s in TESOURO_ATO1],
                     journal=journals + [h02], scenes=cenas)
     ato1["img"] = f"{ASSETS}/art/capas/capa-ato1.webp"
     ato1["caption"] = "<p>Níveis 1 a 5</p>"
@@ -444,11 +469,13 @@ def main() -> None:
     handouts = [com_imagem(montar_journal(c, textos[c], lig, ids["JournalEntry"]), c, textos[c]["nome"], a)
                 for c, a in (("H-07", "art/handouts/h-07-convite-amphail.webp"), ("H-11", "art/handouts/h-11-procurado.webp"))]
     cenas = [cena_geral(c, v, textos, ids["Scene"]) for c, v in cidades.items()]
+    extras2 = com_itens({"folders": docs_pastas}, textos, ["J2.0", "J2.1", "J2.2", "J2.3", "J2.4", "J2.5"])
+    docs_pastas = extras2["folders"]
     ato2 = aventura("ato2", "SKT 2: Rumores",
                     "<p>Níveis 5 a 6. Comece por J2.0. Três cidades como mapas gerais; os tokens entram escondidos.</p>",
                     200, folders=docs_pastas,
                     actors=[f"../_comum/atores/{s}.json" for s in atores_do_ato(2) + compartilhados],
-                    journal=journals + handouts, scenes=cenas)
+                    journal=journals + handouts, scenes=cenas, items=extras2.get("items", []))
     if (MODULO / "assets" / "art" / "capas" / "capa-ato2.webp").is_file():
         ato2["img"] = f"{ASSETS}/art/capas/capa-ato2.webp"
     ato2["caption"] = "<p>Níveis 5 a 6</p>"
@@ -493,11 +520,14 @@ def main() -> None:
     tabelas = tabelas_ato3(ids["RollTable"])
     m02 = macro("M-02", "M-02 Trecho de viagem",
                 (RAIZ / "scripts" / "macros" / "M-02.js").read_text(encoding="utf-8"), ids["Macro"])
+    extras3 = com_itens({"folders": docs_pastas}, textos,
+                        ["J3.1", "J3.2", "J3.4", "J3.5", "J3.6", "J3.7", "J3.8", "J3.9", "J3.10", "J3.11", "J3.12"])
+    docs_pastas = extras3["folders"]
     ato3 = aventura("ato3", "SKT 3: Fronteira Selvagem",
                     "<p>Níveis 6 a 7. Atlas, tabelas, montes espirituais, Eye of the All-Father e dirigível.</p>",
                     300, folders=docs_pastas,
                     actors=[f"../_comum/atores/{s}.json" for s in atores_do_ato(3)],
-                    journal=journals, scenes=cenas, tables=tabelas, macros=[m02])
+                    journal=journals, scenes=cenas, tables=tabelas, macros=[m02], items=extras3.get("items", []))
     if (MODULO / "assets" / "art" / "capas" / "capa-ato3.webp").is_file():
         ato3["img"] = f"{ASSETS}/art/capas/capa-ato3.webp"
     ato3["caption"] = "<p>Níveis 6 a 7</p>"

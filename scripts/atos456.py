@@ -366,6 +366,7 @@ def montar(textos: dict, nomes_cenas: dict) -> list[dict]:
             colecoes["tables"] = do_covil
         if ato == 4:
             colecoes["macros"] = [ajuste | {"folder": ids["Macro"]}]
+        colecoes = m.com_itens(colecoes, textos, journals)
         doc = aventura(chave if ato == 4 else f"ato{ato}", nome, descricao, ordem, **colecoes)
         capa = f"art/capas/capa-ato{ato}.webp"
         if (m.MODULO / "assets" / capa).is_file():

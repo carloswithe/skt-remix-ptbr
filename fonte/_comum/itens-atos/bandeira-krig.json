@@ -1,0 +1,70 @@
+{
+  "_id": "JWt7ahFurUy97Gjj",
+  "name": "Bandeira da Runa Krig",
+  "type": "consumable",
+  "img": "icons/commodities/gems/pearl-natural.webp",
+  "system": {
+    "description": {
+      "value": "<p>Estandarte de pano vermelho com a runa krig (guerra), de 1,5 x 1 m.</p><p><strong>Coragem</strong> (ação bônus, 10 min): você e aliados a 6 m não ficam amedrontados.</p><p><strong>Sentinela:</strong> você vê criaturas invisíveis a até 6 m da bandeira, na linha de visão.</p><p><strong>Escudo</strong> (ação bônus, 1 min): ataques à distância contra você e aliados a 6 m têm desvantagem.</p><p>Coragem e Escudo recarregam num descanso curto ou longo.</p><p><strong>Dádiva:</strong> em 8 horas, grave a runa no chão e a bandeira se desfaz numa esfera fixa de 150 m de raio: as criaturas escolhidas ficam imunes a medo e ganham +1 na CA e nos ataques.</p>",
+      "chat": ""
+    },
+    "source": {
+      "book": "Livro, apêndice B"
+    },
+    "quantity": 1,
+    "weight": {
+      "value": 0.1,
+      "units": "lb"
+    },
+    "attunement": "required",
+    "equipped": false,
+    "rarity": "rare",
+    "identified": true,
+    "uses": {
+      "max": "",
+      "spent": 0,
+      "recovery": []
+    },
+    "damage": {
+      "base": {
+        "number": null,
+        "denomination": null,
+        "types": [],
+        "custom": {
+          "enabled": false
+        },
+        "scaling": {
+          "number": 1
+        }
+      },
+      "replace": false
+    },
+    "type": {
+      "value": "trinket",
+      "subtype": ""
+    },
+    "unidentified": {
+      "description": ""
+    },
+    "container": null,
+    "properties": [
+      "mgc"
+    ],
+    "magicalBonus": null,
+    "activities": {},
+    "attuned": false,
+    "identifier": "pearl-of-power"
+  },
+  "effects": [],
+  "folder": "7IuF32SCcWJDkctI",
+  "sort": 1000000,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "dnd5e",
+    "systemVersion": "6.1.2"
+  }
+}

@@ -184,6 +184,24 @@
    "sorting": "a",
    "sort": 0,
    "color": null
+  },
+  {
+   "_id": "c8cwIYltCqHal9Zt",
+   "name": "SKT",
+   "type": "Item",
+   "folder": null,
+   "sorting": "a",
+   "sort": 0,
+   "color": null
+  },
+  {
+   "_id": "7IuF32SCcWJDkctI",
+   "name": "Apêndice B e suplemento",
+   "type": "Item",
+   "folder": "c8cwIYltCqHal9Zt",
+   "sorting": "a",
+   "sort": 0,
+   "color": null
   }
  ],
  "actors": [
@@ -204,7 +222,10 @@
   "../_comum/atores/tribal-warrior.json",
   "../_comum/atores/xama-uthgardt.json"
  ],
- "items": [],
+ "items": [
+  "../_comum/itens-atos/concha-teletransporte.json",
+  "../_comum/itens-atos/orbe-stein.json"
+ ],
  "journal": [
   {
    "_id": "MmOhUuMrgADCZtms",
@@ -577,7 +598,7 @@
      },
      "text": {
       "format": 1,
-      "content": "<p>A concha está com Kayalithica. A clava de adamantina não tem bônus mágico, mas muda de tamanho para quem se sintoniza. A carta dela a Storvald está em @UUID[JournalEntry.8kEm0F6fo9DyoaMQ]{H-05 Mensagem de Kayalithica a Storvald}. Livro p. 155.</p>"
+      "content": "<p>A concha está com Kayalithica. A clava de adamantina não tem bônus mágico, mas muda de tamanho para quem se sintoniza. A carta dela a Storvald está em @UUID[JournalEntry.8kEm0F6fo9DyoaMQ]{H-05 Mensagem de Kayalithica a Storvald}. Livro p. 155.</p>\n<p><strong>Itens:</strong> @UUID[Item.ncfxMv7URtMtrc10]{Orbe da Runa Stein}, @UUID[Item.5r1NanrHZKriDuvR]{Concha de Teletransporte}.</p>"
      },
      "sort": 2200000,
      "ownership": {

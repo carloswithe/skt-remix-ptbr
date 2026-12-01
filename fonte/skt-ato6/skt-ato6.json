@@ -130,6 +130,24 @@
    "sorting": "a",
    "sort": 0,
    "color": null
+  },
+  {
+   "_id": "c8cwIYltCqHal9Zt",
+   "name": "SKT",
+   "type": "Item",
+   "folder": null,
+   "sorting": "a",
+   "sort": 0,
+   "color": null
+  },
+  {
+   "_id": "7IuF32SCcWJDkctI",
+   "name": "Apêndice B e suplemento",
+   "type": "Item",
+   "folder": "c8cwIYltCqHal9Zt",
+   "sorting": "a",
+   "sort": 0,
+   "color": null
   }
  ],
  "actors": [
@@ -140,7 +158,10 @@
   "../_comum/atores/shaxan.json",
   "../_comum/atores/wormling.json"
  ],
- "items": [],
+ "items": [
+  "../_comum/itens-atos/garra-wyrm.json",
+  "../_comum/itens-atos/pocao-tamanho-gigante.json"
+ ],
  "journal": [
   {
    "_id": "M6bio3F1QMPqXQYE",
@@ -173,7 +194,7 @@
      },
      "text": {
       "format": 1,
-      "content": "<p>Os gigantes oferecem poções de tamanho gigante e a <em>claw of the wyrm rune</em>. Regras: livro p. 227 e 228 (conferir).</p>"
+      "content": "<p>Os gigantes oferecem poções de tamanho gigante e a <em>claw of the wyrm rune</em>. Regras: livro p. 227 e 228 (conferir).</p>\n<p><strong>Itens:</strong> @UUID[Item.OqImTRThatmwoqTm]{Poção do Tamanho de Gigante}.</p>"
      },
      "sort": 200000,
      "ownership": {
@@ -366,7 +387,7 @@
      },
      "text": {
       "format": 1,
-      "content": "<p>O tesouro guarda seis sarcófagos, @UUID[Actor.hDqF1yGoGRriw2cr]{elementais do ar} e @UUID[Actor.T5iTtwWDbmEBMsbF]{Shaxan Kazraat (senhor das múmias)}.</p>"
+      "content": "<p>O tesouro guarda seis sarcófagos, @UUID[Actor.hDqF1yGoGRriw2cr]{elementais do ar} e @UUID[Actor.T5iTtwWDbmEBMsbF]{Shaxan Kazraat (senhor das múmias)}.</p>\n<p><strong>Itens:</strong> @UUID[Item.CKBWgSQ6rjmUDj7F]{Garra da Runa Wyrm}.</p>"
      },
      "sort": 100000,
      "ownership": {

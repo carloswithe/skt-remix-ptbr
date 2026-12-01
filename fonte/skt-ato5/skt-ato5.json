@@ -139,6 +139,24 @@
    "sorting": "a",
    "sort": 0,
    "color": null
+  },
+  {
+   "_id": "c8cwIYltCqHal9Zt",
+   "name": "SKT",
+   "type": "Item",
+   "folder": null,
+   "sorting": "a",
+   "sort": 0,
+   "color": null
+  },
+  {
+   "_id": "7IuF32SCcWJDkctI",
+   "name": "Apêndice B e suplemento",
+   "type": "Item",
+   "folder": "c8cwIYltCqHal9Zt",
+   "sorting": "a",
+   "sort": 0,
+   "color": null
   }
  ],
  "actors": [
@@ -169,7 +187,11 @@
   "../_comum/atores/uthor.json",
   "../_comum/atores/vaal.json"
  ],
- "items": [],
+ "items": [
+  "../_comum/itens-atos/cetro-korolnor.json",
+  "../_comum/itens-atos/robe-das-serpentes.json",
+  "../_comum/itens-atos/trono-cranio-de-dragao.json"
+ ],
  "journal": [
   {
    "_id": "zIetg21vq7K66ABk",
@@ -412,7 +434,7 @@
      },
      "text": {
       "format": 1,
-      "content": "<p>@UUID[Actor.zAQ74cXtSz618VMv]{Princess Serissa} governa na ausência do pai. 200 PV, gibão de peles e um martelo feito de mastro. Usa o Cetro de Korolnor como pingente. Livro p. 211.</p>"
+      "content": "<p>@UUID[Actor.zAQ74cXtSz618VMv]{Princess Serissa} governa na ausência do pai. 200 PV, gibão de peles e um martelo feito de mastro. Usa o Cetro de Korolnor como pingente. Livro p. 211.</p>\n<p><strong>Itens:</strong> @UUID[Item.u1uIjVRSYbEv2bCw]{Cetro de Korolnor}, @UUID[Item.6W1rrDwPvFo90U1U]{Trono do Crânio de Dragão}.</p>"
      },
      "sort": 100000,
      "ownership": {
@@ -713,7 +735,7 @@
      },
      "text": {
       "format": 1,
-      "content": "<p>Cassino flutuante de @UUID[Actor.jmNhVUWfqJ29kHSy]{Lord Khaspere Drylund}, com três conveses na cena @UUID[Scene.xxZUuVwdJ9GwgB6o]{S5-04 · Grande Dama}. Os convidados jantam, conversam e jogam sob o olhar de @UUID[Actor.eGLCb0XkFAtzhGky]{Pow Ming}, banqueira e chefe de segurança. O capitão é @UUID[Actor.xbwL7KrZ3fe276Hn]{Captain Nelvin Storn}, com oito @UUID[Actor.37w58rEmJDZGZDdJ]{marinheiros}, além de remadores e criados. Livro p. 218.</p>"
+      "content": "<p>Cassino flutuante de @UUID[Actor.jmNhVUWfqJ29kHSy]{Lord Khaspere Drylund}, com três conveses na cena @UUID[Scene.xxZUuVwdJ9GwgB6o]{S5-04 · Grande Dama}. Os convidados jantam, conversam e jogam sob o olhar de @UUID[Actor.eGLCb0XkFAtzhGky]{Pow Ming}, banqueira e chefe de segurança. O capitão é @UUID[Actor.xbwL7KrZ3fe276Hn]{Captain Nelvin Storn}, com oito @UUID[Actor.37w58rEmJDZGZDdJ]{marinheiros}, além de remadores e criados. Livro p. 218.</p>\n<p><strong>Itens:</strong> @UUID[Item.UDyWZTKJAP7Z1nro]{Robe das Serpentes}.</p>"
      },
      "sort": 100000,
      "ownership": {

@@ -157,6 +157,24 @@
    "sorting": "a",
    "sort": 0,
    "color": null
+  },
+  {
+   "_id": "c8cwIYltCqHal9Zt",
+   "name": "SKT",
+   "type": "Item",
+   "folder": null,
+   "sorting": "a",
+   "sort": 0,
+   "color": null
+  },
+  {
+   "_id": "7IuF32SCcWJDkctI",
+   "name": "Apêndice B e suplemento",
+   "type": "Item",
+   "folder": "c8cwIYltCqHal9Zt",
+   "sorting": "a",
+   "sort": 0,
+   "color": null
   }
  ],
  "actors": [
@@ -207,7 +225,10 @@
   "../_comum/atores/goblin.json",
   "../_comum/atores/ogre.json"
  ],
- "items": [],
+ "items": [
+  "../_comum/itens-atos/bastao-do-vonindod.json",
+  "../_comum/itens-atos/pedra-de-sangue.json"
+ ],
  "journal": [
   {
    "_id": "2SuagCNrgJTc0Ztr",
@@ -362,7 +383,7 @@
      },
      "text": {
       "format": 1,
-      "content": "<table>\n<thead>\n<tr>\n<th>Sobrevivente</th>\n<th>Missão</th>\n<th>Recompensa e continuação</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>Augrek</td>\n<td>Pedir reforços ao clã Brighthelm em Ironmaster</td>\n<td>Gwert dá 100 po em gemas a cada um e sugere Fireshear (treino de grifo)</td>\n</tr>\n<tr>\n<td>Sirac</td>\n<td>Confessa ser filho de Artus Cimber; procurar a família nobre de Waterdeep ligada ao pai (provável Roaringhorn, conferir)</td>\n<td>Lorde Zelraun dá um item da Tabela B a cada um</td>\n</tr>\n<tr>\n<td>Duvessa</td>\n<td>Carta à tia, a capitã Inirva, em Waterdeep, do navio Wave Dancer, desaparecido</td>\n<td>O capitão Osk viu destroços e um navio do tamanho de uma montanha</td>\n</tr>\n<tr>\n<td>Markham</td>\n<td>Patrulhar Icewind Dale com salvo-conduto e três semanas de provisões</td>\n<td>Título de Defensor; os caçadores de recompensa procuram o anão Worvil</td>\n</tr>\n<tr>\n<td>Beldora</td>\n<td>Procurar Thwip em Hundelstone, depois Krowen em Everlund</td>\n<td>Um cão mecânico de cobre</td>\n</tr>\n<tr>\n<td>Sir Baric</td>\n<td>Avisar Sir Lanniver em Neverwinter</td>\n<td>Notícias do Olho Dourado; um manto de proteção a um membro da Ordem</td>\n</tr>\n</tbody>\n</table>"
+      "content": "<table>\n<thead>\n<tr>\n<th>Sobrevivente</th>\n<th>Missão</th>\n<th>Recompensa e continuação</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>Augrek</td>\n<td>Pedir reforços ao clã Brighthelm em Ironmaster</td>\n<td>Gwert dá 100 po em gemas a cada um e sugere Fireshear (treino de grifo)</td>\n</tr>\n<tr>\n<td>Sirac</td>\n<td>Confessa ser filho de Artus Cimber; procurar a família nobre de Waterdeep ligada ao pai (provável Roaringhorn, conferir)</td>\n<td>Lorde Zelraun dá um item da Tabela B a cada um</td>\n</tr>\n<tr>\n<td>Duvessa</td>\n<td>Carta à tia, a capitã Inirva, em Waterdeep, do navio Wave Dancer, desaparecido</td>\n<td>O capitão Osk viu destroços e um navio do tamanho de uma montanha</td>\n</tr>\n<tr>\n<td>Markham</td>\n<td>Patrulhar Icewind Dale com salvo-conduto e três semanas de provisões</td>\n<td>Título de Defensor; os caçadores de recompensa procuram o anão Worvil</td>\n</tr>\n<tr>\n<td>Beldora</td>\n<td>Procurar Thwip em Hundelstone, depois Krowen em Everlund</td>\n<td>Um cão mecânico de cobre</td>\n</tr>\n<tr>\n<td>Sir Baric</td>\n<td>Avisar Sir Lanniver em Neverwinter</td>\n<td>Notícias do Olho Dourado; um manto de proteção a um membro da Ordem</td>\n</tr>\n</tbody>\n</table>\n<p><strong>Itens:</strong> @UUID[Item.O9L6Tl9IMnKREkuu]{Pedra de Sangue}.</p>"
      },
      "sort": 400000,
      "ownership": {
@@ -555,7 +576,7 @@
      },
      "text": {
       "format": 1,
-      "content": "<p><strong>O que está aqui.</strong> @UUID[Actor.UXTQEXrX13k7IT4L]{Ildmane} e @UUID[Actor.IutrVlQAXJaj4g7m]{Okssort}, @UUID[Actor.so30DedV4ZwI1zTQ]{orogs}, @UUID[Actor.zS39KBS22nJxlVhr]{orcs}, @UUID[Actor.1ikHIDg13DLjtMHv]{axe beaks} e @UUID[Actor.fjrn3E3aTkPfyJfW]{magmins}.</p>\n<p><strong>Como acontece.</strong> Ildmane segue o bastão até o poço (T2). Os gigantes cavam com as espadas: são dez ações deles para soltar a peça e mais uma para tirá-la. É uma janela para o grupo agir. O fragmento é uma barra de adamante de 3,3 m e 454 kg (Arcanismo CD 15: parte de um constructo enorme).</p>\n<p><strong>PdMs.</strong> @UUID[Actor.Xi2IqgljUt0DaIX1]{Darathra Shendrel}, @UUID[Actor.VDIkeGQN2Zi75csO]{Darz Helgar}, @UUID[Actor.qHqzyEWkiN1I5iVb]{Narth Tezrin}, @UUID[Actor.xV0AtRyUosGoqxhE]{Urgala Meltimer}, @UUID[Actor.95Kyy6DvdUCU29cI]{Othovir} e @UUID[Actor.5Bq1gJAnFcPoTAIs]{Ghelryn Foehammer}.</p>\n<p><strong>Para 4 jogadores.</strong> Os gigantes cavam; só um se volta contra o grupo por vez.</p>\n<p><strong>Retirada.</strong> Um gigante ferido puxa a fuga. Sem o fragmento, recuam para as colinas e voltam em 2d4+2 dias com quatro gigantes da colina.</p>\n<p><strong>Tesouro.</strong> Bastão do Vonindod; saco de Okssort com 1d6 itens e um pingente de rubi (750 po); cada orog, 1d20 po. Dois mercadores (T6 e T9) pagam 5.000 po pelo fragmento, que vale o triplo.</p>"
+      "content": "<p><strong>O que está aqui.</strong> @UUID[Actor.UXTQEXrX13k7IT4L]{Ildmane} e @UUID[Actor.IutrVlQAXJaj4g7m]{Okssort}, @UUID[Actor.so30DedV4ZwI1zTQ]{orogs}, @UUID[Actor.zS39KBS22nJxlVhr]{orcs}, @UUID[Actor.1ikHIDg13DLjtMHv]{axe beaks} e @UUID[Actor.fjrn3E3aTkPfyJfW]{magmins}.</p>\n<p><strong>Como acontece.</strong> Ildmane segue o bastão até o poço (T2). Os gigantes cavam com as espadas: são dez ações deles para soltar a peça e mais uma para tirá-la. É uma janela para o grupo agir. O fragmento é uma barra de adamante de 3,3 m e 454 kg (Arcanismo CD 15: parte de um constructo enorme).</p>\n<p><strong>PdMs.</strong> @UUID[Actor.Xi2IqgljUt0DaIX1]{Darathra Shendrel}, @UUID[Actor.VDIkeGQN2Zi75csO]{Darz Helgar}, @UUID[Actor.qHqzyEWkiN1I5iVb]{Narth Tezrin}, @UUID[Actor.xV0AtRyUosGoqxhE]{Urgala Meltimer}, @UUID[Actor.95Kyy6DvdUCU29cI]{Othovir} e @UUID[Actor.5Bq1gJAnFcPoTAIs]{Ghelryn Foehammer}.</p>\n<p><strong>Para 4 jogadores.</strong> Os gigantes cavam; só um se volta contra o grupo por vez.</p>\n<p><strong>Retirada.</strong> Um gigante ferido puxa a fuga. Sem o fragmento, recuam para as colinas e voltam em 2d4+2 dias com quatro gigantes da colina.</p>\n<p><strong>Tesouro.</strong> Bastão do Vonindod; saco de Okssort com 1d6 itens e um pingente de rubi (750 po); cada orog, 1d20 po. Dois mercadores (T6 e T9) pagam 5.000 po pelo fragmento, que vale o triplo.</p>\n<p><strong>Itens:</strong> @UUID[Item.TUV7nzYBbDmmbk0W]{Bastão do Vonindod}.</p>"
      },
      "sort": 300000,
      "ownership": {

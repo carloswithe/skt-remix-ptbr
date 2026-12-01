@@ -177,7 +177,7 @@ def cena(codigo: str, cfg: dict, mapas: dict, originais: dict, journal_cod: str,
 
 
 def cena_remix(codigo: str, journal_cod: str, slug: str, pasta_id: str) -> dict:
-    """Mapa gerado, grade de 5 pés com 100 px por quadrado. Sem paredes por enquanto."""
+    """Mapa gerado, grade de 5 pés com 100 px por quadrado. Paredes de dados/paredes_c3.txt."""
     nome, arquivo = SUBMERSAS[codigo]
     src = f"{ASSETS}/maps/remix/{arquivo}.webp"
     with m.Image.open(m.MODULO / "assets" / "maps" / "remix" / f"{arquivo}.webp") as im:
@@ -185,6 +185,11 @@ def cena_remix(codigo: str, journal_cod: str, slug: str, pasta_id: str) -> dict:
     c = Cena(codigo, nome, largura, altura, 100, 5, 0, True, m.miniatura(codigo, src))
     c.doc["folder"] = pasta_id
     c.nivel("terreo", "Térreo", src, 0, 20)
+    arquivo_paredes = m.RAIZ / "dados" / "paredes" / f"{codigo}.yaml"
+    for p in yaml.safe_load(arquivo_paredes.read_text(encoding="utf-8"))["niveis"]["terreo"]["paredes"]:
+        for de, para in zip(p["caminho"], p["caminho"][1:]):
+            if de != para:
+                c.parede(p["tipo"], de, para, "terreo")
     c.nota(nome.split(" · ")[1], (2, 2), "terreo", doc_id("journal", journal_cod),
            doc_id("page", f"{journal_cod}|{slug}"))
     return c.doc

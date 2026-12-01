@@ -16,6 +16,7 @@ Uso:
 """
 import math
 import sys
+from collections import defaultdict
 from pathlib import Path
 
 from PIL import Image, ImageDraw, ImageFont
@@ -29,13 +30,14 @@ Image.MAX_IMAGE_PIXELS = 120_000_000
 
 
 def imagem(codigo: str) -> Path:
-    """Mapas C3 ficam em maps/c3; os dos arcos de dragão (D-xx), em maps/dragoes."""
-    onde = MAPAS.parent / "dragoes" if codigo.startswith("D-") else MAPAS
+    """Mapas C3 ficam em maps/c3; os dos arcos (D-xx), em maps/dragoes; os do Remix (R-xx), em maps/remix."""
+    onde = MAPAS.parent / {"D-": "dragoes", "R-": "remix"}.get(codigo[:2], "c3")
     return next(onde.glob(f"{codigo.lower()}-*.webp"))
 
 
 # arcos: mapas com paredes (os de parede baixa, D-04, D-09 e D-11, ficam de fora)
 DRAGOES = [f"D-{i:02d}" for i in range(1, 19) if i not in (4, 9, 11)]
+REMIX = ["R-01", "R-02", "R-03"]
 
 
 def alvos() -> list[str]:
@@ -95,7 +97,8 @@ def automatico(codigo: str, limite: float, buraco: float = 4) -> list:
 
 
 def ler() -> dict[str, list[tuple[str, list]]]:
-    """'@ n fator' faz os pontos seguintes valerem como pixels da folha n vista reduzida por 'fator'."""
+    """'@ n fator' faz os pontos seguintes valerem como pixels da folha n vista reduzida por 'fator'.
+    '@ q N' faz valerem como pixels de um mapa visto a N pixels por quadrado."""
     saida, atual, folha_n, lugares, codigo = {}, None, None, {}, None
     for n, linha in enumerate(TEXTO.read_text(encoding="utf-8").splitlines(), 1):
         linha = linha.split("#")[0].strip()
@@ -103,13 +106,16 @@ def ler() -> dict[str, list[tuple[str, list]]]:
             continue
         if linha.startswith("@"):
             _, numero, fator = linha.split()
-            todos = DRAGOES if numero.startswith("D") else alvos()
-            numero = numero.lstrip("D")
+            if numero == "q":      # '@ q N': pontos em pixels do próprio mapa, a N pixels por quadrado
+                folha_n, lugares = 1 / float(fator), defaultdict(lambda: (0, 0, 1))
+                continue
+            todos = {"D": DRAGOES, "R": REMIX}.get(numero[0]) or alvos()
+            numero = numero.lstrip("DR")
             inicio = (int(numero) - 1) * 4
             lugares = disposicao(todos[inicio:inicio + 4])
             folha_n = float(fator)
             continue
-        if linha.startswith(("C3-", "D-")):
+        if linha.startswith(("C3-", "D-", "R-")):
             codigo = linha
             atual = saida.setdefault(linha, [])
             continue

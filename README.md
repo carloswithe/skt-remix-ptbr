@@ -54,7 +54,7 @@ O que já vem no pacote: os 40 mapas oficiais (versão dos jogadores), 9 versõe
 - [x] 4. Ato 3, base
 - [x] 5. Mapas do Capítulo 3: cenas, paredes e links, aguardando teste
 - [ ] 6. Ato 4: base, paredes e pirâmide prontas; faltam andares
-- [ ] 7. Atos 5 e 6: base e paredes prontas; faltam andares e paredes das cenas R-01 a R-03
+- [ ] 7. Atos 5 e 6: base e paredes prontas, incluindo R-01 a R-03; faltam andares
 - [x] 8. Arcos de dragão, aguardando teste
 
 Os documentos são gerados por código (`scripts/documentos.py`), sem arquivo modelo exportado do Foundry. O formato do v14 foi testado e aprovado no The Forge (v0.1.2). Os campos estão em `dados/formatos.md`.

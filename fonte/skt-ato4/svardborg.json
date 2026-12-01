@@ -1340,7 +1340,7 @@
    "levels": [
     {
      "_id": "5jawZEAg1eYR3v3O",
-     "name": "Térreo",
+     "name": "Térreo das cabanas",
      "elevation": {
       "bottom": 0,
       "top": 10
@@ -1349,6 +1349,30 @@
       "src": "modules/skt-remix-ptbr/assets/maps/oficiais/s4-05-svardborg-alojamentos.webp"
      },
      "sort": 0
+    },
+    {
+     "_id": "tE8ADXsKfNtnmfsp",
+     "name": "Primeiro andar (jarl e gigantes)",
+     "elevation": {
+      "bottom": 10,
+      "top": 20
+     },
+     "background": {
+      "src": "modules/skt-remix-ptbr/assets/maps/niveis/s4-05-andar1.webp"
+     },
+     "sort": 100
+    },
+    {
+     "_id": "Yuyo9Id8gJMHak37",
+     "name": "Sótão da cabana do jarl",
+     "elevation": {
+      "bottom": 20,
+      "top": 30
+     },
+     "background": {
+      "src": "modules/skt-remix-ptbr/assets/maps/niveis/s4-05-andar2.webp"
+     },
+     "sort": 200
     }
    ],
    "walls": [
@@ -1356,12 +1380,12 @@
      "_id": "TdnlJvQxYMQAf5aC",
      "c": [
       165,
-      875,
+      1901,
       1452,
-      875
+      1901
      ],
      "levels": [
-      "5jawZEAg1eYR3v3O"
+      "tE8ADXsKfNtnmfsp"
      ],
      "move": 20,
      "sight": 20,
@@ -1372,12 +1396,12 @@
      "_id": "mSdg4FYkrZIoqwMm",
      "c": [
       1452,
-      875,
+      1901,
       1452,
-      1712
+      2738
      ],
      "levels": [
-      "5jawZEAg1eYR3v3O"
+      "tE8ADXsKfNtnmfsp"
      ],
      "move": 20,
      "sight": 20,
@@ -1388,12 +1412,12 @@
      "_id": "h8qhDHgwxEi8g1UU",
      "c": [
       1452,
-      1712,
+      2738,
       165,
-      1712
+      2738
      ],
      "levels": [
-      "5jawZEAg1eYR3v3O"
+      "tE8ADXsKfNtnmfsp"
      ],
      "move": 20,
      "sight": 20,
@@ -1404,12 +1428,12 @@
      "_id": "37YfqBFRevvmhkMM",
      "c": [
       165,
-      1712,
+      2738,
       165,
-      875
+      1901
      ],
      "levels": [
-      "5jawZEAg1eYR3v3O"
+      "tE8ADXsKfNtnmfsp"
      ],
      "move": 20,
      "sight": 20,
@@ -1420,12 +1444,12 @@
      "_id": "mncTjdukU40gIrN9",
      "c": [
       583,
-      875,
+      1901,
       583,
-      1416
+      2442
      ],
      "levels": [
-      "5jawZEAg1eYR3v3O"
+      "tE8ADXsKfNtnmfsp"
      ],
      "move": 20,
      "sight": 20,
@@ -1436,12 +1460,12 @@
      "_id": "CwCAOjvqpvkiZZ6R",
      "c": [
       583,
-      1534,
+      2560,
       583,
-      1712
+      2738
      ],
      "levels": [
-      "5jawZEAg1eYR3v3O"
+      "tE8ADXsKfNtnmfsp"
      ],
      "move": 20,
      "sight": 20,
@@ -1452,12 +1476,12 @@
      "_id": "b60skHnQXUYpKVc1",
      "c": [
       165,
-      1310,
+      2336,
       583,
-      1310
+      2336
      ],
      "levels": [
-      "5jawZEAg1eYR3v3O"
+      "tE8ADXsKfNtnmfsp"
      ],
      "move": 20,
      "sight": 20,
@@ -1612,12 +1636,12 @@
      "_id": "ayee7IPuhozbDdiR",
      "c": [
       177,
-      3730,
+      4918,
       552,
-      3730
+      4918
      ],
      "levels": [
-      "5jawZEAg1eYR3v3O"
+      "tE8ADXsKfNtnmfsp"
      ],
      "move": 20,
      "sight": 20,
@@ -1628,12 +1652,12 @@
      "_id": "UO4PGydrnYb8TWDd",
      "c": [
       552,
-      3730,
+      4918,
       552,
-      3627
+      4815
      ],
      "levels": [
-      "5jawZEAg1eYR3v3O"
+      "tE8ADXsKfNtnmfsp"
      ],
      "move": 20,
      "sight": 20,
@@ -1644,12 +1668,12 @@
      "_id": "P5I78FHrX80gFjrC",
      "c": [
       552,
-      3627,
+      4815,
       690,
-      3627
+      4815
      ],
      "levels": [
-      "5jawZEAg1eYR3v3O"
+      "tE8ADXsKfNtnmfsp"
      ],
      "move": 20,
      "sight": 20,
@@ -1660,12 +1684,12 @@
      "_id": "d13rMtiKiIgY4hGp",
      "c": [
       848,
-      3627,
+      4815,
       848,
-      3730
+      4918
      ],
      "levels": [
-      "5jawZEAg1eYR3v3O"
+      "tE8ADXsKfNtnmfsp"
      ],
      "move": 20,
      "sight": 20,
@@ -1676,12 +1700,12 @@
      "_id": "yBhixryTWyrKhQiU",
      "c": [
       848,
-      3730,
+      4918,
       1294,
-      3730
+      4918
      ],
      "levels": [
-      "5jawZEAg1eYR3v3O"
+      "tE8ADXsKfNtnmfsp"
      ],
      "move": 20,
      "sight": 20,
@@ -1692,12 +1716,12 @@
      "_id": "GLZ6cLEtOKgcVeEC",
      "c": [
       1294,
-      3730,
+      4918,
       1294,
-      4575
+      5763
      ],
      "levels": [
-      "5jawZEAg1eYR3v3O"
+      "tE8ADXsKfNtnmfsp"
      ],
      "move": 20,
      "sight": 20,
@@ -1708,12 +1732,12 @@
      "_id": "kVyM9txELfjhB4Wu",
      "c": [
       1294,
-      4575,
+      5763,
       177,
-      4575
+      5763
      ],
      "levels": [
-      "5jawZEAg1eYR3v3O"
+      "tE8ADXsKfNtnmfsp"
      ],
      "move": 20,
      "sight": 20,
@@ -1724,12 +1748,12 @@
      "_id": "06VLm3aAfpbtyGPt",
      "c": [
       177,
-      4575,
+      5763,
       177,
-      3730
+      4918
      ],
      "levels": [
-      "5jawZEAg1eYR3v3O"
+      "tE8ADXsKfNtnmfsp"
      ],
      "move": 20,
      "sight": 20,
@@ -2108,12 +2132,12 @@
      "_id": "8Ef4Rs9T6GpyHFLv",
      "c": [
       165,
-      263,
+      2153,
       1018,
-      263
+      2153
      ],
      "levels": [
-      "5jawZEAg1eYR3v3O"
+      "Yuyo9Id8gJMHak37"
      ],
      "move": 20,
      "sight": 20,
@@ -2124,12 +2148,12 @@
      "_id": "TeCaCIIObzHvochF",
      "c": [
       1018,
-      263,
+      2153,
       1018,
-      666
+      2556
      ],
      "levels": [
-      "5jawZEAg1eYR3v3O"
+      "Yuyo9Id8gJMHak37"
      ],
      "move": 20,
      "sight": 20,
@@ -2140,12 +2164,12 @@
      "_id": "PIm81wfQg7z5gROX",
      "c": [
       1018,
-      666,
+      2556,
       165,
-      666
+      2556
      ],
      "levels": [
-      "5jawZEAg1eYR3v3O"
+      "Yuyo9Id8gJMHak37"
      ],
      "move": 20,
      "sight": 20,
@@ -2156,12 +2180,12 @@
      "_id": "jx17iOnX9jNl3E6h",
      "c": [
       165,
-      666,
+      2556,
       165,
-      263
+      2153
      ],
      "levels": [
-      "5jawZEAg1eYR3v3O"
+      "Yuyo9Id8gJMHak37"
      ],
      "move": 20,
      "sight": 20,
@@ -2172,12 +2196,12 @@
      "_id": "zbSPorrfFXAxNDq5",
      "c": [
       583,
-      1416,
+      2442,
       583,
-      1534
+      2560
      ],
      "levels": [
-      "5jawZEAg1eYR3v3O"
+      "tE8ADXsKfNtnmfsp"
      ],
      "move": 20,
      "sight": 20,
@@ -2316,12 +2340,12 @@
      "_id": "n5oSnAULPT5P9fbG",
      "c": [
       690,
-      3627,
+      4815,
       848,
-      3627
+      4815
      ],
      "levels": [
-      "5jawZEAg1eYR3v3O"
+      "tE8ADXsKfNtnmfsp"
      ],
      "move": 20,
      "sight": 20,
@@ -2335,9 +2359,9 @@
     {
      "_id": "9SkKKAsH5KIJJiRg",
      "x": 368,
-     "y": 951,
+     "y": 1977,
      "levels": [
-      "5jawZEAg1eYR3v3O"
+      "tE8ADXsKfNtnmfsp"
      ],
      "walls": true,
      "vision": false,
@@ -2350,9 +2374,9 @@
     {
      "_id": "uwv1AOhYihtxscM9",
      "x": 1022,
-     "y": 951,
+     "y": 1977,
      "levels": [
-      "5jawZEAg1eYR3v3O"
+      "tE8ADXsKfNtnmfsp"
      ],
      "walls": true,
      "vision": false,
@@ -2365,9 +2389,9 @@
     {
      "_id": "lvJOZmWIEYFPri3G",
      "x": 1022,
-     "y": 1640,
+     "y": 2666,
      "levels": [
-      "5jawZEAg1eYR3v3O"
+      "tE8ADXsKfNtnmfsp"
      ],
      "walls": true,
      "vision": false,
@@ -2500,9 +2524,9 @@
     {
      "_id": "rMjGX1K9jMlnOME1",
      "x": 1210,
-     "y": 4154,
+     "y": 5342,
      "levels": [
-      "5jawZEAg1eYR3v3O"
+      "tE8ADXsKfNtnmfsp"
      ],
      "walls": true,
      "vision": false,
@@ -2515,9 +2539,9 @@
     {
      "_id": "n7uF0fCRJN4W43Pb",
      "x": 458,
-     "y": 4369,
+     "y": 5557,
      "levels": [
-      "5jawZEAg1eYR3v3O"
+      "tE8ADXsKfNtnmfsp"
      ],
      "walls": true,
      "vision": false,
@@ -2764,7 +2788,137 @@
      "global": false
     }
    ],
-   "regions": [],
+   "regions": [
+    {
+     "_id": "dj7CHarWiCzWXBhi",
+     "name": "Escada",
+     "color": "#8844cc",
+     "shapes": [
+      {
+       "type": "rectangle",
+       "x": 392,
+       "y": 2134,
+       "width": 313,
+       "height": 176,
+       "rotation": 0,
+       "hole": false
+      }
+     ],
+     "elevation": {
+      "bottom": 0,
+      "top": 20
+     },
+     "levels": [
+      "5jawZEAg1eYR3v3O",
+      "tE8ADXsKfNtnmfsp"
+     ],
+     "visibility": 0,
+     "behaviors": [
+      {
+       "_id": "7E2lSlnR2oMjMQIs",
+       "name": "Trocar de nível",
+       "type": "changeLevel",
+       "system": {
+        "movementActions": [
+         "walk",
+         "crawl",
+         "climb",
+         "jump",
+         "fly",
+         "swim"
+        ]
+       },
+       "disabled": false
+      }
+     ]
+    },
+    {
+     "_id": "Liegya6ibSNVsMAg",
+     "name": "Escada",
+     "color": "#8844cc",
+     "shapes": [
+      {
+       "type": "rectangle",
+       "x": 587,
+       "y": 2232,
+       "width": 117,
+       "height": 117,
+       "rotation": 0,
+       "hole": false
+      }
+     ],
+     "elevation": {
+      "bottom": 10,
+      "top": 30
+     },
+     "levels": [
+      "tE8ADXsKfNtnmfsp",
+      "Yuyo9Id8gJMHak37"
+     ],
+     "visibility": 0,
+     "behaviors": [
+      {
+       "_id": "0zaEtIXBx55XKyHh",
+       "name": "Trocar de nível",
+       "type": "changeLevel",
+       "system": {
+        "movementActions": [
+         "walk",
+         "crawl",
+         "climb",
+         "jump",
+         "fly",
+         "swim"
+        ]
+       },
+       "disabled": false
+      }
+     ]
+    },
+    {
+     "_id": "I0tFpaEeyU62TtxF",
+     "name": "Escada",
+     "color": "#8844cc",
+     "shapes": [
+      {
+       "type": "rectangle",
+       "x": 763,
+       "y": 5606,
+       "width": 372,
+       "height": 133,
+       "rotation": 0,
+       "hole": false
+      }
+     ],
+     "elevation": {
+      "bottom": 0,
+      "top": 20
+     },
+     "levels": [
+      "5jawZEAg1eYR3v3O",
+      "tE8ADXsKfNtnmfsp"
+     ],
+     "visibility": 0,
+     "behaviors": [
+      {
+       "_id": "U7FybtFt4nhluYK9",
+       "name": "Trocar de nível",
+       "type": "changeLevel",
+       "system": {
+        "movementActions": [
+         "walk",
+         "crawl",
+         "climb",
+         "jump",
+         "fly",
+         "swim"
+        ]
+       },
+       "disabled": false
+      }
+     ]
+    }
+   ],
    "tiles": [],
    "drawings": [],
    "sounds": [],

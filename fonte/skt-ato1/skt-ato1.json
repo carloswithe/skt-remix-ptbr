@@ -1270,7 +1270,7 @@
    "levels": [
     {
      "_id": "RmXCUu2bONpMF4zR",
-     "name": "Térreo",
+     "name": "Vila e térreos",
      "elevation": {
       "bottom": 0,
       "top": 10
@@ -1279,6 +1279,18 @@
       "src": "modules/skt-remix-ptbr/assets/maps/oficiais/s1-01-nightstone.webp"
      },
      "sort": 0
+    },
+    {
+     "_id": "aYCNPBDi8ofrFDgd",
+     "name": "Andares de cima (estábulo, estalagem e forte)",
+     "elevation": {
+      "bottom": 10,
+      "top": 20
+     },
+     "background": {
+      "src": "modules/skt-remix-ptbr/assets/maps/niveis/s1-01-andar1.webp"
+     },
+     "sort": 100
     }
    ],
    "walls": [
@@ -6326,12 +6338,12 @@
      "_id": "U1mvNg03dIIVrDir",
      "c": [
       5104,
-      3200,
+      3600,
       5507,
-      3200
+      3600
      ],
      "levels": [
-      "RmXCUu2bONpMF4zR"
+      "aYCNPBDi8ofrFDgd"
      ],
      "move": 20,
      "sight": 20,
@@ -6342,12 +6354,12 @@
      "_id": "gwE2PyB3g3TLAGcd",
      "c": [
       5507,
-      3200,
+      3600,
       5507,
-      3500
+      3900
      ],
      "levels": [
-      "RmXCUu2bONpMF4zR"
+      "aYCNPBDi8ofrFDgd"
      ],
      "move": 20,
      "sight": 20,
@@ -6358,12 +6370,12 @@
      "_id": "MrAfjgXvgFcWVP1h",
      "c": [
       5507,
-      3500,
+      3900,
       5104,
-      3500
+      3900
      ],
      "levels": [
-      "RmXCUu2bONpMF4zR"
+      "aYCNPBDi8ofrFDgd"
      ],
      "move": 20,
      "sight": 20,
@@ -6374,12 +6386,12 @@
      "_id": "4MS2Sw6AGRKywpju",
      "c": [
       5104,
-      3500,
+      3900,
       5104,
-      3200
+      3600
      ],
      "levels": [
-      "RmXCUu2bONpMF4zR"
+      "aYCNPBDi8ofrFDgd"
      ],
      "move": 20,
      "sight": 20,
@@ -6390,12 +6402,12 @@
      "_id": "AltwoO11sZmS9BJS",
      "c": [
       5207,
-      3200,
+      3600,
       5207,
-      3294
+      3694
      ],
      "levels": [
-      "RmXCUu2bONpMF4zR"
+      "aYCNPBDi8ofrFDgd"
      ],
      "move": 20,
      "sight": 0,
@@ -6406,12 +6418,12 @@
      "_id": "FdqWoz7kdk0NORPe",
      "c": [
       5207,
-      3294,
+      3694,
       5412,
-      3294
+      3694
      ],
      "levels": [
-      "RmXCUu2bONpMF4zR"
+      "aYCNPBDi8ofrFDgd"
      ],
      "move": 20,
      "sight": 0,
@@ -6422,12 +6434,12 @@
      "_id": "MVaLACheLjARI6NB",
      "c": [
       5412,
-      3294,
+      3694,
       5412,
-      3402
+      3802
      ],
      "levels": [
-      "RmXCUu2bONpMF4zR"
+      "aYCNPBDi8ofrFDgd"
      ],
      "move": 20,
      "sight": 0,
@@ -6438,12 +6450,12 @@
      "_id": "FDnrRuTUyTUVpuJz",
      "c": [
       5412,
-      3402,
+      3802,
       5207,
-      3402
+      3802
      ],
      "levels": [
-      "RmXCUu2bONpMF4zR"
+      "aYCNPBDi8ofrFDgd"
      ],
      "move": 20,
      "sight": 0,
@@ -6454,12 +6466,12 @@
      "_id": "wS3aT9v6TV0cFnOB",
      "c": [
       5207,
-      3402,
+      3802,
       5207,
-      3500
+      3900
      ],
      "levels": [
-      "RmXCUu2bONpMF4zR"
+      "aYCNPBDi8ofrFDgd"
      ],
      "move": 20,
      "sight": 0,
@@ -6778,12 +6790,12 @@
      "_id": "vRxXBdawFOPVnSFG",
      "c": [
       5104,
-      4504,
+      5104,
       5059,
-      4504
+      5104
      ],
      "levels": [
-      "RmXCUu2bONpMF4zR"
+      "aYCNPBDi8ofrFDgd"
      ],
      "move": 20,
      "sight": 20,
@@ -6794,12 +6806,12 @@
      "_id": "tSjc24bRUJEXT5D0",
      "c": [
       5059,
-      4504,
+      5104,
       5059,
-      4602
+      5202
      ],
      "levels": [
-      "RmXCUu2bONpMF4zR"
+      "aYCNPBDi8ofrFDgd"
      ],
      "move": 20,
      "sight": 20,
@@ -6810,12 +6822,12 @@
      "_id": "78BjGwDPp1Zrq6j3",
      "c": [
       5059,
-      4602,
+      5202,
       5104,
-      4602
+      5202
      ],
      "levels": [
-      "RmXCUu2bONpMF4zR"
+      "aYCNPBDi8ofrFDgd"
      ],
      "move": 20,
      "sight": 20,
@@ -6826,12 +6838,12 @@
      "_id": "9FCRwOmoMYb3qHdT",
      "c": [
       5104,
-      4602,
+      5202,
       5104,
-      4704
+      5304
      ],
      "levels": [
-      "RmXCUu2bONpMF4zR"
+      "aYCNPBDi8ofrFDgd"
      ],
      "move": 20,
      "sight": 20,
@@ -6842,12 +6854,12 @@
      "_id": "HoUqdHMW0V8jebfX",
      "c": [
       5104,
-      4704,
+      5304,
       5059,
-      4704
+      5304
      ],
      "levels": [
-      "RmXCUu2bONpMF4zR"
+      "aYCNPBDi8ofrFDgd"
      ],
      "move": 20,
      "sight": 20,
@@ -6858,12 +6870,12 @@
      "_id": "gaGvctFK21tQn5N3",
      "c": [
       5059,
-      4704,
+      5304,
       5059,
-      4804
+      5404
      ],
      "levels": [
-      "RmXCUu2bONpMF4zR"
+      "aYCNPBDi8ofrFDgd"
      ],
      "move": 20,
      "sight": 20,
@@ -6874,12 +6886,12 @@
      "_id": "JxmHKoak6kNjhIXL",
      "c": [
       5059,
-      4804,
+      5404,
       5104,
-      4804
+      5404
      ],
      "levels": [
-      "RmXCUu2bONpMF4zR"
+      "aYCNPBDi8ofrFDgd"
      ],
      "move": 20,
      "sight": 20,
@@ -6890,12 +6902,12 @@
      "_id": "pxi76wLD2zMXAh8v",
      "c": [
       5104,
-      4804,
+      5404,
       5104,
-      4902
+      5502
      ],
      "levels": [
-      "RmXCUu2bONpMF4zR"
+      "aYCNPBDi8ofrFDgd"
      ],
      "move": 20,
      "sight": 20,
@@ -6906,12 +6918,12 @@
      "_id": "qIXN3sSvtszoAhZE",
      "c": [
       5104,
-      4902,
+      5502,
       5404,
-      4902
+      5502
      ],
      "levels": [
-      "RmXCUu2bONpMF4zR"
+      "aYCNPBDi8ofrFDgd"
      ],
      "move": 20,
      "sight": 20,
@@ -6922,12 +6934,12 @@
      "_id": "alVB1OsbmlwwfcLe",
      "c": [
       5404,
-      4902,
+      5502,
       5404,
-      4804
+      5404
      ],
      "levels": [
-      "RmXCUu2bONpMF4zR"
+      "aYCNPBDi8ofrFDgd"
      ],
      "move": 20,
      "sight": 20,
@@ -6938,12 +6950,12 @@
      "_id": "pgkOif0Kvd3lUCfu",
      "c": [
       5404,
-      4804,
+      5404,
       5448,
-      4804
+      5404
      ],
      "levels": [
-      "RmXCUu2bONpMF4zR"
+      "aYCNPBDi8ofrFDgd"
      ],
      "move": 20,
      "sight": 20,
@@ -6954,12 +6966,12 @@
      "_id": "IvA7YVLb14RFWORy",
      "c": [
       5448,
-      4804,
+      5404,
       5448,
-      4704
+      5304
      ],
      "levels": [
-      "RmXCUu2bONpMF4zR"
+      "aYCNPBDi8ofrFDgd"
      ],
      "move": 20,
      "sight": 20,
@@ -6970,12 +6982,12 @@
      "_id": "uSeOuSUhn8kJWrBQ",
      "c": [
       5448,
-      4704,
+      5304,
       5404,
-      4704
+      5304
      ],
      "levels": [
-      "RmXCUu2bONpMF4zR"
+      "aYCNPBDi8ofrFDgd"
      ],
      "move": 20,
      "sight": 20,
@@ -6986,12 +6998,12 @@
      "_id": "4grmg2Ti3x0OwZ1X",
      "c": [
       5404,
-      4704,
+      5304,
       5404,
-      4602
+      5202
      ],
      "levels": [
-      "RmXCUu2bONpMF4zR"
+      "aYCNPBDi8ofrFDgd"
      ],
      "move": 20,
      "sight": 20,
@@ -7002,12 +7014,12 @@
      "_id": "YpHFJ6C3kYtJB3wb",
      "c": [
       5404,
-      4602,
+      5202,
       5448,
-      4602
+      5202
      ],
      "levels": [
-      "RmXCUu2bONpMF4zR"
+      "aYCNPBDi8ofrFDgd"
      ],
      "move": 20,
      "sight": 20,
@@ -7018,12 +7030,12 @@
      "_id": "onEmeGFcqt3WkJYg",
      "c": [
       5448,
-      4602,
+      5202,
       5448,
-      4504
+      5104
      ],
      "levels": [
-      "RmXCUu2bONpMF4zR"
+      "aYCNPBDi8ofrFDgd"
      ],
      "move": 20,
      "sight": 20,
@@ -7034,12 +7046,12 @@
      "_id": "VraM0kM1tPGfM4TS",
      "c": [
       5448,
-      4504,
+      5104,
       5404,
-      4504
+      5104
      ],
      "levels": [
-      "RmXCUu2bONpMF4zR"
+      "aYCNPBDi8ofrFDgd"
      ],
      "move": 20,
      "sight": 20,
@@ -7050,12 +7062,12 @@
      "_id": "MGW2PxDb5WvvUOHw",
      "c": [
       5404,
-      4504,
+      5104,
       5404,
-      4400
+      5000
      ],
      "levels": [
-      "RmXCUu2bONpMF4zR"
+      "aYCNPBDi8ofrFDgd"
      ],
      "move": 20,
      "sight": 20,
@@ -7066,12 +7078,12 @@
      "_id": "3dRK6VM4VyODYwxw",
      "c": [
       5404,
-      4400,
+      5000,
       5225,
-      4400
+      5000
      ],
      "levels": [
-      "RmXCUu2bONpMF4zR"
+      "aYCNPBDi8ofrFDgd"
      ],
      "move": 20,
      "sight": 20,
@@ -7082,12 +7094,12 @@
      "_id": "zzsbbThFBH29BxQ2",
      "c": [
       5225,
-      4400,
+      5000,
       5225,
-      4486
+      5086
      ],
      "levels": [
-      "RmXCUu2bONpMF4zR"
+      "aYCNPBDi8ofrFDgd"
      ],
      "move": 20,
      "sight": 20,
@@ -7098,12 +7110,12 @@
      "_id": "Cal5IzH4I05nsgmz",
      "c": [
       5225,
-      4486,
+      5086,
       5104,
-      4504
+      5104
      ],
      "levels": [
-      "RmXCUu2bONpMF4zR"
+      "aYCNPBDi8ofrFDgd"
      ],
      "move": 20,
      "sight": 20,
@@ -7114,12 +7126,12 @@
      "_id": "Z7U28Gj0wwD7dsVH",
      "c": [
       5252,
-      4400,
+      5000,
       5252,
-      4602
+      5202
      ],
      "levels": [
-      "RmXCUu2bONpMF4zR"
+      "aYCNPBDi8ofrFDgd"
      ],
      "move": 20,
      "sight": 20,
@@ -7130,12 +7142,12 @@
      "_id": "Y1JsCZYdgTweo8FU",
      "c": [
       5252,
-      4704,
+      5304,
       5252,
-      4902
+      5502
      ],
      "levels": [
-      "RmXCUu2bONpMF4zR"
+      "aYCNPBDi8ofrFDgd"
      ],
      "move": 20,
      "sight": 20,
@@ -7146,12 +7158,12 @@
      "_id": "7sOaD3ldaRfmkz2p",
      "c": [
       5104,
-      4602,
+      5202,
       5138,
-      4602
+      5202
      ],
      "levels": [
-      "RmXCUu2bONpMF4zR"
+      "aYCNPBDi8ofrFDgd"
      ],
      "move": 20,
      "sight": 20,
@@ -7162,12 +7174,12 @@
      "_id": "HsUDRXtQeJ2VoVkP",
      "c": [
       5138,
-      4602,
+      5202,
       5177,
-      4602
+      5202
      ],
      "levels": [
-      "RmXCUu2bONpMF4zR"
+      "aYCNPBDi8ofrFDgd"
      ],
      "move": 20,
      "sight": 20,
@@ -7180,12 +7192,12 @@
      "_id": "Osj9kA30yd1XeLqd",
      "c": [
       5177,
-      4602,
+      5202,
       5332,
-      4602
+      5202
      ],
      "levels": [
-      "RmXCUu2bONpMF4zR"
+      "aYCNPBDi8ofrFDgd"
      ],
      "move": 20,
      "sight": 20,
@@ -7196,12 +7208,12 @@
      "_id": "tXJdhtojb07RVMzf",
      "c": [
       5332,
-      4602,
+      5202,
       5372,
-      4602
+      5202
      ],
      "levels": [
-      "RmXCUu2bONpMF4zR"
+      "aYCNPBDi8ofrFDgd"
      ],
      "move": 20,
      "sight": 20,
@@ -7214,12 +7226,12 @@
      "_id": "sOCmTw6DcwAyzB0l",
      "c": [
       5372,
-      4602,
+      5202,
       5404,
-      4602
+      5202
      ],
      "levels": [
-      "RmXCUu2bONpMF4zR"
+      "aYCNPBDi8ofrFDgd"
      ],
      "move": 20,
      "sight": 20,
@@ -7230,12 +7242,12 @@
      "_id": "aloAROdc6Cs5DIzY",
      "c": [
       5104,
-      4704,
+      5304,
       5138,
-      4704
+      5304
      ],
      "levels": [
-      "RmXCUu2bONpMF4zR"
+      "aYCNPBDi8ofrFDgd"
      ],
      "move": 20,
      "sight": 20,
@@ -7246,12 +7258,12 @@
      "_id": "aivHgxooqH8FROHQ",
      "c": [
       5138,
-      4704,
+      5304,
       5177,
-      4704
+      5304
      ],
      "levels": [
-      "RmXCUu2bONpMF4zR"
+      "aYCNPBDi8ofrFDgd"
      ],
      "move": 20,
      "sight": 20,
@@ -7264,12 +7276,12 @@
      "_id": "rSg12ps9PWn5B3mL",
      "c": [
       5177,
-      4704,
+      5304,
       5332,
-      4704
+      5304
      ],
      "levels": [
-      "RmXCUu2bONpMF4zR"
+      "aYCNPBDi8ofrFDgd"
      ],
      "move": 20,
      "sight": 20,
@@ -7280,12 +7292,12 @@
      "_id": "63329qV4NsTvrvHA",
      "c": [
       5332,
-      4704,
+      5304,
       5372,
-      4704
+      5304
      ],
      "levels": [
-      "RmXCUu2bONpMF4zR"
+      "aYCNPBDi8ofrFDgd"
      ],
      "move": 20,
      "sight": 20,
@@ -7298,12 +7310,12 @@
      "_id": "TOfWexUvuQFvahbo",
      "c": [
       5372,
-      4704,
+      5304,
       5404,
-      4704
+      5304
      ],
      "levels": [
-      "RmXCUu2bONpMF4zR"
+      "aYCNPBDi8ofrFDgd"
      ],
      "move": 20,
      "sight": 20,
@@ -8030,12 +8042,12 @@
      "_id": "SkYHcuUpJIk7wUq6",
      "c": [
       5078,
-      6290,
+      6990,
       5125,
-      6296
+      6996
      ],
      "levels": [
-      "RmXCUu2bONpMF4zR"
+      "aYCNPBDi8ofrFDgd"
      ],
      "move": 20,
      "sight": 20,
@@ -8046,12 +8058,12 @@
      "_id": "MQNWSVGwNVnY1bAy",
      "c": [
       5125,
-      6296,
+      6996,
       5169,
-      6328
+      7028
      ],
      "levels": [
-      "RmXCUu2bONpMF4zR"
+      "aYCNPBDi8ofrFDgd"
      ],
      "move": 20,
      "sight": 20,
@@ -8062,12 +8074,12 @@
      "_id": "OFXa9wpxUJbZ9zpU",
      "c": [
       5169,
-      6328,
+      7028,
       5198,
-      6378
+      7078
      ],
      "levels": [
-      "RmXCUu2bONpMF4zR"
+      "aYCNPBDi8ofrFDgd"
      ],
      "move": 20,
      "sight": 20,
@@ -8078,12 +8090,12 @@
      "_id": "7JcGL3KGEvFcWEAw",
      "c": [
       5198,
-      6378,
+      7078,
       5202,
-      6403
+      7103
      ],
      "levels": [
-      "RmXCUu2bONpMF4zR"
+      "aYCNPBDi8ofrFDgd"
      ],
      "move": 20,
      "sight": 20,
@@ -8094,12 +8106,12 @@
      "_id": "elNnBzS0DMmuHfbN",
      "c": [
       5202,
-      6403,
+      7103,
       5202,
-      6438
+      7138
      ],
      "levels": [
-      "RmXCUu2bONpMF4zR"
+      "aYCNPBDi8ofrFDgd"
      ],
      "move": 20,
      "sight": 20,
@@ -8110,12 +8122,12 @@
      "_id": "FZWvMrm5FocT7cdi",
      "c": [
       5202,
-      6438,
+      7138,
       5202,
-      6465
+      7165
      ],
      "levels": [
-      "RmXCUu2bONpMF4zR"
+      "aYCNPBDi8ofrFDgd"
      ],
      "move": 20,
      "sight": 20,
@@ -8128,12 +8140,12 @@
      "_id": "KbcrzqSRPn4FQXRP",
      "c": [
       5202,
-      6465,
+      7165,
       5202,
-      6592
+      7292
      ],
      "levels": [
-      "RmXCUu2bONpMF4zR"
+      "aYCNPBDi8ofrFDgd"
      ],
      "move": 20,
      "sight": 20,
@@ -8144,12 +8156,12 @@
      "_id": "f7QXl0kyhhd8tH6o",
      "c": [
       5000,
-      6453,
+      7153,
       5019,
-      6484
+      7184
      ],
      "levels": [
-      "RmXCUu2bONpMF4zR"
+      "aYCNPBDi8ofrFDgd"
      ],
      "move": 20,
      "sight": 20,
@@ -8160,12 +8172,12 @@
      "_id": "3Wieh37thO0kc97b",
      "c": [
       5019,
-      6484,
+      7184,
       5050,
-      6500
+      7200
      ],
      "levels": [
-      "RmXCUu2bONpMF4zR"
+      "aYCNPBDi8ofrFDgd"
      ],
      "move": 20,
      "sight": 20,
@@ -8176,12 +8188,12 @@
      "_id": "tjo2G7W4QDguwnrj",
      "c": [
       5050,
-      6500,
+      7200,
       5085,
-      6500
+      7200
      ],
      "levels": [
-      "RmXCUu2bONpMF4zR"
+      "aYCNPBDi8ofrFDgd"
      ],
      "move": 20,
      "sight": 20,
@@ -8192,12 +8204,12 @@
      "_id": "EMS1rATUSu4LBHDg",
      "c": [
       5085,
-      6500,
+      7200,
       5085,
-      6592
+      7292
      ],
      "levels": [
-      "RmXCUu2bONpMF4zR"
+      "aYCNPBDi8ofrFDgd"
      ],
      "move": 20,
      "sight": 20,
@@ -8208,12 +8220,12 @@
      "_id": "x4eFOXy65KG57Tqq",
      "c": [
       5085,
-      6592,
+      7292,
       5202,
-      6592
+      7292
      ],
      "levels": [
-      "RmXCUu2bONpMF4zR"
+      "aYCNPBDi8ofrFDgd"
      ],
      "move": 20,
      "sight": 20,
@@ -8224,12 +8236,12 @@
      "_id": "FBth28eAzjHqAaUc",
      "c": [
       5202,
-      6403,
+      7103,
       5238,
-      6392
+      7092
      ],
      "levels": [
-      "RmXCUu2bONpMF4zR"
+      "aYCNPBDi8ofrFDgd"
      ],
      "move": 20,
      "sight": 20,
@@ -8240,12 +8252,12 @@
      "_id": "QgNoeB1yGNVjfWF2",
      "c": [
       5238,
-      6392,
+      7092,
       5265,
-      6392
+      7092
      ],
      "levels": [
-      "RmXCUu2bONpMF4zR"
+      "aYCNPBDi8ofrFDgd"
      ],
      "move": 20,
      "sight": 20,
@@ -8258,12 +8270,12 @@
      "_id": "kg2q3QOkEwy3XNlz",
      "c": [
       5265,
-      6392,
+      7092,
       5298,
-      6403
+      7103
      ],
      "levels": [
-      "RmXCUu2bONpMF4zR"
+      "aYCNPBDi8ofrFDgd"
      ],
      "move": 20,
      "sight": 20,
@@ -8274,12 +8286,12 @@
      "_id": "5jk84rXR5DipR7Nq",
      "c": [
       5210,
-      6352,
+      7052,
       5294,
-      6352
+      7052
      ],
      "levels": [
-      "RmXCUu2bONpMF4zR"
+      "aYCNPBDi8ofrFDgd"
      ],
      "move": 20,
      "sight": 30,
@@ -8294,12 +8306,12 @@
      "_id": "vyXhRctRXdCM3jH3",
      "c": [
       5300,
-      6500,
+      7200,
       5298,
-      6403
+      7103
      ],
      "levels": [
-      "RmXCUu2bONpMF4zR"
+      "aYCNPBDi8ofrFDgd"
      ],
      "move": 20,
      "sight": 20,
@@ -8310,12 +8322,12 @@
      "_id": "sB768jWyksyNCs3G",
      "c": [
       5298,
-      6403,
+      7103,
       5310,
-      6352
+      7052
      ],
      "levels": [
-      "RmXCUu2bONpMF4zR"
+      "aYCNPBDi8ofrFDgd"
      ],
      "move": 20,
      "sight": 20,
@@ -8326,12 +8338,12 @@
      "_id": "Qvej7UQ4aD64Z4RZ",
      "c": [
       5310,
-      6352,
+      7052,
       5350,
-      6305
+      7005
      ],
      "levels": [
-      "RmXCUu2bONpMF4zR"
+      "aYCNPBDi8ofrFDgd"
      ],
      "move": 20,
      "sight": 20,
@@ -8342,12 +8354,12 @@
      "_id": "4i0p51YaUQaYQUSA",
      "c": [
       5350,
-      6305,
+      7005,
       5400,
-      6288
+      6988
      ],
      "levels": [
-      "RmXCUu2bONpMF4zR"
+      "aYCNPBDi8ofrFDgd"
      ],
      "move": 20,
      "sight": 20,
@@ -8358,12 +8370,12 @@
      "_id": "nsJbpXN2BfzUoPu1",
      "c": [
       5400,
-      6288,
+      6988,
       5462,
-      6296
+      6996
      ],
      "levels": [
-      "RmXCUu2bONpMF4zR"
+      "aYCNPBDi8ofrFDgd"
      ],
      "move": 20,
      "sight": 20,
@@ -8374,12 +8386,12 @@
      "_id": "RoViKOqBvzhIWMcB",
      "c": [
       5462,
-      6296,
+      6996,
       5506,
-      6340
+      7040
      ],
      "levels": [
-      "RmXCUu2bONpMF4zR"
+      "aYCNPBDi8ofrFDgd"
      ],
      "move": 20,
      "sight": 20,
@@ -8390,12 +8402,12 @@
      "_id": "5Wj1omBtT8pV4HPO",
      "c": [
       5506,
-      6340,
+      7040,
       5522,
-      6396
+      7096
      ],
      "levels": [
-      "RmXCUu2bONpMF4zR"
+      "aYCNPBDi8ofrFDgd"
      ],
      "move": 20,
      "sight": 20,
@@ -8406,12 +8418,12 @@
      "_id": "gpNVcVX58g9eeunR",
      "c": [
       5522,
-      6396,
+      7096,
       5506,
-      6459
+      7159
      ],
      "levels": [
-      "RmXCUu2bONpMF4zR"
+      "aYCNPBDi8ofrFDgd"
      ],
      "move": 20,
      "sight": 20,
@@ -8422,12 +8434,12 @@
      "_id": "HRQbn2yohT6RzyNa",
      "c": [
       5506,
-      6459,
+      7159,
       5462,
-      6503
+      7203
      ],
      "levels": [
-      "RmXCUu2bONpMF4zR"
+      "aYCNPBDi8ofrFDgd"
      ],
      "move": 20,
      "sight": 20,
@@ -8438,12 +8450,12 @@
      "_id": "WAxe9JjacCiHqG4J",
      "c": [
       5462,
-      6503,
+      7203,
       5400,
-      6522
+      7222
      ],
      "levels": [
-      "RmXCUu2bONpMF4zR"
+      "aYCNPBDi8ofrFDgd"
      ],
      "move": 20,
      "sight": 20,
@@ -8454,12 +8466,12 @@
      "_id": "hGURRbHDGSaRvRn8",
      "c": [
       5400,
-      6522,
+      7222,
       5352,
-      6503
+      7203
      ],
      "levels": [
-      "RmXCUu2bONpMF4zR"
+      "aYCNPBDi8ofrFDgd"
      ],
      "move": 20,
      "sight": 20,
@@ -8470,12 +8482,12 @@
      "_id": "WuIvcwYSJf3OZaRA",
      "c": [
       5328,
-      6503,
+      7203,
       5352,
-      6503
+      7203
      ],
      "levels": [
-      "RmXCUu2bONpMF4zR"
+      "aYCNPBDi8ofrFDgd"
      ],
      "move": 20,
      "sight": 20,
@@ -8488,12 +8500,12 @@
      "_id": "u1G4HW9OEmH327YG",
      "c": [
       5328,
-      6503,
+      7203,
       5300,
-      6503
+      7203
      ],
      "levels": [
-      "RmXCUu2bONpMF4zR"
+      "aYCNPBDi8ofrFDgd"
      ],
      "move": 20,
      "sight": 20,
@@ -8504,12 +8516,12 @@
      "_id": "0qIcMfNyMxyhjZ5L",
      "c": [
       5400,
-      6522,
+      7222,
       5425,
-      6528
+      7228
      ],
      "levels": [
-      "RmXCUu2bONpMF4zR"
+      "aYCNPBDi8ofrFDgd"
      ],
      "move": 20,
      "sight": 20,
@@ -8520,12 +8532,12 @@
      "_id": "yRl9WTLwmqLIZJ1C",
      "c": [
       5425,
-      6528,
+      7228,
       5425,
-      6590
+      7290
      ],
      "levels": [
-      "RmXCUu2bONpMF4zR"
+      "aYCNPBDi8ofrFDgd"
      ],
      "move": 20,
      "sight": 20,
@@ -8536,12 +8548,12 @@
      "_id": "IHOIAqftKIqxg6P5",
      "c": [
       5425,
-      6590,
+      7290,
       5438,
-      6603
+      7303
      ],
      "levels": [
-      "RmXCUu2bONpMF4zR"
+      "aYCNPBDi8ofrFDgd"
      ],
      "move": 20,
      "sight": 20,
@@ -8552,12 +8564,12 @@
      "_id": "qVrDXmpKJ0mqZyOU",
      "c": [
       5438,
-      6603,
+      7303,
       5412,
-      6628
+      7328
      ],
      "levels": [
-      "RmXCUu2bONpMF4zR"
+      "aYCNPBDi8ofrFDgd"
      ],
      "move": 20,
      "sight": 20,
@@ -8568,12 +8580,12 @@
      "_id": "V5SBflRlqUWr54nu",
      "c": [
       5412,
-      6628,
+      7328,
       5375,
-      6646
+      7346
      ],
      "levels": [
-      "RmXCUu2bONpMF4zR"
+      "aYCNPBDi8ofrFDgd"
      ],
      "move": 20,
      "sight": 20,
@@ -8584,12 +8596,12 @@
      "_id": "He66i1MzYcSS22DR",
      "c": [
       5375,
-      6646,
+      7346,
       5344,
-      6690
+      7390
      ],
      "levels": [
-      "RmXCUu2bONpMF4zR"
+      "aYCNPBDi8ofrFDgd"
      ],
      "move": 20,
      "sight": 20,
@@ -8600,12 +8612,12 @@
      "_id": "b0JGiucsECwO23Zk",
      "c": [
       5344,
-      6690,
+      7390,
       5331,
-      6753
+      7453
      ],
      "levels": [
-      "RmXCUu2bONpMF4zR"
+      "aYCNPBDi8ofrFDgd"
      ],
      "move": 20,
      "sight": 20,
@@ -8616,12 +8628,12 @@
      "_id": "dAne2J8pC6sCvbE8",
      "c": [
       5331,
-      6753,
+      7453,
       5319,
-      6784
+      7484
      ],
      "levels": [
-      "RmXCUu2bONpMF4zR"
+      "aYCNPBDi8ofrFDgd"
      ],
      "move": 20,
      "sight": 20,
@@ -8632,12 +8644,12 @@
      "_id": "k0XLD8PRtLILlWRX",
      "c": [
       5319,
-      6784,
+      7484,
       5288,
-      6753
+      7453
      ],
      "levels": [
-      "RmXCUu2bONpMF4zR"
+      "aYCNPBDi8ofrFDgd"
      ],
      "move": 20,
      "sight": 20,
@@ -8648,12 +8660,12 @@
      "_id": "myBPZooaMEXxk3ZW",
      "c": [
       5288,
-      6753,
+      7453,
       5288,
-      6725
+      7425
      ],
      "levels": [
-      "RmXCUu2bONpMF4zR"
+      "aYCNPBDi8ofrFDgd"
      ],
      "move": 20,
      "sight": 20,
@@ -8664,12 +8676,12 @@
      "_id": "QmeIUNbAS7PUiYDz",
      "c": [
       5288,
-      6725,
+      7425,
       5212,
-      6725
+      7425
      ],
      "levels": [
-      "RmXCUu2bONpMF4zR"
+      "aYCNPBDi8ofrFDgd"
      ],
      "move": 20,
      "sight": 20,
@@ -8680,12 +8692,12 @@
      "_id": "v75m4UFgTW4odvfD",
      "c": [
       5212,
-      6725,
+      7425,
       5212,
-      6703
+      7403
      ],
      "levels": [
-      "RmXCUu2bONpMF4zR"
+      "aYCNPBDi8ofrFDgd"
      ],
      "move": 20,
      "sight": 20,
@@ -8696,12 +8708,12 @@
      "_id": "ifeIlSf8ehljnTug",
      "c": [
       5212,
-      6703,
+      7403,
       5202,
-      6703
+      7403
      ],
      "levels": [
-      "RmXCUu2bONpMF4zR"
+      "aYCNPBDi8ofrFDgd"
      ],
      "move": 20,
      "sight": 20,
@@ -8712,12 +8724,12 @@
      "_id": "wKTRcsSKWxwips4W",
      "c": [
       5202,
-      6703,
+      7403,
       5202,
-      6592
+      7292
      ],
      "levels": [
-      "RmXCUu2bONpMF4zR"
+      "aYCNPBDi8ofrFDgd"
      ],
      "move": 20,
      "sight": 20,
@@ -8728,12 +8740,12 @@
      "_id": "ztgqWO6yfeF92J2S",
      "c": [
       5300,
-      6725,
+      7425,
       5300,
-      6603
+      7303
      ],
      "levels": [
-      "RmXCUu2bONpMF4zR"
+      "aYCNPBDi8ofrFDgd"
      ],
      "move": 20,
      "sight": 20,
@@ -8744,12 +8756,12 @@
      "_id": "lH5TqHVMMmM1HtKX",
      "c": [
       5300,
-      6603,
+      7303,
       5328,
-      6603
+      7303
      ],
      "levels": [
-      "RmXCUu2bONpMF4zR"
+      "aYCNPBDi8ofrFDgd"
      ],
      "move": 20,
      "sight": 20,
@@ -8760,12 +8772,12 @@
      "_id": "gGjtPdqq9x45sa8C",
      "c": [
       5328,
-      6603,
+      7303,
       5352,
-      6603
+      7303
      ],
      "levels": [
-      "RmXCUu2bONpMF4zR"
+      "aYCNPBDi8ofrFDgd"
      ],
      "move": 20,
      "sight": 20,
@@ -8778,12 +8790,12 @@
      "_id": "2QcrBNYhyOUg3Tyz",
      "c": [
       5352,
-      6603,
+      7303,
       5425,
-      6596
+      7296
      ],
      "levels": [
-      "RmXCUu2bONpMF4zR"
+      "aYCNPBDi8ofrFDgd"
      ],
      "move": 20,
      "sight": 20,
@@ -8794,12 +8806,12 @@
      "_id": "4NzwbCCjBgho29Xr",
      "c": [
       5202,
-      6609,
+      7309,
       5162,
-      6590
+      7290
      ],
      "levels": [
-      "RmXCUu2bONpMF4zR"
+      "aYCNPBDi8ofrFDgd"
      ],
      "move": 20,
      "sight": 20,
@@ -8810,12 +8822,12 @@
      "_id": "ZMfaZmF6RO7uyBlw",
      "c": [
       5162,
-      6590,
+      7290,
       5102,
-      6584
+      7284
      ],
      "levels": [
-      "RmXCUu2bONpMF4zR"
+      "aYCNPBDi8ofrFDgd"
      ],
      "move": 20,
      "sight": 20,
@@ -8826,12 +8838,12 @@
      "_id": "wvChjYxQ7orQBXKv",
      "c": [
       5102,
-      6584,
+      7284,
       5038,
-      6603
+      7303
      ],
      "levels": [
-      "RmXCUu2bONpMF4zR"
+      "aYCNPBDi8ofrFDgd"
      ],
      "move": 20,
      "sight": 20,
@@ -8842,12 +8854,12 @@
      "_id": "kfpVp46erBQx2BDs",
      "c": [
       5038,
-      6603,
+      7303,
       4994,
-      6646
+      7346
      ],
      "levels": [
-      "RmXCUu2bONpMF4zR"
+      "aYCNPBDi8ofrFDgd"
      ],
      "move": 20,
      "sight": 20,
@@ -8858,12 +8870,12 @@
      "_id": "YBKTzU3HjdGEelT0",
      "c": [
       4994,
-      6646,
+      7346,
       4981,
-      6705
+      7405
      ],
      "levels": [
-      "RmXCUu2bONpMF4zR"
+      "aYCNPBDi8ofrFDgd"
      ],
      "move": 20,
      "sight": 20,
@@ -8874,12 +8886,12 @@
      "_id": "3a5aUR47woP1su6d",
      "c": [
       4981,
-      6705,
+      7405,
       4994,
-      6765
+      7465
      ],
      "levels": [
-      "RmXCUu2bONpMF4zR"
+      "aYCNPBDi8ofrFDgd"
      ],
      "move": 20,
      "sight": 20,
@@ -8890,12 +8902,12 @@
      "_id": "N9XTd84Pgt2IT9tW",
      "c": [
       4994,
-      6765,
+      7465,
       5044,
-      6809
+      7509
      ],
      "levels": [
-      "RmXCUu2bONpMF4zR"
+      "aYCNPBDi8ofrFDgd"
      ],
      "move": 20,
      "sight": 20,
@@ -8906,12 +8918,12 @@
      "_id": "lmNg5xgspETqdvKv",
      "c": [
       5044,
-      6809,
+      7509,
       5102,
-      6818
+      7518
      ],
      "levels": [
-      "RmXCUu2bONpMF4zR"
+      "aYCNPBDi8ofrFDgd"
      ],
      "move": 20,
      "sight": 20,
@@ -8922,12 +8934,12 @@
      "_id": "QjuNdPJg38JZmLOX",
      "c": [
       5102,
-      6818,
+      7518,
       5162,
-      6803
+      7503
      ],
      "levels": [
-      "RmXCUu2bONpMF4zR"
+      "aYCNPBDi8ofrFDgd"
      ],
      "move": 20,
      "sight": 20,
@@ -8938,12 +8950,12 @@
      "_id": "IzMEVK9v54Tvn0Lp",
      "c": [
       5162,
-      6803,
+      7503,
       5202,
-      6765
+      7465
      ],
      "levels": [
-      "RmXCUu2bONpMF4zR"
+      "aYCNPBDi8ofrFDgd"
      ],
      "move": 20,
      "sight": 20,
@@ -8954,12 +8966,12 @@
      "_id": "L7tBnAUm5DGafjsc",
      "c": [
       5202,
-      6765,
+      7465,
       5202,
-      6703
+      7403
      ],
      "levels": [
-      "RmXCUu2bONpMF4zR"
+      "aYCNPBDi8ofrFDgd"
      ],
      "move": 20,
      "sight": 20,
@@ -9731,9 +9743,9 @@
      "actorId": "3HB7J1nXIMxC1s7Z",
      "actorLink": false,
      "x": 5300,
-     "y": 3250,
-     "level": "RmXCUu2bONpMF4zR",
-     "elevation": 0,
+     "y": 3650,
+     "level": "aYCNPBDi8ofrFDgd",
+     "elevation": 10,
      "width": 1,
      "height": 1,
      "texture": {
@@ -9997,9 +10009,9 @@
      "actorId": "NZOfTOC8HltXm3Wu",
      "actorLink": true,
      "x": 5310,
-     "y": 4470,
-     "level": "RmXCUu2bONpMF4zR",
-     "elevation": 0,
+     "y": 5070,
+     "level": "aYCNPBDi8ofrFDgd",
+     "elevation": 10,
      "width": 1,
      "height": 1,
      "texture": {
@@ -10016,9 +10028,9 @@
      "actorId": "Uqy1LU50Fzh6Kqmt",
      "actorLink": false,
      "x": 5360,
-     "y": 4470,
-     "level": "RmXCUu2bONpMF4zR",
-     "elevation": 0,
+     "y": 5070,
+     "level": "aYCNPBDi8ofrFDgd",
+     "elevation": 10,
      "width": 0.5,
      "height": 0.5,
      "texture": {
@@ -10168,9 +10180,9 @@
      "actorId": "etVHlCPdUOZHin9u",
      "actorLink": false,
      "x": 5375,
-     "y": 6400,
-     "level": "RmXCUu2bONpMF4zR",
-     "elevation": 0,
+     "y": 7100,
+     "level": "aYCNPBDi8ofrFDgd",
+     "elevation": 10,
      "width": 1,
      "height": 1,
      "texture": {
@@ -10916,7 +10928,180 @@
      "global": false
     }
    ],
-   "regions": [],
+   "regions": [
+    {
+     "_id": "kcADwfcWPpPJ0f9E",
+     "name": "Escada",
+     "color": "#8844cc",
+     "shapes": [
+      {
+       "type": "rectangle",
+       "x": 5150,
+       "y": 3622,
+       "width": 68,
+       "height": 63,
+       "rotation": 0,
+       "hole": false
+      }
+     ],
+     "elevation": {
+      "bottom": 0,
+      "top": 20
+     },
+     "levels": [
+      "RmXCUu2bONpMF4zR",
+      "aYCNPBDi8ofrFDgd"
+     ],
+     "visibility": 0,
+     "behaviors": [
+      {
+       "_id": "iwEw3Syv4nY5iQ2i",
+       "name": "Trocar de nível",
+       "type": "changeLevel",
+       "system": {
+        "movementActions": [
+         "walk",
+         "crawl",
+         "climb",
+         "jump",
+         "fly",
+         "swim"
+        ]
+       },
+       "disabled": false
+      }
+     ]
+    },
+    {
+     "_id": "k3JW7b4tZZ0CmMWU",
+     "name": "Escada",
+     "color": "#8844cc",
+     "shapes": [
+      {
+       "type": "rectangle",
+       "x": 5150,
+       "y": 3817,
+       "width": 68,
+       "height": 63,
+       "rotation": 0,
+       "hole": false
+      }
+     ],
+     "elevation": {
+      "bottom": 0,
+      "top": 20
+     },
+     "levels": [
+      "RmXCUu2bONpMF4zR",
+      "aYCNPBDi8ofrFDgd"
+     ],
+     "visibility": 0,
+     "behaviors": [
+      {
+       "_id": "KIlLidSJrCQfHg90",
+       "name": "Trocar de nível",
+       "type": "changeLevel",
+       "system": {
+        "movementActions": [
+         "walk",
+         "crawl",
+         "climb",
+         "jump",
+         "fly",
+         "swim"
+        ]
+       },
+       "disabled": false
+      }
+     ]
+    },
+    {
+     "_id": "xgSUu4GJIIBEnxMh",
+     "name": "Escada",
+     "color": "#8844cc",
+     "shapes": [
+      {
+       "type": "rectangle",
+       "x": 5203,
+       "y": 5203,
+       "width": 116,
+       "height": 116,
+       "rotation": 0,
+       "hole": false
+      }
+     ],
+     "elevation": {
+      "bottom": 0,
+      "top": 20
+     },
+     "levels": [
+      "RmXCUu2bONpMF4zR",
+      "aYCNPBDi8ofrFDgd"
+     ],
+     "visibility": 0,
+     "behaviors": [
+      {
+       "_id": "HsFlILOPYykrygqZ",
+       "name": "Trocar de nível",
+       "type": "changeLevel",
+       "system": {
+        "movementActions": [
+         "walk",
+         "crawl",
+         "climb",
+         "jump",
+         "fly",
+         "swim"
+        ]
+       },
+       "disabled": false
+      }
+     ]
+    },
+    {
+     "_id": "4PlapAbyVy3YliJ4",
+     "name": "Escada",
+     "color": "#8844cc",
+     "shapes": [
+      {
+       "type": "rectangle",
+       "x": 5072,
+       "y": 7208,
+       "width": 136,
+       "height": 94,
+       "rotation": 0,
+       "hole": false
+      }
+     ],
+     "elevation": {
+      "bottom": 0,
+      "top": 20
+     },
+     "levels": [
+      "RmXCUu2bONpMF4zR",
+      "aYCNPBDi8ofrFDgd"
+     ],
+     "visibility": 0,
+     "behaviors": [
+      {
+       "_id": "7L7qYnO2hvIeEl1W",
+       "name": "Trocar de nível",
+       "type": "changeLevel",
+       "system": {
+        "movementActions": [
+         "walk",
+         "crawl",
+         "climb",
+         "jump",
+         "fly",
+         "swim"
+        ]
+       },
+       "disabled": false
+      }
+     ]
+    }
+   ],
    "tiles": [],
    "drawings": [],
    "sounds": [],

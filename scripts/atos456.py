@@ -7,6 +7,7 @@ import re
 
 import yaml
 
+import andares
 import mapas_c3
 import montar as m
 import piramide
@@ -183,6 +184,7 @@ def cena(codigo: str, cfg: dict, mapas: dict, originais: dict, journal_cod: str,
                 elif i:
                     desvio, esquerda = -esquerda, esquerda + largura(slug_ator)
                 token(slug_ator, centro, versao, desvio)
+    andares.aplicar(c, codigo)
     return c.doc
 
 

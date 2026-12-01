@@ -1,0 +1,112 @@
+# Andares dos mapas compostos (documento 03, seção 10). Lido por scripts/andares.py.
+# Coordenadas em pixels do mapa visto com o lado maior em 1600 px.
+# pisos: 'de' é o retângulo [x1, y1, x2, y2] do desenho do andar; 'mover' é [dx, dy] até ficar sobre a base.
+# escadas: 'em' é [x, y, largura, altura] já sobre a base; 'liga' são os andares que a região conecta.
+
+S1-01:
+  base: {nome: "Vila e térreos", elevacao: [0, 10]}
+  niveis:
+    - slug: andar1
+      nome: Andares de cima (estábulo, estalagem e forte)
+      elevacao: [10, 20]
+      pisos:
+        - {de: [968, 606, 1054, 669], mover: [0, 77]}
+        - {de: [960, 835, 1042, 936], mover: [0, 114]}
+        - {de: [944, 1192, 1058, 1302], mover: [0, 134]}
+  escadas:
+    - {em: [981, 690, 13, 12], liga: [terreo, andar1]}
+    - {em: [981, 727, 13, 12], liga: [terreo, andar1]}
+    - {em: [991, 991, 22, 22], liga: [terreo, andar1]}
+    - {em: [966, 1373, 26, 18], liga: [terreo, andar1]}
+
+S3-13:
+  base: {nome: Convés superior, elevacao: [10, 20]}
+  niveis:
+    - slug: porao
+      nome: Convés inferior
+      elevacao: [0, 10]
+      pisos:
+        - {de: [1185, 315, 1565, 955], mover: [-617, 0]}
+  escadas:
+    - {em: [614, 757, 66, 66], liga: [terreo, porao]}
+    - {em: [838, 757, 66, 66], liga: [terreo, porao]}
+
+S4-05:
+  base: {nome: Térreo das cabanas, elevacao: [0, 10]}
+  niveis:
+    - slug: andar1
+      nome: Primeiro andar (jarl e gigantes)
+      elevacao: [10, 20]
+      pisos:
+        - {de: [38, 220, 402, 444], mover: [0, 261]}
+        - {de: [38, 918, 336, 1174], mover: [0, 305]}
+    - slug: andar2
+      nome: Sótão da cabana do jarl
+      elevacao: [20, 30]
+      pisos:
+        - {de: [38, 60, 266, 176], mover: [0, 481]}
+  escadas:
+    - {em: [100, 545, 80, 45], liga: [terreo, andar1]}
+    - {em: [150, 570, 30, 30], liga: [andar1, andar2]}
+    - {em: [195, 1432, 95, 34], liga: [terreo, andar1]}
+
+S4-12:
+  base: {nome: Piso 3, elevacao: [0, 10]}
+  niveis:
+    - slug: piso4
+      nome: Piso 4
+      elevacao: [10, 20]
+      pisos:
+        - {de: [652, 266, 1130, 782], mover: [-602, 115]}
+    - slug: piso5
+      nome: Piso 5
+      elevacao: [20, 30]
+      pisos:
+        - {de: [670, 982, 840, 1150], mover: [-345, -253]}
+    - slug: piso6
+      nome: Piso 6
+      elevacao: [30, 40]
+      pisos:
+        - {de: [920, 982, 1090, 1150], mover: [-595, -253]}
+  escadas:
+    - {em: [455, 652, 48, 48], liga: [terreo, piso4]}
+    - {em: [385, 788, 52, 52], liga: [piso4, piso5, piso6]}
+
+S5-04:
+  base: {nome: Convés principal, elevacao: [10, 20]}
+  niveis:
+    - slug: porao
+      nome: Convés inferior
+      elevacao: [0, 10]
+      pisos:
+        - {de: [140, 155, 556, 985], mover: [451, 0]}
+    - slug: superior
+      nome: Convés superior
+      elevacao: [20, 30]
+      pisos:
+        - {de: [1132, 295, 1364, 980], mover: [-449, 0]}
+  escadas:
+    - {em: [778, 448, 44, 44], liga: [terreo, superior]}
+    - {em: [778, 843, 44, 44], liga: [terreo, superior]}
+    - {em: [728, 340, 44, 28], liga: [terreo, porao]}
+    - {em: [828, 340, 44, 28], liga: [terreo, porao]}
+    - {em: [728, 910, 44, 28], liga: [terreo, porao]}
+    - {em: [828, 910, 44, 28], liga: [terreo, porao]}
+
+S5-05:
+  base: {nome: Convés principal, elevacao: [10, 20]}
+  niveis:
+    - slug: porao
+      nome: Convés inferior
+      elevacao: [0, 10]
+      pisos:
+        - {de: [974, 846, 1536, 967], mover: [0, -216]}
+    - slug: superior
+      nome: Convés superior e castelos
+      elevacao: [20, 30]
+      pisos:
+        - {de: [750, 268, 1326, 420], mover: [225, 335]}
+  escadas:
+    # posição das escadas é minha leitura do desenho (conferir)
+    - {em: [1085, 638, 34, 28], liga: [terreo, superior]}
+    - {em: [1372, 638, 34, 28], liga: [terreo, porao]}

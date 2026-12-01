@@ -11,6 +11,7 @@ import re
 import sys
 from pathlib import Path
 
+import andares
 import markdown
 import yaml
 from PIL import Image
@@ -202,6 +203,7 @@ def cena_tatica(codigo: str, cfg: dict, mapas: dict, journals: dict, pasta_id: s
             if slug not in {s for s, _, _ in journals[jor]["paginas"]}:
                 raise ValueError(f"{codigo}: a página {jor}#{slug} não existe")
             cena.nota(texto, (x, y), nivel, doc_id("journal", jor), doc_id("page", f"{jor}|{slug}"))
+    andares.aplicar(cena, codigo)
     return cena.doc
 
 

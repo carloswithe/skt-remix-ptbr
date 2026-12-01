@@ -39703,28 +39703,52 @@
    "levels": [
     {
      "_id": "a0oTcEVPKCSCtSVB",
-     "name": "Térreo",
+     "name": "Convés principal",
      "elevation": {
-      "bottom": 0,
-      "top": 10
+      "bottom": 10,
+      "top": 20
      },
      "background": {
       "src": "modules/skt-remix-ptbr/assets/maps/oficiais/s5-04-grand-dame.webp"
      },
      "sort": 0
+    },
+    {
+     "_id": "fpmHyHshL2uloKfM",
+     "name": "Convés inferior",
+     "elevation": {
+      "bottom": 0,
+      "top": 10
+     },
+     "background": {
+      "src": "modules/skt-remix-ptbr/assets/maps/niveis/s5-04-porao.webp"
+     },
+     "sort": 100
+    },
+    {
+     "_id": "Grig5NhFFwxwNgFK",
+     "name": "Convés superior",
+     "elevation": {
+      "bottom": 20,
+      "top": 30
+     },
+     "background": {
+      "src": "modules/skt-remix-ptbr/assets/maps/niveis/s5-04-superior.webp"
+     },
+     "sort": 200
     }
    ],
    "walls": [
     {
      "_id": "GARJYfcZyYDjIGpE",
      "c": [
-      540,
+      1240,
       260,
-      647,
+      1347,
       363
      ],
      "levels": [
-      "a0oTcEVPKCSCtSVB"
+      "fpmHyHshL2uloKfM"
      ],
      "move": 20,
      "sight": 20,
@@ -39734,13 +39758,13 @@
     {
      "_id": "niQt4R31TQ946aws",
      "c": [
-      647,
+      1347,
       363,
-      710,
+      1410,
       481
      ],
      "levels": [
-      "a0oTcEVPKCSCtSVB"
+      "fpmHyHshL2uloKfM"
      ],
      "move": 20,
      "sight": 20,
@@ -39750,13 +39774,13 @@
     {
      "_id": "wHZ9zasTSlC6leK5",
      "c": [
-      710,
+      1410,
       481,
-      710,
+      1410,
       1524
      ],
      "levels": [
-      "a0oTcEVPKCSCtSVB"
+      "fpmHyHshL2uloKfM"
      ],
      "move": 20,
      "sight": 20,
@@ -39766,13 +39790,13 @@
     {
      "_id": "O7T4x22vzVmk8lAp",
      "c": [
-      710,
+      1410,
       1524,
-      376,
+      1076,
       1524
      ],
      "levels": [
-      "a0oTcEVPKCSCtSVB"
+      "fpmHyHshL2uloKfM"
      ],
      "move": 20,
      "sight": 20,
@@ -39782,13 +39806,13 @@
     {
      "_id": "hrN7tc5qEw3bHGct",
      "c": [
-      376,
+      1076,
       1524,
-      376,
+      1076,
       481
      ],
      "levels": [
-      "a0oTcEVPKCSCtSVB"
+      "fpmHyHshL2uloKfM"
      ],
      "move": 20,
      "sight": 20,
@@ -39798,13 +39822,13 @@
     {
      "_id": "99gK91AJK7K1sdw9",
      "c": [
-      376,
+      1076,
       481,
-      458,
+      1158,
       347
      ],
      "levels": [
-      "a0oTcEVPKCSCtSVB"
+      "fpmHyHshL2uloKfM"
      ],
      "move": 20,
      "sight": 20,
@@ -39814,13 +39838,13 @@
     {
      "_id": "N21KyicX79aarncS",
      "c": [
-      458,
+      1158,
       347,
-      540,
+      1240,
       260
      ],
      "levels": [
-      "a0oTcEVPKCSCtSVB"
+      "fpmHyHshL2uloKfM"
      ],
      "move": 20,
      "sight": 20,
@@ -39830,13 +39854,13 @@
     {
      "_id": "qm5TLUfjrYmqK4pq",
      "c": [
-      492,
+      1192,
       390,
-      529,
+      1229,
       390
      ],
      "levels": [
-      "a0oTcEVPKCSCtSVB"
+      "fpmHyHshL2uloKfM"
      ],
      "move": 20,
      "sight": 20,
@@ -39846,13 +39870,13 @@
     {
      "_id": "5cF5SvnZupLhp5vd",
      "c": [
-      565,
+      1265,
       390,
-      600,
+      1300,
       390
      ],
      "levels": [
-      "a0oTcEVPKCSCtSVB"
+      "fpmHyHshL2uloKfM"
      ],
      "move": 20,
      "sight": 20,
@@ -39862,13 +39886,13 @@
     {
      "_id": "BO6BA2LCPbf8Js40",
      "c": [
-      492,
+      1192,
       390,
-      492,
+      1192,
       421
      ],
      "levels": [
-      "a0oTcEVPKCSCtSVB"
+      "fpmHyHshL2uloKfM"
      ],
      "move": 20,
      "sight": 20,
@@ -39878,13 +39902,13 @@
     {
      "_id": "jShkkohzRzJr2DEp",
      "c": [
-      492,
+      1192,
       466,
-      492,
+      1192,
       493
      ],
      "levels": [
-      "a0oTcEVPKCSCtSVB"
+      "fpmHyHshL2uloKfM"
      ],
      "move": 20,
      "sight": 20,
@@ -39894,13 +39918,13 @@
     {
      "_id": "ml0NjbM28HyQ6Xre",
      "c": [
-      600,
+      1300,
       390,
-      600,
+      1300,
       421
      ],
      "levels": [
-      "a0oTcEVPKCSCtSVB"
+      "fpmHyHshL2uloKfM"
      ],
      "move": 20,
      "sight": 20,
@@ -39910,13 +39934,13 @@
     {
      "_id": "jXl8niNMWezk85p9",
      "c": [
-      600,
+      1300,
       466,
-      600,
+      1300,
       493
      ],
      "levels": [
-      "a0oTcEVPKCSCtSVB"
+      "fpmHyHshL2uloKfM"
      ],
      "move": 20,
      "sight": 20,
@@ -39926,13 +39950,13 @@
     {
      "_id": "KbyZCfeqd9R0MUbx",
      "c": [
-      376,
+      1076,
       493,
-      513,
+      1213,
       493
      ],
      "levels": [
-      "a0oTcEVPKCSCtSVB"
+      "fpmHyHshL2uloKfM"
      ],
      "move": 20,
      "sight": 20,
@@ -39942,13 +39966,13 @@
     {
      "_id": "1kF25ZdQxqPGrT5c",
      "c": [
-      572,
+      1272,
       493,
-      710,
+      1410,
       493
      ],
      "levels": [
-      "a0oTcEVPKCSCtSVB"
+      "fpmHyHshL2uloKfM"
      ],
      "move": 20,
      "sight": 20,
@@ -39958,13 +39982,13 @@
     {
      "_id": "EanEw2ZRPxfMw9tP",
      "c": [
-      376,
+      1076,
       592,
-      513,
+      1213,
       592
      ],
      "levels": [
-      "a0oTcEVPKCSCtSVB"
+      "fpmHyHshL2uloKfM"
      ],
      "move": 20,
      "sight": 20,
@@ -39974,13 +39998,13 @@
     {
      "_id": "h5kcVJSNPjffwLaj",
      "c": [
-      572,
+      1272,
       592,
-      710,
+      1410,
       592
      ],
      "levels": [
-      "a0oTcEVPKCSCtSVB"
+      "fpmHyHshL2uloKfM"
      ],
      "move": 20,
      "sight": 20,
@@ -39990,13 +40014,13 @@
     {
      "_id": "qCrhMgGsQ7B4w3bH",
      "c": [
-      376,
+      1076,
       1424,
-      513,
+      1213,
       1424
      ],
      "levels": [
-      "a0oTcEVPKCSCtSVB"
+      "fpmHyHshL2uloKfM"
      ],
      "move": 20,
      "sight": 20,
@@ -40006,13 +40030,13 @@
     {
      "_id": "z4ns5V69I7hch8T9",
      "c": [
-      572,
+      1272,
       1424,
-      710,
+      1410,
       1424
      ],
      "levels": [
-      "a0oTcEVPKCSCtSVB"
+      "fpmHyHshL2uloKfM"
      ],
      "move": 20,
      "sight": 20,
@@ -40374,13 +40398,13 @@
     {
      "_id": "yYnGSeZRiEHjZn1k",
      "c": [
-      1826,
+      1126,
       473,
-      2074,
+      1374,
       473
      ],
      "levels": [
-      "a0oTcEVPKCSCtSVB"
+      "Grig5NhFFwxwNgFK"
      ],
      "move": 20,
      "sight": 20,
@@ -40390,13 +40414,13 @@
     {
      "_id": "OyHZ23AWgJczfVpc",
      "c": [
-      2074,
+      1374,
       473,
-      2074,
+      1374,
       572
      ],
      "levels": [
-      "a0oTcEVPKCSCtSVB"
+      "Grig5NhFFwxwNgFK"
      ],
      "move": 20,
      "sight": 20,
@@ -40406,13 +40430,13 @@
     {
      "_id": "mhPo0riGk1AEdpvB",
      "c": [
-      2074,
+      1374,
       572,
-      2116,
+      1416,
       572
      ],
      "levels": [
-      "a0oTcEVPKCSCtSVB"
+      "Grig5NhFFwxwNgFK"
      ],
      "move": 20,
      "sight": 20,
@@ -40422,13 +40446,13 @@
     {
      "_id": "lnNtf0uJwCZN2tSK",
      "c": [
-      2116,
+      1416,
       572,
-      2116,
+      1416,
       1416
      ],
      "levels": [
-      "a0oTcEVPKCSCtSVB"
+      "Grig5NhFFwxwNgFK"
      ],
      "move": 20,
      "sight": 20,
@@ -40438,13 +40462,13 @@
     {
      "_id": "Bi4aIaUxluvu2iL0",
      "c": [
-      2116,
       1416,
-      2026,
+      1416,
+      1326,
       1416
      ],
      "levels": [
-      "a0oTcEVPKCSCtSVB"
+      "Grig5NhFFwxwNgFK"
      ],
      "move": 20,
      "sight": 20,
@@ -40454,13 +40478,13 @@
     {
      "_id": "hLWpOjCnCM4InoCa",
      "c": [
-      2026,
+      1326,
       1416,
-      2026,
+      1326,
       1518
      ],
      "levels": [
-      "a0oTcEVPKCSCtSVB"
+      "Grig5NhFFwxwNgFK"
      ],
      "move": 20,
      "sight": 20,
@@ -40470,13 +40494,13 @@
     {
      "_id": "2kUyZWcETuzNHApb",
      "c": [
-      2026,
+      1326,
       1518,
-      1868,
+      1168,
       1518
      ],
      "levels": [
-      "a0oTcEVPKCSCtSVB"
+      "Grig5NhFFwxwNgFK"
      ],
      "move": 20,
      "sight": 20,
@@ -40486,13 +40510,13 @@
     {
      "_id": "1dS4UTiILetw0uj1",
      "c": [
-      1868,
+      1168,
       1518,
-      1868,
+      1168,
       1416
      ],
      "levels": [
-      "a0oTcEVPKCSCtSVB"
+      "Grig5NhFFwxwNgFK"
      ],
      "move": 20,
      "sight": 20,
@@ -40502,13 +40526,13 @@
     {
      "_id": "s2TyufS8bnn749rd",
      "c": [
-      1868,
+      1168,
       1416,
-      1782,
+      1082,
       1416
      ],
      "levels": [
-      "a0oTcEVPKCSCtSVB"
+      "Grig5NhFFwxwNgFK"
      ],
      "move": 20,
      "sight": 20,
@@ -40518,13 +40542,13 @@
     {
      "_id": "uTtSh32EszJIrLdP",
      "c": [
-      1782,
+      1082,
       1416,
-      1782,
+      1082,
       572
      ],
      "levels": [
-      "a0oTcEVPKCSCtSVB"
+      "Grig5NhFFwxwNgFK"
      ],
      "move": 20,
      "sight": 20,
@@ -40534,13 +40558,13 @@
     {
      "_id": "pJLw6bFKGJuRNl13",
      "c": [
-      1782,
+      1082,
       572,
-      1826,
+      1126,
       572
      ],
      "levels": [
-      "a0oTcEVPKCSCtSVB"
+      "Grig5NhFFwxwNgFK"
      ],
      "move": 20,
      "sight": 20,
@@ -40550,13 +40574,13 @@
     {
      "_id": "Q4qkWaojZFdNrLli",
      "c": [
-      1826,
+      1126,
       572,
-      1826,
+      1126,
       473
      ],
      "levels": [
-      "a0oTcEVPKCSCtSVB"
+      "Grig5NhFFwxwNgFK"
      ],
      "move": 20,
      "sight": 20,
@@ -40566,13 +40590,13 @@
     {
      "_id": "4bF92As5005zqq0Z",
      "c": [
-      1900,
+      1200,
       626,
-      1834,
+      1134,
       626
      ],
      "levels": [
-      "a0oTcEVPKCSCtSVB"
+      "Grig5NhFFwxwNgFK"
      ],
      "move": 20,
      "sight": 20,
@@ -40582,13 +40606,13 @@
     {
      "_id": "xqi9Psc7gB6MTp70",
      "c": [
-      1834,
+      1134,
       626,
-      1834,
+      1134,
       1356
      ],
      "levels": [
-      "a0oTcEVPKCSCtSVB"
+      "Grig5NhFFwxwNgFK"
      ],
      "move": 20,
      "sight": 20,
@@ -40598,13 +40622,13 @@
     {
      "_id": "jVLwRvxPF7b7Hadr",
      "c": [
-      1834,
+      1134,
       1356,
-      1900,
+      1200,
       1356
      ],
      "levels": [
-      "a0oTcEVPKCSCtSVB"
+      "Grig5NhFFwxwNgFK"
      ],
      "move": 20,
      "sight": 20,
@@ -40614,13 +40638,13 @@
     {
      "_id": "gpwqDT1V6Xxtfiy5",
      "c": [
-      1992,
+      1292,
       626,
-      2062,
+      1362,
       626
      ],
      "levels": [
-      "a0oTcEVPKCSCtSVB"
+      "Grig5NhFFwxwNgFK"
      ],
      "move": 20,
      "sight": 20,
@@ -40630,13 +40654,13 @@
     {
      "_id": "0DbvQUVCaUJ3flZf",
      "c": [
-      2062,
+      1362,
       626,
-      2062,
+      1362,
       1356
      ],
      "levels": [
-      "a0oTcEVPKCSCtSVB"
+      "Grig5NhFFwxwNgFK"
      ],
      "move": 20,
      "sight": 20,
@@ -40646,13 +40670,13 @@
     {
      "_id": "iBWY5yELGjYtaueM",
      "c": [
-      2062,
+      1362,
       1356,
-      1992,
+      1292,
       1356
      ],
      "levels": [
-      "a0oTcEVPKCSCtSVB"
+      "Grig5NhFFwxwNgFK"
      ],
      "move": 20,
      "sight": 20,
@@ -40662,13 +40686,13 @@
     {
      "_id": "zL2YqNRhJZA6sKEv",
      "c": [
-      1855,
+      1155,
       793,
-      1995,
+      1295,
       793
      ],
      "levels": [
-      "a0oTcEVPKCSCtSVB"
+      "Grig5NhFFwxwNgFK"
      ],
      "move": 20,
      "sight": 20,
@@ -40678,13 +40702,13 @@
     {
      "_id": "w07GAFnywIPAY7RP",
      "c": [
-      1855,
+      1155,
       899,
-      1995,
+      1295,
       899
      ],
      "levels": [
-      "a0oTcEVPKCSCtSVB"
+      "Grig5NhFFwxwNgFK"
      ],
      "move": 20,
      "sight": 20,
@@ -40694,13 +40718,13 @@
     {
      "_id": "DNG66rkajfmtP9PC",
      "c": [
-      1855,
+      1155,
       1001,
-      1995,
+      1295,
       1001
      ],
      "levels": [
-      "a0oTcEVPKCSCtSVB"
+      "Grig5NhFFwxwNgFK"
      ],
      "move": 20,
      "sight": 20,
@@ -40710,13 +40734,13 @@
     {
      "_id": "9tx36xWPez4ck94j",
      "c": [
-      1855,
+      1155,
       1194,
-      1995,
+      1295,
       1194
      ],
      "levels": [
-      "a0oTcEVPKCSCtSVB"
+      "Grig5NhFFwxwNgFK"
      ],
      "move": 20,
      "sight": 20,
@@ -40726,13 +40750,13 @@
     {
      "_id": "S6LqG8XR8GdZ79hb",
      "c": [
-      1995,
+      1295,
       793,
-      1995,
+      1295,
       820
      ],
      "levels": [
-      "a0oTcEVPKCSCtSVB"
+      "Grig5NhFFwxwNgFK"
      ],
      "move": 20,
      "sight": 20,
@@ -40742,13 +40766,13 @@
     {
      "_id": "H5XLoMQVNkQXSzz4",
      "c": [
-      1995,
+      1295,
       854,
-      1995,
+      1295,
       934
      ],
      "levels": [
-      "a0oTcEVPKCSCtSVB"
+      "Grig5NhFFwxwNgFK"
      ],
      "move": 20,
      "sight": 20,
@@ -40758,13 +40782,13 @@
     {
      "_id": "JGBnyETz94V74TIr",
      "c": [
-      1995,
+      1295,
       965,
-      1995,
+      1295,
       1038
      ],
      "levels": [
-      "a0oTcEVPKCSCtSVB"
+      "Grig5NhFFwxwNgFK"
      ],
      "move": 20,
      "sight": 20,
@@ -40774,13 +40798,13 @@
     {
      "_id": "i8gNdCizv8P0FvNK",
      "c": [
-      1995,
+      1295,
       1069,
-      1995,
+      1295,
       1194
      ],
      "levels": [
-      "a0oTcEVPKCSCtSVB"
+      "Grig5NhFFwxwNgFK"
      ],
      "move": 20,
      "sight": 20,
@@ -40790,13 +40814,13 @@
     {
      "_id": "K8ayAKyVbcvCi0oQ",
      "c": [
-      529,
+      1229,
       390,
-      565,
+      1265,
       390
      ],
      "levels": [
-      "a0oTcEVPKCSCtSVB"
+      "fpmHyHshL2uloKfM"
      ],
      "move": 20,
      "sight": 20,
@@ -40808,13 +40832,13 @@
     {
      "_id": "X6EhCad1H3H0Sh3G",
      "c": [
-      492,
+      1192,
       421,
-      492,
+      1192,
       466
      ],
      "levels": [
-      "a0oTcEVPKCSCtSVB"
+      "fpmHyHshL2uloKfM"
      ],
      "move": 20,
      "sight": 20,
@@ -40826,13 +40850,13 @@
     {
      "_id": "z7DpiJEF6jCBNFoH",
      "c": [
-      600,
+      1300,
       421,
-      600,
+      1300,
       466
      ],
      "levels": [
-      "a0oTcEVPKCSCtSVB"
+      "fpmHyHshL2uloKfM"
      ],
      "move": 20,
      "sight": 20,
@@ -40844,13 +40868,13 @@
     {
      "_id": "ykrH9z8WTPn5Zo6r",
      "c": [
-      513,
+      1213,
       493,
-      572,
+      1272,
       493
      ],
      "levels": [
-      "a0oTcEVPKCSCtSVB"
+      "fpmHyHshL2uloKfM"
      ],
      "move": 0,
      "sight": 20,
@@ -40860,13 +40884,13 @@
     {
      "_id": "C7v3AfUDZ6I8A9oP",
      "c": [
-      513,
+      1213,
       592,
-      572,
+      1272,
       592
      ],
      "levels": [
-      "a0oTcEVPKCSCtSVB"
+      "fpmHyHshL2uloKfM"
      ],
      "move": 0,
      "sight": 20,
@@ -40876,13 +40900,13 @@
     {
      "_id": "FjzKYWB7rQJ5QSqu",
      "c": [
-      513,
+      1213,
       1424,
-      572,
+      1272,
       1424
      ],
      "levels": [
-      "a0oTcEVPKCSCtSVB"
+      "fpmHyHshL2uloKfM"
      ],
      "move": 0,
      "sight": 20,
@@ -40964,13 +40988,13 @@
     {
      "_id": "nwngxFFR2HW9rgEu",
      "c": [
-      1995,
+      1295,
       820,
-      1995,
+      1295,
       854
      ],
      "levels": [
-      "a0oTcEVPKCSCtSVB"
+      "Grig5NhFFwxwNgFK"
      ],
      "move": 20,
      "sight": 20,
@@ -40982,13 +41006,13 @@
     {
      "_id": "wyJ235PdtxMxG0A6",
      "c": [
-      1995,
+      1295,
       934,
-      1995,
+      1295,
       965
      ],
      "levels": [
-      "a0oTcEVPKCSCtSVB"
+      "Grig5NhFFwxwNgFK"
      ],
      "move": 20,
      "sight": 20,
@@ -41000,13 +41024,13 @@
     {
      "_id": "KALHh3I97QKWdzbp",
      "c": [
-      1995,
+      1295,
       1038,
-      1995,
+      1295,
       1069
      ],
      "levels": [
-      "a0oTcEVPKCSCtSVB"
+      "Grig5NhFFwxwNgFK"
      ],
      "move": 20,
      "sight": 20,
@@ -41026,7 +41050,7 @@
      "x": 1200,
      "y": 1175,
      "level": "a0oTcEVPKCSCtSVB",
-     "elevation": 0,
+     "elevation": 10,
      "width": 1.0,
      "height": 1.0,
      "texture": {
@@ -41042,10 +41066,10 @@
      "name": "Lord Khaspere Drylund",
      "actorId": "jmNhVUWfqJ29kHSy",
      "actorLink": true,
-     "x": 1875,
+     "x": 1175,
      "y": 1050,
-     "level": "a0oTcEVPKCSCtSVB",
-     "elevation": 0,
+     "level": "Grig5NhFFwxwNgFK",
+     "elevation": 20,
      "width": 1.0,
      "height": 1.0,
      "texture": {
@@ -41061,10 +41085,10 @@
      "name": "Captain Nelvin Storn",
      "actorId": "xbwL7KrZ3fe276Hn",
      "actorLink": true,
-     "x": 1950,
+     "x": 1250,
      "y": 600,
-     "level": "a0oTcEVPKCSCtSVB",
-     "elevation": 0,
+     "level": "Grig5NhFFwxwNgFK",
+     "elevation": 20,
      "width": 1.0,
      "height": 1.0,
      "texture": {
@@ -41083,7 +41107,7 @@
      "x": 1200,
      "y": 450,
      "level": "a0oTcEVPKCSCtSVB",
-     "elevation": 0,
+     "elevation": 10,
      "width": 1.0,
      "height": 1.0,
      "texture": {
@@ -41102,7 +41126,7 @@
      "x": 1275,
      "y": 450,
      "level": "a0oTcEVPKCSCtSVB",
-     "elevation": 0,
+     "elevation": 10,
      "width": 1.0,
      "height": 1.0,
      "texture": {
@@ -41120,10 +41144,10 @@
      "entryId": "A8yoRKQ9jwY5mIol",
      "pageId": "POtnsyfu0fSS9utR",
      "text": "Área 1",
-     "x": 541,
+     "x": 1241,
      "y": 338,
      "levels": [
-      "a0oTcEVPKCSCtSVB"
+      "fpmHyHshL2uloKfM"
      ],
      "texture": {
       "src": "icons/svg/book.svg"
@@ -41137,10 +41161,10 @@
      "entryId": "A8yoRKQ9jwY5mIol",
      "pageId": "oAGlrN2DfKsbUiGK",
      "text": "Área 2",
-     "x": 445,
+     "x": 1145,
      "y": 443,
      "levels": [
-      "a0oTcEVPKCSCtSVB"
+      "fpmHyHshL2uloKfM"
      ],
      "texture": {
       "src": "icons/svg/book.svg"
@@ -41154,10 +41178,10 @@
      "entryId": "A8yoRKQ9jwY5mIol",
      "pageId": "B0HtEVpJJ5CuJiF0",
      "text": "Área 3",
-     "x": 543,
+     "x": 1243,
      "y": 544,
      "levels": [
-      "a0oTcEVPKCSCtSVB"
+      "fpmHyHshL2uloKfM"
      ],
      "texture": {
       "src": "icons/svg/book.svg"
@@ -41171,10 +41195,10 @@
      "entryId": "A8yoRKQ9jwY5mIol",
      "pageId": "2Jv6XPSOTZrcr17S",
      "text": "Área 4",
-     "x": 540,
+     "x": 1240,
      "y": 952,
      "levels": [
-      "a0oTcEVPKCSCtSVB"
+      "fpmHyHshL2uloKfM"
      ],
      "texture": {
       "src": "icons/svg/book.svg"
@@ -41188,10 +41212,10 @@
      "entryId": "A8yoRKQ9jwY5mIol",
      "pageId": "Jg2oIwIpHUhHUkF0",
      "text": "Área 5",
-     "x": 541,
+     "x": 1241,
      "y": 1466,
      "levels": [
-      "a0oTcEVPKCSCtSVB"
+      "fpmHyHshL2uloKfM"
      ],
      "texture": {
       "src": "icons/svg/book.svg"
@@ -41290,10 +41314,10 @@
      "entryId": "A8yoRKQ9jwY5mIol",
      "pageId": "DWgrorja96CFVLOq",
      "text": "Área 11",
-     "x": 1949,
+     "x": 1249,
      "y": 665,
      "levels": [
-      "a0oTcEVPKCSCtSVB"
+      "Grig5NhFFwxwNgFK"
      ],
      "texture": {
       "src": "icons/svg/book.svg"
@@ -41307,10 +41331,10 @@
      "entryId": "A8yoRKQ9jwY5mIol",
      "pageId": "yVAJsiUMYQSvDGqK",
      "text": "Área 12",
-     "x": 1930,
+     "x": 1230,
      "y": 837,
      "levels": [
-      "a0oTcEVPKCSCtSVB"
+      "Grig5NhFFwxwNgFK"
      ],
      "texture": {
       "src": "icons/svg/book.svg"
@@ -41324,10 +41348,10 @@
      "entryId": "A8yoRKQ9jwY5mIol",
      "pageId": "W6RFc4mtC1x4Ac0t",
      "text": "Área 13",
-     "x": 1929,
+     "x": 1229,
      "y": 1126,
      "levels": [
-      "a0oTcEVPKCSCtSVB"
+      "Grig5NhFFwxwNgFK"
      ],
      "texture": {
       "src": "icons/svg/book.svg"
@@ -41341,10 +41365,10 @@
      "entryId": "A8yoRKQ9jwY5mIol",
      "pageId": "ufKoOy2V97Udyoev",
      "text": "Área 14",
-     "x": 1948,
+     "x": 1248,
      "y": 1269,
      "levels": [
-      "a0oTcEVPKCSCtSVB"
+      "Grig5NhFFwxwNgFK"
      ],
      "texture": {
       "src": "icons/svg/book.svg"
@@ -41358,10 +41382,10 @@
      "entryId": "A8yoRKQ9jwY5mIol",
      "pageId": "y6Nx2tYYe5DIP1Ww",
      "text": "Área 15",
-     "x": 1946,
+     "x": 1246,
      "y": 1454,
      "levels": [
-      "a0oTcEVPKCSCtSVB"
+      "Grig5NhFFwxwNgFK"
      ],
      "texture": {
       "src": "icons/svg/book.svg"
@@ -41371,7 +41395,266 @@
      "global": false
     }
    ],
-   "regions": [],
+   "regions": [
+    {
+     "_id": "X0v8PcEKYWXNForL",
+     "name": "Escada",
+     "color": "#8844cc",
+     "shapes": [
+      {
+       "type": "rectangle",
+       "x": 1216,
+       "y": 700,
+       "width": 69,
+       "height": 69,
+       "rotation": 0,
+       "hole": false
+      }
+     ],
+     "elevation": {
+      "bottom": 10,
+      "top": 30
+     },
+     "levels": [
+      "a0oTcEVPKCSCtSVB",
+      "Grig5NhFFwxwNgFK"
+     ],
+     "visibility": 0,
+     "behaviors": [
+      {
+       "_id": "hOCf3rQW2ZzxjR0a",
+       "name": "Trocar de nível",
+       "type": "changeLevel",
+       "system": {
+        "movementActions": [
+         "walk",
+         "crawl",
+         "climb",
+         "jump",
+         "fly",
+         "swim"
+        ]
+       },
+       "disabled": false
+      }
+     ]
+    },
+    {
+     "_id": "RsKEkFCN1jqAsb4P",
+     "name": "Escada",
+     "color": "#8844cc",
+     "shapes": [
+      {
+       "type": "rectangle",
+       "x": 1216,
+       "y": 1317,
+       "width": 69,
+       "height": 69,
+       "rotation": 0,
+       "hole": false
+      }
+     ],
+     "elevation": {
+      "bottom": 10,
+      "top": 30
+     },
+     "levels": [
+      "a0oTcEVPKCSCtSVB",
+      "Grig5NhFFwxwNgFK"
+     ],
+     "visibility": 0,
+     "behaviors": [
+      {
+       "_id": "9Yy6MWJPKYFdBLJE",
+       "name": "Trocar de nível",
+       "type": "changeLevel",
+       "system": {
+        "movementActions": [
+         "walk",
+         "crawl",
+         "climb",
+         "jump",
+         "fly",
+         "swim"
+        ]
+       },
+       "disabled": false
+      }
+     ]
+    },
+    {
+     "_id": "W81OTobbhNatDUEV",
+     "name": "Escada",
+     "color": "#8844cc",
+     "shapes": [
+      {
+       "type": "rectangle",
+       "x": 1138,
+       "y": 531,
+       "width": 69,
+       "height": 50,
+       "rotation": 0,
+       "hole": false
+      }
+     ],
+     "elevation": {
+      "bottom": 0,
+      "top": 20
+     },
+     "levels": [
+      "a0oTcEVPKCSCtSVB",
+      "fpmHyHshL2uloKfM"
+     ],
+     "visibility": 0,
+     "behaviors": [
+      {
+       "_id": "gn5gkh0uAstQY4UU",
+       "name": "Trocar de nível",
+       "type": "changeLevel",
+       "system": {
+        "movementActions": [
+         "walk",
+         "crawl",
+         "climb",
+         "jump",
+         "fly",
+         "swim"
+        ]
+       },
+       "disabled": false
+      }
+     ]
+    },
+    {
+     "_id": "TO7j2hFWPLamzGXT",
+     "name": "Escada",
+     "color": "#8844cc",
+     "shapes": [
+      {
+       "type": "rectangle",
+       "x": 1294,
+       "y": 531,
+       "width": 69,
+       "height": 50,
+       "rotation": 0,
+       "hole": false
+      }
+     ],
+     "elevation": {
+      "bottom": 0,
+      "top": 20
+     },
+     "levels": [
+      "a0oTcEVPKCSCtSVB",
+      "fpmHyHshL2uloKfM"
+     ],
+     "visibility": 0,
+     "behaviors": [
+      {
+       "_id": "sX08w82PG7MlKubS",
+       "name": "Trocar de nível",
+       "type": "changeLevel",
+       "system": {
+        "movementActions": [
+         "walk",
+         "crawl",
+         "climb",
+         "jump",
+         "fly",
+         "swim"
+        ]
+       },
+       "disabled": false
+      }
+     ]
+    },
+    {
+     "_id": "0CQW7rs4n4wtass1",
+     "name": "Escada",
+     "color": "#8844cc",
+     "shapes": [
+      {
+       "type": "rectangle",
+       "x": 1138,
+       "y": 1422,
+       "width": 69,
+       "height": 50,
+       "rotation": 0,
+       "hole": false
+      }
+     ],
+     "elevation": {
+      "bottom": 0,
+      "top": 20
+     },
+     "levels": [
+      "a0oTcEVPKCSCtSVB",
+      "fpmHyHshL2uloKfM"
+     ],
+     "visibility": 0,
+     "behaviors": [
+      {
+       "_id": "T8J7bxHbLUsTdlN2",
+       "name": "Trocar de nível",
+       "type": "changeLevel",
+       "system": {
+        "movementActions": [
+         "walk",
+         "crawl",
+         "climb",
+         "jump",
+         "fly",
+         "swim"
+        ]
+       },
+       "disabled": false
+      }
+     ]
+    },
+    {
+     "_id": "Esfsyc6EKPRppQHm",
+     "name": "Escada",
+     "color": "#8844cc",
+     "shapes": [
+      {
+       "type": "rectangle",
+       "x": 1294,
+       "y": 1422,
+       "width": 69,
+       "height": 50,
+       "rotation": 0,
+       "hole": false
+      }
+     ],
+     "elevation": {
+      "bottom": 0,
+      "top": 20
+     },
+     "levels": [
+      "a0oTcEVPKCSCtSVB",
+      "fpmHyHshL2uloKfM"
+     ],
+     "visibility": 0,
+     "behaviors": [
+      {
+       "_id": "IAs5GDP0RZIzzlvX",
+       "name": "Trocar de nível",
+       "type": "changeLevel",
+       "system": {
+        "movementActions": [
+         "walk",
+         "crawl",
+         "climb",
+         "jump",
+         "fly",
+         "swim"
+        ]
+       },
+       "disabled": false
+      }
+     ]
+    }
+   ],
    "tiles": [],
    "drawings": [],
    "sounds": [],
@@ -41420,28 +41703,52 @@
    "levels": [
     {
      "_id": "UFD8FN4wgA21lPoZ",
-     "name": "Térreo",
+     "name": "Convés principal",
      "elevation": {
-      "bottom": 0,
-      "top": 10
+      "bottom": 10,
+      "top": 20
      },
      "background": {
       "src": "modules/skt-remix-ptbr/assets/maps/oficiais/s5-05-morkoth.webp"
      },
      "sort": 0
+    },
+    {
+     "_id": "WWHB5l6WrjQKvpWO",
+     "name": "Convés inferior",
+     "elevation": {
+      "bottom": 0,
+      "top": 10
+     },
+     "background": {
+      "src": "modules/skt-remix-ptbr/assets/maps/niveis/s5-05-porao.webp"
+     },
+     "sort": 100
+    },
+    {
+     "_id": "yKSpCfv63aamdLDL",
+     "name": "Convés superior e castelos",
+     "elevation": {
+      "bottom": 20,
+      "top": 30
+     },
+     "background": {
+      "src": "modules/skt-remix-ptbr/assets/maps/niveis/s5-05-superior.webp"
+     },
+     "sort": 200
     }
    ],
    "walls": [
     {
      "_id": "5j9ZSXlUFowRvrp3",
      "c": [
-      1076,
-      374,
-      1714,
-      374
+      1376,
+      824,
+      2014,
+      824
      ],
      "levels": [
-      "UFD8FN4wgA21lPoZ"
+      "yKSpCfv63aamdLDL"
      ],
      "move": 20,
      "sight": 20,
@@ -41451,13 +41758,13 @@
     {
      "_id": "yoovvUDsba7ETX5t",
      "c": [
-      1714,
-      374,
-      1756,
-      424
+      2014,
+      824,
+      2056,
+      874
      ],
      "levels": [
-      "UFD8FN4wgA21lPoZ"
+      "yKSpCfv63aamdLDL"
      ],
      "move": 20,
      "sight": 20,
@@ -41467,13 +41774,13 @@
     {
      "_id": "SVHUAUqP5X0LTUB8",
      "c": [
-      1756,
-      424,
-      1756,
-      484
+      2056,
+      874,
+      2056,
+      934
      ],
      "levels": [
-      "UFD8FN4wgA21lPoZ"
+      "yKSpCfv63aamdLDL"
      ],
      "move": 20,
      "sight": 20,
@@ -41483,13 +41790,13 @@
     {
      "_id": "y96hUvwg4OZqPb0p",
      "c": [
-      1756,
-      484,
-      1714,
-      522
+      2056,
+      934,
+      2014,
+      972
      ],
      "levels": [
-      "UFD8FN4wgA21lPoZ"
+      "yKSpCfv63aamdLDL"
      ],
      "move": 20,
      "sight": 20,
@@ -41499,13 +41806,13 @@
     {
      "_id": "jwBROJ6EISS6dx9Z",
      "c": [
-      1714,
-      522,
-      1076,
-      522
+      2014,
+      972,
+      1376,
+      972
      ],
      "levels": [
-      "UFD8FN4wgA21lPoZ"
+      "yKSpCfv63aamdLDL"
      ],
      "move": 20,
      "sight": 20,
@@ -41515,13 +41822,13 @@
     {
      "_id": "znNikuKos0PPr5Lh",
      "c": [
-      1076,
-      522,
-      1029,
-      480
+      1376,
+      972,
+      1329,
+      930
      ],
      "levels": [
-      "UFD8FN4wgA21lPoZ"
+      "yKSpCfv63aamdLDL"
      ],
      "move": 20,
      "sight": 20,
@@ -41531,13 +41838,13 @@
     {
      "_id": "HEHxDBUVMgsHRbwJ",
      "c": [
-      1029,
-      480,
-      1029,
-      416
+      1329,
+      930,
+      1329,
+      866
      ],
      "levels": [
-      "UFD8FN4wgA21lPoZ"
+      "yKSpCfv63aamdLDL"
      ],
      "move": 20,
      "sight": 20,
@@ -41547,13 +41854,13 @@
     {
      "_id": "VrTIeqCsKMyZ7joU",
      "c": [
-      1029,
-      416,
-      1076,
-      374
+      1329,
+      866,
+      1376,
+      824
      ],
      "levels": [
-      "UFD8FN4wgA21lPoZ"
+      "yKSpCfv63aamdLDL"
      ],
      "move": 20,
      "sight": 20,
@@ -41563,13 +41870,13 @@
     {
      "_id": "FcujpuQrdowU1cec",
      "c": [
-      1172,
-      377,
-      1172,
-      430
+      1472,
+      827,
+      1472,
+      880
      ],
      "levels": [
-      "UFD8FN4wgA21lPoZ"
+      "yKSpCfv63aamdLDL"
      ],
      "move": 20,
      "sight": 20,
@@ -41579,13 +41886,13 @@
     {
      "_id": "0wIiJs770mmvF5Fh",
      "c": [
-      1172,
-      470,
-      1172,
-      518
+      1472,
+      920,
+      1472,
+      968
      ],
      "levels": [
-      "UFD8FN4wgA21lPoZ"
+      "yKSpCfv63aamdLDL"
      ],
      "move": 20,
      "sight": 20,
@@ -41595,13 +41902,13 @@
     {
      "_id": "MSWVDsjNKnPgRk4O",
      "c": [
-      1608,
-      377,
-      1608,
-      430
+      1908,
+      827,
+      1908,
+      880
      ],
      "levels": [
-      "UFD8FN4wgA21lPoZ"
+      "yKSpCfv63aamdLDL"
      ],
      "move": 20,
      "sight": 20,
@@ -41611,13 +41918,13 @@
     {
      "_id": "5fZByg4e2xFSxGaC",
      "c": [
-      1608,
-      470,
-      1608,
-      518
+      1908,
+      920,
+      1908,
+      968
      ],
      "levels": [
-      "UFD8FN4wgA21lPoZ"
+      "yKSpCfv63aamdLDL"
      ],
      "move": 20,
      "sight": 20,
@@ -41820,12 +42127,12 @@
      "_id": "V9dPNDYzish2RYkJ",
      "c": [
       1350,
-      1138,
+      838,
       2022,
-      1138
+      838
      ],
      "levels": [
-      "UFD8FN4wgA21lPoZ"
+      "WWHB5l6WrjQKvpWO"
      ],
      "move": 20,
      "sight": 20,
@@ -41836,12 +42143,12 @@
      "_id": "B8TcmnbcCqctYSuK",
      "c": [
       2022,
-      1138,
+      838,
       2048,
-      1178
+      878
      ],
      "levels": [
-      "UFD8FN4wgA21lPoZ"
+      "WWHB5l6WrjQKvpWO"
      ],
      "move": 20,
      "sight": 20,
@@ -41852,12 +42159,12 @@
      "_id": "aJJFDDFUSbQTPkIx",
      "c": [
       2048,
-      1178,
+      878,
       2048,
-      1252
+      952
      ],
      "levels": [
-      "UFD8FN4wgA21lPoZ"
+      "WWHB5l6WrjQKvpWO"
      ],
      "move": 20,
      "sight": 20,
@@ -41868,12 +42175,12 @@
      "_id": "KXVeOwUWoSLeKAwV",
      "c": [
       2048,
-      1252,
+      952,
       2022,
-      1286
+      986
      ],
      "levels": [
-      "UFD8FN4wgA21lPoZ"
+      "WWHB5l6WrjQKvpWO"
      ],
      "move": 20,
      "sight": 20,
@@ -41884,12 +42191,12 @@
      "_id": "D31eZUjkgfxONmNm",
      "c": [
       2022,
-      1286,
+      986,
       1350,
-      1286
+      986
      ],
      "levels": [
-      "UFD8FN4wgA21lPoZ"
+      "WWHB5l6WrjQKvpWO"
      ],
      "move": 20,
      "sight": 20,
@@ -41900,12 +42207,12 @@
      "_id": "B3gdfQ9xxwsnKpnk",
      "c": [
       1350,
-      1286,
+      986,
       1312,
-      1252
+      952
      ],
      "levels": [
-      "UFD8FN4wgA21lPoZ"
+      "WWHB5l6WrjQKvpWO"
      ],
      "move": 20,
      "sight": 20,
@@ -41916,12 +42223,12 @@
      "_id": "vzVuruUzUsoq9DBp",
      "c": [
       1312,
-      1252,
+      952,
       1312,
-      1178
+      878
      ],
      "levels": [
-      "UFD8FN4wgA21lPoZ"
+      "WWHB5l6WrjQKvpWO"
      ],
      "move": 20,
      "sight": 20,
@@ -41932,12 +42239,12 @@
      "_id": "DqFqrHU68QJkeBG2",
      "c": [
       1312,
-      1178,
+      878,
       1350,
-      1138
+      838
      ],
      "levels": [
-      "UFD8FN4wgA21lPoZ"
+      "WWHB5l6WrjQKvpWO"
      ],
      "move": 20,
      "sight": 20,
@@ -41948,12 +42255,12 @@
      "_id": "AZK2oEJg64xfmIux",
      "c": [
       1448,
-      1138,
+      838,
       1448,
-      1226
+      926
      ],
      "levels": [
-      "UFD8FN4wgA21lPoZ"
+      "WWHB5l6WrjQKvpWO"
      ],
      "move": 20,
      "sight": 20,
@@ -41964,12 +42271,12 @@
      "_id": "JvzbcMoI5JuHfcmW",
      "c": [
       1910,
-      1184,
+      884,
       1910,
-      1286
+      986
      ],
      "levels": [
-      "UFD8FN4wgA21lPoZ"
+      "WWHB5l6WrjQKvpWO"
      ],
      "move": 20,
      "sight": 20,
@@ -42016,12 +42323,12 @@
      "_id": "Phscin3sKNvoDiXf",
      "c": [
       1448,
-      1226,
+      926,
       1448,
-      1280
+      980
      ],
      "levels": [
-      "UFD8FN4wgA21lPoZ"
+      "WWHB5l6WrjQKvpWO"
      ],
      "move": 20,
      "sight": 20,
@@ -42034,12 +42341,12 @@
      "_id": "m7oUFcFFSaHTMoIx",
      "c": [
       1910,
-      1143,
+      843,
       1910,
-      1184
+      884
      ],
      "levels": [
-      "UFD8FN4wgA21lPoZ"
+      "WWHB5l6WrjQKvpWO"
      ],
      "move": 20,
      "sight": 20,
@@ -42059,7 +42366,7 @@
      "x": 1500,
      "y": 850,
      "level": "UFD8FN4wgA21lPoZ",
-     "elevation": 0,
+     "elevation": 10,
      "width": 3.0,
      "height": 3.0,
      "texture": {
@@ -42078,7 +42385,7 @@
      "x": 1350,
      "y": 900,
      "level": "UFD8FN4wgA21lPoZ",
-     "elevation": 0,
+     "elevation": 10,
      "width": 1.0,
      "height": 1.0,
      "texture": {
@@ -42095,8 +42402,8 @@
      "actorId": "hq3h1yOR62dzIqzl",
      "actorLink": true,
      "x": 1925,
-     "y": 1150,
-     "level": "UFD8FN4wgA21lPoZ",
+     "y": 850,
+     "level": "WWHB5l6WrjQKvpWO",
      "elevation": 0,
      "width": 1.0,
      "height": 1.0,
@@ -42115,10 +42422,10 @@
      "entryId": "EES5ia7dF0p2QjZe",
      "pageId": "GqgYuBSTlCLTVm9W",
      "text": "Área 1",
-     "x": 1711,
-     "y": 440,
+     "x": 2011,
+     "y": 890,
      "levels": [
-      "UFD8FN4wgA21lPoZ"
+      "yKSpCfv63aamdLDL"
      ],
      "texture": {
       "src": "icons/svg/book.svg"
@@ -42132,10 +42439,10 @@
      "entryId": "EES5ia7dF0p2QjZe",
      "pageId": "W6FWWFHvnPjAfI6y",
      "text": "Área 2",
-     "x": 1099,
-     "y": 442,
+     "x": 1399,
+     "y": 892,
      "levels": [
-      "UFD8FN4wgA21lPoZ"
+      "yKSpCfv63aamdLDL"
      ],
      "texture": {
       "src": "icons/svg/book.svg"
@@ -42201,9 +42508,9 @@
      "pageId": "kqUezMODKxhj3kxW",
      "text": "Área 6",
      "x": 1976,
-     "y": 1211,
+     "y": 911,
      "levels": [
-      "UFD8FN4wgA21lPoZ"
+      "WWHB5l6WrjQKvpWO"
      ],
      "texture": {
       "src": "icons/svg/book.svg"
@@ -42218,9 +42525,9 @@
      "pageId": "1KJ4mhnrrYlMSJ3d",
      "text": "Área 7",
      "x": 1380,
-     "y": 1211,
+     "y": 911,
      "levels": [
-      "UFD8FN4wgA21lPoZ"
+      "WWHB5l6WrjQKvpWO"
      ],
      "texture": {
       "src": "icons/svg/book.svg"
@@ -42230,7 +42537,94 @@
      "global": false
     }
    ],
-   "regions": [],
+   "regions": [
+    {
+     "_id": "yPg2ShSeNQ3XtLaN",
+     "name": "Escada",
+     "color": "#8844cc",
+     "shapes": [
+      {
+       "type": "rectangle",
+       "x": 1458,
+       "y": 857,
+       "width": 50,
+       "height": 50,
+       "rotation": 0,
+       "hole": false
+      }
+     ],
+     "elevation": {
+      "bottom": 10,
+      "top": 30
+     },
+     "levels": [
+      "UFD8FN4wgA21lPoZ",
+      "yKSpCfv63aamdLDL"
+     ],
+     "visibility": 0,
+     "behaviors": [
+      {
+       "_id": "jdGNB9xbpPA17Ove",
+       "name": "Trocar de nível",
+       "type": "changeLevel",
+       "system": {
+        "movementActions": [
+         "walk",
+         "crawl",
+         "climb",
+         "jump",
+         "fly",
+         "swim"
+        ]
+       },
+       "disabled": false
+      }
+     ]
+    },
+    {
+     "_id": "dea8jI5vU9J3sLQ6",
+     "name": "Escada",
+     "color": "#8844cc",
+     "shapes": [
+      {
+       "type": "rectangle",
+       "x": 1844,
+       "y": 857,
+       "width": 50,
+       "height": 50,
+       "rotation": 0,
+       "hole": false
+      }
+     ],
+     "elevation": {
+      "bottom": 0,
+      "top": 20
+     },
+     "levels": [
+      "UFD8FN4wgA21lPoZ",
+      "WWHB5l6WrjQKvpWO"
+     ],
+     "visibility": 0,
+     "behaviors": [
+      {
+       "_id": "nrmXVax7ajPFcJNR",
+       "name": "Trocar de nível",
+       "type": "changeLevel",
+       "system": {
+        "movementActions": [
+         "walk",
+         "crawl",
+         "climb",
+         "jump",
+         "fly",
+         "swim"
+        ]
+       },
+       "disabled": false
+      }
+     ]
+    }
+   ],
    "tiles": [],
    "drawings": [],
    "sounds": [],
